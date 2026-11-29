@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-11-29T03:30:26Z",
+ "generated_at": "2026-11-29T03:45:24Z",
  "counts": {
   "target": 587,
-  "relevant": 2578
+  "relevant": 2580
  },
  "roles": [
   {
@@ -36189,6 +36189,18 @@
    "tier": "B",
    "track": "swe",
    "company": "TTM Technologies",
+   "title": "Software Engineer Intern",
+   "location": "Farmingdale, NY",
+   "season": "Summer 2027",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://ttmtech.wd5.myworkdayjobs.com/jobs/job/Farmingdale-NY/Software-Engineering-Internship_R17948",
+   "first_seen": "2026-11-29T03:45:24Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "TTM Technologies",
    "title": "Software Engineering Internship",
    "location": "Farmingdale, NY",
    "season": "",
@@ -36196,6 +36208,18 @@
    "source": "speedyapply",
    "url": "https://ttmtech.wd5.myworkdayjobs.com/en-US/jobs/job/Farmingdale-NY/Software-Engineering-Internship_R17948",
    "first_seen": "2026-09-10T17:26:26Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "TTM Technologies",
+   "title": "Software Engineer Intern",
+   "location": "Syracuse, NY",
+   "season": "Summer 2027",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://ttmtech.wd5.myworkdayjobs.com/jobs/job/Syracuse-NY/Software-Engineering-Intern---Summer-2027_R18253",
+   "first_seen": "2026-11-29T03:45:24Z"
   },
   {
    "tier": "B",
