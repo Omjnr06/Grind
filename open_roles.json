@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-11-29T19:30:21Z",
+ "generated_at": "2026-11-29T19:45:17Z",
  "counts": {
   "target": 587,
-  "relevant": 2576
+  "relevant": 2575
  },
  "roles": [
   {
@@ -16768,18 +16768,6 @@
    "source": "speedyapply_intl",
    "url": "https://jobs.lever.co/eqbank/c924506b-22ad-4906-aea5-61d9b79163f3",
    "first_seen": "2026-10-09T20:05:16Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
-   "company": "EQT Corporation",
-   "title": "AI Intern",
-   "location": "Remote in USA",
-   "season": "",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://job-boards.greenhouse.io/eqtcorporation/jobs/5462562008",
-   "first_seen": "2026-10-27T18:40:07Z"
   },
   {
    "tier": "B",
