@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-11-29T06:00:22Z",
+ "generated_at": "2026-11-29T06:15:17Z",
  "counts": {
   "target": 587,
-  "relevant": 2580
+  "relevant": 2579
  },
  "roles": [
   {
@@ -21676,18 +21676,6 @@
    "source": "vanshb03",
    "url": "https://go.vansh.nyc/1kv",
    "first_seen": "2026-11-06T17:01:11Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
-   "company": "IPEX",
-   "title": "Manufacturing Excellence Co-op",
-   "location": "Oakville, ON, Canada",
-   "season": "Winter 2027",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://aliaxis.wd3.myworkdayjobs.com/IPEX/job/CA---Oakville-3---Office/Manufacturing-Excellence-Co-Op-Student--Winter-2027---Etudiant-Coop-excellence-manufacturire--Hiver-2027_R-58664-1",
-   "first_seen": "2026-11-16T03:08:23Z"
   },
   {
    "tier": "B",
