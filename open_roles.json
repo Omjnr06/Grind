@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-11-29T09:15:22Z",
+ "generated_at": "2026-11-29T09:30:20Z",
  "counts": {
   "target": 587,
-  "relevant": 2577
+  "relevant": 2576
  },
  "roles": [
   {
@@ -19096,18 +19096,6 @@
    "source": "vanshb03",
    "url": "https://go.vansh.nyc/1kn",
    "first_seen": "2026-11-06T17:01:11Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
-   "company": "GM Financial",
-   "title": "Data Engineer Intern",
-   "location": "Burnaby, Canada / Oakville, Canada / Toronto, Canada",
-   "season": "Summer",
-   "sponsorship": "Other",
-   "source": "vanshb03",
-   "url": "https://go.vansh.nyc/Zs",
-   "first_seen": "2026-10-29T21:04:34Z"
   },
   {
    "tier": "B",
