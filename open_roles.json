@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-11-30T19:30:21Z",
+ "generated_at": "2026-11-30T19:45:17Z",
  "counts": {
   "target": 586,
-  "relevant": 2548
+  "relevant": 2546
  },
  "roles": [
   {
@@ -9880,18 +9880,6 @@
    "source": "simplify",
    "url": "https://ardian.wd103.myworkdayjobs.com/ArdianCareers/job/London/Secondaries---Primaries-Data-Science-Intern---March-2027---London_JR1002355",
    "first_seen": "2026-11-28T01:45:15Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
-   "company": "Ardian",
-   "title": "Data Scientist Intern",
-   "location": "NYC",
-   "season": "",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://ardian.wd103.myworkdayjobs.com/ArdianCareers/job/New-York/Data-Scientist-Intern---February-2027---NYC_JR1002271",
-   "first_seen": "2026-10-26T18:56:03Z"
   },
   {
    "tier": "B",
@@ -37276,18 +37264,6 @@
    "source": "simplify",
    "url": "https://zekelman.wd12.myworkdayjobs.com/Careers/job/Troy-MI/Intern--Business-Intelligence_JR002769",
    "first_seen": "2026-10-26T18:56:03Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
-   "company": "Zillow",
-   "title": "Data Science Intern",
-   "location": "Seattle, WA",
-   "season": "Summer",
-   "sponsorship": "Other",
-   "source": "vanshb03",
-   "url": "https://go.vansh.nyc/Tk",
-   "first_seen": "2026-10-27T01:48:12Z"
   },
   {
    "tier": "B",
