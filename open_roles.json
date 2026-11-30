@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-11-30T18:45:17Z",
+ "generated_at": "2026-11-30T19:00:37Z",
  "counts": {
   "target": 586,
-  "relevant": 2547
+  "relevant": 2548
  },
  "roles": [
   {
@@ -19340,6 +19340,18 @@
   {
    "tier": "B",
    "track": "swe",
+   "company": "Group 1 Automotive",
+   "title": "IT Intern",
+   "location": "New York, NY / San Francisco, CA",
+   "season": "Summer",
+   "sponsorship": "Other",
+   "source": "vanshb03",
+   "url": "https://go.vansh.nyc/1ms",
+   "first_seen": "2026-11-08T01:49:38Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
    "company": "GSA Capital",
    "title": "Software Developer Intern",
    "location": "London, UK",
@@ -31006,7 +31018,7 @@
    "track": "swe",
    "company": "Rockefeller Capital Management",
    "title": "Analyst Intern, Information Security",
-   "location": "New York, NY",
+   "location": "Toronto, Canada",
    "season": "Summer",
    "sponsorship": "Other",
    "source": "vanshb03",
