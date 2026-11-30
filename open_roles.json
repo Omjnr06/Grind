@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-11-30T01:00:22Z",
+ "generated_at": "2026-11-30T01:15:23Z",
  "counts": {
   "target": 586,
-  "relevant": 2575
+  "relevant": 2574
  },
  "roles": [
   {
@@ -32859,18 +32859,6 @@
    "sponsorship": "Other",
    "source": "vanshb03",
    "url": "https://go.vansh.nyc/5y",
-   "first_seen": "2026-10-25T11:51:52Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
-   "company": "SK Hynix Memory Solution",
-   "title": "ASIC Design Intern",
-   "location": "San Jose, CA / Carlsbad, CA",
-   "season": "Summer",
-   "sponsorship": "Other",
-   "source": "vanshb03",
-   "url": "https://go.vansh.nyc/gp",
    "first_seen": "2026-10-25T11:51:52Z"
   },
   {
