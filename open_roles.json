@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-11-30T10:30:23Z",
+ "generated_at": "2026-11-30T10:45:17Z",
  "counts": {
-  "target": 587,
-  "relevant": 2569
+  "target": 586,
+  "relevant": 2568
  },
  "roles": [
   {
@@ -2265,12 +2265,12 @@
    "tier": "A",
    "track": "swe",
    "company": "Graphcore",
-   "title": "Software Engineer Intern - Drivers and Utilities",
+   "title": "Software Engineering Summer Intern - Drivers and Utilities 2027",
    "location": "Bristol, United Kingdom",
-   "season": "Summer 2027",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://job-boards.greenhouse.io/graphcore/jobs/8894376002",
+   "season": "",
+   "sponsorship": "",
+   "source": "speedyapply_intl",
+   "url": "https://job-boards.greenhouse.io/graphcore-early-careers/jobs/8902141002",
    "first_seen": "2026-10-21T17:26:19Z"
   },
   {
@@ -2284,18 +2284,6 @@
    "source": "speedyapply_intl",
    "url": "https://job-boards.greenhouse.io/graphcore-early-careers/jobs/8902072002",
    "first_seen": "2026-11-20T20:00:23Z"
-  },
-  {
-   "tier": "A",
-   "track": "swe",
-   "company": "Graphcore",
-   "title": "Software Engineering Summer Intern - Drivers and Utilities 2027",
-   "location": "Bristol, United Kingdom",
-   "season": "",
-   "sponsorship": "",
-   "source": "speedyapply_intl",
-   "url": "https://job-boards.greenhouse.io/graphcore-early-careers/jobs/8902141002",
-   "first_seen": "2026-10-21T17:26:19Z"
   },
   {
    "tier": "A",
@@ -17728,18 +17716,6 @@
    "source": "simplify",
    "url": "https://jobs.ashbyhq.com/formulary/bbc4fef5-3cff-4879-89bc-65aba1214b04/application?embed=true",
    "first_seen": "2026-11-11T03:15:16Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
-   "company": "Forterra",
-   "title": "2027 Intern - Software",
-   "location": "Winter Park, FL / Durham, NC / East Palo Alto, CA / Clarksburg, MD / Arlington County, Arlington, VA",
-   "season": "Summer 2027",
-   "sponsorship": "unknown",
-   "source": "zshah101",
-   "url": "https://ats.rippling.com/forterra/jobs/988bc637-2b57-4e15-b594-b2bb4b545395",
-   "first_seen": "2026-11-17T00:15:19Z"
   },
   {
    "tier": "B",
