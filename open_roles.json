@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-11-30T21:15:17Z",
+ "generated_at": "2026-11-30T21:30:24Z",
  "counts": {
   "target": 585,
-  "relevant": 2544
+  "relevant": 2545
  },
  "roles": [
   {
@@ -31528,6 +31528,18 @@
    "source": "simplify",
    "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/California---San-Francisco/Summer-2027-Intern---Product-Management_JR367659-1",
    "first_seen": "2026-11-07T01:52:47Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Sallie Mae",
+   "title": "Analytics Intern",
+   "location": "New York, NY",
+   "season": "Summer",
+   "sponsorship": "Other",
+   "source": "vanshb03",
+   "url": "https://go.vansh.nyc/1Mi",
+   "first_seen": "2026-11-30T16:45:27Z"
   },
   {
    "tier": "B",
