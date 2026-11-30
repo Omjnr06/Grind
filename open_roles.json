@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-11-30T06:30:22Z",
+ "generated_at": "2026-11-30T06:45:16Z",
  "counts": {
   "target": 586,
-  "relevant": 2569
+  "relevant": 2567
  },
  "roles": [
   {
@@ -24405,18 +24405,6 @@
    "tier": "B",
    "track": "swe",
    "company": "Manulife Financial",
-   "title": "Software Engineer Co-op",
-   "location": "Toronto, ON, Canada",
-   "season": "Winter 2027",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://manulife.wd3.myworkdayjobs.com/en-US/MFCJH_adminJobs/job/Toronto-Ontario/Winter-Co-op-2027---Software-Engineering_JR26081663-1",
-   "first_seen": "2026-10-26T18:56:03Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
-   "company": "Manulife Financial",
    "title": "Software Engineer Intern",
    "location": "Waterloo, ON, Canada",
    "season": "Summer 2027",
@@ -26907,18 +26895,6 @@
    "sponsorship": "Other",
    "source": "simplify",
    "url": "https://jobs.ashbyhq.com/notion/3fba1c39-c5cb-47d7-9ad2-1cec4d7e9d0c/application?embed=true",
-   "first_seen": "2026-10-26T18:56:03Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
-   "company": "Notion",
-   "title": "Mobile Software Engineer Intern",
-   "location": "SF / NYC",
-   "season": "Winter 2027",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://jobs.ashbyhq.com/notion/2b587e66-deac-421a-a824-9415ba78b5a7/application?embed=true",
    "first_seen": "2026-10-26T18:56:03Z"
   },
   {
