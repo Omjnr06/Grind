@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-11-30T18:30:23Z",
+ "generated_at": "2026-11-30T18:45:17Z",
  "counts": {
   "target": 586,
-  "relevant": 2548
+  "relevant": 2547
  },
  "roles": [
   {
@@ -12543,18 +12543,6 @@
    "sponsorship": "Other",
    "source": "simplify",
    "url": "https://cae.wd3.myworkdayjobs.com/career/job/Montreal-St-Laurent/Stagiaire---Spcialiste-de-donnes_123901",
-   "first_seen": "2026-10-26T18:56:03Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
-   "company": "CAE",
-   "title": "Artificial Intelligence Intern",
-   "location": "Montreal, QC, Canada",
-   "season": "",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://cae.wd3.myworkdayjobs.com/career/job/Montreal-St-Laurent/Stagiaire----Intelligence-artificielle_123902",
    "first_seen": "2026-10-26T18:56:03Z"
   },
   {
