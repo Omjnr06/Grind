@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-11-30T06:00:25Z",
+ "generated_at": "2026-11-30T06:15:18Z",
  "counts": {
   "target": 586,
-  "relevant": 2573
+  "relevant": 2569
  },
  "roles": [
   {
@@ -12909,18 +12909,6 @@
    "tier": "B",
    "track": "swe",
    "company": "Capital One",
-   "title": "Technology Intern",
-   "location": "Nottingham, UK",
-   "season": "Summer 2027",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/Nottingham--Eng/Technology-Summer-Internship_R999269",
-   "first_seen": "2026-11-28T01:45:15Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
-   "company": "Capital One",
    "title": "AI Engineering Intern",
    "location": "San Jose, CA / McLean, VA / NYC",
    "season": "Summer 2027",
@@ -13300,18 +13288,6 @@
    "source": "vanshb03",
    "url": "https://go.vansh.nyc/Xa",
    "first_seen": "2026-10-28T07:24:11Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
-   "company": "Certara",
-   "title": "Junior Software Developer Intern",
-   "location": "Sheffield, UK",
-   "season": "",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://careers.certara.com/jobs/2627?icims=1",
-   "first_seen": "2026-10-26T18:56:03Z"
   },
   {
    "tier": "B",
@@ -19424,18 +19400,6 @@
   {
    "tier": "B",
    "track": "swe",
-   "company": "Grass Valley",
-   "title": "Software Development Intern - Core Platform",
-   "location": "Montreal, QC, Canada",
-   "season": "Winter 2027",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://grassvalley.applytojob.com/apply/r0V942NWEh/Stagiaire-Dveloppement-De-Logiciel-C-Intern-Software-Development-C",
-   "first_seen": "2026-09-10T17:26:26Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
    "company": "Graviton",
    "title": "Quantitative Researcher Intern",
    "location": "London, UK / Amsterdam, Netherlands / NYC / Singapore",
@@ -24447,18 +24411,6 @@
    "sponsorship": "Other",
    "source": "simplify",
    "url": "https://manulife.wd3.myworkdayjobs.com/en-US/MFCJH_adminJobs/job/Toronto-Ontario/Winter-Co-op-2027---Software-Engineering_JR26081663-1",
-   "first_seen": "2026-10-26T18:56:03Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
-   "company": "Manulife Financial",
-   "title": "Software Engineering Co-op",
-   "location": "Toronto, ON, Canada",
-   "season": "Winter 2027",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://manulife.wd3.myworkdayjobs.com/en-US/MFCJH_adminJobs/job/Toronto-Ontario/Winter-Co-op-2027---Software-Engineering--8-Months-_JR26081664-1",
    "first_seen": "2026-10-26T18:56:03Z"
   },
   {
