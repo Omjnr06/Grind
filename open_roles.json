@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-11-30T18:15:19Z",
+ "generated_at": "2026-11-30T18:30:23Z",
  "counts": {
   "target": 586,
-  "relevant": 2549
+  "relevant": 2548
  },
  "roles": [
   {
@@ -7509,6 +7509,18 @@
    "tier": "B",
    "track": "swe",
    "company": "AFL",
+   "title": "Web Design/Development Intern",
+   "location": "Remote / United States",
+   "season": "Summer",
+   "sponsorship": "Other",
+   "source": "vanshb03",
+   "url": "https://go.vansh.nyc/1mq",
+   "first_seen": "2026-11-07T22:41:38Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "AFL",
    "title": "Business Intelligence (BI) Co-op",
    "location": "Remote / United States / Canada",
    "season": "Spring",
@@ -7516,18 +7528,6 @@
    "source": "vanshb03",
    "url": "https://go.vansh.nyc/1qw",
    "first_seen": "2026-11-10T18:50:36Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
-   "company": "AFL",
-   "title": "Web Design/Development Intern",
-   "location": "Toronto, Canada",
-   "season": "Summer",
-   "sponsorship": "Other",
-   "source": "vanshb03",
-   "url": "https://go.vansh.nyc/1mq",
-   "first_seen": "2026-11-07T22:41:38Z"
   },
   {
    "tier": "B",
@@ -10636,18 +10636,6 @@
    "source": "simplify",
    "url": "https://careers.axa.com/jobs/25498?icims=1",
    "first_seen": "2026-10-31T13:53:54Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
-   "company": "Axiom Consultants",
-   "title": "AI Developer Intern",
-   "location": "San Francisco, CA",
-   "season": "Summer",
-   "sponsorship": "Other",
-   "source": "vanshb03",
-   "url": "https://go.vansh.nyc/1mp",
-   "first_seen": "2026-11-07T22:41:38Z"
   },
   {
    "tier": "B",
