@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-11-30T12:00:25Z",
+ "generated_at": "2026-11-30T12:15:18Z",
  "counts": {
   "target": 586,
-  "relevant": 2569
+  "relevant": 2568
  },
  "roles": [
   {
@@ -10012,18 +10012,6 @@
    "source": "zshah101",
    "url": "https://asml.wd3.myworkdayjobs.com/asmlext1/job/Austin-TX-USA/Internship---EUV-Data-Science-and-Analytics_J-00357717",
    "first_seen": "2026-11-13T22:30:22Z"
-  },
-  {
-   "tier": "B",
-   "track": "pm",
-   "company": "ASML",
-   "title": "Product Engineer Computational Model Intern",
-   "location": "San Jose, CA",
-   "season": "",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://asml.wd3.myworkdayjobs.com/asmlext1/job/San-Jose-CA-USA/Internship--Product-Engineer-Computational-Model_J-00355245",
-   "first_seen": "2026-10-31T01:49:57Z"
   },
   {
    "tier": "B",
