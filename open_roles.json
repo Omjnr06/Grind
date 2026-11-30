@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-30T22:45:18Z",
+ "generated_at": "2026-11-30T22:46:16Z",
  "counts": {
   "target": 584,
   "relevant": 2539
@@ -21597,18 +21597,6 @@
    "tier": "B",
    "track": "swe",
    "company": "Jane Street",
-   "title": "Sales and Trading Intern",
-   "location": "New York, NY",
-   "season": "Summer",
-   "sponsorship": "Offers Sponsorship",
-   "source": "vanshb03",
-   "url": "https://go.vansh.nyc/47",
-   "first_seen": "2026-10-25T11:51:52Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
-   "company": "Jane Street",
    "title": "Tools and Compilers Research and Development Intern",
    "location": "New York, NY",
    "season": "Summer",
@@ -22816,6 +22804,18 @@
    "source": "simplify",
    "url": "https://kla.wd1.myworkdayjobs.com/search/job/Austin-TX/Software-Engineer--AI-ML--Intern_2642125-1",
    "first_seen": "2026-11-03T01:14:25Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Klaviyo",
+   "title": "Software Engineer Intern",
+   "location": "Nottingham, MD",
+   "season": "Summer",
+   "sponsorship": "Other",
+   "source": "vanshb03",
+   "url": "https://go.vansh.nyc/1mK",
+   "first_seen": "2026-11-08T08:17:49Z"
   },
   {
    "tier": "B",
