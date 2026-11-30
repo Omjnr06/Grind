@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-11-30T17:45:17Z",
+ "generated_at": "2026-11-30T18:15:19Z",
  "counts": {
   "target": 586,
-  "relevant": 2550
+  "relevant": 2549
  },
  "roles": [
   {
@@ -13024,18 +13024,6 @@
    "source": "vanshb03",
    "url": "https://go.vansh.nyc/1wz",
    "first_seen": "2026-11-12T15:45:18Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
-   "company": "CARFAX Canada",
-   "title": "Developer Co-op",
-   "location": "London, ON, Canada",
-   "season": "Winter 2027",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://carfaxcanada.bamboohr.com/careers/84/",
-   "first_seen": "2026-11-28T00:15:15Z"
   },
   {
    "tier": "B",
