@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-11-30T14:15:18Z",
+ "generated_at": "2026-11-30T14:30:32Z",
  "counts": {
   "target": 585,
-  "relevant": 2564
+  "relevant": 2561
  },
  "roles": [
   {
@@ -15763,30 +15763,6 @@
   },
   {
    "tier": "B",
-   "track": "swe",
-   "company": "DriveWealth",
-   "title": "AI Engineer Intern, AI Consulting Associate Program",
-   "location": "Chicago, IL / NYC",
-   "season": "Summer",
-   "sponsorship": "Other",
-   "source": "vanshb03",
-   "url": "https://go.vansh.nyc/de",
-   "first_seen": "2026-10-25T11:51:52Z"
-  },
-  {
-   "tier": "B",
-   "track": "pm",
-   "company": "DriveWealth",
-   "title": "Product Owner Intern, AI Consulting Associate Program",
-   "location": "Chicago, IL / NYC",
-   "season": "Summer",
-   "sponsorship": "Other",
-   "source": "vanshb03",
-   "url": "https://go.vansh.nyc/df",
-   "first_seen": "2026-10-25T11:51:52Z"
-  },
-  {
-   "tier": "B",
    "track": "pm",
    "company": "DriveWealth",
    "title": "AI Consulting Associate Program Product Owner Intern",
@@ -22048,18 +22024,6 @@
    "source": "simplify",
    "url": "https://johndeere.eightfold.ai/careers/job/137481983166",
    "first_seen": "2026-10-26T18:56:03Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
-   "company": "Johnson & Johnson",
-   "title": "Software Engineering Co-op",
-   "location": "New York, NY / Bethlehem, PA / Holmdel, NJ",
-   "season": "Spring",
-   "sponsorship": "Other",
-   "source": "vanshb03",
-   "url": "https://go.vansh.nyc/1cz",
-   "first_seen": "2026-11-03T07:55:26Z"
   },
   {
    "tier": "B",
