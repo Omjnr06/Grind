@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-11-30T23:00:25Z",
+ "generated_at": "2026-11-30T23:15:19Z",
  "counts": {
   "target": 584,
-  "relevant": 2539
+  "relevant": 2536
  },
  "roles": [
   {
@@ -7161,12 +7161,12 @@
    "tier": "B",
    "track": "swe",
    "company": "Acuity Insurance",
-   "title": "Data Analytics Intern - Data Science",
+   "title": "Software Engineer Intern",
    "location": "Remote in USA / Sheboygan, WI",
    "season": "Summer 2027",
    "sponsorship": "Other",
    "source": "simplify",
-   "url": "https://recruiting2.ultipro.com/her1001acfin/JobBoard/ab33798a-3521-417b-8db8-a8e435c475fa/OpportunityDetail?opportunityId=3d8a72b0-b464-4ff8-bd58-555a1e640ef7",
+   "url": "https://recruiting2.ultipro.com/her1001acfin/JobBoard/ab33798a-3521-417b-8db8-a8e435c475fa/OpportunityDetail?opportunityId=57946ef1-ca27-4ef4-b48d-829da2dfd217",
    "first_seen": "2026-11-21T00:45:20Z"
   },
   {
@@ -19768,18 +19768,6 @@
    "source": "simplify",
    "url": "https://highmarkhealth.wd1.myworkdayjobs.com/highmark/job/PA-Working-at-Home---Pennsylvania/Summer-2027-Software-Engineer-enGen-Graduate-Intern_J289845",
    "first_seen": "2026-10-26T22:57:43Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
-   "company": "Highmark Health",
-   "title": "Reporting and Analytics Undergraduate Intern",
-   "location": "New Mexico / Washington / Kansas / Pennsylvania / North Dakota / Oregon / Delaware / Iowa / California / Washington, DC / Vermont / Wyoming / Connecticut / Texas / Montana / Florida / New Hampshire / Nevada / South Carolina / South Dakota / Georgia / Arizona / Mississippi / Tennessee / Virginia / Arkansas / Minnesota / Colorado / Nebraska / Rhode Island / Utah / Kentucky / West Virginia / NYC / Maryland / Hawaii / Wisconsin / Maine / Massachusetts / North Carolina / Oklahoma / Ohio / New Jersey / Indiana / Louisiana / Alaska / Michigan / Illinois / Alabama / Idaho",
-   "season": "Summer 2027",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://highmarkhealth.wd1.myworkdayjobs.com/highmark/job/PA-Working-at-Home---Pennsylvania/Summer-2027-UCD-Reporting-and-Analytics-Undergraduate-Intern_J287987",
-   "first_seen": "2026-11-10T03:30:10Z"
   },
   {
    "tier": "B",
@@ -32948,18 +32936,6 @@
   {
    "tier": "B",
    "track": "swe",
-   "company": "Stand Together",
-   "title": "Policy Data Analyst Intern",
-   "location": "NYC",
-   "season": "Spring 2027",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://jobs.lever.co/standtogether/35deb481-fc0b-4513-abf5-68880006189b/apply",
-   "first_seen": "2026-10-26T18:56:03Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
    "company": "Stantec",
    "title": "Transportation Engineering Intern - Infrastructure (Summer 2027)",
    "location": "Austin, TX, United States",
@@ -33340,18 +33316,6 @@
    "source": "simplify",
    "url": "https://careers-sig.icims.com/jobs/10824/job?mobile=true&needsRedirect=false",
    "first_seen": "2026-11-05T08:43:29Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
-   "company": "Symbotic",
-   "title": "Software Engineer Intern - Front-End",
-   "location": "Austin, TX",
-   "season": "Summer 2027",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://symbotic.wd504.myworkdayjobs.com/Symbotic/job/USA-Austin-TX/Intern--Software-Engineer--Front-End_R8567-1",
-   "first_seen": "2026-11-20T15:45:18Z"
   },
   {
    "tier": "B",
