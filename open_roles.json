@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-11-30T19:45:17Z",
+ "generated_at": "2026-11-30T20:00:36Z",
  "counts": {
   "target": 586,
-  "relevant": 2546
+  "relevant": 2544
  },
  "roles": [
   {
@@ -7083,18 +7083,6 @@
    "sponsorship": "Other",
    "source": "simplify",
    "url": "https://jobs.jobvite.com/aarete/job/otGLAfwe?nl=1&nl=1&fr=false",
-   "first_seen": "2026-10-26T18:56:03Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
-   "company": "AArete",
-   "title": "Data Architecture and Engineering Intern",
-   "location": "Toronto, Canada / Waterloo, Canada",
-   "season": "Summer",
-   "sponsorship": "Other",
-   "source": "vanshb03",
-   "url": "https://go.vansh.nyc/Mn",
    "first_seen": "2026-10-26T18:56:03Z"
   },
   {
@@ -26188,18 +26176,6 @@
    "source": "sndsh404",
    "url": "https://jobs.ashbyhq.com/netic/b0ea7aab-8eea-4d31-96f9-278364180ae7",
    "first_seen": "2026-07-17T02:04:04Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
-   "company": "Neuberger Berman",
-   "title": "Quantitative Analyst Intern",
-   "location": "San Francisco, CA",
-   "season": "Summer",
-   "sponsorship": "Other",
-   "source": "vanshb03",
-   "url": "https://go.vansh.nyc/Ji",
-   "first_seen": "2026-10-26T18:56:03Z"
   },
   {
    "tier": "B",
