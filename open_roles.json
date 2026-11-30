@@ -1,7 +1,7 @@
 {
- "generated_at": "2026-11-30T16:30:24Z",
+ "generated_at": "2026-11-30T16:45:27Z",
  "counts": {
-  "target": 585,
+  "target": 586,
   "relevant": 2552
  },
  "roles": [
@@ -2128,6 +2128,18 @@
    "source": "vanshb03",
    "url": "https://go.vansh.nyc/Mm",
    "first_seen": "2026-10-26T18:56:03Z"
+  },
+  {
+   "tier": "A",
+   "track": "swe",
+   "company": "Datadog",
+   "title": "Research Science Intern",
+   "location": "NYC",
+   "season": "",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://careers.datadoghq.com/detail/8288916/?gh_jid=8288916",
+   "first_seen": "2026-11-30T16:45:27Z"
   },
   {
    "tier": "A",
