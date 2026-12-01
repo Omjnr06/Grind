@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-01T19:15:16Z",
+ "generated_at": "2026-12-01T19:30:22Z",
  "counts": {
   "target": 566,
-  "relevant": 2546
+  "relevant": 2547
  },
  "roles": [
   {
@@ -25744,6 +25744,18 @@
    "source": "speedyapply_intl",
    "url": "https://ncratleos.wd1.myworkdayjobs.com/en-US/ext_intern_emea/job/DUNDEE-GBR/Software-Support-Internship_R1154944-1",
    "first_seen": "2026-10-13T20:44:34Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Nelnet",
+   "title": "IT Software Engineer Intern",
+   "location": "Remote / United States",
+   "season": "Summer",
+   "sponsorship": "Other",
+   "source": "vanshb03",
+   "url": "https://go.vansh.nyc/1nM",
+   "first_seen": "2026-11-09T10:36:56Z"
   },
   {
    "tier": "B",
