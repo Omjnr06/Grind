@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-01T02:30:24Z",
+ "generated_at": "2026-12-01T02:45:21Z",
  "counts": {
-  "target": 583,
-  "relevant": 2557
+  "target": 582,
+  "relevant": 2558
  },
  "roles": [
   {
@@ -1767,18 +1767,6 @@
    "sponsorship": "Other",
    "source": "simplify",
    "url": "https://jobs.bytedance.com/en/position/7686394581777631541/detail",
-   "first_seen": "2026-10-26T18:56:03Z"
-  },
-  {
-   "tier": "A",
-   "track": "swe",
-   "company": "ByteDance",
-   "title": "Student Researcher Intern - Seed Model - Seed Responsible AI",
-   "location": "San Jose, CA",
-   "season": "",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://jobs.bytedance.com/en/position/7688841262493485365/detail",
    "first_seen": "2026-10-26T18:56:03Z"
   },
   {
@@ -36028,6 +36016,18 @@
    "source": "simplify",
    "url": "https://iaziqy.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/304178",
    "first_seen": "2026-10-28T01:41:27Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Uber Freight",
+   "title": "Software Engineer Intern - Summer 2027",
+   "location": "Chicago, IL",
+   "season": "Summer 2027",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://job-boards.greenhouse.io/uberfreight/jobs/5476043008",
+   "first_seen": "2026-12-01T02:45:21Z"
   },
   {
    "tier": "B",
