@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-01T19:30:22Z",
+ "generated_at": "2026-12-01T19:45:17Z",
  "counts": {
-  "target": 566,
-  "relevant": 2547
+  "target": 565,
+  "relevant": 2544
  },
  "roles": [
   {
@@ -2236,18 +2236,6 @@
    "source": "simplify",
    "url": "https://www.google.com/about/careers/applications/jobs/results/81809776362562246",
    "first_seen": "2026-11-18T09:45:18Z"
-  },
-  {
-   "tier": "A",
-   "track": "swe",
-   "company": "Google",
-   "title": "Student Researcher",
-   "location": "Toronto, ON, Canada / Kitchener, ON, Canada",
-   "season": "",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://www.google.com/about/careers/applications/jobs/results/128430823337534150",
-   "first_seen": "2026-10-26T18:56:03Z"
   },
   {
    "tier": "A",
@@ -18393,18 +18381,6 @@
    "tier": "B",
    "track": "swe",
    "company": "GlobalFoundries",
-   "title": "AI/ML Analytics Intern - Digital Manufacturing",
-   "location": "Malta, NY",
-   "season": "Summer 2027",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://globalfoundries.wd1.myworkdayjobs.com/External/job/USA---New-York---Malta/AI-ML-Analytics-Intern--Digital-Manufacturing--Summer-2027-_JR-2604570",
-   "first_seen": "2026-11-28T02:15:16Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
-   "company": "GlobalFoundries",
    "title": "AI-Enabled Device Modeling Intern",
    "location": "Malta, NY",
    "season": "Summer 2027",
@@ -19708,18 +19684,6 @@
    "source": "vanshb03",
    "url": "https://go.vansh.nyc/1zk",
    "first_seen": "2026-11-14T00:00:25Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
-   "company": "Houlihan Lokey",
-   "title": "Financial Analyst - Corporate Valuation Advisory Services - Complex Securities",
-   "location": "LA / NYC",
-   "season": "Summer 2027",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://hl.wd1.myworkdayjobs.com/Campus/job/New-York-NY-USA/XMLNAME-2027-Summer-Financial-Analyst--Class-of-2028---Corporate-Valuation-Advisory-Services--Complex-Securities---Multiple-Locations_R3632",
-   "first_seen": "2026-11-28T01:45:15Z"
   },
   {
    "tier": "B",
@@ -21088,18 +21052,6 @@
    "source": "zshah101",
    "url": "https://jabil.wd5.myworkdayjobs.com/Jabil_Careers/job/Austin-TX/AI-Transformation-Intern_J2466044",
    "first_seen": "2026-10-07T00:07:08Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
-   "company": "Jack Henry",
-   "title": "Enterprise Pricing & Data Analytics Intern",
-   "location": "Allen, TX / Birmingham, AL / Monett, MO / Lenexa, KS / Springfield, MO / Overland Park, KS",
-   "season": "Summer 2027",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://jackhenry.avature.net/careers/JobDetail/17682",
-   "first_seen": "2026-11-26T00:15:18Z"
   },
   {
    "tier": "B",
