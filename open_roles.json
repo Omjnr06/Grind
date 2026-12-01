@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-01T18:30:26Z",
+ "generated_at": "2026-12-01T18:45:24Z",
  "counts": {
   "target": 567,
-  "relevant": 2549
+  "relevant": 2548
  },
  "roles": [
   {
@@ -21496,18 +21496,6 @@
    "source": "speedyapply_intl",
    "url": "https://apply.workable.com/javelin-global-commodities/j/CAF64E75BF/",
    "first_seen": "2026-10-29T21:04:34Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
-   "company": "John D. and Catherine T. MacArthur Foundation",
-   "title": "Evaluation & Learning Intern",
-   "location": "Chicago, IL",
-   "season": "Summer 2027",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://macfound.wd1.myworkdayjobs.com/MAC_FOUND_EXT_CAREERS/job/Chicago-Office/Evaluation---Learning-Intern---Summer-2027_REQ-000362",
-   "first_seen": "2026-10-31T01:49:57Z"
   },
   {
    "tier": "B",
