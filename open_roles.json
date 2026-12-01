@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-01T14:45:17Z",
+ "generated_at": "2026-12-01T15:00:27Z",
  "counts": {
   "target": 569,
-  "relevant": 2555
+  "relevant": 2554
  },
  "roles": [
   {
@@ -18255,18 +18255,6 @@
    "sponsorship": "Other",
    "source": "vanshb03",
    "url": "https://go.vansh.nyc/107",
-   "first_seen": "2026-10-30T00:55:22Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
-   "company": "Genius AI",
-   "title": "Software Engineer Intern",
-   "location": "New York, NY",
-   "season": "Winter",
-   "sponsorship": "Other",
-   "source": "vanshb03",
-   "url": "https://go.vansh.nyc/108",
    "first_seen": "2026-10-30T00:55:22Z"
   },
   {
