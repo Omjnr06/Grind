@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-01T20:15:26Z",
+ "generated_at": "2026-12-01T20:30:20Z",
  "counts": {
   "target": 565,
   "relevant": 2543
@@ -14360,18 +14360,6 @@
   {
    "tier": "B",
    "track": "swe",
-   "company": "Crowe",
-   "title": "Cybersecurity Intern",
-   "location": "Chicago, IL / Indianapolis, IN / Dallas, TX / New York, NY",
-   "season": "Summer",
-   "sponsorship": "Other",
-   "source": "vanshb03",
-   "url": "https://go.vansh.nyc/SD",
-   "first_seen": "2026-10-26T18:56:03Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
    "company": "Crusoe",
    "title": "Software Engineering Intern",
    "location": "San Francisco, CA",
@@ -17764,6 +17752,18 @@
    "source": "simplify",
    "url": "https://generalmotors.wd5.myworkdayjobs.com/en-CA/Careers_GM/job/Warren-Michigan-United-States-of-America/XMLNAME-2027-Summer-Intern---Digital-Product--Product-Management--MBA-_JR-202620538",
    "first_seen": "2026-10-26T18:56:03Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "General Motors",
+   "title": "Autonomous Driving Software Engineer Intern",
+   "location": "Menlo Park, CA / Seattle, WA",
+   "season": "Summer",
+   "sponsorship": "Other",
+   "source": "vanshb03",
+   "url": "https://go.vansh.nyc/1nt",
+   "first_seen": "2026-10-08T21:45:53Z"
   },
   {
    "tier": "B",
@@ -33658,7 +33658,7 @@
    "track": "swe",
    "company": "Tenstorrent",
    "title": "AI Software Intern",
-   "location": "Toronto, Canada",
+   "location": "Menlo Park, CA / Seattle, WA",
    "season": "Summer",
    "sponsorship": "Other",
    "source": "vanshb03",
