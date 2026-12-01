@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-01T11:00:28Z",
+ "generated_at": "2026-12-01T11:15:17Z",
  "counts": {
-  "target": 577,
-  "relevant": 2561
+  "target": 566,
+  "relevant": 2559
  },
  "roles": [
   {
@@ -1809,6 +1809,18 @@
    "tier": "A",
    "track": "swe",
    "company": "ByteDance",
+   "title": "Software Engineer Graduate Intern",
+   "location": "San Jose, CA",
+   "season": "Fall 2027",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://jobs.bytedance.com/en/position/7714218114375764277/detail",
+   "first_seen": "2026-12-01T11:15:17Z"
+  },
+  {
+   "tier": "A",
+   "track": "swe",
+   "company": "ByteDance",
    "title": "Site Reliability Engineer Intern, Data Infra",
    "location": "Seattle, WA",
    "season": "Summer",
@@ -3573,18 +3585,6 @@
    "tier": "A",
    "track": "swe",
    "company": "Microsoft",
-   "title": "Applied Scientist Intern",
-   "location": "Redmond, WA",
-   "season": "",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://apply.careers.microsoft.com/careers/job/1970393557050150",
-   "first_seen": "2026-10-26T18:56:03Z"
-  },
-  {
-   "tier": "A",
-   "track": "swe",
-   "company": "Microsoft",
    "title": "Research Intern - Coding Agents & Post-Training Optimization",
    "location": "Redmond, WA",
    "season": "",
@@ -3616,18 +3616,6 @@
    "source": "simplify",
    "url": "https://apply.careers.microsoft.com/careers/job/1970393557053016",
    "first_seen": "2026-11-03T01:14:25Z"
-  },
-  {
-   "tier": "A",
-   "track": "swe",
-   "company": "Microsoft",
-   "title": "Software Engineer Intern",
-   "location": "Redmond, WA",
-   "season": "Summer 2027",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://apply.careers.microsoft.com/careers/job/1970393557037859",
-   "first_seen": "2026-11-04T01:23:45Z"
   },
   {
    "tier": "A",
@@ -3760,6 +3748,18 @@
    "source": "speedyapply",
    "url": "https://apply.careers.microsoft.com/careers/job/1970393557054069",
    "first_seen": "2026-11-05T22:27:01Z"
+  },
+  {
+   "tier": "A",
+   "track": "swe",
+   "company": "Microsoft",
+   "title": "Software Engineer - Teamwork Experiences Internship Opportunities",
+   "location": "Redmond, WA",
+   "season": "",
+   "sponsorship": "",
+   "source": "speedyapply",
+   "url": "https://apply.careers.microsoft.com/careers/job/1970393557037859",
+   "first_seen": "2026-11-04T01:23:45Z"
   },
   {
    "tier": "A",
@@ -3940,30 +3940,6 @@
    "source": "zshah101",
    "url": "https://jobs.ashbyhq.com/ramp/fcf118cc-521a-4a62-9d13-945e5b6e3cb8",
    "first_seen": "2026-09-24T04:42:51Z"
-  },
-  {
-   "tier": "A",
-   "track": "swe",
-   "company": "Shopify",
-   "title": "Software Engineer Intern",
-   "location": "Montreal, QC, Canada / Toronto, ON, Canada / Ottawa, ON, Canada",
-   "season": "Summer 2027",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://www.shopify.com/careers/can-software-engineering-internships-summer-2027_7ebb28da-0f4a-40ae-b41f-f5de60f3ca2a",
-   "first_seen": "2026-11-16T16:15:18Z"
-  },
-  {
-   "tier": "A",
-   "track": "swe",
-   "company": "Shopify",
-   "title": "Applied Machine Learning Engineer Intern",
-   "location": "Montreal, QC, Canada / Toronto, ON, Canada / Ottawa, ON, Canada",
-   "season": "Summer 2027",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://www.shopify.com/careers/applied-machine-learning-engineering-internships-summer-2027_1d6b9bb9-a132-4ad9-b33f-3e55d2cfc536",
-   "first_seen": "2026-11-16T16:15:18Z"
   },
   {
    "tier": "A",
@@ -4857,30 +4833,6 @@
    "tier": "A",
    "track": "swe",
    "company": "TikTok",
-   "title": "Data Analysis & Insights Project Intern",
-   "location": "London, UK",
-   "season": "",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://lifeattiktok.com/search/7696491615578589493",
-   "first_seen": "2026-10-26T18:56:03Z"
-  },
-  {
-   "tier": "A",
-   "track": "swe",
-   "company": "TikTok",
-   "title": "Data Analyst Intern - FMCG",
-   "location": "London, UK",
-   "season": "",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://lifeattiktok.com/search/7616659899507591477",
-   "first_seen": "2026-11-08T15:26:08Z"
-  },
-  {
-   "tier": "A",
-   "track": "swe",
-   "company": "TikTok",
    "title": "Data Scientist Intern, VOD Data",
    "location": "Montreal, Canada",
    "season": "Summer",
@@ -4911,18 +4863,6 @@
    "sponsorship": "Other",
    "source": "simplify",
    "url": "https://lifeattiktok.com/search/7677467375486765317",
-   "first_seen": "2026-10-26T18:56:03Z"
-  },
-  {
-   "tier": "A",
-   "track": "swe",
-   "company": "TikTok",
-   "title": "Seller Content Project Intern",
-   "location": "NYC",
-   "season": "",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://lifeattiktok.com/search/7699388672743950645",
    "first_seen": "2026-10-26T18:56:03Z"
   },
   {
@@ -6309,30 +6249,6 @@
    "tier": "A",
    "track": "swe",
    "company": "TikTok",
-   "title": "Leave of Absence Analyst Project Intern",
-   "location": "San Jose, CA",
-   "season": "",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://lifeattiktok.com/search/7662343067223263541",
-   "first_seen": "2026-10-26T18:56:03Z"
-  },
-  {
-   "tier": "A",
-   "track": "pm",
-   "company": "TikTok",
-   "title": "Open Platform Product Project Intern - Open Platform",
-   "location": "San Jose, CA",
-   "season": "",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://lifeattiktok.com/search/7672345290048817413",
-   "first_seen": "2026-10-26T18:56:03Z"
-  },
-  {
-   "tier": "A",
-   "track": "swe",
-   "company": "TikTok",
    "title": "Machine Learning Engineer Intern - Monetization Technology - Ads Core Global",
    "location": "San Jose, CA",
    "season": "Summer 2027",
@@ -6400,18 +6316,6 @@
    "source": "simplify",
    "url": "https://lifeattiktok.com/search/7701069870360627509",
    "first_seen": "2026-10-27T01:48:12Z"
-  },
-  {
-   "tier": "A",
-   "track": "pm",
-   "company": "TikTok",
-   "title": "Product Manager Project Intern - Global Monetization Product and Technology",
-   "location": "San Jose, CA",
-   "season": "Winter 2027",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://lifeattiktok.com/search/7701486873210390837",
-   "first_seen": "2026-10-31T01:49:57Z"
   },
   {
    "tier": "A",
@@ -6835,42 +6739,6 @@
   },
   {
    "tier": "A",
-   "track": "pm",
-   "company": "TikTok",
-   "title": "Platform Campaign Project Intern - TikTok Shop - Operations",
-   "location": "Seattle, WA",
-   "season": "",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://lifeattiktok.com/search/7592014594232142085",
-   "first_seen": "2026-10-26T18:56:03Z"
-  },
-  {
-   "tier": "A",
-   "track": "pm",
-   "company": "TikTok",
-   "title": "Product Manager Intern - Global Monetization Product and Technology",
-   "location": "Seattle, WA",
-   "season": "Winter 2027",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://lifeattiktok.com/search/7701480558070597893",
-   "first_seen": "2026-10-31T01:49:57Z"
-  },
-  {
-   "tier": "A",
-   "track": "swe",
-   "company": "TikTok",
-   "title": "Platform Campaign Project Intern",
-   "location": "Seattle, WA",
-   "season": "",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://lifeattiktok.com/search/7706422460086159669",
-   "first_seen": "2026-11-11T03:15:16Z"
-  },
-  {
-   "tier": "A",
    "track": "swe",
    "company": "Visa",
    "title": "Software Engineer Intern",
@@ -7048,6 +6916,18 @@
    "source": "simplify",
    "url": "https://accenture.pinpointhq.com/en/postings/fc130ed0-852f-4efa-afc5-780a10e88fb1?ats=pinpointhq",
    "first_seen": "2026-11-14T08:15:17Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Accenture",
+   "title": "AI Engineer Apprentice",
+   "location": "Manchester, UK",
+   "season": "Spring 2027",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://accenture.pinpointhq.com/en/postings/5ccdc16c-a443-441c-9728-ec68d0735724?ats=pinpointhq",
+   "first_seen": "2026-12-01T11:15:17Z"
   },
   {
    "tier": "B",
@@ -7396,18 +7276,6 @@
    "source": "vanshb03",
    "url": "https://go.vansh.nyc/1qw",
    "first_seen": "2026-11-10T18:50:36Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
-   "company": "Aflac",
-   "title": "Global Investments Legal Intern",
-   "location": "NYC",
-   "season": "Summer 2027",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://careers.aflac.com/job/New-York-City-2027-Global-Investments-(NY)-Legal-Intern-NY-10005/1443294500/?ats=successfactors",
-   "first_seen": "2026-10-27T01:48:12Z"
   },
   {
    "tier": "B",
@@ -17331,18 +17199,6 @@
    "sponsorship": "Other",
    "source": "simplify",
    "url": "https://job-boards.greenhouse.io/fiveringsllc/jobs/5349219008",
-   "first_seen": "2026-10-26T18:56:03Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
-   "company": "Five Rings Capital",
-   "title": "Software Development Intensive Program - LINK",
-   "location": "NYC",
-   "season": "",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://job-boards.greenhouse.io/fiveringsllc/jobs/5394515008",
    "first_seen": "2026-10-26T18:56:03Z"
   },
   {
@@ -30860,6 +30716,18 @@
   {
    "tier": "B",
    "track": "swe",
+   "company": "Robinhood",
+   "title": "Software Engineer Intern - iOS",
+   "location": "Menlo Park, CA",
+   "season": "Summer 2027",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://boards.greenhouse.io/robinhood/jobs/8417735",
+   "first_seen": "2026-12-01T11:15:17Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
    "company": "Roblox",
    "title": "Software Engineer Intern - Engine",
    "location": "Vancouver, BC, Canada",
@@ -34887,30 +34755,6 @@
    "sponsorship": "Other",
    "source": "simplify",
    "url": "https://lifeattiktok.com/search/7678985103851407669",
-   "first_seen": "2026-10-26T18:56:03Z"
-  },
-  {
-   "tier": "B",
-   "track": "pm",
-   "company": "TikTok",
-   "title": "Product Strategy and Operations Project Intern",
-   "location": "LA",
-   "season": "",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://lifeattiktok.com/search/7691400301018548485",
-   "first_seen": "2026-10-26T18:56:03Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
-   "company": "TikTok",
-   "title": "Seller Content Project Intern",
-   "location": "LA",
-   "season": "",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://lifeattiktok.com/search/7699387964317600053",
    "first_seen": "2026-10-26T18:56:03Z"
   },
   {
