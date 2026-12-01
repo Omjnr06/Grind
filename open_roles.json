@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-01T16:15:18Z",
+ "generated_at": "2026-12-01T16:30:26Z",
  "counts": {
   "target": 569,
-  "relevant": 2555
+  "relevant": 2554
  },
  "roles": [
   {
@@ -9592,18 +9592,6 @@
    "source": "simplify",
    "url": "https://job-boards.greenhouse.io/arcesiumllc/jobs/5257266007",
    "first_seen": "2026-10-26T18:56:03Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
-   "company": "Arch Capital Group",
-   "title": "Originations Portal IT Intern",
-   "location": "Los Angeles, CA / San Francisco, CA",
-   "season": "Summer",
-   "sponsorship": "Other",
-   "source": "vanshb03",
-   "url": "https://go.vansh.nyc/1et",
-   "first_seen": "2026-11-04T01:23:45Z"
   },
   {
    "tier": "B",
