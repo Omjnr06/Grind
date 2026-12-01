@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-01T13:15:17Z",
+ "generated_at": "2026-12-01T13:30:22Z",
  "counts": {
   "target": 569,
-  "relevant": 2559
+  "relevant": 2557
  },
  "roles": [
   {
@@ -17913,18 +17913,6 @@
    "tier": "B",
    "track": "swe",
    "company": "General Motors",
-   "title": "Autonomous Driving Software Engineer Intern",
-   "location": "Sunnyvale, CA",
-   "season": "Summer",
-   "sponsorship": "Other",
-   "source": "vanshb03",
-   "url": "https://go.vansh.nyc/1nt",
-   "first_seen": "2026-10-08T21:45:53Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
-   "company": "General Motors",
    "title": "Machine Learning Engineer Intern - AV/AI Platform",
    "location": "Sunnyvale, CA",
    "season": "Summer 2027",
@@ -33471,18 +33459,6 @@
    "sponsorship": "unknown",
    "source": "zshah101",
    "url": "https://tmobile.wd1.myworkdayjobs.com/External/job/Bellevue-Washington/Summer-2027-Software-Engineering-Internship_REQ380757",
-   "first_seen": "2026-11-06T22:04:04Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
-   "company": "T-Mobile",
-   "title": "AI Strategist Intern",
-   "location": "Cambridge, MA",
-   "season": "Summer",
-   "sponsorship": "Other",
-   "source": "vanshb03",
-   "url": "https://go.vansh.nyc/1l9",
    "first_seen": "2026-11-06T22:04:04Z"
   },
   {
