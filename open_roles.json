@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-01T05:30:21Z",
+ "generated_at": "2026-12-01T05:45:17Z",
  "counts": {
   "target": 582,
-  "relevant": 2565
+  "relevant": 2563
  },
  "roles": [
   {
@@ -27045,18 +27045,6 @@
    "tier": "B",
    "track": "swe",
    "company": "NVIDIA",
-   "title": "Differentiable Simulation Research Intern",
-   "location": "Santa Clara, CA",
-   "season": "Summer 2027",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Differentiable-Simulation-Research-Intern---Summer-2027_JR2027561",
-   "first_seen": "2026-10-26T18:56:03Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
-   "company": "NVIDIA",
    "title": "Sparse Linear Algebra Libraries Intern",
    "location": "Santa Clara, CA",
    "season": "Summer 2027",
@@ -33159,18 +33147,6 @@
    "sponsorship": "Other",
    "source": "simplify",
    "url": "https://statestreet.wd1.myworkdayjobs.com/Global/job/Cambridge-Massachusetts/AI-Engineering-Intern---Full-time-Internship--Jan---June-2027-_R-801273",
-   "first_seen": "2026-11-28T01:15:17Z"
-  },
-  {
-   "tier": "B",
-   "track": "pm",
-   "company": "State Street",
-   "title": "Product Internship - Data Intelligence",
-   "location": "Cambridge, MA",
-   "season": "Summer 2027",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://statestreet.wd1.myworkdayjobs.com/Global/job/Cambridge-Massachusetts/State-Street-Product-Team---Data-Intelligence---2027-Summer-Internship_R-801340",
    "first_seen": "2026-11-28T01:15:17Z"
   },
   {
