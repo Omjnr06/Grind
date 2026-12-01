@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-01T00:00:28Z",
+ "generated_at": "2026-12-01T00:15:17Z",
  "counts": {
   "target": 586,
-  "relevant": 2545
+  "relevant": 2554
  },
  "roles": [
   {
@@ -10665,6 +10665,18 @@
    "tier": "B",
    "track": "swe",
    "company": "Bank of Montreal",
+   "title": "Global Markets Technical Summer Analyst Intern",
+   "location": "NYC",
+   "season": "Summer 2028",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://bmo.wd3.myworkdayjobs.com/Campus/job/New-York-NY-USA/Global-Markets-Technical-Summer-Analyst-2028-Internship---New-York_R260032926",
+   "first_seen": "2026-12-01T00:15:17Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Bank of Montreal",
    "title": "Quantitative Analyst Co-op Intern",
    "location": "Toronto, ON, Canada",
    "season": "Summer 2027",
@@ -11488,6 +11500,18 @@
    "source": "simplify",
    "url": "https://blackrock.wd1.myworkdayjobs.com/en-US/BlackRock_Professional/job/San-Francisco-CA/XMLNAME-2027-Quantitative-Masters-Internship-Program---Technology---Analytics---Modeling---San-Francisco_R266476",
    "first_seen": "2026-10-26T18:56:03Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Blacksmith",
+   "title": "Software Engineer Intern",
+   "location": "NYC",
+   "season": "",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://jobs.ashbyhq.com/Blacksmith/0536033c-4e6a-4aa5-8418-d412a4ae6374/application?embed=true",
+   "first_seen": "2026-12-01T00:15:17Z"
   },
   {
    "tier": "B",
@@ -12400,6 +12424,30 @@
    "source": "speedyapply_intl",
    "url": "https://caci.wd1.myworkdayjobs.com/en-US/external/job/Remote-Any-State/Software-Test-Engineer-Intern---Spring-2027_333422",
    "first_seen": "2026-10-16T16:49:19Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "CACI",
+   "title": "Software Development/Engineer Intern",
+   "location": "Remote in USA",
+   "season": "Summer 2027",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://caci.wd1.myworkdayjobs.com/external/job/Remote-Any-State/Software-Development-Engineer-Intern---Summer-2027_332894-1",
+   "first_seen": "2026-10-26T18:56:03Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "CACI",
+   "title": "Software Engineer Intern - Summer 2027",
+   "location": "Remote in USA / Sterling, VA / Denver, CO",
+   "season": "Summer 2027",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://caci.wd1.myworkdayjobs.com/external/job/437-DENVER-CO/Cleared-Software-Engineer-Intern---Summer-2027_331999",
+   "first_seen": "2026-10-26T18:56:03Z"
   },
   {
    "tier": "B",
@@ -14596,6 +14644,18 @@
    "source": "vanshb03",
    "url": "https://go.vansh.nyc/1z6",
    "first_seen": "2026-11-13T20:15:17Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "CrowdStrike",
+   "title": "AI Research Intern - Launch",
+   "location": "Austin, TX / Redmond, WA / Arlington County, Arlington, VA / Sunnyvale, CA",
+   "season": "Summer 2027",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://crowdstrike.wd5.myworkdayjobs.com/crowdstrikecareers/job/USA---Sunnyvale-CA/AI-Research-Launch-Intern_R30599",
+   "first_seen": "2026-12-01T00:15:17Z"
   },
   {
    "tier": "B",
@@ -17528,18 +17588,6 @@
   {
    "tier": "B",
    "track": "swe",
-   "company": "FPWA",
-   "title": "Data & Fiscal Policy Intern",
-   "location": "NYC",
-   "season": "",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://fpwa.bamboohr.com/careers/61/",
-   "first_seen": "2026-11-17T08:15:20Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
    "company": "Freeform",
    "title": "Software Engineering Intern",
    "location": "Boston, MA / New York, NY",
@@ -19324,6 +19372,18 @@
    "source": "simplify",
    "url": "https://job-boards.greenhouse.io/gsacapital/jobs/8570661002",
    "first_seen": "2026-11-10T18:50:36Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Gusto",
+   "title": "Software Engineer Intern",
+   "location": "SF / NYC",
+   "season": "Summer 2027",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://job-boards.greenhouse.io/gusto/jobs/8415853",
+   "first_seen": "2026-12-01T00:15:17Z"
   },
   {
    "tier": "B",
@@ -21885,6 +21945,18 @@
    "tier": "B",
    "track": "swe",
    "company": "Jonas Software",
+   "title": "Software Engineer Intern",
+   "location": "Remote in USA",
+   "season": "",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://talentmanagementsolution.wd3.myworkdayjobs.com/JonasSoftwareUSA/job/Remote---USA/Software-Engineer---Intern_R55584",
+   "first_seen": "2026-12-01T00:15:17Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Jonas Software",
    "title": "DevOps Winter Intern",
    "location": "Toronto, Canada",
    "season": "",
@@ -22804,6 +22876,18 @@
    "source": "simplify",
    "url": "https://kla.wd1.myworkdayjobs.com/Search/job/Milpitas-CA/Marketing-Analyst-Intern_2642982-1",
    "first_seen": "2026-11-28T01:15:17Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "KLA",
+   "title": "Engineering AI Analytics for Robotics Intern",
+   "location": "Milpitas, CA",
+   "season": "",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://kla.wd1.myworkdayjobs.com/UR/job/Milpitas-CA/Engineering-AI-Analytics-for-Robotics-Intern_2643387",
+   "first_seen": "2026-12-01T00:15:17Z"
   },
   {
    "tier": "B",
@@ -26168,6 +26252,18 @@
   {
    "tier": "B",
    "track": "swe",
+   "company": "Netic",
+   "title": "Software Engineer Intern",
+   "location": "SF",
+   "season": "Winter 2026, Summer 2027",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://jobs.ashbyhq.com/netic/4fdf0ad2-7cc7-465d-8045-80adf42e90f1/application?embed=true",
+   "first_seen": "2026-12-01T00:15:17Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
    "company": "Neuralink",
    "title": "Software Engineer Intern, BCI Applications \u23f3",
    "location": "Fremont, CA",
@@ -26397,6 +26493,18 @@
    "tier": "B",
    "track": "swe",
    "company": "Nissan Global",
+   "title": "Research Application Intern",
+   "location": "Santa Clara, CA",
+   "season": "Summer 2027",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://alliance.wd3.myworkdayjobs.com/en-US/nissanjobs/job/Santa-Clara-California---United-States-of-America/Research-Application-Intern---Summer-2027---Santa-Clara--CA_R00214272",
+   "first_seen": "2026-10-28T01:41:27Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Nissan Global",
    "title": "Machine Learning Research Perception Intern",
    "location": "Santa Clara, CA",
    "season": "Spring 2027",
@@ -26428,18 +26536,6 @@
    "source": "simplify",
    "url": "https://alliance.wd3.myworkdayjobs.com/en-US/nissanjobs/job/Santa-Clara-California---United-States-of-America/AI-Robotics-Research-Intern---Summer-2027---Santa-Clara--CA_R00214267",
    "first_seen": "2026-10-26T18:56:03Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
-   "company": "Nissan Global",
-   "title": "Research Application Intern",
-   "location": "Santa Clara, CA",
-   "season": "Summer 2027",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://alliance.wd3.myworkdayjobs.com/nissanjobs/job/Santa-Clara-California---United-States-of-America/Research-Application-Intern---Summer-2027---Santa-Clara--CA_R00214271",
-   "first_seen": "2026-10-28T01:41:27Z"
   },
   {
    "tier": "B",
@@ -33040,6 +33136,18 @@
    "source": "simplify",
    "url": "https://job-boards.greenhouse.io/stackav/jobs/5287594007",
    "first_seen": "2026-11-12T23:45:16Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Stand Insurance",
+   "title": "Applied Science Software Engineer Intern",
+   "location": "SF",
+   "season": "Summer 2027",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://jobs.ashbyhq.com/standinsurance/3b895f53-9bb3-4b0f-a6da-6745a7736f58/application?embed=true",
+   "first_seen": "2026-12-01T00:15:17Z"
   },
   {
    "tier": "B",
