@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-01T18:15:17Z",
+ "generated_at": "2026-12-01T18:30:26Z",
  "counts": {
-  "target": 568,
-  "relevant": 2550
+  "target": 567,
+  "relevant": 2549
  },
  "roles": [
   {
@@ -5127,18 +5127,6 @@
    "sponsorship": "Other",
    "source": "vanshb03",
    "url": "https://go.vansh.nyc/6k",
-   "first_seen": "2026-10-25T11:51:52Z"
-  },
-  {
-   "tier": "A",
-   "track": "swe",
-   "company": "TikTok",
-   "title": "Software Engineer Intern, Code Graph and Quality Validation",
-   "location": "San Jose, CA",
-   "season": "Summer",
-   "sponsorship": "Does Not Offer Sponsorship",
-   "source": "vanshb03",
-   "url": "https://go.vansh.nyc/6m",
    "first_seen": "2026-10-25T11:51:52Z"
   },
   {
@@ -22120,18 +22108,6 @@
    "source": "simplify",
    "url": "https://jobs.keysight.com/jobs/54848?icims=1",
    "first_seen": "2026-10-19T01:11:35Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
-   "company": "Keysight Technologies",
-   "title": "ASIC Design-for-Test Engineer Intern, DFT",
-   "location": "Austin, TX / Milford, MI / Mountain View, CA / Warren, MI",
-   "season": "Summer",
-   "sponsorship": "Other",
-   "source": "vanshb03",
-   "url": "https://go.vansh.nyc/Is",
-   "first_seen": "2026-10-26T18:56:03Z"
   },
   {
    "tier": "B",
