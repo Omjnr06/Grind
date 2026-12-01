@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-01T03:30:21Z",
+ "generated_at": "2026-12-01T03:45:20Z",
  "counts": {
-  "target": 582,
-  "relevant": 2563
+  "target": 583,
+  "relevant": 2565
  },
  "roles": [
   {
@@ -2860,6 +2860,18 @@
    "source": "simplify",
    "url": "https://www.metacareers.com/jobs/1903232531024141",
    "first_seen": "2026-11-03T01:14:25Z"
+  },
+  {
+   "tier": "A",
+   "track": "swe",
+   "company": "Meta",
+   "title": "Research Scientist Intern - Multimodal Agentic Post-Training",
+   "location": "Menlo Park, CA / NYC",
+   "season": "",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://www.metacareers.com/jobs/4748097332169551",
+   "first_seen": "2026-12-01T03:45:20Z"
   },
   {
    "tier": "A",
@@ -32839,6 +32851,30 @@
   },
   {
    "tier": "B",
+   "track": "swe",
+   "company": "Snorkel AI",
+   "title": "Research Intern - Open Benchmarks Red Team",
+   "location": "SF / NYC",
+   "season": "",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://job-boards.greenhouse.io/snorkelai/jobs/6275128004",
+   "first_seen": "2026-12-01T03:45:20Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Snorkel AI",
+   "title": "Research Internship - Human AI Systems",
+   "location": "SF / NYC",
+   "season": "",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://job-boards.greenhouse.io/snorkelai/jobs/6275141004",
+   "first_seen": "2026-12-01T03:45:20Z"
+  },
+  {
+   "tier": "B",
    "track": "pm",
    "company": "Snowflake",
    "title": "Product Management Intern",
@@ -37221,11 +37257,11 @@
    "tier": "B",
    "track": "swe",
    "company": "xAI",
-   "title": "Software Engineering Intern Co-op",
+   "title": "Spring 2027 Software Engineering Internship/Co-op",
    "location": "Palo Alto, CA",
-   "season": "Spring 2027",
-   "sponsorship": "Other",
-   "source": "simplify",
+   "season": "",
+   "sponsorship": "",
+   "source": "speedyapply",
    "url": "https://job-boards.greenhouse.io/xai/jobs/5252108007",
    "first_seen": "2026-10-03T18:25:20Z"
   },
