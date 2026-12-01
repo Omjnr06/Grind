@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-01T22:45:17Z",
+ "generated_at": "2026-12-01T23:00:24Z",
  "counts": {
   "target": 565,
-  "relevant": 2544
+  "relevant": 2545
  },
  "roles": [
   {
@@ -15213,6 +15213,18 @@
    "tier": "B",
    "track": "swe",
    "company": "DraftKings",
+   "title": "Analytics Intern",
+   "location": "Remote / United States",
+   "season": "Summer",
+   "sponsorship": "Other",
+   "source": "vanshb03",
+   "url": "https://go.vansh.nyc/1o7",
+   "first_seen": "2026-10-26T18:56:03Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "DraftKings",
    "title": "Data Science Intern",
    "location": "Toronto, Canada",
    "season": "Summer",
@@ -15892,18 +15904,6 @@
    "source": "simplify",
    "url": "https://jobs.lever.co/ekimetrics/8df1a768-c6b0-4082-9c41-b3171c0fb548/apply",
    "first_seen": "2026-10-26T18:56:03Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
-   "company": "Election Systems & Software",
-   "title": "Information Systems Software Developer Intern",
-   "location": "Montreal, Canada",
-   "season": "Summer",
-   "sponsorship": "Other",
-   "source": "vanshb03",
-   "url": "https://go.vansh.nyc/g1",
-   "first_seen": "2026-10-25T11:51:52Z"
   },
   {
    "tier": "B",
@@ -28113,6 +28113,18 @@
    "tier": "B",
    "track": "swe",
    "company": "Peraton",
+   "title": "Software Engineering Co-op",
+   "location": "Remote / United States",
+   "season": "Spring",
+   "sponsorship": "Other",
+   "source": "vanshb03",
+   "url": "https://go.vansh.nyc/1o9",
+   "first_seen": "2026-10-31T07:44:18Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Peraton",
    "title": "Software Development Intern",
    "location": "San Francisco, CA",
    "season": "Summer",
@@ -34172,18 +34184,6 @@
   {
    "tier": "B",
    "track": "swe",
-   "company": "The Federal Reserve System",
-   "title": "Computer Science and Software Engineering Intern",
-   "location": "New York, NY",
-   "season": "Summer",
-   "sponsorship": "Other",
-   "source": "vanshb03",
-   "url": "https://go.vansh.nyc/1oa",
-   "first_seen": "2026-10-02T20:59:14Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
    "company": "The Hartford",
    "title": "Tech & Data Program Summer 2027 - Data Engineer Intern (Chicago)",
    "location": "Chicago, IL",
@@ -36448,6 +36448,18 @@
    "source": "simplify",
    "url": "https://jobs.ashbyhq.com/wayve/4647155f-9251-4dd8-90e7-66acf43da25d/application?embed=true",
    "first_seen": "2026-12-01T15:45:17Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Wellmark",
+   "title": "Software Engineer Intern, Metadata Enablement Team",
+   "location": "Remote / United States",
+   "season": "Summer",
+   "sponsorship": "Other",
+   "source": "vanshb03",
+   "url": "https://go.vansh.nyc/1o8",
+   "first_seen": "2026-11-09T10:36:56Z"
   },
   {
    "tier": "B",
