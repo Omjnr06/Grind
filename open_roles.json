@@ -1,7 +1,7 @@
 {
- "generated_at": "2026-12-01T12:00:23Z",
+ "generated_at": "2026-12-01T12:15:16Z",
  "counts": {
-  "target": 567,
+  "target": 569,
   "relevant": 2561
  },
  "roles": [
@@ -6436,6 +6436,30 @@
    "source": "simplify",
    "url": "https://lifeattiktok.com/search/7705023349533346101",
    "first_seen": "2026-11-23T03:15:20Z"
+  },
+  {
+   "tier": "A",
+   "track": "swe",
+   "company": "TikTok",
+   "title": "AI Agent Research Engineer Project Intern - TikTok Generalized Arch",
+   "location": "San Jose, CA",
+   "season": "Winter 2027",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://lifeattiktok.com/search/7712474541516687621",
+   "first_seen": "2026-12-01T12:15:16Z"
+  },
+  {
+   "tier": "A",
+   "track": "swe",
+   "company": "TikTok",
+   "title": "AI Agent Research Engineer Intern",
+   "location": "San Jose, CA",
+   "season": "Winter 2027",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://lifeattiktok.com/search/7712474642816764213",
+   "first_seen": "2026-12-01T12:15:16Z"
   },
   {
    "tier": "A",
