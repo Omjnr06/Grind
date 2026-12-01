@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-01T02:15:17Z",
+ "generated_at": "2026-12-01T02:30:24Z",
  "counts": {
   "target": 583,
-  "relevant": 2558
+  "relevant": 2557
  },
  "roles": [
   {
@@ -14596,18 +14596,6 @@
    "source": "simplify",
    "url": "https://crowdstrike.wd5.myworkdayjobs.com/crowdstrikecareers/job/USA---Sunnyvale-CA/Sales-Data-Analytics-Intern_R30801",
    "first_seen": "2026-11-06T02:41:14Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
-   "company": "CrowdStrike",
-   "title": "Insider Risk Engineering Intern",
-   "location": "Arlington, VA / Redmond, WA / Sunnyvale, CA",
-   "season": "Summer",
-   "sponsorship": "Other",
-   "source": "vanshb03",
-   "url": "https://go.vansh.nyc/1z6",
-   "first_seen": "2026-11-13T20:15:17Z"
   },
   {
    "tier": "B",
