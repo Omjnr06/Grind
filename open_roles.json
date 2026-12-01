@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-01T15:15:17Z",
+ "generated_at": "2026-12-01T15:30:21Z",
  "counts": {
   "target": 569,
-  "relevant": 2554
+  "relevant": 2552
  },
  "roles": [
   {
@@ -13575,30 +13575,6 @@
    "sponsorship": "Other",
    "source": "vanshb03",
    "url": "https://go.vansh.nyc/e4",
-   "first_seen": "2026-10-25T11:51:52Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
-   "company": "Cisco",
-   "title": "Machine Learning Engineer I Intern",
-   "location": "San Jose, CA / Milpitas, CA / Rtp, NC / San Francisco, CA",
-   "season": "Summer",
-   "sponsorship": "Other",
-   "source": "vanshb03",
-   "url": "https://go.vansh.nyc/e7",
-   "first_seen": "2026-10-25T11:51:52Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
-   "company": "Cisco",
-   "title": "Machine Learning Engineer II Intern",
-   "location": "San Jose, CA / Milpitas, CA / Rtp, NC / San Francisco, CA",
-   "season": "Summer",
-   "sponsorship": "Other",
-   "source": "vanshb03",
-   "url": "https://go.vansh.nyc/e8",
    "first_seen": "2026-10-25T11:51:52Z"
   },
   {
