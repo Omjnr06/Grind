@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-01T13:00:26Z",
+ "generated_at": "2026-12-01T13:15:17Z",
  "counts": {
   "target": 569,
-  "relevant": 2560
+  "relevant": 2559
  },
  "roles": [
   {
@@ -9739,18 +9739,6 @@
   },
   {
    "tier": "B",
-   "track": "pm",
-   "company": "ASML",
-   "title": "Optical Imaging Product Engineer Intern",
-   "location": "San Jose, CA",
-   "season": "",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://asml.wd3.myworkdayjobs.com/asmlext1/job/San-Jose-CA-USA/Internship-Optical-Imaging-Product-Engineer_J-00355188",
-   "first_seen": "2026-11-28T01:45:15Z"
-  },
-  {
-   "tier": "B",
    "track": "swe",
    "company": "ASML",
    "title": "AI Engineer Co-op Intern",
@@ -10312,6 +10300,18 @@
    "source": "vanshb03",
    "url": "https://go.vansh.nyc/Oh",
    "first_seen": "2026-10-26T18:56:03Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Avanade",
+   "title": "Data Engineering Intern",
+   "location": "Ottawa, ON, Canada",
+   "season": "Winter 2027",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://accenture.wd103.myworkdayjobs.com/AvanadeCareers/job/Toronto-40-King-St-W-Corp/Winter-Internship---Canada-2027_R00371984",
+   "first_seen": "2026-12-01T13:15:17Z"
   },
   {
    "tier": "B",
@@ -14440,18 +14440,6 @@
    "source": "simplify",
    "url": "https://crowdstrike.wd5.myworkdayjobs.com/crowdstrikecareers/job/USA---Sunnyvale-CA/Sales-Data-Analytics-Intern_R30801",
    "first_seen": "2026-11-06T02:41:14Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
-   "company": "CrowdStrike",
-   "title": "AI Research Intern - Launch",
-   "location": "Austin, TX / Redmond, WA / Arlington County, Arlington, VA / Sunnyvale, CA",
-   "season": "Summer 2027",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://crowdstrike.wd5.myworkdayjobs.com/crowdstrikecareers/job/USA---Sunnyvale-CA/AI-Research-Launch-Intern_R30599",
-   "first_seen": "2026-12-01T00:15:17Z"
   },
   {
    "tier": "B",
