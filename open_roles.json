@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-01T00:45:15Z",
+ "generated_at": "2026-12-01T01:00:26Z",
  "counts": {
   "target": 586,
-  "relevant": 2564
+  "relevant": 2568
  },
  "roles": [
   {
@@ -14560,6 +14560,18 @@
    "source": "simplify",
    "url": "https://jobs.ashbyhq.com/conveo/00915c85-373b-4094-b17e-1dca197e644f/application?embed=true",
    "first_seen": "2026-11-12T10:15:21Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Copart",
+   "title": "Software Engineer Intern",
+   "location": "New York, NY",
+   "season": "Summer",
+   "sponsorship": "Other",
+   "source": "vanshb03",
+   "url": "https://go.vansh.nyc/1n1",
+   "first_seen": "2026-08-07T18:28:06Z"
   },
   {
    "tier": "B",
@@ -29444,6 +29456,30 @@
   {
    "tier": "B",
    "track": "swe",
+   "company": "Quadric",
+   "title": "RTL Intern",
+   "location": "San Francisco, CA",
+   "season": "Summer",
+   "sponsorship": "Other",
+   "source": "vanshb03",
+   "url": "https://go.vansh.nyc/1n2",
+   "first_seen": "2026-11-08T23:17:08Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Quadric",
+   "title": "Deep Learning Compiler Intern",
+   "location": "Toronto, Canada",
+   "season": "Summer",
+   "sponsorship": "Other",
+   "source": "vanshb03",
+   "url": "https://go.vansh.nyc/1n4",
+   "first_seen": "2026-10-28T07:24:11Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
    "company": "Quadrillion",
    "title": "Software Engineering Intern (Summer 2027)",
    "location": "New York City",
@@ -37744,6 +37780,18 @@
    "source": "simplify",
    "url": "https://job-boards.greenhouse.io/zyngaearlycareers/jobs/6255459004",
    "first_seen": "2026-12-01T00:45:15Z"
+  },
+  {
+   "tier": "B",
+   "track": "pm",
+   "company": "Zynga",
+   "title": "Product Management Intern",
+   "location": "Toronto, Canada",
+   "season": "Summer",
+   "sponsorship": "Other",
+   "source": "vanshb03",
+   "url": "https://go.vansh.nyc/1N9",
+   "first_seen": "2026-12-01T01:00:26Z"
   },
   {
    "tier": "B",
