@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-01T19:00:26Z",
+ "generated_at": "2026-12-01T19:15:16Z",
  "counts": {
-  "target": 567,
-  "relevant": 2547
+  "target": 566,
+  "relevant": 2546
  },
  "roles": [
   {
@@ -2246,7 +2246,7 @@
    "season": "",
    "sponsorship": "Other",
    "source": "simplify",
-   "url": "https://www.google.com/about/careers/applications/jobs/results/113855697199735494",
+   "url": "https://www.google.com/about/careers/applications/jobs/results/128430823337534150",
    "first_seen": "2026-10-26T18:56:03Z"
   },
   {
@@ -2331,18 +2331,6 @@
    "sponsorship": "Other",
    "source": "simplify",
    "url": "https://jobs.intuit.com/job/mountain-view/summer-2027-ai-science-intern/27595/100620927536",
-   "first_seen": "2026-10-26T18:56:03Z"
-  },
-  {
-   "tier": "A",
-   "track": "swe",
-   "company": "Intuit",
-   "title": "Marketing Intern - AI Tooling for Marketing Efficiency",
-   "location": "SF / Mountain View, CA",
-   "season": "Summer 2027",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://jobs.intuit.com/job/mountain-view/summer-2027-marketing-intern-ai-tooling-for-marketing-efficiency/27595/101444103552",
    "first_seen": "2026-10-26T18:56:03Z"
   },
   {
@@ -11067,18 +11055,6 @@
    "sponsorship": "Other",
    "source": "simplify",
    "url": "https://jobs.lever.co/belvederetrading/cbde47db-c60b-4339-a8f4-a8e4f30505ab/apply",
-   "first_seen": "2026-10-26T18:56:03Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
-   "company": "Belvedere Trading",
-   "title": "Quantitative Trading Intern - Winter Quarter 2027",
-   "location": "Chicago, IL",
-   "season": "Winter 2027",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://jobs.lever.co/belvederetrading/8f06f221-8777-4a4d-b035-40882db5f4a0/apply",
    "first_seen": "2026-10-26T18:56:03Z"
   },
   {
