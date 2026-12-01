@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-01T07:30:20Z",
+ "generated_at": "2026-12-01T07:45:23Z",
  "counts": {
-  "target": 576,
-  "relevant": 2561
+  "target": 577,
+  "relevant": 2562
  },
  "roles": [
   {
@@ -1792,6 +1792,18 @@
    "source": "simplify",
    "url": "https://jobs.bytedance.com/en/position/7623543230203939077/detail",
    "first_seen": "2026-10-26T18:56:03Z"
+  },
+  {
+   "tier": "A",
+   "track": "swe",
+   "company": "ByteDance",
+   "title": "Software Engineer Intern - CIS",
+   "location": "San Jose, CA",
+   "season": "Winter 2027",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://jobs.bytedance.com/en/position/7713877957139810613/detail",
+   "first_seen": "2026-12-01T07:45:23Z"
   },
   {
    "tier": "A",
@@ -18764,6 +18776,18 @@
   {
    "tier": "B",
    "track": "swe",
+   "company": "GoFundMe",
+   "title": "Decision Science Intern",
+   "location": "SF",
+   "season": "Summer 2027",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://job-boards.greenhouse.io/gofundme/jobs/8380488",
+   "first_seen": "2026-12-01T07:45:23Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
    "company": "Golden Analytics",
    "title": "Software Engineer Intern",
    "location": "Ottawa, Canada / Remote / Canada",
@@ -20644,6 +20668,18 @@
    "source": "vanshb03",
    "url": "https://go.vansh.nyc/gr",
    "first_seen": "2026-10-25T11:51:52Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "iHeartMedia",
+   "title": "Sales Research Insights Intern",
+   "location": "NYC",
+   "season": "Summer 2027",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://iheartmedia.wd5.myworkdayjobs.com/External_iHM/job/New-York-NY-55th-St/Sales-Research-Insights-Intern_Req39769-3",
+   "first_seen": "2026-12-01T07:45:23Z"
   },
   {
    "tier": "B",
@@ -31720,18 +31756,6 @@
    "source": "simplify",
    "url": "https://jobs.ashbyhq.com/sfdata/20f37c79-b892-46d9-98d9-3588ab45542c/application?embed=true",
    "first_seen": "2026-11-12T00:15:18Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
-   "company": "Sanofi",
-   "title": "NCES Statistician Intern",
-   "location": "Cambridge, MA",
-   "season": "Summer 2027",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://sanofi.wd3.myworkdayjobs.com/SanofiCareers/job/Cambridge-MA/XMLNAME-2027-Summer-Intern-NCES-statistician-expert-in-AI-Cambridge-MA_R2865668",
-   "first_seen": "2026-11-28T01:45:15Z"
   },
   {
    "tier": "B",
