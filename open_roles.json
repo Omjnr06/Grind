@@ -1,7 +1,7 @@
 {
- "generated_at": "2026-12-01T07:00:24Z",
+ "generated_at": "2026-12-01T07:15:19Z",
  "counts": {
-  "target": 577,
+  "target": 576,
   "relevant": 2561
  },
  "roles": [
@@ -3928,18 +3928,6 @@
    "source": "zshah101",
    "url": "https://jobs.ashbyhq.com/ramp/fcf118cc-521a-4a62-9d13-945e5b6e3cb8",
    "first_seen": "2026-09-24T04:42:51Z"
-  },
-  {
-   "tier": "A",
-   "track": "swe",
-   "company": "Shopify",
-   "title": "Data Intern",
-   "location": "Montreal, QC, Canada / Toronto, ON, Canada / NYC / Ottawa, ON, Canada",
-   "season": "Summer 2027",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://www.shopify.com/careers/data-internships-summer-2027_33763bbb-341b-4d78-be50-4076570e5e95",
-   "first_seen": "2026-11-16T16:15:18Z"
   },
   {
    "tier": "A",
