@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-01T11:30:26Z",
+ "generated_at": "2026-12-01T11:45:16Z",
  "counts": {
-  "target": 566,
-  "relevant": 2559
+  "target": 567,
+  "relevant": 2561
  },
  "roles": [
   {
@@ -3736,6 +3736,18 @@
    "source": "simplify",
    "url": "https://apply.careers.microsoft.com/careers/job/1970393557097217",
    "first_seen": "2026-11-26T00:45:17Z"
+  },
+  {
+   "tier": "A",
+   "track": "swe",
+   "company": "Microsoft",
+   "title": "UX Engineer Intern",
+   "location": "Redmond, WA",
+   "season": "Summer 2027",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://apply.careers.microsoft.com/careers/job/1970393557078228",
+   "first_seen": "2026-12-01T11:45:16Z"
   },
   {
    "tier": "A",
@@ -25881,6 +25893,18 @@
    "tier": "B",
    "track": "swe",
    "company": "NCR Atleos",
+   "title": "Robotics & Automation Intern",
+   "location": "Dundee, UK",
+   "season": "Summer 2027",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://ncratleos.wd1.myworkdayjobs.com/ext_non_usalteos/job/DUNDEE-GBR/Robotics---Automation-Internship_R1155213",
+   "first_seen": "2026-12-01T11:45:16Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "NCR Atleos",
    "title": "Software Engineering Internship",
    "location": "Dundee, United Kingdom",
    "season": "",
@@ -28432,6 +28456,30 @@
    "source": "simplify",
    "url": "https://jobs.ashbyhq.com/phoebe-work/1ffe3e63-2163-447e-a8b0-1fff8b87e0ca/application?embed=true",
    "first_seen": "2026-10-26T18:56:03Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "PhysicsX",
+   "title": "Data Science Intern",
+   "location": "London, UK",
+   "season": "Summer 2027",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://job-boards.eu.greenhouse.io/earlycareers-px/jobs/5033938101",
+   "first_seen": "2026-12-01T11:45:16Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "PhysicsX",
+   "title": "Data Science Intern",
+   "location": "NYC",
+   "season": "Summer 2027",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://job-boards.eu.greenhouse.io/earlycareers-px/jobs/5034033101",
+   "first_seen": "2026-12-01T11:45:16Z"
   },
   {
    "tier": "B",
@@ -33340,18 +33388,6 @@
    "source": "zshah101",
    "url": "https://job-boards.greenhouse.io/syskahennessy/jobs/8177938",
    "first_seen": "2026-09-08T20:06:29Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
-   "company": "T-Mobile",
-   "title": "Software Engineer Intern",
-   "location": "Bellevue, WA",
-   "season": "Summer 2027",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://tmobile.wd1.myworkdayjobs.com/External/job/Bellevue-Washington/Summer-2027-Software-Engineering-Internship_REQ382091",
-   "first_seen": "2026-11-28T01:15:17Z"
   },
   {
    "tier": "B",
