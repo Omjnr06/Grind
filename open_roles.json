@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-01T16:00:28Z",
+ "generated_at": "2026-12-01T16:15:18Z",
  "counts": {
   "target": 569,
-  "relevant": 2554
+  "relevant": 2555
  },
  "roles": [
   {
@@ -11272,6 +11272,18 @@
    "source": "simplify",
    "url": "https://blackrock.wd1.myworkdayjobs.com/en-US/BlackRock_Professional/job/New-York-NY/XMLNAME-2027-Quantitative-Masters-Internship-Program---Technology---Analytics---Modeling---New-York_R266477",
    "first_seen": "2026-10-26T18:56:03Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "BlackRock",
+   "title": "CUNY Sophomore Intern - Technology - Data Analytics & Modeling",
+   "location": "NYC",
+   "season": "Summer 2027",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://blackrock.wd1.myworkdayjobs.com/BlackRock_Early_Careers_Program/job/New-York-NY/XMLNAME-2027-CUNY-Sophomore-Internship-Program---Technology---Data-Analytics---Modeling---New-York_R267344",
+   "first_seen": "2026-12-01T16:15:18Z"
   },
   {
    "tier": "B",
@@ -22832,6 +22844,18 @@
   {
    "tier": "B",
    "track": "swe",
+   "company": "Leidos",
+   "title": "Software Engineering & AI Intern",
+   "location": "Remote in USA / Shiloh, IL / Odenton, MD",
+   "season": "Summer 2027",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://leidos.wd5.myworkdayjobs.com/External/job/6314-RemoteTeleworker-US/Software-Engineering---AI-Intern_R-00196220",
+   "first_seen": "2026-11-05T08:43:29Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
    "company": "Lendable",
    "title": "Intern",
    "location": "London, UK",
@@ -28456,18 +28480,6 @@
    "source": "zshah101",
    "url": "https://pimco.wd1.myworkdayjobs.com/pimco-careers/job/Austin-TX-USA/XMLNAME-2027-Summer-Intern---Technology-Analyst--Software-Engineering_R106745",
    "first_seen": "2026-08-18T15:21:12Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
-   "company": "PIMCO",
-   "title": "Quantitative Research Analyst Intern - Client Solutions & Analytics",
-   "location": "London, UK",
-   "season": "Summer 2027",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://pimco.wd1.myworkdayjobs.com/pimco-careers/job/London-GBR/XMLNAME-2027-Summer-Intern---Client-Solutions---Analytics-Strategist--London--MBA-_R106804",
-   "first_seen": "2026-10-26T18:56:03Z"
   },
   {
    "tier": "B",
@@ -34533,6 +34545,18 @@
    "tier": "B",
    "track": "swe",
    "company": "Thomson Reuters",
+   "title": "Applied Research Intern",
+   "location": "London, UK / Zug, Switzerland",
+   "season": "",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://thomsonreuters.wd5.myworkdayjobs.com/en-US/External_Career_Site/job/Switzerland-Zug-Zug/Applied-Research-Intern_JREQ205758",
+   "first_seen": "2026-12-01T16:15:18Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Thomson Reuters",
    "title": "Software Engineer Co-Op",
    "location": "Rochester, NY",
    "season": "",
@@ -34707,18 +34731,6 @@
    "sponsorship": "Other",
    "source": "simplify",
    "url": "https://lifeattiktok.com/search/7678985103851407669",
-   "first_seen": "2026-10-26T18:56:03Z"
-  },
-  {
-   "tier": "B",
-   "track": "pm",
-   "company": "TikTok",
-   "title": "Methodology Product Operations Project Intern",
-   "location": "LA",
-   "season": "",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://lifeattiktok.com/search/7642122220927584565",
    "first_seen": "2026-10-26T18:56:03Z"
   },
   {
