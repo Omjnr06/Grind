@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-01T20:00:29Z",
+ "generated_at": "2026-12-01T20:15:26Z",
  "counts": {
   "target": 565,
-  "relevant": 2544
+  "relevant": 2543
  },
  "roles": [
   {
@@ -11031,18 +11031,6 @@
    "sponsorship": "Other",
    "source": "simplify",
    "url": "https://jobs.ashbyhq.com/bedrock-robotics/77759050-75f5-45ed-a3a8-35b665daaadc/application?embed=true",
-   "first_seen": "2026-10-26T18:56:03Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
-   "company": "Belvedere Trading",
-   "title": "Quantitative Trading Intern - Summer 2027",
-   "location": "Chicago, IL",
-   "season": "Summer 2027",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://jobs.lever.co/belvederetrading/cbde47db-c60b-4339-a8f4-a8e4f30505ab/apply",
    "first_seen": "2026-10-26T18:56:03Z"
   },
   {
