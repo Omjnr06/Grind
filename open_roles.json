@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-01T06:30:28Z",
+ "generated_at": "2026-12-01T06:45:18Z",
  "counts": {
   "target": 577,
-  "relevant": 2562
+  "relevant": 2561
  },
  "roles": [
   {
@@ -17428,18 +17428,6 @@
    "source": "zshah101",
    "url": "https://jobs.ashbyhq.com/formulary/bbc4fef5-3cff-4879-89bc-65aba1214b04",
    "first_seen": "2026-11-11T22:45:18Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
-   "company": "Formulary Financial",
-   "title": "Software Engineer Intern",
-   "location": "NYC",
-   "season": "Summer 2027",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://jobs.ashbyhq.com/formulary/bbc4fef5-3cff-4879-89bc-65aba1214b04/application?embed=true",
-   "first_seen": "2026-11-11T03:15:16Z"
   },
   {
    "tier": "B",
