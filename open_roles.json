@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-01T15:30:21Z",
+ "generated_at": "2026-12-01T15:45:17Z",
  "counts": {
   "target": 569,
-  "relevant": 2552
+  "relevant": 2554
  },
  "roles": [
   {
@@ -24860,18 +24860,6 @@
   {
    "tier": "B",
    "track": "swe",
-   "company": "MetLife",
-   "title": "Global Technology Intern",
-   "location": "Tampa, FL / Hanover, NJ / Cary, NC / NYC",
-   "season": "Summer 2027",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://metlife.avature.net/en_US/ml/JobDetail/20701",
-   "first_seen": "2026-10-26T18:56:03Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
    "company": "Metropolitan Transportation Authority",
    "title": "Ridership Analysis and Modeling Emerging Talent Intern",
    "location": "NYC",
@@ -31089,6 +31077,18 @@
    "tier": "B",
    "track": "swe",
    "company": "Runna",
+   "title": "AI Engineer Intern",
+   "location": "London, UK",
+   "season": "",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://jobs.ashbyhq.com/runna/59bd8bad-51db-4ac3-b557-ff65b6dbb56f/application?embed=true",
+   "first_seen": "2026-11-24T00:15:19Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Runna",
    "title": "Full Stack Engineer Intern - Growth",
    "location": "London, United Kingdom",
    "season": "",
@@ -36592,6 +36592,30 @@
    "source": "simplify",
    "url": "https://jobs.ashbyhq.com/warp-sciences/addb09af-18ab-4aa1-a7b5-861f8485e9a9/application?embed=true",
    "first_seen": "2026-11-18T00:15:18Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Wayve",
+   "title": "Intern",
+   "location": "Sunnyvale, CA",
+   "season": "Summer 2027",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://jobs.ashbyhq.com/wayve/ccae83b5-3a5e-45d6-8c6c-22b55577d3cb/application?embed=true",
+   "first_seen": "2026-12-01T15:45:17Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Wayve",
+   "title": "Spatial AI Intern",
+   "location": "Sunnyvale, CA / Vancouver, BC, Canada",
+   "season": "Summer 2027",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://jobs.ashbyhq.com/wayve/4647155f-9251-4dd8-90e7-66acf43da25d/application?embed=true",
+   "first_seen": "2026-12-01T15:45:17Z"
   },
   {
    "tier": "B",
