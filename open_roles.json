@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-01T12:30:24Z",
+ "generated_at": "2026-12-01T12:45:17Z",
  "counts": {
   "target": 569,
-  "relevant": 2561
+  "relevant": 2560
  },
  "roles": [
   {
@@ -31684,18 +31684,6 @@
    "source": "simplify",
    "url": "https://jobs.ashbyhq.com/sfdata/20f37c79-b892-46d9-98d9-3588ab45542c/application?embed=true",
    "first_seen": "2026-11-12T00:15:18Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
-   "company": "Saputo",
-   "title": "Packaging Data and Sustainability Intern",
-   "location": "Montreal, QC, Canada / Saint-Leonard, Montreal, QC, Canada",
-   "season": "Summer 2027",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://saputo.wd5.myworkdayjobs.com/saputo_external_careers/job/Saint-Leonard-QC/Stagiaire--dveloppement-durable-et-emballage_JR68362",
-   "first_seen": "2026-11-28T01:15:17Z"
   },
   {
    "tier": "B",
