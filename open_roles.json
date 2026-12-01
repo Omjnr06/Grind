@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-01T14:30:24Z",
+ "generated_at": "2026-12-01T14:45:17Z",
  "counts": {
   "target": 569,
-  "relevant": 2556
+  "relevant": 2555
  },
  "roles": [
   {
@@ -20320,18 +20320,6 @@
    "source": "vanshb03",
    "url": "https://go.vansh.nyc/17t",
    "first_seen": "2026-11-01T13:46:06Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
-   "company": "iA Financial Group",
-   "title": "AI Specialist Intern",
-   "location": "Toronto, ON, Canada",
-   "season": "",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://ia.wd3.myworkdayjobs.com/Professional/job/Toronto-Ontario/AI-Specialist_JR10028300",
-   "first_seen": "2026-11-28T00:45:16Z"
   },
   {
    "tier": "B",
