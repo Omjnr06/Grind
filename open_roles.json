@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-01T22:15:18Z",
+ "generated_at": "2026-12-01T22:30:22Z",
  "counts": {
   "target": 565,
-  "relevant": 2542
+  "relevant": 2544
  },
  "roles": [
   {
@@ -19580,6 +19580,18 @@
   {
    "tier": "B",
    "track": "swe",
+   "company": "Honeywell",
+   "title": "Software Engineering Co-op",
+   "location": "Remote / United States",
+   "season": "Summer",
+   "sponsorship": "Other",
+   "source": "vanshb03",
+   "url": "https://go.vansh.nyc/1o4",
+   "first_seen": "2026-10-26T18:56:03Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
    "company": "Honeywell Aerospace",
    "title": "Artificial Intelligence Engineer Intern",
    "location": "Kanata, Ottawa, ON, Canada",
@@ -23944,6 +23956,18 @@
    "source": "vanshb03",
    "url": "https://go.vansh.nyc/1dy",
    "first_seen": "2026-11-03T15:38:15Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Marvell",
+   "title": "AI-Native Development Platform Engineer Intern",
+   "location": "Remote / United States",
+   "season": "Summer",
+   "sponsorship": "Other",
+   "source": "vanshb03",
+   "url": "https://go.vansh.nyc/1o3",
+   "first_seen": "2026-10-24T21:18:52Z"
   },
   {
    "tier": "B",
