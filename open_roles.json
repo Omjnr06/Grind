@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-01T06:15:22Z",
+ "generated_at": "2026-12-01T06:30:28Z",
  "counts": {
-  "target": 582,
-  "relevant": 2563
+  "target": 577,
+  "relevant": 2562
  },
  "roles": [
   {
@@ -1185,18 +1185,6 @@
    "tier": "A",
    "track": "swe",
    "company": "ByteDance",
-   "title": "Data Lake Infrastructure & Data Analytics Research Engineer Intern, AML-Ark-US",
-   "location": "San Jose, CA",
-   "season": "Summer",
-   "sponsorship": "Other",
-   "source": "vanshb03",
-   "url": "https://go.vansh.nyc/14c",
-   "first_seen": "2026-11-01T13:46:06Z"
-  },
-  {
-   "tier": "A",
-   "track": "swe",
-   "company": "ByteDance",
    "title": "Software Engineer Intern, Relational Database",
    "location": "San Jose, CA",
    "season": "Summer",
@@ -1384,18 +1372,6 @@
    "source": "vanshb03",
    "url": "https://go.vansh.nyc/14z",
    "first_seen": "2026-10-26T18:56:03Z"
-  },
-  {
-   "tier": "A",
-   "track": "swe",
-   "company": "ByteDance",
-   "title": "Security Engineering Project Intern, Watermark",
-   "location": "San Jose, CA",
-   "season": "Winter",
-   "sponsorship": "Other",
-   "source": "vanshb03",
-   "url": "https://go.vansh.nyc/15F",
-   "first_seen": "2026-11-01T13:46:06Z"
   },
   {
    "tier": "A",
@@ -5505,36 +5481,12 @@
    "tier": "A",
    "track": "swe",
    "company": "TikTok",
-   "title": "Fullstack Software Engineer Intern, Global E-Commerce",
-   "location": "San Jose, CA",
-   "season": "Summer",
-   "sponsorship": "Other",
-   "source": "vanshb03",
-   "url": "https://go.vansh.nyc/18g",
-   "first_seen": "2026-11-01T13:46:06Z"
-  },
-  {
-   "tier": "A",
-   "track": "swe",
-   "company": "TikTok",
    "title": "Recommendation Architecture AI/ML Infrastructure Engineer Intern, Data-Arch-TikTok Live",
    "location": "San Jose, CA",
    "season": "Summer",
    "sponsorship": "Other",
    "source": "vanshb03",
    "url": "https://go.vansh.nyc/18h",
-   "first_seen": "2026-11-01T13:46:06Z"
-  },
-  {
-   "tier": "A",
-   "track": "swe",
-   "company": "TikTok",
-   "title": "Data Science Project Intern, Advertisement",
-   "location": "San Jose, CA",
-   "season": "Summer",
-   "sponsorship": "Other",
-   "source": "vanshb03",
-   "url": "https://go.vansh.nyc/18k",
    "first_seen": "2026-11-01T13:46:06Z"
   },
   {
@@ -5595,18 +5547,6 @@
    "sponsorship": "Other",
    "source": "vanshb03",
    "url": "https://go.vansh.nyc/18y",
-   "first_seen": "2026-11-01T13:46:06Z"
-  },
-  {
-   "tier": "A",
-   "track": "swe",
-   "company": "TikTok",
-   "title": "Frontend Engineer Project Intern, Multimedia Arch",
-   "location": "San Jose, CA",
-   "season": "Fall",
-   "sponsorship": "Other",
-   "source": "vanshb03",
-   "url": "https://go.vansh.nyc/18z",
    "first_seen": "2026-11-01T13:46:06Z"
   },
   {
@@ -37288,18 +37228,6 @@
    "source": "zshah101",
    "url": "https://zebra.wd501.myworkdayjobs.com/Zebra_careers/job/Holtsville-New-York/XMLNAME-2027-Summer-Internship--US----Software-Engineer_JR103625",
    "first_seen": "2026-10-19T22:57:32Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
-   "company": "Zebra Technologies",
-   "title": "Software/AI Engineer Intern, Handheld Mobile Computers",
-   "location": "Holtsville, NY",
-   "season": "Summer",
-   "sponsorship": "Other",
-   "source": "vanshb03",
-   "url": "https://go.vansh.nyc/19p",
-   "first_seen": "2026-11-02T18:36:52Z"
   },
   {
    "tier": "B",
