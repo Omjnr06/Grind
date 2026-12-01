@@ -1,7 +1,7 @@
 {
- "generated_at": "2026-12-01T04:00:23Z",
+ "generated_at": "2026-12-01T04:15:17Z",
  "counts": {
-  "target": 583,
+  "target": 582,
   "relevant": 2565
  },
  "roles": [
@@ -2703,18 +2703,6 @@
    "sponsorship": "Other",
    "source": "simplify",
    "url": "https://www.metacareers.com/jobs/1126899676481179",
-   "first_seen": "2026-10-30T22:43:21Z"
-  },
-  {
-   "tier": "A",
-   "track": "swe",
-   "company": "Meta",
-   "title": "Research Scientist Intern - Multiple Teams",
-   "location": "Menlo Park, CA",
-   "season": "",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://www.metacareers.com/jobs/1155292783739299",
    "first_seen": "2026-10-30T22:43:21Z"
   },
   {
