@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-02T22:30:20Z",
+ "generated_at": "2026-12-02T22:45:22Z",
  "counts": {
   "target": 570,
-  "relevant": 2579
+  "relevant": 2576
  },
  "roles": [
   {
@@ -10396,18 +10396,6 @@
    "source": "zshah101",
    "url": "https://job-boards.greenhouse.io/axq/jobs/6181069004",
    "first_seen": "2026-09-03T19:49:32Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
-   "company": "Baker Hughes",
-   "title": "Software Developer Intern",
-   "location": "Cramlington, UK",
-   "season": "Summer 2027",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://bakerhughes.wd5.myworkdayjobs.com/BakerHughes/job/GB-NU-CRAMLINGTON-ATLEY-WAY-NORTH-NELSON-INDUSTRIAL-ESTATE/Intern---Software-Developer---2027_R173441",
-   "first_seen": "2026-11-28T01:45:15Z"
   },
   {
    "tier": "B",
@@ -33584,18 +33572,6 @@
   {
    "tier": "B",
    "track": "swe",
-   "company": "Synthesis",
-   "title": "Quantitative Research Intern",
-   "location": "London, UK",
-   "season": "Summer 2027",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://apply.workable.com/synthesisim/j/C2932F1DE5/apply",
-   "first_seen": "2026-10-30T00:55:22Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
    "company": "Syracuse Research Corporation",
    "title": "Embedded Design Engineer - Intern - Spring 2027",
    "location": "Syracuse, NY",
@@ -37528,18 +37504,6 @@
    "source": "simplify",
    "url": "https://jobs.lever.co/zoox/1e4756a9-74a7-4406-b5d5-6c708db9d92d/apply",
    "first_seen": "2026-11-07T07:59:16Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
-   "company": "Zoox",
-   "title": "Freeways Data Evaluation Intern",
-   "location": "Foster City, CA",
-   "season": "Summer",
-   "sponsorship": "Other",
-   "source": "vanshb03",
-   "url": "https://go.vansh.nyc/9q",
-   "first_seen": "2026-10-25T11:51:52Z"
   },
   {
    "tier": "B",
