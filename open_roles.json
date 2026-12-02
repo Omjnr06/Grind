@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-02T21:30:22Z",
+ "generated_at": "2026-12-02T21:45:18Z",
  "counts": {
   "target": 570,
   "relevant": 2579
@@ -23757,18 +23757,6 @@
    "tier": "B",
    "track": "swe",
    "company": "Lyft",
-   "title": "Software Developer Intern - Backend",
-   "location": "Montreal, QC, Canada",
-   "season": "",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://app.careerpuck.com/job-board/lyft/job/8796052002?gh_jid=8796052002",
-   "first_seen": "2026-09-12T17:06:07Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
-   "company": "Lyft",
    "title": "Software Engineer Intern - Test Automation - Summer 2027",
    "location": "Montr\u00e9al, Canada",
    "season": "",
@@ -34696,6 +34684,18 @@
    "source": "simplify",
    "url": "https://newschool.wd1.myworkdayjobs.com/external/job/N---66-Fifth-Avenue/Front-End-Developer---UI-UX-Designer---Student-Assistant-Specialist_JR109390-1",
    "first_seen": "2026-11-28T01:45:15Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "The New York Times",
+   "title": "Data Analyst Intern",
+   "location": "Atlanta, GA / Remote / United States",
+   "season": "Summer",
+   "sponsorship": "Other",
+   "source": "vanshb03",
+   "url": "https://go.vansh.nyc/1pm",
+   "first_seen": "2026-11-10T03:30:10Z"
   },
   {
    "tier": "B",
