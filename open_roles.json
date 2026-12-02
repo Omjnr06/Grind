@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-02T01:30:21Z",
+ "generated_at": "2026-12-02T01:45:16Z",
  "counts": {
-  "target": 572,
-  "relevant": 2578
+  "target": 571,
+  "relevant": 2576
  },
  "roles": [
   {
@@ -4720,18 +4720,6 @@
    "source": "simplify",
    "url": "https://www.tesla.com/careers/search/job/286261",
    "first_seen": "2026-10-29T09:05:59Z"
-  },
-  {
-   "tier": "A",
-   "track": "swe",
-   "company": "Tesla",
-   "title": "Data Engineer Intern - Energy",
-   "location": "Palo Alto, CA",
-   "season": "Spring 2027, Summer 2027",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://www.tesla.com/careers/search/job/287982",
-   "first_seen": "2026-10-29T16:03:48Z"
   },
   {
    "tier": "A",
@@ -23362,18 +23350,6 @@
    "track": "swe",
    "company": "Lloyds Bank",
    "title": "Applied Data and AI Apprentice",
-   "location": "Birmingham, UK",
-   "season": "Fall 2027",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://lbg.wd3.myworkdayjobs.com/LBG_Careers/job/Birmingham/Applied-Data-and-AI-Apprentice---Birmingham_165591",
-   "first_seen": "2026-11-03T07:55:26Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
-   "company": "Lloyds Bank",
-   "title": "Applied Data and AI Apprentice",
    "location": "Edinburgh, UK",
    "season": "Fall 2027",
    "sponsorship": "Other",
@@ -36040,18 +36016,6 @@
    "source": "simplify",
    "url": "https://iaziqy.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/304178",
    "first_seen": "2026-10-28T01:41:27Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
-   "company": "Uber Freight",
-   "title": "Software Engineer Intern - Summer 2027",
-   "location": "Chicago, IL",
-   "season": "Summer 2027",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://job-boards.greenhouse.io/uberfreight/jobs/5476043008",
-   "first_seen": "2026-12-01T02:45:21Z"
   },
   {
    "tier": "B",
