@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-02T09:30:22Z",
+ "generated_at": "2026-12-02T09:45:16Z",
  "counts": {
   "target": 571,
-  "relevant": 2587
+  "relevant": 2586
  },
  "roles": [
   {
@@ -13348,18 +13348,6 @@
    "source": "vanshb03",
    "url": "https://go.vansh.nyc/cx",
    "first_seen": "2026-10-20T23:14:58Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
-   "company": "Ciena",
-   "title": "Technical Solution Engineer Intern - SE&I",
-   "location": "Montreal, QC, Canada / Ottawa, ON, Canada",
-   "season": "Winter 2027",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://ciena.wd5.myworkdayjobs.com/Careers/job/Ottawa/Technical-Solution-Engineer--Intern---SE-I_R032114",
-   "first_seen": "2026-11-14T15:45:15Z"
   },
   {
    "tier": "B",
