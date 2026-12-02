@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-02T17:30:21Z",
+ "generated_at": "2026-12-02T17:45:17Z",
  "counts": {
   "target": 570,
-  "relevant": 2593
+  "relevant": 2590
  },
  "roles": [
   {
@@ -13012,18 +13012,6 @@
    "source": "zshah101",
    "url": "https://myhrabc.wd5.myworkdayjobs.com/Global/job/Remote-USA/Software-Intern_R2613763",
    "first_seen": "2026-09-25T22:16:11Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
-   "company": "Centene",
-   "title": "Community Impact Data & Reporting Intern",
-   "location": "Remote in USA",
-   "season": "Summer 2027",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://centene.wd5.myworkdayjobs.com/Centene_External/job/Remote-MO/Intern--Undergraduate---Summer-_1674027",
-   "first_seen": "2026-12-01T23:45:17Z"
   },
   {
    "tier": "B",
@@ -29192,18 +29180,6 @@
   {
    "tier": "B",
    "track": "swe",
-   "company": "Procter & Gamble",
-   "title": "Research & Development Intern",
-   "location": "Reading, UK",
-   "season": "Summer 2027",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://pg.wd5.myworkdayjobs.com/1000/job/READING-TECH-CENTER/Research---Development-Summer-Internship-2027_R000161362",
-   "first_seen": "2026-10-26T18:56:03Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
    "company": "Profluent",
    "title": "Intern, Software Engineering",
    "location": "Emeryville, California, United States",
@@ -34221,11 +34197,11 @@
    "tier": "B",
    "track": "swe",
    "company": "Tensordyne",
-   "title": "System Software / Embedded Intern",
+   "title": "System Software / Embedded Intern - Summer 2027",
    "location": "Sunnyvale, CA",
-   "season": "Summer 2027",
-   "sponsorship": "Other",
-   "source": "simplify",
+   "season": "",
+   "sponsorship": "",
+   "source": "speedyapply",
    "url": "https://job-boards.greenhouse.io/tensordyne/jobs/8967812002",
    "first_seen": "2026-12-02T00:15:25Z"
   },
@@ -34924,18 +34900,6 @@
    "source": "simplify",
    "url": "https://jobs.ashbyhq.com/voleon/e182a100-56cb-4949-9f33-3c26786b41d9/application?embed=true",
    "first_seen": "2026-11-03T01:14:25Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
-   "company": "The Walt Disney Company",
-   "title": "Content Research Insights & Analytics Intern",
-   "location": "Salt Lake City, UT",
-   "season": "Spring",
-   "sponsorship": "Other",
-   "source": "vanshb03",
-   "url": "https://go.vansh.nyc/Xi",
-   "first_seen": "2026-10-28T01:41:27Z"
   },
   {
    "tier": "B",
