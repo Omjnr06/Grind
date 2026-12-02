@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-02T23:30:21Z",
+ "generated_at": "2026-12-02T23:45:17Z",
  "counts": {
-  "target": 570,
-  "relevant": 2576
+  "target": 572,
+  "relevant": 2586
  },
  "roles": [
   {
@@ -3957,6 +3957,18 @@
    "tier": "A",
    "track": "swe",
    "company": "Shopify",
+   "title": "Software Engineer Intern",
+   "location": "Montreal, QC, Canada / Toronto, ON, Canada / Ottawa, ON, Canada",
+   "season": "Summer 2027",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://www.shopify.com/careers/can-software-engineering-internships-summer-2027_7ebb28da-0f4a-40ae-b41f-f5de60f3ca2a",
+   "first_seen": "2026-11-16T16:15:18Z"
+  },
+  {
+   "tier": "A",
+   "track": "swe",
+   "company": "Shopify",
    "title": "Engineering and Data Intern",
    "location": "Remote / Canada",
    "season": "Winter",
@@ -4768,6 +4780,18 @@
    "source": "simplify",
    "url": "https://www.tesla.com/careers/search/job/291227",
    "first_seen": "2026-11-25T23:45:16Z"
+  },
+  {
+   "tier": "A",
+   "track": "swe",
+   "company": "Tesla",
+   "title": "CAE Engineer Intern - Drive Systems",
+   "location": "Palo Alto, CA",
+   "season": "Summer 2027",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://www.tesla.com/careers/search/job/291767",
+   "first_seen": "2026-12-02T23:45:17Z"
   },
   {
    "tier": "A",
@@ -6928,6 +6952,18 @@
    "source": "vanshb03",
    "url": "https://go.vansh.nyc/gz",
    "first_seen": "2026-10-25T11:51:52Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "AbbVie",
+   "title": "Biologics Analytical R&D Intern - Multiple Teams",
+   "location": "North Chicago, IL",
+   "season": "Summer 2027",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://jobs.smartrecruiters.com/AbbVie/3743990017189496",
+   "first_seen": "2026-12-02T23:45:17Z"
   },
   {
    "tier": "B",
@@ -23936,6 +23972,18 @@
   {
    "tier": "B",
    "track": "swe",
+   "company": "M&T Bank",
+   "title": "Technology Intern",
+   "location": "Buffalo, NY",
+   "season": "Summer 2027",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://mtb.wd5.myworkdayjobs.com/Campus/job/Buffalo-NY/Technology-Intern---Summer-2027_R92627",
+   "first_seen": "2026-12-02T23:45:17Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
    "company": "M3 USA",
    "title": "AI Engineering Intern (Remote)",
    "location": "Remote / United States",
@@ -25400,6 +25448,18 @@
   {
    "tier": "B",
    "track": "swe",
+   "company": "Moog",
+   "title": "Computer Science Intern - Data Analytics",
+   "location": "Buffalo, NY",
+   "season": "Spring 2027",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://moog.wd5.myworkdayjobs.com/moog_external_career_site/job/Buffalo-NY/Intern--IT-Computer-Science---Data-Analytics_R-26-21766",
+   "first_seen": "2026-12-02T23:45:17Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
    "company": "Morgan Stanley",
    "title": "Software Engineer Co-op, Parametric",
    "location": "New York, NY / Alpharetta, GA",
@@ -26608,6 +26668,18 @@
    "source": "simplify",
    "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Research-and-Engineering-Intern--Agentic-Systems-Intelligence---Summer-2027_JR2028260",
    "first_seen": "2026-11-06T09:52:32Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "NVIDIA",
+   "title": "Software Engineer Intern - AI Inference Systems",
+   "location": "Canada / Remote in Canada",
+   "season": "Summer 2027",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/Canada-Toronto/Software-Engineering-Intern--AI-Inference-Systems---Summer-2027_JR2030447",
+   "first_seen": "2026-12-02T23:45:17Z"
   },
   {
    "tier": "B",
@@ -31221,6 +31293,18 @@
    "tier": "B",
    "track": "swe",
    "company": "RTX",
+   "title": "Software Engineer Co-op",
+   "location": "Remote in USA / Richardson, TX",
+   "season": "",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-CO-AURORA-S77--16470-E-Hughes-Dr--BLDG-S77/Part-Time-Software-Engineer-Co-op-Remote-_01883451",
+   "first_seen": "2026-10-22T21:30:42Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "RTX",
    "title": "Software Engineer Intern",
    "location": "San Francisco, CA / Bellevue, WA",
    "season": "Summer",
@@ -32937,6 +33021,18 @@
    "tier": "B",
    "track": "swe",
    "company": "Sony",
+   "title": "Research Intern on Generative and Protective AI for Content Creation",
+   "location": "California / Washington, DC / Connecticut / Florida / Virginia / NYC / Massachusetts / New Jersey",
+   "season": "",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://sonyglobal.wd1.myworkdayjobs.com/SonyGlobalCareers/job/Remote---California/Research-Intern-on-Generative-and-Protective-AI-for-Content-Creation_JR-119975",
+   "first_seen": "2026-12-02T23:45:17Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Sony",
    "title": "Research Engineer Intern - Ethical Creative and Protective AI Lab",
    "location": "Connecticut / Florida / Virginia / NYC / Massachusetts / New Jersey / Michigan",
    "season": "",
@@ -33556,6 +33652,30 @@
    "source": "simplify",
    "url": "https://synopsys.avature.net/careers/JobDetail/19905",
    "first_seen": "2026-12-01T23:45:17Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Synopsys",
+   "title": "Computational Mechanics & Meshing Intern",
+   "location": "Sunnyvale, CA",
+   "season": "Summer 2027",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://synopsys.avature.net/careers/JobDetail/19909",
+   "first_seen": "2026-12-02T23:45:17Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Synopsys",
+   "title": "R&D Intern - Hav",
+   "location": "Sunnyvale, CA",
+   "season": "Summer 2027",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://synopsys.avature.net/careers/JobDetail/19943",
+   "first_seen": "2026-12-02T23:45:17Z"
   },
   {
    "tier": "B",
@@ -35169,6 +35289,18 @@
    "tier": "B",
    "track": "swe",
    "company": "TMX Group",
+   "title": "Index Research Intern",
+   "location": "Remote in USA",
+   "season": "Fall 2026, Spring 2027",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://tmx.wd3.myworkdayjobs.com/TMX_Careers/job/New-York---225-Liberty-Street/Index-Research-Intern_R-6743",
+   "first_seen": "2026-12-02T23:45:17Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "TMX Group",
    "title": "Analyst \u2013 Market Insights Intern",
    "location": "Toronto, ON, Canada",
    "season": "Winter 2027",
@@ -35200,6 +35332,18 @@
    "source": "simplify",
    "url": "https://tmx.wd3.myworkdayjobs.com/TMX_Careers/job/Toronto---100-Adelaide-St-W/Canadian-Capital-Markets-Intern_R-6736",
    "first_seen": "2026-11-28T02:15:16Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "TMX Group",
+   "title": "Developer Intern",
+   "location": "Toronto, ON, Canada",
+   "season": "Winter 2027",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://tmx.wd3.myworkdayjobs.com/TMX_Careers/job/Toronto---100-Adelaide-St-W/Student-Intern--Developer_R-6770",
+   "first_seen": "2026-12-02T23:45:17Z"
   },
   {
    "tier": "B",
