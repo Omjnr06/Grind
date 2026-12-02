@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-02T11:30:24Z",
+ "generated_at": "2026-12-02T11:45:18Z",
  "counts": {
-  "target": 569,
-  "relevant": 2597
+  "target": 570,
+  "relevant": 2596
  },
  "roles": [
   {
@@ -964,6 +964,18 @@
    "source": "speedyapply_intl",
    "url": "https://jobs.apple.com/en-us/details/200694477-1251",
    "first_seen": "2026-11-13T19:30:21Z"
+  },
+  {
+   "tier": "A",
+   "track": "swe",
+   "company": "Apple",
+   "title": "Compiler Engineering Intern",
+   "location": "London, UK",
+   "season": "",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://jobs.apple.com/en-us/details/200690664",
+   "first_seen": "2026-10-26T18:56:03Z"
   },
   {
    "tier": "A",
@@ -26512,18 +26524,6 @@
    "source": "speedyapply",
    "url": "https://jobs.ashbyhq.com/nooks/ae2fb7a5-d854-48a3-9948-9585143602eb",
    "first_seen": "2026-11-06T22:04:04Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
-   "company": "Nooks",
-   "title": "Software Engineer Intern",
-   "location": "SF",
-   "season": "",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://jobs.ashbyhq.com/nooks/ae2fb7a5-d854-48a3-9948-9585143602eb/application?embed=true",
-   "first_seen": "2026-11-06T02:41:14Z"
   },
   {
    "tier": "B",
