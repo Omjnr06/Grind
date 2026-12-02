@@ -1,7 +1,7 @@
 {
- "generated_at": "2026-12-02T16:30:21Z",
+ "generated_at": "2026-12-02T16:45:19Z",
  "counts": {
-  "target": 569,
+  "target": 570,
   "relevant": 2593
  },
  "roles": [
@@ -940,6 +940,18 @@
    "source": "simplify",
    "url": "https://jobs.apple.com/en-us/details/200697050",
    "first_seen": "2026-12-02T00:45:18Z"
+  },
+  {
+   "tier": "A",
+   "track": "swe",
+   "company": "Apple",
+   "title": "Adaptive Modeling Speech Intern",
+   "location": "Cambridge, UK",
+   "season": "",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://jobs.apple.com/en-us/details/200697450",
+   "first_seen": "2026-12-02T16:45:19Z"
   },
   {
    "tier": "A",
