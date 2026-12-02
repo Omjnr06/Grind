@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-02T02:30:20Z",
+ "generated_at": "2026-12-02T02:45:15Z",
  "counts": {
   "target": 571,
-  "relevant": 2576
+  "relevant": 2582
  },
  "roles": [
   {
@@ -21105,6 +21105,54 @@
    "tier": "B",
    "track": "swe",
    "company": "Intuitive Surgical",
+   "title": "Software Engineer Intern",
+   "location": "Sunnyvale, CA",
+   "season": "Summer 2027",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://jobs.smartrecruiters.com/Intuitive/744000164668929",
+   "first_seen": "2026-12-02T02:45:15Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Intuitive Surgical",
+   "title": "Data Science & Analytics Engineering Intern",
+   "location": "Sunnyvale, CA",
+   "season": "",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://jobs.smartrecruiters.com/Intuitive/744000164668224",
+   "first_seen": "2026-12-02T02:45:15Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Intuitive Surgical",
+   "title": "AI Solutions Engineer Intern - Global Operations",
+   "location": "Sunnyvale, CA",
+   "season": "",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://jobs.smartrecruiters.com/Intuitive/744000164668000",
+   "first_seen": "2026-12-02T02:45:15Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Intuitive Surgical",
+   "title": "Medical Imaging Intern",
+   "location": "Sunnyvale, CA",
+   "season": "Summer 2027",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://jobs.smartrecruiters.com/Intuitive/744000164668289",
+   "first_seen": "2026-12-02T02:45:15Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Intuitive Surgical",
    "title": "AI Research Intern",
    "location": "Sunnyvale, CA, United States",
    "season": "Winter 2027",
@@ -29012,6 +29060,18 @@
   {
    "tier": "B",
    "track": "swe",
+   "company": "Proofpoint",
+   "title": "Software Engineer Intern - Agentic Security",
+   "location": "Sunnyvale, CA",
+   "season": "",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://proofpoint.wd5.myworkdayjobs.com/proofpointcareers/job/Sunnyvale-CA/Software-Engineering-Intern--Agentic-Security_R15072",
+   "first_seen": "2026-12-02T02:45:15Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
    "company": "Prospect Equities",
    "title": "Backend / Frontend Developer Intern",
    "location": "Toronto, Canada",
@@ -32788,6 +32848,18 @@
    "source": "simplify",
    "url": "https://job-boards.greenhouse.io/snorkelai/jobs/6275583004",
    "first_seen": "2026-12-02T00:15:25Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Snorkel AI",
+   "title": "Research Intern",
+   "location": "SF / NYC",
+   "season": "",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://job-boards.greenhouse.io/snorkelai/jobs/6277005004",
+   "first_seen": "2026-12-02T02:45:15Z"
   },
   {
    "tier": "B",
