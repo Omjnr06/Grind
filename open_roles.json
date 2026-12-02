@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-02T06:30:21Z",
+ "generated_at": "2026-12-02T06:45:23Z",
  "counts": {
   "target": 571,
-  "relevant": 2583
+  "relevant": 2582
  },
  "roles": [
   {
@@ -35248,18 +35248,6 @@
    "source": "simplify",
    "url": "https://tmx.wd3.myworkdayjobs.com/TMX_Careers/job/Toronto---100-Adelaide-St-W/Student-Intern---Analyst--Market-Insights--WinterTerm-_R-6586",
    "first_seen": "2026-10-30T00:55:22Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
-   "company": "TMX Group",
-   "title": "AI Engineer Intern",
-   "location": "Toronto, ON, Canada",
-   "season": "Winter 2027",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://tmx.wd3.myworkdayjobs.com/TMX_Careers/job/Toronto---100-Adelaide-St-W/AI-Engineering-Intern_R-6680",
-   "first_seen": "2026-11-13T00:15:16Z"
   },
   {
    "tier": "B",
