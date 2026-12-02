@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-02T00:00:24Z",
+ "generated_at": "2026-12-02T00:15:25Z",
  "counts": {
-  "target": 568,
-  "relevant": 2557
+  "target": 571,
+  "relevant": 2576
  },
  "roles": [
   {
@@ -3069,6 +3069,18 @@
    "tier": "A",
    "track": "swe",
    "company": "Meta",
+   "title": "Research Scientist Intern - Applied Perception Science",
+   "location": "Redmond, WA",
+   "season": "",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://www.metacareers.com/jobs/1416472113892601",
+   "first_seen": "2026-12-02T00:15:25Z"
+  },
+  {
+   "tier": "A",
+   "track": "swe",
+   "company": "Meta",
    "title": "Research Scientist Intern - Photorealistic Telepresence",
    "location": "Redmond, WA / Pittsburgh, PA",
    "season": "",
@@ -3321,6 +3333,18 @@
    "tier": "A",
    "track": "swe",
    "company": "Microsoft",
+   "title": "Research Intern - Mind Gliders",
+   "location": "Cambridge, MA / Redmond, WA",
+   "season": "Summer 2027",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://apply.careers.microsoft.com/careers/job/1970393557109739",
+   "first_seen": "2026-12-02T00:15:25Z"
+  },
+  {
+   "tier": "A",
+   "track": "swe",
+   "company": "Microsoft",
    "title": "AI Security Research Intern",
    "location": "Cambridge, UK",
    "season": "",
@@ -3544,6 +3568,18 @@
    "source": "simplify",
    "url": "https://apply.careers.microsoft.com/careers/job/1970393557049981",
    "first_seen": "2026-10-28T23:30:45Z"
+  },
+  {
+   "tier": "A",
+   "track": "swe",
+   "company": "Microsoft",
+   "title": "Applied Scientist Intern",
+   "location": "Redmond, WA",
+   "season": "",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://apply.careers.microsoft.com/careers/job/1970393557050150",
+   "first_seen": "2026-10-26T18:56:03Z"
   },
   {
    "tier": "A",
@@ -7192,6 +7228,18 @@
    "source": "simplify",
    "url": "https://adobe.wd5.myworkdayjobs.com/external_experienced/job/San-Jose/XMLNAME-2027-Intern---Software-Engineer_R171666",
    "first_seen": "2026-10-26T18:56:03Z"
+  },
+  {
+   "tier": "B",
+   "track": "pm",
+   "company": "Adobe",
+   "title": "Product Manager Intern - Adobe.com - AI Acquisition Growth",
+   "location": "SF / San Jose, CA",
+   "season": "Summer 2027",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://adobe.wd5.myworkdayjobs.com/external_experienced/job/San-Jose/XMLNAME-2027-Intern---Product-Manager--Adobecom--AI-Acquisition-Growth-_R173408",
+   "first_seen": "2026-12-02T00:15:25Z"
   },
   {
    "tier": "B",
@@ -16124,6 +16172,30 @@
   {
    "tier": "B",
    "track": "swe",
+   "company": "Engelhart",
+   "title": "Data Engineer Intern",
+   "location": "London, UK",
+   "season": "Summer 2027",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://job-boards.greenhouse.io/engelhart/jobs/8430171",
+   "first_seen": "2026-12-02T00:15:25Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Engelhart",
+   "title": "AI & Agentic Platform Intern",
+   "location": "London, UK",
+   "season": "Summer 2027",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://job-boards.greenhouse.io/engelhart/jobs/8429849",
+   "first_seen": "2026-12-02T00:15:25Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
    "company": "Engramme",
    "title": "Machine Learning Engineer Co-op",
    "location": "Brookfield, WI / Chicago, IL",
@@ -17584,6 +17656,18 @@
    "source": "vanshb03",
    "url": "https://go.vansh.nyc/gb",
    "first_seen": "2026-10-25T11:51:52Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "GE Aerospace",
+   "title": "Enterprise Optimization Intern",
+   "location": "Niskayuna, NY",
+   "season": "Summer 2027",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://geaerospace.wd5.myworkdayjobs.com/ge_externalsite/job/Niskayuna/GE-Aerospace-Research---2027-Internship--Enterprise-Optimization_R5044005-1",
+   "first_seen": "2026-12-02T00:15:25Z"
   },
   {
    "tier": "B",
@@ -23828,6 +23912,18 @@
   {
    "tier": "B",
    "track": "swe",
+   "company": "Magna",
+   "title": "AI Vision & Machine Learning Co-op",
+   "location": "Brampton, ON, Canada",
+   "season": "",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://wd3.myworkdaysite.com/recruiting/magna/Magna/job/Brampton-Ontario-CA/AI-Vision---Machine-Learning-Co-op-Student_R00272147",
+   "first_seen": "2026-12-02T00:15:25Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
    "company": "Magnet Forensics",
    "title": "Software Developer Co-op",
    "location": "Ontario, Canada / Waterloo, ON, Canada / Ottawa, ON, Canada",
@@ -25759,6 +25855,18 @@
   },
   {
    "tier": "B",
+   "track": "swe",
+   "company": "NBCUniversal",
+   "title": "Technology Intern, NBC News Group",
+   "location": "Toronto, Canada",
+   "season": "Summer",
+   "sponsorship": "Other",
+   "source": "vanshb03",
+   "url": "https://go.vansh.nyc/1os",
+   "first_seen": "2026-11-09T21:03:13Z"
+  },
+  {
+   "tier": "B",
    "track": "pm",
    "company": "NCR Atleos",
    "title": "Product Management Intern",
@@ -25864,6 +25972,30 @@
    "source": "vanshb03",
    "url": "https://go.vansh.nyc/cb",
    "first_seen": "2026-10-25T11:51:52Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Netflix",
+   "title": "Machine Learning/Artificial Intelligence Scientist Intern",
+   "location": "LA / Los Gatos, CA / NYC",
+   "season": "Summer 2027",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://explore.jobs.netflix.net/careers/job/790319819645",
+   "first_seen": "2026-12-02T00:15:25Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Netflix",
+   "title": "Machine Learning Engineer Intern",
+   "location": "LA / Los Gatos, CA / NYC",
+   "season": "Summer 2027",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://explore.jobs.netflix.net/careers/job/790319819644",
+   "first_seen": "2026-12-02T00:15:25Z"
   },
   {
    "tier": "B",
@@ -26121,18 +26253,6 @@
    "tier": "B",
    "track": "swe",
    "company": "Nissan Global",
-   "title": "Machine Learning Research Intern",
-   "location": "Santa Clara, CA",
-   "season": "Spring 2027",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://alliance.wd3.myworkdayjobs.com/en-US/nissanjobs/job/Santa-Clara-California---United-States-of-America/Machine-Learning-Research-Intern---Spring-2027---Santa-Clara--CA_R00214268",
-   "first_seen": "2026-10-26T18:56:03Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
-   "company": "Nissan Global",
    "title": "Research Application Intern",
    "location": "Santa Clara, CA",
    "season": "Summer 2027",
@@ -26175,6 +26295,18 @@
    "sponsorship": "Other",
    "source": "simplify",
    "url": "https://alliance.wd3.myworkdayjobs.com/en-US/nissanjobs/job/Santa-Clara-California---United-States-of-America/AI-Robotics-Research-Intern---Summer-2027---Santa-Clara--CA_R00214267",
+   "first_seen": "2026-10-26T18:56:03Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Nissan Global",
+   "title": "Machine Learning Research Intern",
+   "location": "Santa Clara, CA",
+   "season": "Spring 2027",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://alliance.wd3.myworkdayjobs.com/en-US/nissanjobs/job/Santa-Clara-California---United-States-of-America/Machine-Learning-Research-Mapping-Intern---Spring-2027---Santa-Clara--CA_R00214261",
    "first_seen": "2026-10-26T18:56:03Z"
   },
   {
@@ -26884,6 +27016,18 @@
    "source": "simplify",
    "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/Canada-Toronto/PhD-Research-Intern--Quantum-and-AI-for-Chemistry---2027_JR2024997",
    "first_seen": "2026-10-26T18:56:03Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "NVIDIA",
+   "title": "Deep Learning Applied Research Intern",
+   "location": "Toronto, ON, Canada",
+   "season": "Summer 2027",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/Canada-Toronto/Deep-Learning-Applied-Research-Intern---Summer-2027_JR2029214",
+   "first_seen": "2026-12-02T00:15:25Z"
   },
   {
    "tier": "B",
@@ -32132,6 +32276,30 @@
   {
    "tier": "B",
    "track": "swe",
+   "company": "SharkNinja",
+   "title": "HR Operations & AI Intern",
+   "location": "Needham, MA / NYC / Bay Harbor Islands, FL",
+   "season": "Spring 2027",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://job-boards.greenhouse.io/sharkninjaoperatingllc/jobs/4731594006",
+   "first_seen": "2026-12-02T00:15:25Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Sharp Electronics",
+   "title": "IT AI Intern",
+   "location": "Sunnyvale, CA",
+   "season": "Summer",
+   "sponsorship": "Does Not Offer Sponsorship",
+   "source": "vanshb03",
+   "url": "https://go.vansh.nyc/1ot",
+   "first_seen": "2026-11-09T21:03:13Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
    "company": "Shield AI",
    "title": "Embedded Firmware Intern",
    "location": "Mountain View, CA",
@@ -32140,6 +32308,18 @@
    "source": "vanshb03",
    "url": "https://go.vansh.nyc/1bm",
    "first_seen": "2026-11-03T01:14:25Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Shield AI",
+   "title": "Perception Software Engineering Intern - Hardware Test - Software Engineering",
+   "location": "Seattle, WA",
+   "season": "Summer 2027",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://jobs.ashbyhq.com/shield/35c4e10c-ec77-46dd-b587-e847c9618a29/application?embed=true",
+   "first_seen": "2026-12-02T00:15:25Z"
   },
   {
    "tier": "B",
@@ -32320,6 +32500,18 @@
    "source": "speedyapply",
    "url": "https://jobs.lever.co/SimbeRobotics/d91f42b9-50b8-4b5f-8daf-00281d7dd61c",
    "first_seen": "2026-10-25T18:29:33Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Simons Foundation",
+   "title": "Software Engineer Intern",
+   "location": "NYC",
+   "season": "Summer 2027",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://simonsfoundation.wd1.myworkdayjobs.com/en-US/simonsfoundationcareers/job/162-Fifth-Avenue-New-York-NY/Software-Engineer-Intern_R0002210",
+   "first_seen": "2026-12-02T00:15:25Z"
   },
   {
    "tier": "B",
@@ -32596,6 +32788,18 @@
    "source": "simplify",
    "url": "https://job-boards.greenhouse.io/snorkelai/jobs/6275141004",
    "first_seen": "2026-12-01T03:45:20Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Snorkel AI",
+   "title": "Research Intern - Frontier Benchmarks & Environments",
+   "location": "SF / NYC",
+   "season": "",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://job-boards.greenhouse.io/snorkelai/jobs/6275583004",
+   "first_seen": "2026-12-02T00:15:25Z"
   },
   {
    "tier": "B",
@@ -33028,6 +33232,18 @@
    "source": "vanshb03",
    "url": "https://go.vansh.nyc/1rx",
    "first_seen": "2026-11-10T18:50:36Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Substrate Bio",
+   "title": "Science Intern - AI and Engineering",
+   "location": "London, UK",
+   "season": "",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://jobs.ashbyhq.com/ai-bio/e85f3854-4244-4de3-a8a1-8c8ef553f767/application?embed=true",
+   "first_seen": "2026-12-02T00:15:25Z"
   },
   {
    "tier": "B",
@@ -33764,6 +33980,18 @@
   {
    "tier": "B",
    "track": "swe",
+   "company": "Tencent",
+   "title": "Data Science Intern",
+   "location": "US-California-Palo Alto",
+   "season": "Not stated",
+   "sponsorship": "unknown",
+   "source": "zshah101",
+   "url": "https://tencent.wd1.myworkdayjobs.com/Tencent_Careers/job/US-California-Palo-Alto/Data-Science-Intern_R108213",
+   "first_seen": "2026-10-12T09:29:49Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
    "company": "Tenet Healthcare",
    "title": "Data Engineer Intern",
    "location": "Toronto, Canada",
@@ -33772,6 +34000,18 @@
    "source": "vanshb03",
    "url": "https://go.vansh.nyc/1jn",
    "first_seen": "2026-11-06T02:41:14Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Tensordyne",
+   "title": "System Software / Embedded Intern",
+   "location": "Sunnyvale, CA",
+   "season": "Summer 2027",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://job-boards.greenhouse.io/tensordyne/jobs/8967812002",
+   "first_seen": "2026-12-02T00:15:25Z"
   },
   {
    "tier": "B",
@@ -36176,6 +36416,18 @@
   {
    "tier": "B",
    "track": "swe",
+   "company": "Vertiv",
+   "title": "Software Engineering Placement Student Intern",
+   "location": "Londonderry, UK",
+   "season": "Summer 2027",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://egup.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/20284865",
+   "first_seen": "2026-12-02T00:15:25Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
    "company": "Veryable",
    "title": "Platform Engineer Intern",
    "location": "Remote / United States",
@@ -37504,6 +37756,18 @@
    "source": "simplify",
    "url": "https://job-boards.greenhouse.io/zyngaearlycareers/jobs/6264895004",
    "first_seen": "2026-12-01T00:45:15Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Zynga",
+   "title": "Machine Learning Engineer Intern",
+   "location": "Toronto, ON, Canada",
+   "season": "Summer 2027",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://job-boards.greenhouse.io/zyngaearlycareers/jobs/6210506004",
+   "first_seen": "2026-12-02T00:15:25Z"
   }
  ]
 }
