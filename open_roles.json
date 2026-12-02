@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-02T19:00:35Z",
+ "generated_at": "2026-12-02T19:15:20Z",
  "counts": {
   "target": 570,
-  "relevant": 2586
+  "relevant": 2582
  },
  "roles": [
   {
@@ -9273,18 +9273,6 @@
    "tier": "B",
    "track": "swe",
    "company": "Applied Materials",
-   "title": "Business Intelligence Analyst Intern",
-   "location": "Santa Clara, CA",
-   "season": "Summer 2027",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://amat.wd1.myworkdayjobs.com/External/job/Santa-ClaraCA/Summer-2027-Business-Intelligence-Analyst-Intern--Master-s--Santa-Clara--CA-_R2627411",
-   "first_seen": "2026-10-28T23:30:45Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
-   "company": "Applied Materials",
    "title": "Industrial Engineering Intern",
    "location": "Santa Clara, CA",
    "season": "Summer 2027",
@@ -10419,18 +10407,6 @@
    "sponsorship": "Other",
    "source": "simplify",
    "url": "https://bakerhughes.wd5.myworkdayjobs.com/BakerHughes/job/GB-NU-CRAMLINGTON-ATLEY-WAY-NORTH-NELSON-INDUSTRIAL-ESTATE/Intern---Software-Developer---2027_R173441",
-   "first_seen": "2026-11-28T01:45:15Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
-   "company": "Baker Hughes",
-   "title": "Modelling and Data Analytics Intern",
-   "location": "Farnborough, UK",
-   "season": "Summer 2027",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://bakerhughes.wd5.myworkdayjobs.com/BakerHughes/job/GB-HA-FARNBOROUGH-107-RANGE-ROAD/Intern---Modelling-and-Data-Analytics---2027_R173444",
    "first_seen": "2026-11-28T01:45:15Z"
   },
   {
@@ -17944,18 +17920,6 @@
    "source": "vanshb03",
    "url": "https://go.vansh.nyc/5j",
    "first_seen": "2026-10-25T11:51:52Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
-   "company": "General Dynamics UK",
-   "title": "Software Engineering Co-op - 4 - 8 months",
-   "location": "Ottawa, ON, Canada",
-   "season": "Winter 2027",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://jobs.smartrecruiters.com/GDMSI/744000147511629",
-   "first_seen": "2026-10-26T18:56:03Z"
   },
   {
    "tier": "B",
@@ -37864,18 +37828,6 @@
    "source": "simplify",
    "url": "https://job-boards.greenhouse.io/zyngaearlycareers/jobs/6264895004",
    "first_seen": "2026-12-01T00:45:15Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
-   "company": "Zynga",
-   "title": "Machine Learning Engineer Intern",
-   "location": "Toronto, ON, Canada",
-   "season": "Summer 2027",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://job-boards.greenhouse.io/zyngaearlycareers/jobs/6210506004",
-   "first_seen": "2026-12-02T00:15:25Z"
   }
  ]
 }
