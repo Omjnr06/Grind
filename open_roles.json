@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-02T13:30:22Z",
+ "generated_at": "2026-12-02T13:45:19Z",
  "counts": {
   "target": 570,
-  "relevant": 2595
+  "relevant": 2594
  },
  "roles": [
   {
@@ -33244,18 +33244,6 @@
    "source": "speedyapply_intl",
    "url": "https://jobs.ashbyhq.com/spaice-tech/16468d27-11e9-498c-87b6-3469f5f4ee12",
    "first_seen": "2026-09-15T16:54:43Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
-   "company": "SpAItial",
-   "title": "Research Intern - 3D World Models",
-   "location": "London, UK / Munich, Germany",
-   "season": "",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://jobs.ashbyhq.com/spaitial/39ab566f-8626-4633-a0ab-504e082032d6/application?embed=true",
-   "first_seen": "2026-10-26T18:56:03Z"
   },
   {
    "tier": "B",
