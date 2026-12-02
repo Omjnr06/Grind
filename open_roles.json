@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-02T00:30:20Z",
+ "generated_at": "2026-12-02T00:45:18Z",
  "counts": {
-  "target": 571,
-  "relevant": 2576
+  "target": 572,
+  "relevant": 2578
  },
  "roles": [
   {
@@ -928,6 +928,18 @@
    "source": "simplify",
    "url": "https://jobs.apple.com/en-us/details/200696199",
    "first_seen": "2026-11-20T23:45:16Z"
+  },
+  {
+   "tier": "A",
+   "track": "swe",
+   "company": "Apple",
+   "title": "Machine Learning Research Intern - Science of Training",
+   "location": "Cambridge, UK",
+   "season": "Spring 2027",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://jobs.apple.com/en-us/details/200697050",
+   "first_seen": "2026-12-02T00:45:18Z"
   },
   {
    "tier": "A",
@@ -22112,6 +22124,18 @@
   {
    "tier": "B",
    "track": "swe",
+   "company": "KeyBank",
+   "title": "Marketing Analytics Intern",
+   "location": "Brooklyn, OH",
+   "season": "Summer 2027",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://keybank.wd5.myworkdayjobs.com/External_Career_Site/job/Brooklyn-OH/XMLNAME-2027-Summer-Marketing-Analytics-Internship---Cleveland_R-42822",
+   "first_seen": "2026-10-26T18:56:03Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
    "company": "Keyrock",
    "title": "Quantitative Analyst Intern - Digital Assets Market Making - High-Frequency Trading",
    "location": "London, UK / Brussels, Belgium",
@@ -35632,6 +35656,18 @@
    "source": "simplify",
    "url": "https://jobs.ashbyhq.com/trainline/b0174860-8a94-4bd3-a307-373eeab586dd/application?embed=true",
    "first_seen": "2026-11-18T15:45:20Z"
+  },
+  {
+   "tier": "B",
+   "track": "pm",
+   "company": "Trane Technologies",
+   "title": "AI Intern - AI Product Management - AI Controls Integration",
+   "location": "Montreal, QC, Canada",
+   "season": "Summer 2027",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://careers.tranetechnologies.com/global/en/job/JR-7608",
+   "first_seen": "2026-12-02T00:45:18Z"
   },
   {
    "tier": "B",
