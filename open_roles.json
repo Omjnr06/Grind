@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-02T08:00:32Z",
+ "generated_at": "2026-12-02T08:15:20Z",
  "counts": {
   "target": 571,
-  "relevant": 2584
+  "relevant": 2586
  },
  "roles": [
   {
@@ -11836,6 +11836,18 @@
    "source": "vanshb03",
    "url": "https://go.vansh.nyc/cr",
    "first_seen": "2026-10-25T11:51:52Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Boston Scientific",
+   "title": "Urology R&D Software Engineering Co-op",
+   "location": "Montreal, Canada",
+   "season": "Winter",
+   "sponsorship": "Does Not Offer Sponsorship",
+   "source": "vanshb03",
+   "url": "https://go.vansh.nyc/1pa",
+   "first_seen": "2026-11-10T03:30:10Z"
   },
   {
    "tier": "B",
@@ -27100,6 +27112,18 @@
    "source": "simplify",
    "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/Canada-Toronto/Deep-Learning-Applied-Research-Intern---Summer-2027_JR2029214",
    "first_seen": "2026-12-02T00:15:25Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "NVIDIA",
+   "title": "Deep Learning Software Engineer Intern",
+   "location": "Toronto, ON, Canada / Canada / Remote in Canada",
+   "season": "Summer 2027",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/Canada-Toronto/Deep-Learning-Software-Engineering-Intern---Summer-2027_JR2028999-1",
+   "first_seen": "2026-12-02T08:15:20Z"
   },
   {
    "tier": "B",
