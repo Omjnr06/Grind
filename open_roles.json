@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-02T03:00:36Z",
+ "generated_at": "2026-12-02T03:15:18Z",
  "counts": {
   "target": 571,
-  "relevant": 2582
+  "relevant": 2585
  },
  "roles": [
   {
@@ -14263,6 +14263,18 @@
   },
   {
    "tier": "B",
+   "track": "swe",
+   "company": "Constellation Brands",
+   "title": "Data Governance Intern",
+   "location": "Rochester, NY / Chicago, IL",
+   "season": "",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://cbrands.wd5.myworkdayjobs.com/en-US/CBI_External_Careers/job/Rochester-New-York/Intern--Data-Governance_R-41818",
+   "first_seen": "2026-12-02T03:15:18Z"
+  },
+  {
+   "tier": "B",
    "track": "pm",
    "company": "Constellation Brands",
    "title": "Digital Manufacturing Technology Intern",
@@ -22684,6 +22696,30 @@
    "source": "vanshb03",
    "url": "https://go.vansh.nyc/1mK",
    "first_seen": "2026-11-08T08:17:49Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Klick",
+   "title": "Associate Analyst Intern",
+   "location": "Toronto, ON, Canada",
+   "season": "Summer 2027",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://jobs.smartrecruiters.com/Klick1/744000164670459",
+   "first_seen": "2026-12-02T03:15:18Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Klick",
+   "title": "Associate Data Solutions Consultant Intern",
+   "location": "Toronto, ON, Canada",
+   "season": "Summer 2027",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://jobs.smartrecruiters.com/Klick1/744000164669430",
+   "first_seen": "2026-12-02T03:15:18Z"
   },
   {
    "tier": "B",
