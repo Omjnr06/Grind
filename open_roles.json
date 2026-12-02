@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-02T19:30:24Z",
+ "generated_at": "2026-12-02T19:45:18Z",
  "counts": {
   "target": 570,
-  "relevant": 2582
+  "relevant": 2579
  },
  "roles": [
   {
@@ -24116,18 +24116,6 @@
   {
    "tier": "B",
    "track": "swe",
-   "company": "Mariner Finance",
-   "title": ".NET Developer Intern",
-   "location": "Nottingham, MD",
-   "season": "",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://careers-marinerfinance.icims.com/jobs/2644/job?mobile=true&needsRedirect=false",
-   "first_seen": "2026-11-30T23:45:25Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
    "company": "Marmon Holdings",
    "title": "Intern - AI Technology Solutions",
    "location": "Chicago, IL",
@@ -30080,18 +30068,6 @@
   {
    "tier": "B",
    "track": "swe",
-   "company": "Red Wing Shoe Company",
-   "title": "Data and Analytics Intern",
-   "location": "Palo Alto, CA",
-   "season": "Summer",
-   "sponsorship": "Other",
-   "source": "vanshb03",
-   "url": "https://go.vansh.nyc/1tf",
-   "first_seen": "2026-11-11T06:00:24Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
    "company": "Regeneron Pharmaceuticals",
    "title": "Data Analytics Intern, Dashboards & Business Process Automation",
    "location": "Armonk, NY / Warren, NJ / Tarrytown, NY",
@@ -31300,18 +31276,6 @@
    "source": "simplify",
    "url": "https://www.rubrik.com/company/careers/departments/job.8350601?gh_jid=8350601",
    "first_seen": "2026-11-10T23:45:16Z"
-  },
-  {
-   "tier": "B",
-   "track": "pm",
-   "company": "Rubrik",
-   "title": "Product Manager Intern - Managed Service Provider",
-   "location": "Palo Alto, CA",
-   "season": "Summer 2027",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://www.rubrik.com/company/careers/departments/job.8346967?gh_jid=8346967",
-   "first_seen": "2026-11-11T23:45:17Z"
   },
   {
    "tier": "B",
@@ -37088,13 +37052,13 @@
   {
    "tier": "B",
    "track": "swe",
-   "company": "Wex",
+   "company": "WEX",
    "title": "Software Engineer Intern",
    "location": "Remote - Georgia, USA",
-   "season": "Summer 2027",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://wexinc.wd5.myworkdayjobs.com/en-US/WEXInc/job/Georgia---Remote-Office/IT-Undergraduate-Student_R22553",
+   "season": "",
+   "sponsorship": "",
+   "source": "speedyapply",
+   "url": "https://wexinc.wd5.myworkdayjobs.com/en-US/wexinc/job/Georgia---Remote-Office/IT-Undergraduate-Student_R22553",
    "first_seen": "2026-12-01T00:15:17Z"
   },
   {
