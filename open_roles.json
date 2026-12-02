@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-02T08:30:22Z",
+ "generated_at": "2026-12-02T08:45:17Z",
  "counts": {
   "target": 571,
-  "relevant": 2586
+  "relevant": 2587
  },
  "roles": [
   {
@@ -12460,6 +12460,18 @@
    "source": "simplify",
    "url": "https://recruiting2.ultipro.com/cal1001cala/JobBoard/46b96419-fba6-4dd0-a5fa-715bdfcf845b/OpportunityDetail?opportunityId=8ba1e4ff-1ee1-46ab-b93f-9a4e4b6eb487",
    "first_seen": "2026-11-21T00:15:23Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Calico Labs",
+   "title": "Machine Learning for Molecule Design Intern",
+   "location": "South SF",
+   "season": "Summer 2027",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://www.calicolabs.com/careers/?gh_jid=8967962002",
+   "first_seen": "2026-12-02T08:45:17Z"
   },
   {
    "tier": "B",
