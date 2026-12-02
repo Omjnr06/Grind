@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-02T01:15:17Z",
+ "generated_at": "2026-12-02T01:30:21Z",
  "counts": {
   "target": 572,
   "relevant": 2578
@@ -13575,18 +13575,6 @@
    "sponsorship": "Other",
    "source": "vanshb03",
    "url": "https://go.vansh.nyc/gs",
-   "first_seen": "2026-10-25T11:51:52Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
-   "company": "Cisco",
-   "title": "Software Engineer Intern, Embedded Systems II",
-   "location": "San Jose, CA / Milpitas, CA / Rtp, NC / San Francisco, CA",
-   "season": "Summer",
-   "sponsorship": "Other",
-   "source": "vanshb03",
-   "url": "https://go.vansh.nyc/e2",
    "first_seen": "2026-10-25T11:51:52Z"
   },
   {
@@ -36880,6 +36868,18 @@
    "source": "simplify",
    "url": "https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/USA-ISD-Office---DGTC-AR-BENTONVILLE-Home-Office/Summer-2027-Intern---Software-Engineer-II_R-2630029-1",
    "first_seen": "2026-10-26T18:56:03Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Warner Bros. Discovery",
+   "title": "Software Engineering Co-op, WB Games",
+   "location": "New York, NY",
+   "season": "Spring",
+   "sponsorship": "Other",
+   "source": "vanshb03",
+   "url": "https://go.vansh.nyc/1oz",
+   "first_seen": "2026-11-09T21:03:13Z"
   },
   {
    "tier": "B",
