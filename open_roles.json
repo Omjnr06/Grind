@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-02T07:00:23Z",
+ "generated_at": "2026-12-02T07:15:23Z",
  "counts": {
   "target": 571,
-  "relevant": 2582
+  "relevant": 2584
  },
  "roles": [
   {
@@ -12232,6 +12232,18 @@
    "source": "speedyapply_intl",
    "url": "https://caci.wd1.myworkdayjobs.com/en-US/external/job/Remote-Any-State/Software-Test-Engineer-Intern---Spring-2027_333422",
    "first_seen": "2026-10-16T16:49:19Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "CACI",
+   "title": "Cyber Security Intern",
+   "location": "Remote / United States",
+   "season": "Summer",
+   "sponsorship": "Other",
+   "source": "vanshb03",
+   "url": "https://go.vansh.nyc/1oq",
+   "first_seen": "2026-11-09T21:03:13Z"
   },
   {
    "tier": "B",
@@ -25016,18 +25028,6 @@
   {
    "tier": "B",
    "track": "swe",
-   "company": "Mettler Toledo",
-   "title": "Embedded Software Engineering Intern",
-   "location": "Oakland, CA",
-   "season": "Summer",
-   "sponsorship": "Other",
-   "source": "vanshb03",
-   "url": "https://go.vansh.nyc/1ou",
-   "first_seen": "2026-11-09T21:03:13Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
    "company": "Microchip Technology",
    "title": "ASIC Verification Engineer Intern",
    "location": "San Jose, CA",
@@ -28504,6 +28504,42 @@
    "source": "vanshb03",
    "url": "https://go.vansh.nyc/1rl",
    "first_seen": "2026-11-10T18:50:36Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Peripheral",
+   "title": "ML Engineering Intern, Infrastructure",
+   "location": "Toronto, Canada",
+   "season": "Spring",
+   "sponsorship": "Other",
+   "source": "vanshb03",
+   "url": "https://go.vansh.nyc/1P4",
+   "first_seen": "2026-12-02T07:15:23Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Peripheral",
+   "title": "ML Engineering Intern, Reconstruction",
+   "location": "Toronto, Canada",
+   "season": "Spring",
+   "sponsorship": "Other",
+   "source": "vanshb03",
+   "url": "https://go.vansh.nyc/1P5",
+   "first_seen": "2026-12-02T07:15:23Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Peripheral",
+   "title": "ML Engineering Intern, Motion Capture",
+   "location": "Toronto, Canada",
+   "season": "Spring",
+   "sponsorship": "Other",
+   "source": "vanshb03",
+   "url": "https://go.vansh.nyc/1P6",
+   "first_seen": "2026-12-02T07:15:23Z"
   },
   {
    "tier": "B",
@@ -32074,7 +32110,7 @@
    "track": "swe",
    "company": "SeatGeek",
    "title": "Software Engineer Intern",
-   "location": "New York, NY",
+   "location": "Urbandale, IA / Austin, TX",
    "season": "Summer",
    "sponsorship": "Other",
    "source": "vanshb03",
@@ -36904,18 +36940,6 @@
    "source": "simplify",
    "url": "https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/USA-ISD-Office---DGTC-AR-BENTONVILLE-Home-Office/Summer-2027-Intern---Software-Engineer-II_R-2630029-1",
    "first_seen": "2026-10-26T18:56:03Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
-   "company": "Warner Bros. Discovery",
-   "title": "Software Engineering Co-op, WB Games",
-   "location": "New York, NY",
-   "season": "Spring",
-   "sponsorship": "Other",
-   "source": "vanshb03",
-   "url": "https://go.vansh.nyc/1oz",
-   "first_seen": "2026-11-09T21:03:13Z"
   },
   {
    "tier": "B",
