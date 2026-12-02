@@ -1,7 +1,7 @@
 {
- "generated_at": "2026-12-02T14:00:31Z",
+ "generated_at": "2026-12-02T14:15:19Z",
  "counts": {
-  "target": 570,
+  "target": 569,
   "relevant": 2594
  },
  "roles": [
@@ -1012,18 +1012,6 @@
    "source": "simplify",
    "url": "https://jobs.apple.com/en-us/details/200694489",
    "first_seen": "2026-11-12T08:15:19Z"
-  },
-  {
-   "tier": "A",
-   "track": "swe",
-   "company": "Apple",
-   "title": "Software Engineer Interview Intern - Apple Services",
-   "location": "London, UK",
-   "season": "",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://jobs.apple.com/en-us/details/200696753",
-   "first_seen": "2026-11-27T23:45:16Z"
   },
   {
    "tier": "A",
@@ -17384,6 +17372,18 @@
   {
    "tier": "B",
    "track": "swe",
+   "company": "Flexion Robotics",
+   "title": "Research Intern - World Representations",
+   "location": "SF / Z\u00fcrich, Switzerland",
+   "season": "",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://apply.workable.com/flexion-robotics/j/41D551E5FD/apply",
+   "first_seen": "2026-12-02T14:15:19Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
    "company": "Flow Traders",
    "title": "Quantitative Trading Intern Summer 2027",
    "location": "New York, NY",
@@ -25899,18 +25899,6 @@
    "sponsorship": "Other",
    "source": "simplify",
    "url": "https://rbs.wd3.myworkdayjobs.com/rbs/job/Bristol/Engineering----Internship_R-00285732",
-   "first_seen": "2026-10-26T18:56:03Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
-   "company": "NatWest Group",
-   "title": "Engineering Intern",
-   "location": "London, UK",
-   "season": "",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://rbs.wd3.myworkdayjobs.com/rbs/job/London/Engineering----Internship_R-00285734",
    "first_seen": "2026-10-26T18:56:03Z"
   },
   {
