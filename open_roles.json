@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-02T11:00:37Z",
+ "generated_at": "2026-12-02T11:15:19Z",
  "counts": {
-  "target": 570,
-  "relevant": 2596
+  "target": 569,
+  "relevant": 2597
  },
  "roles": [
   {
@@ -964,18 +964,6 @@
    "source": "speedyapply_intl",
    "url": "https://jobs.apple.com/en-us/details/200694477-1251",
    "first_seen": "2026-11-13T19:30:21Z"
-  },
-  {
-   "tier": "A",
-   "track": "swe",
-   "company": "Apple",
-   "title": "Compiler Engineering Intern",
-   "location": "London, UK",
-   "season": "",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://jobs.apple.com/en-us/details/200690664",
-   "first_seen": "2026-10-26T18:56:03Z"
   },
   {
    "tier": "A",
@@ -35044,6 +35032,18 @@
    "source": "speedyapply",
    "url": "https://thomsonreuters.wd5.myworkdayjobs.com/en-US/external_career_site/job/United-States-of-America-Rochester-New-York/Software-Engineer-Co-Op_JREQ203587",
    "first_seen": "2026-09-11T17:12:33Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Thornton Tomasetti",
+   "title": "AI & Computer Vision Intern",
+   "location": "NYC",
+   "season": "Summer 2027",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://tt.wd503.myworkdayjobs.com/thorntontomasetti/job/New-York-NY-USA/AI---Computer-Vision-Intern_R7675",
+   "first_seen": "2026-11-30T23:45:25Z"
   },
   {
    "tier": "B",
