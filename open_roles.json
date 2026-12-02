@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-02T16:00:30Z",
+ "generated_at": "2026-12-02T16:15:20Z",
  "counts": {
   "target": 569,
-  "relevant": 2596
+  "relevant": 2593
  },
  "roles": [
   {
@@ -12064,18 +12064,6 @@
    "source": "vanshb03",
    "url": "https://go.vansh.nyc/fb",
    "first_seen": "2026-10-25T11:51:52Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
-   "company": "Bruce Power",
-   "title": "GIS Development Student Intern",
-   "location": "Tiverton, ON, Canada",
-   "season": "Summer 2027",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://brucepower.wd3.myworkdayjobs.com/BrucePower/job/Bruce-Power/GIS-Development-Student_10014333",
-   "first_seen": "2026-12-01T23:45:17Z"
   },
   {
    "tier": "B",
@@ -25893,18 +25881,6 @@
    "tier": "B",
    "track": "swe",
    "company": "NatWest Group",
-   "title": "Engineering Intern",
-   "location": "Bristol, UK",
-   "season": "",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://rbs.wd3.myworkdayjobs.com/rbs/job/Bristol/Engineering----Internship_R-00285732",
-   "first_seen": "2026-10-26T18:56:03Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
-   "company": "NatWest Group",
    "title": "Quantitative Analytics Intern",
    "location": "London, UK",
    "season": "",
@@ -30004,18 +29980,6 @@
    "source": "vanshb03",
    "url": "https://go.vansh.nyc/11z",
    "first_seen": "2026-10-31T01:49:57Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
-   "company": "Quantbot Technologies",
-   "title": "Quantitative Researcher Intern",
-   "location": "London, UK",
-   "season": "Summer 2027",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://www.quantbot.com/careers/4299863009?gh_jid=4299863009",
-   "first_seen": "2026-10-26T18:56:03Z"
   },
   {
    "tier": "B",
