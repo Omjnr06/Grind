@@ -1,7 +1,7 @@
 {
- "generated_at": "2026-12-01T23:45:17Z",
+ "generated_at": "2026-12-02T00:00:24Z",
  "counts": {
-  "target": 565,
+  "target": 568,
   "relevant": 2557
  },
  "roles": [
@@ -4869,6 +4869,18 @@
    "tier": "A",
    "track": "swe",
    "company": "TikTok",
+   "title": "Software Engineer Intern, Privacy and Security",
+   "location": "Remote / Carmel, IN",
+   "season": "Summer",
+   "sponsorship": "Offers Sponsorship",
+   "source": "vanshb03",
+   "url": "https://go.vansh.nyc/6l",
+   "first_seen": "2026-10-25T11:51:52Z"
+  },
+  {
+   "tier": "A",
+   "track": "swe",
+   "company": "TikTok",
    "title": "Software Engineer Intern, TikTok-Social-Friending",
    "location": "San Francisco, CA",
    "season": "Summer",
@@ -5313,6 +5325,18 @@
    "tier": "A",
    "track": "swe",
    "company": "TikTok",
+   "title": "Machine Learning Engineer Intern, TikTok-Data-Search-Local Service",
+   "location": "San Jose, CA",
+   "season": "Summer",
+   "sponsorship": "Does Not Offer Sponsorship",
+   "source": "vanshb03",
+   "url": "https://go.vansh.nyc/189",
+   "first_seen": "2026-11-01T13:46:06Z"
+  },
+  {
+   "tier": "A",
+   "track": "swe",
+   "company": "TikTok",
    "title": "Data Engineer Intern, Data Platform TikTok BP",
    "location": "San Jose, CA",
    "season": "Summer",
@@ -5391,6 +5415,18 @@
    "sponsorship": "Other",
    "source": "vanshb03",
    "url": "https://go.vansh.nyc/18h",
+   "first_seen": "2026-11-01T13:46:06Z"
+  },
+  {
+   "tier": "A",
+   "track": "swe",
+   "company": "TikTok",
+   "title": "Machine Learning Engineer Intern, Visual Search",
+   "location": "San Jose, CA",
+   "season": "Summer",
+   "sponsorship": "Does Not Offer Sponsorship",
+   "source": "vanshb03",
+   "url": "https://go.vansh.nyc/18j",
    "first_seen": "2026-11-01T13:46:06Z"
   },
   {
@@ -32324,18 +32360,6 @@
   {
    "tier": "B",
    "track": "swe",
-   "company": "Skyband Systems",
-   "title": "Software Engineer Intern",
-   "location": "Kirkland, WA",
-   "season": "Spring",
-   "sponsorship": "Other",
-   "source": "vanshb03",
-   "url": "https://go.vansh.nyc/1oe",
-   "first_seen": "2026-11-09T10:36:56Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
    "company": "Skydio",
    "title": "Software Engineer Intern",
    "location": "San Mateo, CA",
@@ -34804,6 +34828,18 @@
    "source": "vanshb03",
    "url": "https://go.vansh.nyc/6n",
    "first_seen": "2026-10-25T11:51:52Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "TikTok",
+   "title": "Software Engineer Intern, Search Data Infra",
+   "location": "West Des Moines, IA",
+   "season": "Fall",
+   "sponsorship": "Other",
+   "source": "vanshb03",
+   "url": "https://go.vansh.nyc/18n",
+   "first_seen": "2026-11-01T13:46:06Z"
   },
   {
    "tier": "B",
