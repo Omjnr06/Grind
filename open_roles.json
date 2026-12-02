@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-02T18:00:26Z",
+ "generated_at": "2026-12-02T18:15:20Z",
  "counts": {
   "target": 570,
-  "relevant": 2590
+  "relevant": 2586
  },
  "roles": [
   {
@@ -14229,18 +14229,6 @@
    "tier": "B",
    "track": "swe",
    "company": "Constellation Brands",
-   "title": "Full Stack Engineer Intern",
-   "location": "Rochester, NY",
-   "season": "",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://cbrands.wd5.myworkdayjobs.com/en-US/CBI_External_Careers/job/Rochester-New-York/Intern--Full-Stack-Engineer_R-41600",
-   "first_seen": "2026-11-03T01:14:25Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
-   "company": "Constellation Brands",
    "title": "AI and Automation Engineering Intern",
    "location": "Rochester, NY",
    "season": "",
@@ -14260,6 +14248,18 @@
    "source": "simplify",
    "url": "https://cbrands.wd5.myworkdayjobs.com/en-US/CBI_External_Careers/job/Rochester-New-York/Intern--Data-Science_R-41527",
    "first_seen": "2026-11-22T15:45:15Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Constellation Brands",
+   "title": "Intern - Full Stack Engineer",
+   "location": "Rochester, NY",
+   "season": "",
+   "sponsorship": "",
+   "source": "speedyapply",
+   "url": "https://cbrands.wd5.myworkdayjobs.com/en-US/cbi_external_careers/job/Rochester-New-York/Intern--Full-Stack-Engineer_R-41600",
+   "first_seen": "2026-11-03T01:14:25Z"
   },
   {
    "tier": "B",
@@ -15110,7 +15110,7 @@
    "season": "",
    "sponsorship": "Other",
    "source": "simplify",
-   "url": "https://careers.docusign.com/jobs/30480?icims=1",
+   "url": "https://careers.docusign.com/jobs/30484?icims=1",
    "first_seen": "2026-10-22T18:03:53Z"
   },
   {
@@ -20587,18 +20587,6 @@
   },
   {
    "tier": "B",
-   "track": "swe",
-   "company": "Illumio",
-   "title": "Engineering Intern, SRE",
-   "location": "Sunnyvale, CA",
-   "season": "Summer",
-   "sponsorship": "Other",
-   "source": "vanshb03",
-   "url": "https://go.vansh.nyc/1pl",
-   "first_seen": "2026-11-10T03:30:10Z"
-  },
-  {
-   "tier": "B",
    "track": "pm",
    "company": "Illumio",
    "title": "Product Manager Intern",
@@ -22132,18 +22120,6 @@
    "source": "zshah101",
    "url": "https://www.jumptrading.com/hr/job?gh_jid=7848371",
    "first_seen": "2026-07-17T02:04:04Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
-   "company": "Jump Trading Group",
-   "title": "Campus UI Software Engineer Intern",
-   "location": "San Francisco, CA",
-   "season": "Summer",
-   "sponsorship": "Offers Sponsorship",
-   "source": "vanshb03",
-   "url": "https://go.vansh.nyc/3m",
-   "first_seen": "2026-10-25T11:51:52Z"
   },
   {
    "tier": "B",
@@ -27172,18 +27148,6 @@
    "source": "simplify",
    "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/Canada-Toronto/PhD-Research-Intern--Quantum-and-AI-for-Chemistry---2027_JR2024997",
    "first_seen": "2026-10-26T18:56:03Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
-   "company": "NVIDIA",
-   "title": "Deep Learning Applied Research Intern",
-   "location": "Toronto, ON, Canada",
-   "season": "Summer 2027",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/Canada-Toronto/Deep-Learning-Applied-Research-Intern---Summer-2027_JR2029214",
-   "first_seen": "2026-12-02T00:15:25Z"
   },
   {
    "tier": "B",
@@ -36436,18 +36400,6 @@
    "source": "simplify",
    "url": "https://jobs.ashbyhq.com/veeda-ai/84dfad5c-d790-4c4a-9411-40b676b1abbb/application?embed=true",
    "first_seen": "2026-10-23T18:32:26Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
-   "company": "Verisk",
-   "title": "Integration Analyst Intern",
-   "location": "London, UK",
-   "season": "Summer 2027",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://fa-ewmy-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/4213",
-   "first_seen": "2026-11-26T11:45:18Z"
   },
   {
    "tier": "B",
