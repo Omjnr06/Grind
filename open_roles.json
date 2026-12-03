@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-03T02:30:20Z",
+ "generated_at": "2026-12-03T02:45:18Z",
  "counts": {
   "target": 571,
-  "relevant": 2602
+  "relevant": 2604
  },
  "roles": [
   {
@@ -8644,6 +8644,18 @@
    "source": "zshah101",
    "url": "https://analogdevices.wd1.myworkdayjobs.com/External/job/United-Kingdom-Edinburgh-SC-Freer/Software-Tools-Engineering-Intern_R267128",
    "first_seen": "2026-10-20T20:16:05Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Analysis Group",
+   "title": "Data Science Intern",
+   "location": "Montreal, QC, Canada",
+   "season": "",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://datasciencecareers-analysisgroup.icims.com/jobs/3288/job?mobile=true&needsRedirect=false",
+   "first_seen": "2026-12-03T02:45:18Z"
   },
   {
    "tier": "B",
@@ -18764,6 +18776,18 @@
   {
    "tier": "B",
    "track": "swe",
+   "company": "GoFundMe",
+   "title": "Software Engineer Intern",
+   "location": "SF",
+   "season": "Summer 2027",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://job-boards.greenhouse.io/gofundme/jobs/8380406",
+   "first_seen": "2026-12-03T02:45:18Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
    "company": "Golden Analytics",
    "title": "Software Engineer Intern",
    "location": "Ottawa, Canada / Remote / Canada",
@@ -23853,24 +23877,24 @@
    "tier": "B",
    "track": "swe",
    "company": "Lyft",
-   "title": "Software Engineer Intern - Backend",
-   "location": "Montreal, QC, Canada",
-   "season": "Summer 2027",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://app.careerpuck.com/job-board/lyft/job/8796054002?gh_jid=8796054002",
-   "first_seen": "2026-09-12T17:06:07Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
-   "company": "Lyft",
    "title": "Software Engineer Intern - Test Automation - Summer 2027",
    "location": "Montr\u00e9al, Canada",
    "season": "",
    "sponsorship": "",
    "source": "speedyapply_intl",
    "url": "https://app.careerpuck.com/job-board/lyft/job/8767534002?gh_jid=8767534002",
+   "first_seen": "2026-09-12T17:06:07Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Lyft",
+   "title": "Software Engineer Intern - Backend - Summer 2027 - Montreal",
+   "location": "Montr\u00e9al, Canada",
+   "season": "",
+   "sponsorship": "",
+   "source": "speedyapply_intl",
+   "url": "https://app.careerpuck.com/job-board/lyft/job/8796054002?gh_jid=8796054002",
    "first_seen": "2026-09-12T17:06:07Z"
   },
   {
