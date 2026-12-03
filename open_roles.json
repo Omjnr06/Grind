@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-03T10:00:29Z",
+ "generated_at": "2026-12-03T10:15:18Z",
  "counts": {
   "target": 571,
-  "relevant": 2613
+  "relevant": 2611
  },
  "roles": [
   {
@@ -17444,18 +17444,6 @@
   {
    "tier": "B",
    "track": "swe",
-   "company": "Flexion Robotics",
-   "title": "Research Intern - World Representations",
-   "location": "SF / Z\u00fcrich, Switzerland",
-   "season": "",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://apply.workable.com/flexion-robotics/j/41D551E5FD/apply",
-   "first_seen": "2026-12-02T14:15:19Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
    "company": "Flow Traders",
    "title": "Quantitative Trading Intern Summer 2027",
    "location": "New York, NY",
@@ -33712,18 +33700,6 @@
    "source": "vanshb03",
    "url": "https://go.vansh.nyc/1rx",
    "first_seen": "2026-11-10T18:50:36Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
-   "company": "Substrate Bio",
-   "title": "Science Intern - AI and Engineering",
-   "location": "London, UK",
-   "season": "",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://jobs.ashbyhq.com/ai-bio/e85f3854-4244-4de3-a8a1-8c8ef553f767/application?embed=true",
-   "first_seen": "2026-12-02T00:15:25Z"
   },
   {
    "tier": "B",
