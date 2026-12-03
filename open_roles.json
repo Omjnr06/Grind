@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-03T19:30:21Z",
+ "generated_at": "2026-12-03T19:45:17Z",
  "counts": {
   "target": 571,
   "relevant": 2609
@@ -24608,6 +24608,18 @@
   {
    "tier": "B",
    "track": "swe",
+   "company": "Mason",
+   "title": "AI Engineer Intern",
+   "location": "New York, NY",
+   "season": "Summer",
+   "sponsorship": "Other",
+   "source": "vanshb03",
+   "url": "https://go.vansh.nyc/1rz",
+   "first_seen": "2026-11-10T18:50:36Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
    "company": "Mastercard",
    "title": "Platform Engineering Intern",
    "location": "Toronto, Canada",
@@ -31852,18 +31864,6 @@
    "source": "vanshb03",
    "url": "https://go.vansh.nyc/1oi",
    "first_seen": "2026-11-09T21:03:13Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
-   "company": "SageSure",
-   "title": "Data Operations Engineer Intern",
-   "location": "Jersey City, NJ / Cheshire, CT",
-   "season": "Summer",
-   "sponsorship": "Other",
-   "source": "vanshb03",
-   "url": "https://go.vansh.nyc/1tc",
-   "first_seen": "2026-11-11T06:00:24Z"
   },
   {
    "tier": "B",
