@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-03T13:00:37Z",
+ "generated_at": "2026-12-03T13:15:18Z",
  "counts": {
   "target": 571,
   "relevant": 2617
@@ -22809,6 +22809,18 @@
    "tier": "B",
    "track": "swe",
    "company": "KLA",
+   "title": "Software Application Engineer Intern",
+   "location": "Milpitas, CA / Austin, TX",
+   "season": "",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://kla.wd1.myworkdayjobs.com/Search/job/Austin-TX/Software-Application-Engineer-Intern_2643260-1",
+   "first_seen": "2026-12-03T13:15:18Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "KLA",
    "title": "Software Intern",
    "location": "Toronto, Canada",
    "season": "Summer",
@@ -23235,18 +23247,6 @@
    "sponsorship": "Other",
    "source": "simplify",
    "url": "https://leonardocompany.wd3.myworkdayjobs.com/LeonardoCareerSite/job/GB---Luton---Cap-Green-300/Industrial-Placement-Software-Engineer_R0032981",
-   "first_seen": "2026-10-26T18:56:03Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
-   "company": "Leonardo",
-   "title": "Software Engineer Intern",
-   "location": "Newcastle upon Tyne, UK",
-   "season": "",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://leonardocompany.wd3.myworkdayjobs.com/LeonardoCareerSite/job/GB---Newcastle/Industrial-Placement-Software-Engineer_R0033876",
    "first_seen": "2026-10-26T18:56:03Z"
   },
   {
