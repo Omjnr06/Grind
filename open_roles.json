@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-03T21:00:24Z",
+ "generated_at": "2026-12-03T21:15:19Z",
  "counts": {
   "target": 571,
-  "relevant": 2609
+  "relevant": 2610
  },
  "roles": [
   {
@@ -26908,6 +26908,18 @@
    "source": "vanshb03",
    "url": "https://go.vansh.nyc/cm",
    "first_seen": "2026-10-20T23:14:58Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Nura",
+   "title": "Software Engineer Intern",
+   "location": "Remote / United States / Canada",
+   "season": "Summer",
+   "sponsorship": "Other",
+   "source": "vanshb03",
+   "url": "https://go.vansh.nyc/1re",
+   "first_seen": "2026-11-10T18:50:36Z"
   },
   {
    "tier": "B",
