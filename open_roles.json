@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-03T15:30:23Z",
+ "generated_at": "2026-12-03T15:45:17Z",
  "counts": {
   "target": 571,
-  "relevant": 2612
+  "relevant": 2610
  },
  "roles": [
   {
@@ -24776,18 +24776,6 @@
   {
    "tier": "B",
    "track": "swe",
-   "company": "McDonald's",
-   "title": "Global Tech Infrastructure & Operations Intern",
-   "location": "Santa Clara, CA",
-   "season": "Summer",
-   "sponsorship": "Other",
-   "source": "vanshb03",
-   "url": "https://go.vansh.nyc/1vz",
-   "first_seen": "2026-11-11T23:45:17Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
    "company": "McKesson",
    "title": "CMM Technology Intern",
    "location": "Toronto, Canada",
@@ -32584,18 +32572,6 @@
    "source": "simplify",
    "url": "https://jobs.ashbyhq.com/serval/d7fb089c-db8a-4877-a5f3-73a09e67f54b/application?embed=true",
    "first_seen": "2026-10-28T14:12:27Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
-   "company": "ServiceNow",
-   "title": "Associate Detection Engineering Intern",
-   "location": "Kirkland, WA",
-   "season": "Summer",
-   "sponsorship": "Other",
-   "source": "vanshb03",
-   "url": "https://go.vansh.nyc/1w0",
-   "first_seen": "2026-11-12T03:30:20Z"
   },
   {
    "tier": "B",
