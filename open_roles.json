@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-03T08:00:26Z",
+ "generated_at": "2026-12-03T08:15:19Z",
  "counts": {
   "target": 571,
-  "relevant": 2601
+  "relevant": 2613
  },
  "roles": [
   {
@@ -7492,6 +7492,18 @@
    "source": "simplify",
    "url": "https://jobs.smartrecruiters.com/AJBell1/744000163169494",
    "first_seen": "2026-11-23T10:45:17Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Akeshya Private Limited",
+   "title": "Full Stack Developer Intern",
+   "location": "Remote / United States / Canada",
+   "season": "Summer",
+   "sponsorship": "Other",
+   "source": "vanshb03",
+   "url": "https://go.vansh.nyc/1qD",
+   "first_seen": "2026-11-10T18:50:36Z"
   },
   {
    "tier": "B",
@@ -16148,6 +16160,18 @@
   {
    "tier": "B",
    "track": "swe",
+   "company": "Elas",
+   "title": "Data Science Intern",
+   "location": "Foster City, CA",
+   "season": "Summer",
+   "sponsorship": "Other",
+   "source": "vanshb03",
+   "url": "https://go.vansh.nyc/1qK",
+   "first_seen": "2026-11-10T18:50:36Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
    "company": "Electric Power Engineers",
    "title": "Software Power Systems Engineering Intern",
    "location": "Austin, TX",
@@ -16564,6 +16588,18 @@
    "source": "speedyapply_intl",
    "url": "https://jobs.lever.co/eqbank/c924506b-22ad-4906-aea5-61d9b79163f3",
    "first_seen": "2026-10-09T20:05:16Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "EquipmentShare",
+   "title": "Engineering Intern, Embedded",
+   "location": "Palo Alto, CA / Irvine, CA / Torrance, CA",
+   "season": "Summer",
+   "sponsorship": "Other",
+   "source": "vanshb03",
+   "url": "https://go.vansh.nyc/1q3",
+   "first_seen": "2026-11-10T11:44:35Z"
   },
   {
    "tier": "B",
@@ -17961,6 +17997,18 @@
    "tier": "B",
    "track": "swe",
    "company": "Genentech",
+   "title": "Summer Intern - AI for Drug Discovery",
+   "location": "NYC",
+   "season": "Summer 2027",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://roche.wd3.myworkdayjobs.com/ROG-A2O-GENE/job/New-York-City/XMLNAME-2027-Summer-Intern---AI-for-Drug-Discovery--AIDD-_202611-130703-1",
+   "first_seen": "2026-12-03T08:15:19Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Genentech",
    "title": "2027 Summer Intern - Software Engineer - Robotics - Lab Automation",
    "location": "South San Francisco, CA",
    "season": "",
@@ -18460,6 +18508,18 @@
    "source": "speedyapply_intl",
    "url": "https://jobs.gusto.com/postings/gesture-us-inc-ai-full-stack-engineer-intern-e6b31003-155a-48dd-a442-a664809ff969",
    "first_seen": "2026-10-13T20:44:34Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "getIntro",
+   "title": "Software Engineering Intern",
+   "location": "Remote / United States / Canada",
+   "season": "Summer",
+   "sponsorship": "Other",
+   "source": "vanshb03",
+   "url": "https://go.vansh.nyc/1qM",
+   "first_seen": "2026-11-10T18:50:36Z"
   },
   {
    "tier": "B",
@@ -19126,7 +19186,7 @@
    "track": "swe",
    "company": "Grey State Apparel",
    "title": "Data Analyst Intern",
-   "location": "New York, NY",
+   "location": "San Francisco, CA",
    "season": "Summer",
    "sponsorship": "Other",
    "source": "vanshb03",
@@ -19294,7 +19354,7 @@
    "track": "swe",
    "company": "Headstarter",
    "title": "Software Engineering Intern, Agents & FE",
-   "location": "New York, NY",
+   "location": "San Francisco, CA",
    "season": "Summer",
    "sponsorship": "Other",
    "source": "vanshb03",
@@ -19732,6 +19792,18 @@
    "source": "vanshb03",
    "url": "https://go.vansh.nyc/1e9",
    "first_seen": "2026-11-03T21:15:13Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Highmark Health",
+   "title": "Data Analyst enGen Undergraduate Intern",
+   "location": "Remote / United States / Canada",
+   "season": "Summer",
+   "sponsorship": "Other",
+   "source": "vanshb03",
+   "url": "https://go.vansh.nyc/1qu",
+   "first_seen": "2026-11-10T18:50:36Z"
   },
   {
    "tier": "B",
@@ -21040,6 +21112,18 @@
    "source": "simplify",
    "url": "https://intel.wd1.myworkdayjobs.com/en-us/external/job/Canada-Toronto/Compiler-Engineering-Graduate-Intern_JR0287933",
    "first_seen": "2026-10-26T18:56:03Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Intelura",
+   "title": "Backend Engineering & Security Intern",
+   "location": "Remote / United States / Canada",
+   "season": "Summer",
+   "sponsorship": "Other",
+   "source": "vanshb03",
+   "url": "https://go.vansh.nyc/1qP",
+   "first_seen": "2026-11-10T18:50:36Z"
   },
   {
    "tier": "B",
@@ -25087,6 +25171,18 @@
   },
   {
    "tier": "B",
+   "track": "swe",
+   "company": "Metasys",
+   "title": "Frontend Engineer Intern",
+   "location": "Remote / United States / Canada",
+   "season": "Summer",
+   "sponsorship": "Other",
+   "source": "vanshb03",
+   "url": "https://go.vansh.nyc/1r0",
+   "first_seen": "2026-11-10T18:50:36Z"
+  },
+  {
+   "tier": "B",
    "track": "pm",
    "company": "Method",
    "title": "Product Management Resident Intern",
@@ -25448,6 +25544,18 @@
   {
    "tier": "B",
    "track": "swe",
+   "company": "Moderna",
+   "title": "mRNA Design Engineer Co-op",
+   "location": "South San Francisco, CA",
+   "season": "Winter",
+   "sponsorship": "Other",
+   "source": "vanshb03",
+   "url": "https://go.vansh.nyc/1qs",
+   "first_seen": "2026-11-10T18:50:36Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
    "company": "Modernizing Medicine",
    "title": "Software Engineering Intern",
    "location": "Toronto, Canada",
@@ -25552,18 +25660,6 @@
    "source": "simplify",
    "url": "https://moog.wd5.myworkdayjobs.com/moog_external_career_site/job/Buffalo-NY/Intern--IT-Computer-Science---Data-Analytics_R-26-21766",
    "first_seen": "2026-12-02T23:45:17Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
-   "company": "Morgan Stanley",
-   "title": "Software Engineer Co-op, Parametric",
-   "location": "New York, NY / Alpharetta, GA",
-   "season": "Spring",
-   "sponsorship": "Other",
-   "source": "vanshb03",
-   "url": "https://go.vansh.nyc/1q1",
-   "first_seen": "2026-11-10T11:44:35Z"
   },
   {
    "tier": "B",
@@ -26554,7 +26650,7 @@
    "track": "swe",
    "company": "Nokia",
    "title": "Defense Software Test & AI Co-op",
-   "location": "San Francisco, CA",
+   "location": "North Reading, MA / Hawthorne, CA / Sunnyvale, CA",
    "season": "Spring",
    "sponsorship": "Does Not Offer Sponsorship",
    "source": "vanshb03",
@@ -26968,6 +27064,18 @@
    "source": "vanshb03",
    "url": "https://go.vansh.nyc/1sd",
    "first_seen": "2026-11-10T23:15:18Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "NVIDIA",
+   "title": "AI Operations Intern, AI Clouds",
+   "location": "Remote / United States / Canada",
+   "season": "Summer",
+   "sponsorship": "Other",
+   "source": "vanshb03",
+   "url": "https://go.vansh.nyc/1qq",
+   "first_seen": "2026-11-10T18:50:36Z"
   },
   {
    "tier": "B",
@@ -32720,6 +32828,18 @@
   {
    "tier": "B",
    "track": "swe",
+   "company": "Siemens Digital Industries Software",
+   "title": "Strategic Student Program Digital Enterprise Software Applications Intern",
+   "location": "Santa Clara, CA",
+   "season": "Summer",
+   "sponsorship": "Other",
+   "source": "vanshb03",
+   "url": "https://go.vansh.nyc/1Q7",
+   "first_seen": "2026-12-03T08:15:19Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
    "company": "Sierra",
    "title": "Software Engineer Intern - Agent",
    "location": "London, UK",
@@ -33952,6 +34072,18 @@
    "source": "zshah101",
    "url": "https://tmobile.wd1.myworkdayjobs.com/External/job/New-York-New-York/Summer-2027-Software-Engineering-Internship_REQ380886",
    "first_seen": "2026-11-03T01:14:25Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "T-Mobile",
+   "title": "Software Engineer Intern, T-Ads",
+   "location": "Remote / United States / Canada",
+   "season": "Summer",
+   "sponsorship": "Other",
+   "source": "vanshb03",
+   "url": "https://go.vansh.nyc/1qz",
+   "first_seen": "2026-11-10T18:50:36Z"
   },
   {
    "tier": "B",
@@ -36076,6 +36208,18 @@
    "source": "simplify",
    "url": "https://www.trlm.com/apply/5076017007?gh_jid=5076017007",
    "first_seen": "2026-10-26T18:56:03Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Trilogy Health Services",
+   "title": "Information Systems Developer of AI and Automated Solutions Intern",
+   "location": "Foster City, CA / San Diego, CA / Seattle, WA",
+   "season": "Summer",
+   "sponsorship": "Other",
+   "source": "vanshb03",
+   "url": "https://go.vansh.nyc/1qb",
+   "first_seen": "2026-11-10T11:44:35Z"
   },
   {
    "tier": "B",
