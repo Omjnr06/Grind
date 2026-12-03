@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-03T11:00:38Z",
+ "generated_at": "2026-12-03T11:15:18Z",
  "counts": {
   "target": 571,
-  "relevant": 2614
+  "relevant": 2618
  },
  "roles": [
   {
@@ -7312,6 +7312,18 @@
    "source": "vanshb03",
    "url": "https://go.vansh.nyc/ay",
    "first_seen": "2026-10-25T11:51:52Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Affirm",
+   "title": "Software Engineer (Machine Learning) Intern (Summer 2027)",
+   "location": "San Francisco, California, United States",
+   "season": "Summer 2027",
+   "sponsorship": "unknown",
+   "source": "zshah101",
+   "url": "https://job-boards.greenhouse.io/affirm/jobs/8008645003",
+   "first_seen": "2026-10-03T00:12:18Z"
   },
   {
    "tier": "B",
@@ -17444,6 +17456,18 @@
   {
    "tier": "B",
    "track": "swe",
+   "company": "Forterra",
+   "title": "2027 Intern - Software",
+   "location": "Winter Park, FL / Durham, NC / East Palo Alto, CA / Clarksburg, MD / Arlington County, Arlington, VA",
+   "season": "Summer 2027",
+   "sponsorship": "unknown",
+   "source": "zshah101",
+   "url": "https://ats.rippling.com/forterra/jobs/988bc637-2b57-4e15-b594-b2bb4b545395",
+   "first_seen": "2026-11-17T00:15:19Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
    "company": "Found Energy",
    "title": "Data Engineer Co-op",
    "location": "Cambridge, MA",
@@ -25179,6 +25203,30 @@
    "sponsorship": "Other",
    "source": "vanshb03",
    "url": "https://go.vansh.nyc/1r5",
+   "first_seen": "2026-11-10T18:50:36Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Metasys",
+   "title": "MLOps Engineer Intern",
+   "location": "Remote / United States / Canada",
+   "season": "Summer",
+   "sponsorship": "Other",
+   "source": "vanshb03",
+   "url": "https://go.vansh.nyc/1r6",
+   "first_seen": "2026-11-10T18:50:36Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Metasys",
+   "title": "Data Engineer Intern",
+   "location": "Remote / United States / Canada",
+   "season": "Summer",
+   "sponsorship": "Other",
+   "source": "vanshb03",
+   "url": "https://go.vansh.nyc/1r7",
    "first_seen": "2026-11-10T18:50:36Z"
   },
   {
