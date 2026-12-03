@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-03T23:30:21Z",
+ "generated_at": "2026-12-03T23:45:25Z",
  "counts": {
-  "target": 570,
-  "relevant": 2605
+  "target": 572,
+  "relevant": 2611
  },
  "roles": [
   {
@@ -3088,6 +3088,30 @@
    "source": "simplify",
    "url": "https://www.metacareers.com/jobs/1416472113892601",
    "first_seen": "2026-12-02T00:15:25Z"
+  },
+  {
+   "tier": "A",
+   "track": "swe",
+   "company": "Meta",
+   "title": "Research Scientist Intern - Agentic Robot Policy",
+   "location": "Redmond, WA",
+   "season": "",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://www.metacareers.com/jobs/2145755106044175",
+   "first_seen": "2026-12-03T23:45:25Z"
+  },
+  {
+   "tier": "A",
+   "track": "swe",
+   "company": "Meta",
+   "title": "Research Scientist Intern - Robotics Sim-to-Real Learning",
+   "location": "Redmond, WA",
+   "season": "",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://www.metacareers.com/jobs/2080894872740181",
+   "first_seen": "2026-12-03T23:45:25Z"
   },
   {
    "tier": "A",
@@ -6868,6 +6892,30 @@
    "source": "simplify",
    "url": "https://jobs.ashbyhq.com/42dot/da2487a2-afa1-464e-9f08-bf448e2b2f3b/application?embed=true",
    "first_seen": "2026-10-28T01:41:27Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "4AG Robotics",
+   "title": "Multidisciplinary Data Analyst Co-op",
+   "location": "British Columbia, Canada / Salmon Arm, BC, Canada",
+   "season": "Winter 2027",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://ats.rippling.com/4ag/jobs/c2c0e361-db18-452c-a7b2-d41f4ec0aacc",
+   "first_seen": "2026-12-03T23:45:25Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "4AG Robotics",
+   "title": "Robotics Software Co-op",
+   "location": "Salmon Arm, BC, Canada",
+   "season": "Winter 2027",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://ats.rippling.com/4ag/jobs/216e770d-264b-49bf-a67f-e87130de2077",
+   "first_seen": "2026-12-03T23:45:25Z"
   },
   {
    "tier": "B",
@@ -11276,18 +11324,6 @@
   {
    "tier": "B",
    "track": "swe",
-   "company": "Blackberry",
-   "title": "Marketing Data & AI Analyst Intern",
-   "location": "Waterloo, ON, Canada",
-   "season": "Winter 2027",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://bb.wd3.myworkdayjobs.com/Student/job/Waterloo-Ontario/Marketing-Data---AI-Analyst-Student--Winter-2027-_20260327",
-   "first_seen": "2026-11-10T03:30:10Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
    "company": "Blackhawk Network",
    "title": "Technology Intern",
    "location": "Remote / Canada",
@@ -12645,6 +12681,18 @@
    "tier": "B",
    "track": "swe",
    "company": "Canadian Tire",
+   "title": "Business Analyst Student Intern - Months",
+   "location": "Mississauga, ON, Canada",
+   "season": "Winter 2027",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://canadiantirecorporation.wd3.myworkdayjobs.com/Enterprise_External_Careers_Site/job/Mississauga-ON/Business-Analyst-Student--12-Months----Winter-2027_JR168743",
+   "first_seen": "2026-12-03T23:45:25Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Canadian Tire",
    "title": "Software Development Student Intern",
    "location": "Toronto, ON, Canada",
    "season": "Winter 2027",
@@ -12964,6 +13012,18 @@
    "source": "zshah101",
    "url": "https://job-boards.greenhouse.io/cariadinc/jobs/5500796008",
    "first_seen": "2026-12-03T19:15:19Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "CARIAD",
+   "title": "Data Engineer Intern",
+   "location": "Mountain View, CA",
+   "season": "",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://job-boards.greenhouse.io/cariadinc/jobs/5500380008",
+   "first_seen": "2026-12-03T23:45:25Z"
   },
   {
    "tier": "B",
@@ -13346,7 +13406,7 @@
    "season": "Summer 2027",
    "sponsorship": "Other",
    "source": "simplify",
-   "url": "https://cibc.wd3.myworkdayjobs.com/campus/job/Chicago-IL/XMLNAME-2027-UIUC-City-Scholar_2620135",
+   "url": "https://cibc.wd3.myworkdayjobs.com/campus/job/Chicago-IL/XMLNAME-2027-Summer-Intern---Software-Engineering_2618322",
    "first_seen": "2026-11-30T23:45:25Z"
   },
   {
@@ -18640,6 +18700,18 @@
    "source": "simplify",
    "url": "https://job-boards.eu.greenhouse.io/glencoreuk/jobs/5013289101",
    "first_seen": "2026-10-28T01:41:27Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Glencore",
+   "title": "Industrial Placement Programme Intern - Commercial Engineering",
+   "location": "London, UK",
+   "season": "Summer 2027",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://job-boards.eu.greenhouse.io/glencoreuk/jobs/5058411101",
+   "first_seen": "2026-12-03T23:45:25Z"
   },
   {
    "tier": "B",
@@ -24272,6 +24344,18 @@
   {
    "tier": "B",
    "track": "swe",
+   "company": "Manulife Financial",
+   "title": "Business Intelligence Analyst Co-op",
+   "location": "Waterloo, ON, Canada",
+   "season": "",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://manulife.wd3.myworkdayjobs.com/en-US/MFCJH_Jobs/job/Waterloo-Ontario/Business-Intelligence-Analyst-Co-op_JR26081126",
+   "first_seen": "2026-12-03T23:45:25Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
    "company": "Maricopa Association of Governments",
    "title": "Socioeconomic Data Intern",
    "location": "Redmond, WA / Mountain View, CA",
@@ -25408,6 +25492,18 @@
    "source": "vanshb03",
    "url": "https://go.vansh.nyc/Jx",
    "first_seen": "2026-10-26T18:56:03Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Mill",
+   "title": "Data Infrastructure Intern - Spring 2027",
+   "location": "San Bruno, CA",
+   "season": "Spring 2027",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://job-boards.greenhouse.io/mill/jobs/4760480005",
+   "first_seen": "2026-12-03T23:45:25Z"
   },
   {
    "tier": "B",
@@ -37688,6 +37784,18 @@
   {
    "tier": "B",
    "track": "swe",
+   "company": "Zebra Technologies",
+   "title": "Machine Learning Engineer Intern - WLAN Engineer - Mobile Computing",
+   "location": "Holtsville, NY",
+   "season": "Summer 2027",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://zebra.wd501.myworkdayjobs.com/Zebra_careers/job/Holtsville-New-York/XMLNAME-2027-Summer-Internship--US----WLAN-Engineer--Mobile-Computing_JR103933",
+   "first_seen": "2026-12-03T23:45:25Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
    "company": "Zekelman Industries",
    "title": "Business Intelligence Intern - Program Development",
    "location": "Austin, TX / Troy, MI",
@@ -37803,18 +37911,6 @@
    "sponsorship": "Other",
    "source": "simplify",
    "url": "https://www.zipline.com/open-roles/7990632003?gh_jid=7990632003",
-   "first_seen": "2026-10-26T18:56:03Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
-   "company": "Zipline",
-   "title": "Data Analytics Intern - Spring 2027",
-   "location": "South SF",
-   "season": "Spring 2027",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://www.zipline.com/open-roles/7990420003?gh_jid=7990420003",
    "first_seen": "2026-10-26T18:56:03Z"
   },
   {
