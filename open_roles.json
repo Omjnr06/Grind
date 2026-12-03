@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-03T01:00:27Z",
+ "generated_at": "2026-12-03T01:15:16Z",
  "counts": {
   "target": 572,
-  "relevant": 2601
+  "relevant": 2602
  },
  "roles": [
   {
@@ -9796,6 +9796,18 @@
    "source": "zshah101",
    "url": "https://asml.wd3.myworkdayjobs.com/asmlext1/job/Austin-TX-USA/Internship---EUV-Data-Science-and-Analytics_J-00357717",
    "first_seen": "2026-11-13T22:30:22Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "ASML",
+   "title": "AI Engineer Co-op",
+   "location": "Irvine, CA / Palo Alto, CA",
+   "season": "Winter",
+   "sponsorship": "Other",
+   "source": "vanshb03",
+   "url": "https://go.vansh.nyc/1pk",
+   "first_seen": "2026-11-10T03:30:10Z"
   },
   {
    "tier": "B",
