@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-03T07:30:21Z",
+ "generated_at": "2026-12-03T07:45:16Z",
  "counts": {
   "target": 571,
-  "relevant": 2605
+  "relevant": 2601
  },
  "roles": [
   {
@@ -33536,18 +33536,6 @@
   {
    "tier": "B",
    "track": "swe",
-   "company": "Strada",
-   "title": "Software Engineer Intern",
-   "location": "SF",
-   "season": "",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://jobs.ashbyhq.com/stradahq/d277be89-9d67-48cd-9e67-3b17bbab709e/application?embed=true",
-   "first_seen": "2026-10-26T18:56:03Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
    "company": "Strava",
    "title": "Software Engineering Intern, AI/ML Data Products",
    "location": "San Francisco, CA",
@@ -36093,18 +36081,6 @@
    "tier": "B",
    "track": "swe",
    "company": "Trimble",
-   "title": "Software Engineer Intern",
-   "location": "Dayton, OH / Knoxville, TN / Portsmouth, NH / Princeton, NJ / Lake Oswego, OR / Westminster, CO / Sunnyvale, CA / Atlanta, GA",
-   "season": "Summer 2027",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://trimble.wd1.myworkdayjobs.com/en-US/TrimbleCareers/job/US---CO-Westminster/Software-Engineering-Intern_R57676",
-   "first_seen": "2026-09-09T17:48:15Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
-   "company": "Trimble",
    "title": "AI Automation Intern",
    "location": "Santa Clara, CA / Canada / United States",
    "season": "Summer",
@@ -37160,18 +37136,6 @@
   {
    "tier": "B",
    "track": "swe",
-   "company": "Walmart",
-   "title": "Software Engineer 2 Intern",
-   "location": "Bentonville, AR / Bellevue, WA / Sunnyvale, CA",
-   "season": "Summer 2027",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/USA-ISD-Office---DGTC-AR-BENTONVILLE-Home-Office/Summer-2027-Intern---Software-Engineer-II_R-2630029-1",
-   "first_seen": "2026-10-26T18:56:03Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
    "company": "Warp Sciences",
    "title": "Robot Learning Intern - Robotics Learning",
    "location": "South SF",
@@ -37660,18 +37624,6 @@
    "source": "zshah101",
    "url": "https://zebra.wd501.myworkdayjobs.com/Zebra_careers/job/Holtsville-New-York/XMLNAME-2027-Summer-Internship--US----Software-Engineer_JR103625",
    "first_seen": "2026-10-19T22:57:32Z"
-  },
-  {
-   "tier": "B",
-   "track": "pm",
-   "company": "Zebra Technologies",
-   "title": "Product Management Intern - Gen AI",
-   "location": "Holtsville, NY",
-   "season": "Summer 2027",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://zebra.wd501.myworkdayjobs.com/Zebra_careers/job/Holtsville-New-York/XMLNAME-2027-Summer-Internship--US----Gen-AI--Product-Management_JR103655",
-   "first_seen": "2026-12-01T03:15:16Z"
   },
   {
    "tier": "B",
