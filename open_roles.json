@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-03T10:30:23Z",
+ "generated_at": "2026-12-03T10:45:15Z",
  "counts": {
   "target": 571,
-  "relevant": 2615
+  "relevant": 2614
  },
  "roles": [
   {
@@ -7317,18 +7317,6 @@
    "tier": "B",
    "track": "swe",
    "company": "Affirm",
-   "title": "Software Engineer (Machine Learning) Intern (Summer 2027)",
-   "location": "San Francisco, California, United States",
-   "season": "Summer 2027",
-   "sponsorship": "unknown",
-   "source": "zshah101",
-   "url": "https://job-boards.greenhouse.io/affirm/jobs/8008645003",
-   "first_seen": "2026-10-03T00:12:18Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
-   "company": "Affirm",
    "title": "Software Engineer Intern (Summer 2027)",
    "location": "San Francisco, California, United States",
    "season": "Summer 2027",
@@ -14156,18 +14144,6 @@
   {
    "tier": "B",
    "track": "swe",
-   "company": "Commence",
-   "title": "Health Data Analyst Intern",
-   "location": "Remote in USA",
-   "season": "",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://recruiting.paylocity.com/Recruiting/Jobs/Details/4690996",
-   "first_seen": "2026-12-01T00:45:15Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
    "company": "CommonAI C.I.C.",
    "title": "Software Engineer Intern",
    "location": "Cambridge, UK",
@@ -17464,18 +17440,6 @@
    "source": "zshah101",
    "url": "https://jobs.ashbyhq.com/formulary/bbc4fef5-3cff-4879-89bc-65aba1214b04",
    "first_seen": "2026-11-11T22:45:18Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
-   "company": "Forterra",
-   "title": "2027 Intern - Software",
-   "location": "Winter Park, FL / Durham, NC / East Palo Alto, CA / Clarksburg, MD / Arlington County, Arlington, VA",
-   "season": "Summer 2027",
-   "sponsorship": "unknown",
-   "source": "zshah101",
-   "url": "https://ats.rippling.com/forterra/jobs/988bc637-2b57-4e15-b594-b2bb4b545395",
-   "first_seen": "2026-11-17T00:15:19Z"
   },
   {
    "tier": "B",
@@ -31252,6 +31216,30 @@
    "source": "simplify",
    "url": "https://jobs.ashbyhq.com/rivianvw.tech/220a440e-5298-4450-a00d-a4fb6391c1d6/application?embed=true",
    "first_seen": "2026-12-03T03:15:17Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Rivian and Volkswagen Group Technologies",
+   "title": "Software Engineer Intern - Applications - Infotainment & Mobile",
+   "location": "Palo Alto, CA / Irvine, CA",
+   "season": "Summer 2027",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://jobs.ashbyhq.com/rivianvw.tech/046d2458-3f89-4745-ab71-1f9936788fd4/application?embed=true",
+   "first_seen": "2026-12-03T10:45:15Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Rivian and Volkswagen Group Technologies",
+   "title": "Software Engineer Intern - Connected Systems",
+   "location": "Vancouver, BC, Canada",
+   "season": "Spring 2027, Fall 2027",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://jobs.ashbyhq.com/rivianvw.tech/eebfb0d2-b4d7-407b-941e-51f53f5412ec/application?embed=true",
+   "first_seen": "2026-12-03T10:45:15Z"
   },
   {
    "tier": "B",
