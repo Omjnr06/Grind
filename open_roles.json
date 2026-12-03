@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-03T15:00:39Z",
+ "generated_at": "2026-12-03T15:15:18Z",
  "counts": {
   "target": 571,
-  "relevant": 2613
+  "relevant": 2612
  },
  "roles": [
   {
@@ -28816,18 +28816,6 @@
    "source": "vanshb03",
    "url": "https://go.vansh.nyc/1nx",
    "first_seen": "2026-11-09T10:36:56Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
-   "company": "Peripheral",
-   "title": "Software Engineer Intern, Infrastructure",
-   "location": "Toronto, Canada",
-   "season": "Spring",
-   "sponsorship": "Other",
-   "source": "vanshb03",
-   "url": "https://go.vansh.nyc/1ri",
-   "first_seen": "2026-11-10T18:50:36Z"
   },
   {
    "tier": "B",
