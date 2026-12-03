@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-03T18:00:28Z",
+ "generated_at": "2026-12-03T18:15:18Z",
  "counts": {
   "target": 571,
-  "relevant": 2616
+  "relevant": 2615
  },
  "roles": [
   {
@@ -13340,18 +13340,6 @@
   {
    "tier": "B",
    "track": "swe",
-   "company": "Chubb",
-   "title": "Business Intelligence Intern",
-   "location": "Chicago, IL",
-   "season": "Summer 2027",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://fa-ewgu-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/38335",
-   "first_seen": "2026-11-05T08:43:29Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
    "company": "ChukMedia",
    "title": "Data Analytics Resident",
    "location": "NYC",
@@ -14476,6 +14464,18 @@
    "source": "simplify",
    "url": "https://costar.wd1.myworkdayjobs.com/Costar_Campus/job/Sunnyvale-US/Associate-Product-Manager---Sunnyvale--CA_R39946",
    "first_seen": "2026-10-26T18:56:03Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Costello Medical",
+   "title": "Health Economics Intern",
+   "location": "London, UK / Bristol, UK / Cambridge, UK / Manchester, UK",
+   "season": "Winter 2027, Spring 2027",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://apply.workable.com/costello-medical/j/B1F662A16C/apply",
+   "first_seen": "2026-12-03T18:15:18Z"
   },
   {
    "tier": "B",
@@ -29211,18 +29211,6 @@
    "sponsorship": "Other",
    "source": "vanshb03",
    "url": "https://go.vansh.nyc/1gp",
-   "first_seen": "2026-11-04T15:45:13Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
-   "company": "Plusgrade",
-   "title": "Applied AI Engineer Intern",
-   "location": "Toronto, Canada",
-   "season": "Summer",
-   "sponsorship": "Other",
-   "source": "vanshb03",
-   "url": "https://go.vansh.nyc/1gq",
    "first_seen": "2026-11-04T15:45:13Z"
   },
   {
