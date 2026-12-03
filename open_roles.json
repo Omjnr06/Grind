@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-03T09:00:26Z",
+ "generated_at": "2026-12-03T09:15:18Z",
  "counts": {
   "target": 571,
   "relevant": 2614
@@ -10456,18 +10456,6 @@
    "source": "simplify",
    "url": "https://job-boards.greenhouse.io/axontalentcommunity/jobs/8159006003",
    "first_seen": "2026-11-20T23:45:16Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
-   "company": "Axon",
-   "title": "Software Engineer Intern",
-   "location": "Seattle, WA / Arlington, VA",
-   "season": "Summer",
-   "sponsorship": "Other",
-   "source": "vanshb03",
-   "url": "https://go.vansh.nyc/10l",
-   "first_seen": "2026-10-30T06:38:22Z"
   },
   {
    "tier": "B",
@@ -25191,6 +25179,18 @@
    "sponsorship": "Other",
    "source": "vanshb03",
    "url": "https://go.vansh.nyc/1r0",
+   "first_seen": "2026-11-10T18:50:36Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Metasys",
+   "title": "Backend Engineer Intern",
+   "location": "Remote / United States / Canada",
+   "season": "Summer",
+   "sponsorship": "Other",
+   "source": "vanshb03",
+   "url": "https://go.vansh.nyc/1r1",
    "first_seen": "2026-11-10T18:50:36Z"
   },
   {
