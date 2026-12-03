@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-03T18:30:32Z",
+ "generated_at": "2026-12-03T18:45:17Z",
  "counts": {
   "target": 571,
-  "relevant": 2615
+  "relevant": 2612
  },
  "roles": [
   {
@@ -29949,18 +29949,6 @@
    "tier": "B",
    "track": "swe",
    "company": "Qualcomm",
-   "title": "Machine Learning Compiler & Performance Engineering Intern - Systems",
-   "location": "Markham, ON, Canada",
-   "season": "Summer 2027",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://qualcomm.eightfold.ai/careers/job/446721064018",
-   "first_seen": "2026-10-26T18:56:03Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
-   "company": "Qualcomm",
    "title": "Automotive Engineering Intern",
    "location": "Markham, ON, Canada",
    "season": "Summer 2027",
@@ -32728,18 +32716,6 @@
    "source": "speedyapply",
    "url": "https://jobs.smartrecruiters.com/ServiceNow/744000155345889-ai-engineering-assoc-software-engineer-internships-summer-2027-bachelors-?oga=true",
    "first_seen": "2026-10-14T18:13:19Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
-   "company": "ServiceNow",
-   "title": "Forward Deployed Solution Engineer Intern",
-   "location": "Santa Clara, CA / NYC",
-   "season": "Summer 2027",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://jobs.smartrecruiters.com/ServiceNow/744000161936020",
-   "first_seen": "2026-11-17T00:15:19Z"
   },
   {
    "tier": "B",
@@ -38199,18 +38175,6 @@
    "sponsorship": "Other",
    "source": "simplify",
    "url": "https://job-boards.greenhouse.io/zyngaearlycareers/jobs/6264896004",
-   "first_seen": "2026-12-01T00:45:15Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
-   "company": "Zynga",
-   "title": "Software Engineer Intern",
-   "location": "Toronto, ON, Canada",
-   "season": "",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://job-boards.greenhouse.io/zyngaearlycareers/jobs/6261014004",
    "first_seen": "2026-12-01T00:45:15Z"
   },
   {
