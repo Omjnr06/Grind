@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-03T18:45:17Z",
+ "generated_at": "2026-12-03T19:00:29Z",
  "counts": {
   "target": 571,
-  "relevant": 2612
+  "relevant": 2611
  },
  "roles": [
   {
@@ -30908,6 +30908,18 @@
   {
    "tier": "B",
    "track": "swe",
+   "company": "Rivet",
+   "title": "Full-Stack Engineering Intern",
+   "location": "Montreal, Canada",
+   "season": "Summer",
+   "sponsorship": "Other",
+   "source": "vanshb03",
+   "url": "https://go.vansh.nyc/1ru",
+   "first_seen": "2026-11-10T18:50:36Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
    "company": "Rivian",
    "title": "Software Engineer Co-op, Product Development Portal",
    "location": "Palo Alto, CA",
@@ -32600,18 +32612,6 @@
   {
    "tier": "B",
    "track": "swe",
-   "company": "SemiAnalysis",
-   "title": "Data Engineer Intern",
-   "location": "Chicago, IL",
-   "season": "Summer",
-   "sponsorship": "Other",
-   "source": "vanshb03",
-   "url": "https://go.vansh.nyc/1rv",
-   "first_seen": "2026-11-10T18:50:36Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
    "company": "Semtech",
    "title": "Firmware Intern",
    "location": "San Jose, CA / Austin, TX / Research Triangle Park, NC",
@@ -32956,18 +32956,6 @@
    "source": "simplify",
    "url": "https://jobs.ashbyhq.com/Sierra/34b31b67-268c-4270-b48f-72e59064c96e/application?embed=true",
    "first_seen": "2026-10-26T18:56:03Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
-   "company": "SigIQ.ai",
-   "title": "Machine Learning Intern/Resident",
-   "location": "Berkeley, CA",
-   "season": "Summer",
-   "sponsorship": "Other",
-   "source": "vanshb03",
-   "url": "https://go.vansh.nyc/1rw",
-   "first_seen": "2026-11-10T18:50:36Z"
   },
   {
    "tier": "B",
