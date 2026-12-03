@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-03T17:30:25Z",
+ "generated_at": "2026-12-03T17:45:17Z",
  "counts": {
   "target": 571,
-  "relevant": 2618
+  "relevant": 2616
  },
  "roles": [
   {
@@ -32757,18 +32757,6 @@
    "tier": "B",
    "track": "swe",
    "company": "ServiceNow",
-   "title": "Software Engineer Intern",
-   "location": "Santa Clara, CA / West Palm Beach, FL / Kirkland, WA / San Diego, CA",
-   "season": "Summer 2027",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://jobs.smartrecruiters.com/ServiceNow/744000155345689",
-   "first_seen": "2026-10-26T18:56:03Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
-   "company": "ServiceNow",
    "title": "AI Engineering Associate Software Engineer Intern",
    "location": "Santa Clara, CA / West Palm Beach, FL / Kirkland, WA / San Diego, CA",
    "season": "Summer 2027",
@@ -36628,18 +36616,6 @@
    "source": "vanshb03",
    "url": "https://go.vansh.nyc/1mx",
    "first_seen": "2026-11-08T01:49:38Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
-   "company": "Unity",
-   "title": "Machine Learning Engineer Intern",
-   "location": "Washington / Mountain View, CA",
-   "season": "",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://unitytech.wd1.myworkdayjobs.com/Unity/job/Mountain-View-CA-USA/XMLNAME--Req-6087--Software-Developer_JOBREQ-2615965",
-   "first_seen": "2026-10-26T18:56:03Z"
   },
   {
    "tier": "B",
