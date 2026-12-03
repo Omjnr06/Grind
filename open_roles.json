@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-03T03:00:25Z",
+ "generated_at": "2026-12-03T03:15:17Z",
  "counts": {
   "target": 571,
-  "relevant": 2604
+  "relevant": 2608
  },
  "roles": [
   {
@@ -27297,6 +27297,18 @@
    "tier": "B",
    "track": "swe",
    "company": "NVIDIA",
+   "title": "Deep Learning Applied Research Intern",
+   "location": "Toronto, ON, Canada",
+   "season": "Summer 2027",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/Canada-Toronto/Deep-Learning-Applied-Research-Intern---Summer-2027_JR2029214",
+   "first_seen": "2026-12-02T00:15:25Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "NVIDIA",
    "title": "Deep Learning Software Engineer Intern",
    "location": "Toronto, ON, Canada / Canada / Remote in Canada",
    "season": "Summer 2027",
@@ -31113,6 +31125,18 @@
    "tier": "B",
    "track": "swe",
    "company": "Rivian and Volkswagen Group Technologies",
+   "title": "Software Engineer Intern - Connected Systems",
+   "location": "Palo Alto, CA / Irvine, CA",
+   "season": "Summer 2027, Fall 2027",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://jobs.ashbyhq.com/rivianvw.tech/220a440e-5298-4450-a00d-a4fb6391c1d6/application?embed=true",
+   "first_seen": "2026-12-03T03:15:17Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Rivian and Volkswagen Group Technologies",
    "title": "Software Engineering Intern, Applications",
    "location": "Vancouver, Canada",
    "season": "Summer",
@@ -31216,6 +31240,18 @@
    "source": "simplify",
    "url": "https://roche.wd3.myworkdayjobs.com/roche-ext/job/Santa-Clara/XMLNAME-2027-Summer-Intern---Computational-Science_202611-130266",
    "first_seen": "2026-12-01T03:15:16Z"
+  },
+  {
+   "tier": "B",
+   "track": "pm",
+   "company": "Roche",
+   "title": "Product Definition Intern - Multiple Teams",
+   "location": "Santa Clara, CA",
+   "season": "Summer 2027",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://roche.wd3.myworkdayjobs.com/roche-ext/job/Santa-Clara/XMLNAME-2027-Summer-Intern---Product-Definition----Roche-Diagnostic-Solution--RDS---Computational-Science-and-Informatics--CSI----Pathology-Lab-Solution_202611-130687",
+   "first_seen": "2026-12-03T03:15:17Z"
   },
   {
    "tier": "B",
@@ -31989,13 +32025,13 @@
    "tier": "B",
    "track": "swe",
    "company": "Samsung Research America",
-   "title": "Health AI Scholar Intern - Digital Health Algorithms Team",
-   "location": "Mountain View, CA",
-   "season": "Winter 2027",
+   "title": "AI Wireless Research Intern",
+   "location": "Berkeley Heights, NJ",
+   "season": "Summer 2027",
    "sponsorship": "Other",
    "source": "simplify",
-   "url": "https://job-boards.greenhouse.io/samsungresearchamericainternship/jobs/8918278002",
-   "first_seen": "2026-10-29T16:03:48Z"
+   "url": "https://job-boards.greenhouse.io/samsungresearchamericainternship/jobs/8969975002",
+   "first_seen": "2026-12-03T03:15:17Z"
   },
   {
    "tier": "B",
@@ -34971,6 +35007,18 @@
    "sponsorship": "Other",
    "source": "vanshb03",
    "url": "https://go.vansh.nyc/1pm",
+   "first_seen": "2026-11-10T03:30:10Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "The New York Times",
+   "title": "ML Scientist Intern",
+   "location": "San Francisco, CA",
+   "season": "Summer",
+   "sponsorship": "Other",
+   "source": "vanshb03",
+   "url": "https://go.vansh.nyc/1pn",
    "first_seen": "2026-11-10T03:30:10Z"
   },
   {
