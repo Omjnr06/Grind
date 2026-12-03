@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-03T17:00:26Z",
+ "generated_at": "2026-12-03T17:15:17Z",
  "counts": {
   "target": 571,
-  "relevant": 2620
+  "relevant": 2618
  },
  "roles": [
   {
@@ -25004,18 +25004,6 @@
   {
    "tier": "B",
    "track": "swe",
-   "company": "Medpace",
-   "title": "Information Security Intern",
-   "location": "Montreal, Canada",
-   "season": "Spring",
-   "sponsorship": "Other",
-   "source": "vanshb03",
-   "url": "https://go.vansh.nyc/1wn",
-   "first_seen": "2026-11-12T11:30:22Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
    "company": "Merck",
    "title": "Future Talent Program Co-op - Patient Data Learning",
    "location": "Cambridge, MA",
@@ -28504,18 +28492,6 @@
    "source": "vanshb03",
    "url": "https://go.vansh.nyc/4s",
    "first_seen": "2026-10-25T11:51:52Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
-   "company": "Palantir Technologies",
-   "title": "Software Engineer Intern, Connectivity Platform and Product",
-   "location": "New York, NY",
-   "season": "Summer",
-   "sponsorship": "Other",
-   "source": "vanshb03",
-   "url": "https://go.vansh.nyc/1rs",
-   "first_seen": "2026-11-10T18:50:36Z"
   },
   {
    "tier": "B",
