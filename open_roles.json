@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-03T16:00:30Z",
+ "generated_at": "2026-12-03T16:15:20Z",
  "counts": {
   "target": 571,
-  "relevant": 2610
+  "relevant": 2617
  },
  "roles": [
   {
@@ -7472,6 +7472,18 @@
   {
    "tier": "B",
    "track": "swe",
+   "company": "AJ Bell",
+   "title": "Software Development Apprentice",
+   "location": "Manchester, UK",
+   "season": "Fall 2027",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://jobs.smartrecruiters.com/AJBell1/744000165075561",
+   "first_seen": "2026-12-03T16:15:20Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
    "company": "Akeshya Private Limited",
    "title": "Full Stack Developer Intern",
    "location": "Remote / United States / Canada",
@@ -13773,6 +13785,18 @@
    "tier": "B",
    "track": "swe",
    "company": "Citi",
+   "title": "Technology Placement Analyst Intern - Application Development",
+   "location": "Belfast, UK",
+   "season": "Summer 2027",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://citi.wd5.myworkdayjobs.com/2/job/Belfast--United-Kingdom/Technology---Application-Development--Placement-Analyst--Belfast-2027_261002927",
+   "first_seen": "2026-10-26T18:56:03Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Citi",
    "title": "Technology Analyst Intern, Application Development",
    "location": "Jersey City, NJ / New York, NY",
    "season": "Summer",
@@ -16449,6 +16473,18 @@
    "tier": "B",
    "track": "swe",
    "company": "Environmental Defense Fund",
+   "title": "Flood Resilience Intern",
+   "location": "New Orleans, LA / Remote in USA",
+   "season": "Summer 2027",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://osv-edf.wd5.myworkdayjobs.com/en-US/Confidential/job/Remote---US-Home/Louisiana-Flood-Resilience-Intern_REQ-002801",
+   "first_seen": "2026-12-03T16:15:20Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Environmental Defense Fund",
    "title": "Consumer Energy Analytics Intern",
    "location": "Remote in USA / St. Petersburg, FL",
    "season": "Summer 2027",
@@ -18500,6 +18536,18 @@
   {
    "tier": "B",
    "track": "swe",
+   "company": "GHD",
+   "title": "Consulting Intern",
+   "location": "London, UK",
+   "season": "Summer 2027",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://ejov.fa.ca2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/28887",
+   "first_seen": "2026-12-03T16:15:20Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
    "company": "Gilead Sciences",
    "title": "Research Intern, Strategy, Innovation & Portfolio - AI",
    "location": "Foster City, CA",
@@ -19797,6 +19845,18 @@
    "tier": "B",
    "track": "swe",
    "company": "Hitachi",
+   "title": "DevOps Analyst Intern",
+   "location": "Toronto, Canada",
+   "season": "Winter",
+   "sponsorship": "Other",
+   "source": "vanshb03",
+   "url": "https://go.vansh.nyc/1ro",
+   "first_seen": "2026-11-10T18:50:36Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Hitachi",
    "title": "AI Intern Supply Chain",
    "location": "Toronto, ON, Canada",
    "season": "Winter 2027",
@@ -20356,6 +20416,18 @@
    "source": "simplify",
    "url": "https://huaweicanada.recruitee.com/o/intern-researcher-recursive-self-improvement-rsi",
    "first_seen": "2026-11-19T00:15:17Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Huawei",
+   "title": "Researcher Intern - Physical AI",
+   "location": "Montreal, QC, Canada",
+   "season": "",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://huaweicanada.recruitee.com/o/intern-researcher-physical-ai-1",
+   "first_seen": "2026-12-03T16:15:20Z"
   },
   {
    "tier": "B",
@@ -23168,18 +23240,6 @@
   {
    "tier": "B",
    "track": "swe",
-   "company": "Lendable",
-   "title": "Credit Analyst Intern",
-   "location": "London, UK",
-   "season": "Winter 2027",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://jobs.ashbyhq.com/lendable/eabb1e2a-86c3-48e6-836c-af967e0e71d2/application?embed=true",
-   "first_seen": "2026-11-25T11:45:16Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
    "company": "Leonardo",
    "title": "Software Engineer Intern",
    "location": "Basildon, UK",
@@ -25125,18 +25185,6 @@
    "tier": "B",
    "track": "swe",
    "company": "Metasys",
-   "title": "Frontend Engineer Intern",
-   "location": "Remote / United States / Canada",
-   "season": "Summer",
-   "sponsorship": "Other",
-   "source": "vanshb03",
-   "url": "https://go.vansh.nyc/1r0",
-   "first_seen": "2026-11-10T18:50:36Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
-   "company": "Metasys",
    "title": "Backend Engineer Intern",
    "location": "Remote / United States / Canada",
    "season": "Summer",
@@ -25564,6 +25612,18 @@
    "source": "vanshb03",
    "url": "https://go.vansh.nyc/1o2",
    "first_seen": "2026-10-26T18:56:03Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Moderna",
+   "title": "mRNA Design Engineer Co-op",
+   "location": "Cambridge, MA",
+   "season": "Winter 2027",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://modernatx.wd1.myworkdayjobs.com/en-US/M_tx/job/Cambridge-Massachusetts/XMLNAME-2027-Co-Op--mRNA-Design-Engineering_R20125",
+   "first_seen": "2026-11-04T01:23:45Z"
   },
   {
    "tier": "B",
@@ -28912,6 +28972,18 @@
    "source": "simplify",
    "url": "https://pfizer.wd1.myworkdayjobs.com/en-US/PfizerCareers/job/United-Kingdom---Walton-Oaks/Integrated-Insights---Strategy-Undergraduate_4967524",
    "first_seen": "2026-11-16T02:45:19Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Pfizer",
+   "title": "AI Application Developer Undergraduate Intern",
+   "location": "Tadworth, UK",
+   "season": "Fall 2027",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://pfizer.wd1.myworkdayjobs.com/en-US/PfizerCareers/job/United-Kingdom---Walton-Oaks/AI-Application-Developer-Undergraduate_4968972",
+   "first_seen": "2026-12-03T16:15:20Z"
   },
   {
    "tier": "B",
@@ -33304,6 +33376,18 @@
    "source": "vanshb03",
    "url": "https://go.vansh.nyc/2c",
    "first_seen": "2026-10-25T11:51:52Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "SOCOTEC UK & Ireland",
+   "title": "AI Intern",
+   "location": "London, UK / Altrincham, UK / Bretby, Burton-on-Trent, UK",
+   "season": "Summer 2027",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://jobs.smartrecruiters.com/SOCOTECUKIreland/744000165009689",
+   "first_seen": "2026-12-03T16:15:20Z"
   },
   {
    "tier": "B",
