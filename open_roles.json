@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-03T22:00:27Z",
+ "generated_at": "2026-12-03T22:15:17Z",
  "counts": {
-  "target": 571,
-  "relevant": 2610
+  "target": 570,
+  "relevant": 2609
  },
  "roles": [
   {
@@ -3952,18 +3952,6 @@
    "source": "zshah101",
    "url": "https://jobs.ashbyhq.com/ramp/fcf118cc-521a-4a62-9d13-945e5b6e3cb8",
    "first_seen": "2026-09-24T04:42:51Z"
-  },
-  {
-   "tier": "A",
-   "track": "swe",
-   "company": "Shopify",
-   "title": "Software Engineer Intern",
-   "location": "Montreal, QC, Canada / Toronto, ON, Canada / Ottawa, ON, Canada",
-   "season": "Summer 2027",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://www.shopify.com/careers/can-software-engineering-internships-summer-2027_7ebb28da-0f4a-40ae-b41f-f5de60f3ca2a",
-   "first_seen": "2026-11-16T16:15:18Z"
   },
   {
    "tier": "A",
@@ -37120,18 +37108,6 @@
    "source": "simplify",
    "url": "https://vizient.wd1.myworkdayjobs.com/Vizient_Careers/job/Irving-TX-75062-Vizient-Corporate-HQ/XMLNAME-2027-Summer-Internship---Revenue-Intelligence_36048R-1",
    "first_seen": "2026-11-07T01:52:47Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
-   "company": "Vizient",
-   "title": "Summer Intern - Digital Collaboration & Data Insights",
-   "location": "Chicago, IL",
-   "season": "Summer 2027",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://vizient.wd1.myworkdayjobs.com/Vizient_Careers/job/Chicago-IL-60607/XMLNAME-2027-Summer-Internship---Digital-Collaboration---Data-Insights_35969R",
-   "first_seen": "2026-11-04T01:23:45Z"
   },
   {
    "tier": "B",
