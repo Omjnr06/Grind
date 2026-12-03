@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-03T14:00:29Z",
+ "generated_at": "2026-12-03T14:15:19Z",
  "counts": {
   "target": 571,
-  "relevant": 2618
+  "relevant": 2615
  },
  "roles": [
   {
@@ -7468,18 +7468,6 @@
    "source": "zshah101",
    "url": "https://careers.airbnb.com/positions/8360478?gh_jid=8360478",
    "first_seen": "2026-11-18T08:15:17Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
-   "company": "AJ Bell",
-   "title": "Digital Degree Apprentice - Software Development Pathway",
-   "location": "Manchester, UK",
-   "season": "Fall 2027",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://jobs.smartrecruiters.com/AJBell1/744000163169494",
-   "first_seen": "2026-11-23T10:45:17Z"
   },
   {
    "tier": "B",
@@ -15376,18 +15364,6 @@
    "source": "vanshb03",
    "url": "https://go.vansh.nyc/dt",
    "first_seen": "2026-10-25T11:51:52Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
-   "company": "DraftKings",
-   "title": "Software Engineer Intern",
-   "location": "London, UK",
-   "season": "Summer 2027",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://draftkings.wd1.myworkdayjobs.com/Campus_Career_Portal/job/London-UK/Software-Engineering-Intern--Summer-2027-_JR15150",
-   "first_seen": "2026-11-11T16:15:20Z"
   },
   {
    "tier": "B",
@@ -26092,18 +26068,6 @@
    "source": "vanshb03",
    "url": "https://go.vansh.nyc/1kH",
    "first_seen": "2026-11-06T22:04:04Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
-   "company": "NatWest Group",
-   "title": "Quantitative Analytics Intern",
-   "location": "London, UK",
-   "season": "",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://rbs.wd3.myworkdayjobs.com/rbs/job/London/NatWest-Markets---Quantitative-Analytics--Internship_R-00285741",
-   "first_seen": "2026-10-28T23:30:45Z"
   },
   {
    "tier": "B",
