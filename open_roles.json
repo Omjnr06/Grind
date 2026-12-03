@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-03T22:30:20Z",
+ "generated_at": "2026-12-03T22:45:17Z",
  "counts": {
   "target": 570,
-  "relevant": 2609
+  "relevant": 2607
  },
  "roles": [
   {
@@ -18368,18 +18368,6 @@
   {
    "tier": "B",
    "track": "swe",
-   "company": "Genesis Molecular AI",
-   "title": "Software Engineer Intern",
-   "location": "San Mateo, CA / NYC",
-   "season": "Summer 2027",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://jobs.ashbyhq.com/genesis-molecular-ai/44e3cbdc-949c-426e-a80a-b41c73ad6a99/application?embed=true",
-   "first_seen": "2026-10-28T23:30:45Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
    "company": "Genesys",
    "title": "Web Software Developer Intern, WFM",
    "location": "East Syracuse, NY",
@@ -24124,18 +24112,6 @@
    "source": "vanshb03",
    "url": "https://go.vansh.nyc/1in",
    "first_seen": "2026-11-05T16:51:11Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
-   "company": "M&T Bank",
-   "title": "Technology Intern - Software Engineering (Enterprise API Services Development Team)",
-   "location": "Buffalo, NY",
-   "season": "Winter 2027",
-   "sponsorship": "no-sponsorship",
-   "source": "zshah101",
-   "url": "https://mtb.wd5.myworkdayjobs.com/Campus/job/Buffalo-NY/Technology-Intern---Software-Engineering--Enterprise-API-Services-Development-Team-_R90812",
-   "first_seen": "2026-10-22T21:30:42Z"
   },
   {
    "tier": "B",
