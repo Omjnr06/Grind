@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-03T11:35:21Z",
+ "generated_at": "2026-12-03T11:45:21Z",
  "counts": {
   "target": 571,
-  "relevant": 2618
+  "relevant": 2617
  },
  "roles": [
   {
@@ -10923,18 +10923,6 @@
    "sponsorship": "Other",
    "source": "simplify",
    "url": "https://apply.workable.com/bask-health-1/j/71AEBBCADE/apply",
-   "first_seen": "2026-11-13T00:15:16Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
-   "company": "Bask Health",
-   "title": "AI Engineering Intern",
-   "location": "Remote in USA",
-   "season": "",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://apply.workable.com/bask-health-1/j/F0E122E877/apply",
    "first_seen": "2026-11-13T00:15:16Z"
   },
   {
