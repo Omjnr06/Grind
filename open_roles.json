@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-03T00:30:21Z",
+ "generated_at": "2026-12-03T00:45:17Z",
  "counts": {
   "target": 572,
-  "relevant": 2596
+  "relevant": 2601
  },
  "roles": [
   {
@@ -11260,6 +11260,30 @@
    "source": "simplify",
    "url": "https://birdseyeaccount.bamboohr.com/careers/286/",
    "first_seen": "2026-11-17T07:45:18Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Blackberry",
+   "title": "Open Source Software Developer Co-op",
+   "location": "Ottawa, ON, Canada",
+   "season": "",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://bb.wd3.myworkdayjobs.com/Student/job/Ottawa-Ontario/Open-Source-Software-Developer-Student_20260369",
+   "first_seen": "2026-12-03T00:45:17Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Blackberry",
+   "title": "Marketing Data & AI Analyst Intern",
+   "location": "Waterloo, ON, Canada",
+   "season": "Winter 2027",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://bb.wd3.myworkdayjobs.com/Student/job/Waterloo-Ontario/Marketing-Data---AI-Analyst-Student--Winter-2027-_20260327",
+   "first_seen": "2026-11-10T03:30:10Z"
   },
   {
    "tier": "B",
@@ -22725,6 +22749,18 @@
    "tier": "B",
    "track": "swe",
    "company": "KLA",
+   "title": "Computer Vision / Algorithm Engineering Intern",
+   "location": "Milpitas, CA",
+   "season": "",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://kla.wd1.myworkdayjobs.com/Search/job/Milpitas-CA/Computer-Vision---Algorithm-Engineering-Intern_2643019",
+   "first_seen": "2026-12-03T00:45:17Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "KLA",
    "title": "Software Quality Engineering Intern",
    "location": "Milpitas, CA",
    "season": "",
@@ -29803,6 +29839,18 @@
   },
   {
    "tier": "B",
+   "track": "swe",
+   "company": "Qualcomm",
+   "title": "AI/ML Research Intern - Autonomous Agents",
+   "location": "Markham, ON, Canada",
+   "season": "Summer 2027",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://qualcomm.eightfold.ai/careers/job/446722470696",
+   "first_seen": "2026-12-03T00:45:17Z"
+  },
+  {
+   "tier": "B",
    "track": "pm",
    "company": "Qualcomm",
    "title": "Security Engineering Intern, Product, Systems, Cyber",
@@ -33208,6 +33256,18 @@
    "source": "simplify",
    "url": "https://soti.wd3.myworkdayjobs.com/SOTI-Next-Gen/job/Mississauga-Canada--Meadowvale-Office-HQ/Associate-Product-Manager-Intern--May-2027---12-Months-_R10638",
    "first_seen": "2026-10-24T08:23:46Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "SOTI",
+   "title": "Software Developer Intern - Full-Stack Development",
+   "location": "Mississauga, ON, Canada",
+   "season": "",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://soti.wd3.myworkdayjobs.com/SOTI-Next-Gen/job/Mississauga-Canada--Meadowvale-Office-HQ/Software-Developer-Intern---Full-Stack-Development--May-2027---12-months-_R10748",
+   "first_seen": "2026-12-03T00:45:17Z"
   },
   {
    "tier": "B",
