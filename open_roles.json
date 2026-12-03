@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-03T16:30:24Z",
+ "generated_at": "2026-12-03T16:45:19Z",
  "counts": {
   "target": 571,
-  "relevant": 2617
+  "relevant": 2620
  },
  "roles": [
   {
@@ -18392,6 +18392,18 @@
   {
    "tier": "B",
    "track": "swe",
+   "company": "General Motors",
+   "title": "Machine Learning Engineer Intern, Embodied AI",
+   "location": "Toronto, Canada",
+   "season": "Summer",
+   "sponsorship": "Other",
+   "source": "vanshb03",
+   "url": "https://go.vansh.nyc/1rQ",
+   "first_seen": "2026-11-10T21:39:27Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
    "company": "Genesis Molecular AI",
    "title": "Software Engineer Intern - 2027",
    "location": "San Mateo, CA +1",
@@ -20596,6 +20608,18 @@
    "source": "simplify",
    "url": "https://job-boards.greenhouse.io/icapitalnetwork/jobs/8958714002",
    "first_seen": "2026-11-24T15:45:19Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "iCapital Network",
+   "title": "Pre-Investments Technology Intern",
+   "location": "NYC",
+   "season": "Summer 2027",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://job-boards.greenhouse.io/icapitalnetwork/jobs/8958692002",
+   "first_seen": "2026-12-03T16:45:19Z"
   },
   {
    "tier": "B",
@@ -29236,6 +29260,18 @@
    "source": "vanshb03",
    "url": "https://go.vansh.nyc/1c",
    "first_seen": "2026-10-25T11:51:52Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Podium Automation",
+   "title": "Software Engineer Intern - Summer 2027",
+   "location": "NYC",
+   "season": "Summer 2027",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://jobs.ashbyhq.com/podium-automation/6dc6b245-29ff-4ba5-97b9-c7c535426aa8/application?embed=true",
+   "first_seen": "2026-12-03T16:45:19Z"
   },
   {
    "tier": "B",
