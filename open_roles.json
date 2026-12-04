@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-04T22:30:22Z",
+ "generated_at": "2026-12-04T22:45:14Z",
  "counts": {
   "target": 482,
-  "relevant": 2569
+  "relevant": 2566
  },
  "roles": [
   {
@@ -11229,18 +11229,6 @@
    "tier": "B",
    "track": "swe",
    "company": "CACI",
-   "title": "Software Development/Engineer Intern",
-   "location": "Remote in USA",
-   "season": "Summer 2027",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://caci.wd1.myworkdayjobs.com/external/job/Remote-Any-State/Software-Development-Engineer-Intern---Summer-2027_332894-1",
-   "first_seen": "2026-10-26T18:56:03Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
-   "company": "CACI",
    "title": "Software Engineer Intern - Summer 2027",
    "location": "Remote in USA / Sterling, VA / Denver, CO",
    "season": "Summer 2027",
@@ -11596,30 +11584,6 @@
    "source": "zshah101",
    "url": "https://hdow.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1003/job/250631",
    "first_seen": "2026-11-27T09:15:17Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
-   "company": "Cantor Fitzgerald",
-   "title": "Cantor 2027 Technology Infrastructure & Automation Internship",
-   "location": "New York, NY, United States",
-   "season": "Summer 2027",
-   "sponsorship": "unknown",
-   "source": "zshah101",
-   "url": "https://hdow.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1003/job/250648",
-   "first_seen": "2026-11-27T09:15:17Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
-   "company": "Cantor Fitzgerald",
-   "title": "Technology Summer Intern - Development",
-   "location": "NYC",
-   "season": "Summer 2027",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://hdow.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1003/job/250630",
-   "first_seen": "2026-11-25T23:45:16Z"
   },
   {
    "tier": "B",
@@ -14072,6 +14036,18 @@
   {
    "tier": "B",
    "track": "swe",
+   "company": "DLH",
+   "title": "AI & Technology Support Intern (Job 1552)",
+   "location": "United States - Remote",
+   "season": "Not stated",
+   "sponsorship": "unknown",
+   "source": "zshah101",
+   "url": "https://job-boards.greenhouse.io/dlhcorporation/jobs/5316431007",
+   "first_seen": "2026-12-04T22:45:14Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
    "company": "Docusign",
    "title": "Software Engineer Intern",
    "location": "Chicago, IL",
@@ -14619,30 +14595,6 @@
    "sponsorship": "unknown",
    "source": "zshah101",
    "url": "https://ebxr.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/214459",
-   "first_seen": "2026-08-25T21:17:49Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
-   "company": "DTCC",
-   "title": "Infrastructure Engineer Intern [2027 Intern Program]",
-   "location": "Jersey City, NJ, United States; Tampa, FL, United States; Dallas, TX, United States",
-   "season": "Summer 2027",
-   "sponsorship": "unknown",
-   "source": "zshah101",
-   "url": "https://ebxr.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/214473",
-   "first_seen": "2026-08-25T21:17:49Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
-   "company": "DTCC",
-   "title": "Information Security Intern [2027 Intern Program]",
-   "location": "Jersey City, NJ, United States; Tampa, FL, United States; Dallas, TX, United States",
-   "season": "Summer 2027",
-   "sponsorship": "unknown",
-   "source": "zshah101",
-   "url": "https://ebxr.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/214476",
    "first_seen": "2026-08-25T21:17:49Z"
   },
   {
@@ -16816,6 +16768,18 @@
    "source": "simplify",
    "url": "https://jobs.ashbyhq.com/gecko-robotics/01138338-ff3c-4982-8ba3-5401386bf082/application?embed=true",
    "first_seen": "2026-10-26T18:56:03Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Gelber Group",
+   "title": "Infrastructure Internship (Part-Time School Year / 2027 Graduation)",
+   "location": "Chicago, IL",
+   "season": "Summer 2027",
+   "sponsorship": "unknown",
+   "source": "zshah101",
+   "url": "https://job-boards.greenhouse.io/gelbergroup/jobs/4734092006",
+   "first_seen": "2026-12-04T22:45:14Z"
   },
   {
    "tier": "B",
@@ -28017,11 +27981,11 @@
    "tier": "B",
    "track": "swe",
    "company": "Podium Automation",
-   "title": "Software Engineer Intern - Summer 2027",
+   "title": "Software Engineer Intern (Summer 2027)",
    "location": "New York City, NY",
-   "season": "",
-   "sponsorship": "",
-   "source": "speedyapply",
+   "season": "Summer 2027",
+   "sponsorship": "unknown",
+   "source": "zshah101",
    "url": "https://jobs.ashbyhq.com/podium-automation/6dc6b245-29ff-4ba5-97b9-c7c535426aa8",
    "first_seen": "2026-12-04T20:45:15Z"
   },
@@ -30472,18 +30436,6 @@
    "source": "simplify",
    "url": "https://www.rubrik.com/company/careers/departments/job.8412766?gh_jid=8412766",
    "first_seen": "2026-11-24T23:45:22Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
-   "company": "Runna",
-   "title": "Full Stack Engineer Intern - Core App",
-   "location": "London, UK",
-   "season": "",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://jobs.ashbyhq.com/runna/3639d900-9433-4e57-b9f8-ad74340c4bad/application?embed=true",
-   "first_seen": "2026-11-24T00:15:19Z"
   },
   {
    "tier": "B",
@@ -35152,6 +35104,18 @@
    "source": "zshah101",
    "url": "https://job-boards.greenhouse.io/usafacts/jobs/4478239009",
    "first_seen": "2026-11-04T01:23:45Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "USAFacts",
+   "title": "Graduate Research & Data Analyst Intern",
+   "location": "Bellevue, WA",
+   "season": "Not stated",
+   "sponsorship": "unknown",
+   "source": "zshah101",
+   "url": "https://job-boards.greenhouse.io/usafacts/jobs/4532708009",
+   "first_seen": "2026-12-04T22:45:14Z"
   },
   {
    "tier": "B",
