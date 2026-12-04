@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-04T09:30:22Z",
+ "generated_at": "2026-12-04T09:45:17Z",
  "counts": {
   "target": 489,
-  "relevant": 2595
+  "relevant": 2594
  },
  "roles": [
   {
@@ -17073,12 +17073,12 @@
    "tier": "B",
    "track": "swe",
    "company": "General Motors",
-   "title": "Machine Learning Engineer Intern - AV/AI Platform",
+   "title": "Machine Learning Engineer Intern, AV/AI Platform",
    "location": "Sunnyvale, CA",
-   "season": "Summer 2027",
+   "season": "Summer",
    "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://generalmotors.wd5.myworkdayjobs.com/en-CA/Careers_GM/job/Sunnyvale-California-United-States-of-America/XMLNAME-2027-Summer-Intern---Machine-Learning-Engineer--AV-AI-Platform_JR-202621695",
+   "source": "vanshb03",
+   "url": "https://go.vansh.nyc/1sp",
    "first_seen": "2026-10-26T18:56:03Z"
   },
   {
@@ -36460,18 +36460,6 @@
    "source": "zshah101",
    "url": "https://emit.fa.ca3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/97952",
    "first_seen": "2026-10-22T21:30:42Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
-   "company": "WSP",
-   "title": "Web Developer Intern",
-   "location": "Vancouver, BC, Canada",
-   "season": "Winter 2027",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://emit.fa.ca3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/100625",
-   "first_seen": "2026-12-04T00:15:17Z"
   },
   {
    "tier": "B",
