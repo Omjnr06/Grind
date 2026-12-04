@@ -1,7 +1,7 @@
 {
- "generated_at": "2026-12-04T08:30:22Z",
+ "generated_at": "2026-12-04T08:45:17Z",
  "counts": {
-  "target": 488,
+  "target": 489,
   "relevant": 2595
  },
  "roles": [
@@ -736,6 +736,18 @@
    "source": "zshah101",
    "url": "https://www.amazon.jobs/en/jobs/10567914/software-development-engineer-intern-embedded-systems-summer-2027-usa",
    "first_seen": "2026-10-02T20:59:14Z"
+  },
+  {
+   "tier": "A",
+   "track": "swe",
+   "company": "Amazon",
+   "title": "Software Engineer Intern",
+   "location": "SF",
+   "season": "Winter 2027",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://amazon.jobs/en/jobs/10619681/software-engineering-intern",
+   "first_seen": "2026-12-04T08:45:17Z"
   },
   {
    "tier": "A",
