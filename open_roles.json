@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-04T01:00:51Z",
+ "generated_at": "2026-12-04T01:15:16Z",
  "counts": {
   "target": 573,
-  "relevant": 2617
+  "relevant": 2620
  },
  "roles": [
   {
@@ -7195,6 +7195,18 @@
   },
   {
    "tier": "B",
+   "track": "pm",
+   "company": "Addepar",
+   "title": "Product Intern",
+   "location": "Toronto, Canada",
+   "season": "Summer",
+   "sponsorship": "Other",
+   "source": "vanshb03",
+   "url": "https://go.vansh.nyc/1s3",
+   "first_seen": "2026-11-10T21:39:27Z"
+  },
+  {
+   "tier": "B",
    "track": "swe",
    "company": "Adobe",
    "title": "Applied and Research Scientist/Engineer Intern",
@@ -10564,6 +10576,18 @@
    "source": "simplify",
    "url": "https://bmo.wd3.myworkdayjobs.com/Campus/job/New-York-NY-USA/Global-Markets-Technical-Summer-Analyst-2028-Internship---New-York_R260032926",
    "first_seen": "2026-12-01T00:15:17Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Bank of Montreal",
+   "title": "Data Analyst Co-op",
+   "location": "Toronto, Canada",
+   "season": "Winter",
+   "sponsorship": "Other",
+   "source": "vanshb03",
+   "url": "https://go.vansh.nyc/1S4",
+   "first_seen": "2026-12-04T01:15:16Z"
   },
   {
    "tier": "B",
@@ -20584,6 +20608,18 @@
    "source": "sndsh404",
    "url": "https://www.hudsonrivertrading.com/hrt-job/software-engineering-internship-c-or-python-summer-2027/",
    "first_seen": "2026-07-17T02:04:04Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Hunt Oil Company",
+   "title": "Application Developer Intern",
+   "location": "Toronto, Canada",
+   "season": "Summer",
+   "sponsorship": "Other",
+   "source": "vanshb03",
+   "url": "https://go.vansh.nyc/1s2",
+   "first_seen": "2026-11-10T21:39:27Z"
   },
   {
    "tier": "B",
