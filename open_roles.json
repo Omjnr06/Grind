@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-04T14:00:31Z",
+ "generated_at": "2026-12-04T14:15:20Z",
  "counts": {
   "target": 487,
-  "relevant": 2589
+  "relevant": 2587
  },
  "roles": [
   {
@@ -17541,18 +17541,6 @@
    "tier": "B",
    "track": "swe",
    "company": "GIRO",
-   "title": "Front-End Web Development Intern",
-   "location": "Montreal, QC, Canada",
-   "season": "Winter 2027",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://giro.wd10.myworkdayjobs.com/GIRO/job/Montreal-Rosemont/Hiver-2027---Stagiaire-en-dveloppement-web--Front-end_R-100000317",
-   "first_seen": "2026-11-21T07:45:16Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
-   "company": "GIRO",
    "title": "Winter 2027 - Front-End Web Development Intern",
    "location": "Montr\u00e9al, Canada",
    "season": "",
@@ -20060,18 +20048,6 @@
   {
    "tier": "B",
    "track": "swe",
-   "company": "Instil Software Ltd",
-   "title": "Software Engineer Placement Intern",
-   "location": "Belfast, UK",
-   "season": "Summer 2027",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://jobs.ashbyhq.com/instil/b1be07e8-60de-432c-82ff-6ffb220ce563/application?embed=true",
-   "first_seen": "2026-11-16T10:45:25Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
    "company": "Insulet Corporation",
    "title": "Embedded Software Test Engineering Co-op",
    "location": "Menlo Park, CA / Bellevue, WA",
@@ -20896,6 +20872,18 @@
    "source": "simplify",
    "url": "https://johndeere.eightfold.ai/careers/job/137481983166",
    "first_seen": "2026-10-26T18:56:03Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Johnson & Johnson",
+   "title": "AI/ML Intern",
+   "location": "Maidenhead, UK",
+   "season": "Summer 2027",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://jj.wd5.myworkdayjobs.com/JJ/job/Tempo-Maidenhead-Berkshire-United-Kingdom/Summer-Intern---AI-ML_R-113002",
+   "first_seen": "2026-12-04T14:15:20Z"
   },
   {
    "tier": "B",
@@ -24568,18 +24556,6 @@
    "source": "simplify",
    "url": "https://modernatx.wd1.myworkdayjobs.com/en-US/M_tx/job/Cambridge-Massachusetts/XMLNAME-2027-Co-Op--Investigator-Site-Budgets---Contracts-and-Data-Integration---Reporting_R20170",
    "first_seen": "2026-11-12T23:45:16Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
-   "company": "Moderna",
-   "title": "mRNA Design Co-op - mRNA Design Engineering",
-   "location": "Cambridge, MA",
-   "season": "Winter 2027",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://modernatx.wd1.myworkdayjobs.com/en-US/M_tx/job/Cambridge-Massachusetts/XMLNAME-2027-Co-Op--mRNA-Design-Engineering_R20129",
-   "first_seen": "2026-11-28T01:45:15Z"
   },
   {
    "tier": "B",
