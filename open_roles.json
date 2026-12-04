@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-04T23:30:19Z",
+ "generated_at": "2026-12-04T23:45:16Z",
  "counts": {
-  "target": 482,
-  "relevant": 2565
+  "target": 483,
+  "relevant": 2572
  },
  "roles": [
   {
@@ -4804,6 +4804,18 @@
    "source": "simplify",
    "url": "https://www.tesla.com/careers/search/job/291767",
    "first_seen": "2026-12-02T23:45:17Z"
+  },
+  {
+   "tier": "A",
+   "track": "pm",
+   "company": "Tesla",
+   "title": "Service Engineer Intern - Product Support Engineer - Service Engineering",
+   "location": "Palo Alto, CA",
+   "season": "Summer 2027",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://www.tesla.com/careers/search/job/292179",
+   "first_seen": "2026-12-04T23:45:16Z"
   },
   {
    "tier": "A",
@@ -10372,6 +10384,18 @@
    "source": "zshah101",
    "url": "https://bloomenergy.wd1.myworkdayjobs.com/bloomenergycareers/job/San-Jose-California/RMCC-Data-Science-Intern_JR-25362",
    "first_seen": "2026-11-12T03:45:16Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Bloom Nutrition",
+   "title": "Influencer Marketing Data Analyst Intern",
+   "location": "Austin, TX",
+   "season": "Winter 2027",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://nutrabolt.wd108.myworkdayjobs.com/BloomNu_Careers/job/Bloom-Austin-HQ/Influencer-Marketing-Data-Analyst-Intern_R-100429",
+   "first_seen": "2026-12-04T23:45:16Z"
   },
   {
    "tier": "B",
@@ -19604,6 +19628,18 @@
   {
    "tier": "B",
    "track": "pm",
+   "company": "iHeartMedia",
+   "title": "Digital Product Management Intern",
+   "location": "NYC",
+   "season": "Summer 2027",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://iheartmedia.wd5.myworkdayjobs.com/External_iHM/job/New-York-NY-55th-St/Digital-Product-Management-Intern_Req39758-3",
+   "first_seen": "2026-12-04T23:45:16Z"
+  },
+  {
+   "tier": "B",
+   "track": "pm",
    "company": "Illumio",
    "title": "Product Manager Intern",
    "location": "Sunnyvale, CA",
@@ -22471,6 +22507,18 @@
   },
   {
    "tier": "B",
+   "track": "pm",
+   "company": "Live Nation Entertainment",
+   "title": "Product Management Intern - Festiverse - College Associate",
+   "location": "NYC",
+   "season": "Summer 2027",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://livenation.wd503.myworkdayjobs.com/LNExternalSite/job/New-York-NY-USA/Product-Management---Festiverse--College-Associate_JR-94753",
+   "first_seen": "2026-12-04T23:45:16Z"
+  },
+  {
+   "tier": "B",
    "track": "swe",
    "company": "LiveRamp",
    "title": "Software Engineer Intern, Pixel Serving",
@@ -23632,6 +23680,30 @@
    "source": "vanshb03",
    "url": "https://go.vansh.nyc/1fp",
    "first_seen": "2026-11-04T01:23:45Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "McKinstry",
+   "title": "AI Software Development Intern",
+   "location": "Seattle, WA",
+   "season": "Summer 2027",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://jobs.jobvite.com/mckinstry/job/oVobBfwP?nl=1&nl=1&fr=false",
+   "first_seen": "2026-12-04T23:45:16Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "McKinstry",
+   "title": "AI Intern",
+   "location": "Seattle, WA",
+   "season": "Summer 2027",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://jobs.jobvite.com/mckinstry/job/olobBfwf?nl=1&nl=1&fr=false",
+   "first_seen": "2026-12-04T23:45:16Z"
   },
   {
    "tier": "B",
@@ -32719,18 +32791,6 @@
   },
   {
    "tier": "B",
-   "track": "pm",
-   "company": "Tapestry",
-   "title": "E-Commerce Intern - E-Commerce",
-   "location": "NYC",
-   "season": "Summer 2027",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://tapestry.wd108.myworkdayjobs.com/Tapestry_Careers/job/New-York-New-York-USA-Corporate-Headquarters/MBA-Intern--E-Commerce_JR20545",
-   "first_seen": "2026-10-28T23:30:45Z"
-  },
-  {
-   "tier": "B",
    "track": "swe",
    "company": "Target",
    "title": "Software Engineering Summer Internship-Minneapolis, MN (Starting June 2027)",
@@ -33356,6 +33416,18 @@
   {
    "tier": "B",
    "track": "swe",
+   "company": "Teza Technologies",
+   "title": "Quantitative Research Intern",
+   "location": "London, UK / Austin, TX / Yerevan, Armenia",
+   "season": "Summer 2027",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://jobs.ashbyhq.com/teza-technologies/97aa06da-19b6-4baf-b8e4-4cd3b7f229b8/application?embed=true",
+   "first_seen": "2026-12-04T23:45:16Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
    "company": "Thales",
    "title": "Software Engineering Apprentice",
    "location": "Cheadle, UK",
@@ -33592,6 +33664,18 @@
    "source": "vanshb03",
    "url": "https://go.vansh.nyc/Oo",
    "first_seen": "2026-10-26T18:56:03Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "The Home Depot",
+   "title": "AI Machine Learning Developer Intern",
+   "location": "Toronto, ON, Canada",
+   "season": "Winter 2027",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://homedepot.wd5.myworkdayjobs.com/CareerDepotCanada/job/CANADA-STORE-SUPPORT-CENTER---7000/Intern--AI-Machine-Learning-Developer_Req195010",
+   "first_seen": "2026-12-04T23:45:16Z"
   },
   {
    "tier": "B",
@@ -34072,6 +34156,18 @@
    "source": "simplify",
    "url": "https://tmx.wd3.myworkdayjobs.com/TMX_Careers/job/Toronto---100-Adelaide-St-W/Student-Intern---Analyst--Market-Insights--WinterTerm-_R-6586",
    "first_seen": "2026-10-30T00:55:22Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "TMX Group",
+   "title": "AI Engineer Intern",
+   "location": "Toronto, ON, Canada",
+   "season": "Winter 2027",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://tmx.wd3.myworkdayjobs.com/TMX_Careers/job/Toronto---100-Adelaide-St-W/AI-Engineering-Intern_R-6680",
+   "first_seen": "2026-11-13T00:15:16Z"
   },
   {
    "tier": "B",
