@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-04T10:30:23Z",
+ "generated_at": "2026-12-04T10:45:16Z",
  "counts": {
   "target": 487,
-  "relevant": 2590
+  "relevant": 2589
  },
  "roles": [
   {
@@ -14096,18 +14096,6 @@
   {
    "tier": "B",
    "track": "swe",
-   "company": "Direct Agents",
-   "title": "AI Development Intern",
-   "location": "NYC",
-   "season": "",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://directagents.applytojob.com/apply/K9hKFnDITa/AI-Development-Intern",
-   "first_seen": "2026-12-01T23:45:17Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
    "company": "Direct Supply",
    "title": "AI Engineer Intern",
    "location": "Remote / United States",
@@ -16450,7 +16438,7 @@
    "track": "swe",
    "company": "Forterra",
    "title": "2027 Intern - Software",
-   "location": "Winter Park, FL / Durham, NC / East Palo Alto, CA / Clarksburg, MD / Arlington County, Arlington, VA",
+   "location": "East Palo Alto, CA",
    "season": "Summer 2027",
    "sponsorship": "unknown",
    "source": "zshah101",
