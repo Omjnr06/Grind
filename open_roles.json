@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-04T12:30:20Z",
+ "generated_at": "2026-12-04T12:45:17Z",
  "counts": {
   "target": 487,
-  "relevant": 2590
+  "relevant": 2588
  },
  "roles": [
   {
@@ -10280,18 +10280,6 @@
   {
    "tier": "B",
    "track": "swe",
-   "company": "Blackberry",
-   "title": "Open Source Software Developer Co-op",
-   "location": "Ottawa, ON, Canada",
-   "season": "",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://bb.wd3.myworkdayjobs.com/Student/job/Ottawa-Ontario/Open-Source-Software-Developer-Student_20260370",
-   "first_seen": "2026-12-03T00:45:17Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
    "company": "Blackhawk Network",
    "title": "Technology Intern",
    "location": "Remote / Canada",
@@ -19227,18 +19215,6 @@
    "sponsorship": "Other",
    "source": "simplify",
    "url": "https://huaweicanada.recruitee.com/o/intern-researcher-applied-3d-aigc",
-   "first_seen": "2026-11-13T03:15:16Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
-   "company": "Huawei",
-   "title": "Physical AI Researcher Intern",
-   "location": "Markham, ON, Canada",
-   "season": "",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://huaweicanada.recruitee.com/o/intern-researcher-physical-ai",
    "first_seen": "2026-11-13T03:15:16Z"
   },
   {
