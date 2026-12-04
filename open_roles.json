@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-04T06:00:28Z",
+ "generated_at": "2026-12-04T06:15:18Z",
  "counts": {
-  "target": 562,
-  "relevant": 2617
+  "target": 543,
+  "relevant": 2605
  },
  "roles": [
   {
@@ -5577,18 +5577,6 @@
    "tier": "A",
    "track": "swe",
    "company": "TikTok",
-   "title": "Machine Learning Engineer Intern - Recommendation",
-   "location": "San Jose, CA",
-   "season": "Summer 2027",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://lifeattiktok.com/search/7662653087863081221",
-   "first_seen": "2026-10-26T18:56:03Z"
-  },
-  {
-   "tier": "A",
-   "track": "swe",
-   "company": "TikTok",
    "title": "Machine Learning Scientist Intern - Recommendation",
    "location": "San Jose, CA",
    "season": "Summer 2027",
@@ -5625,30 +5613,6 @@
    "tier": "A",
    "track": "swe",
    "company": "TikTok",
-   "title": "Machine Learning Engineer Intern - Trust and Safety",
-   "location": "San Jose, CA",
-   "season": "Summer 2027",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://lifeattiktok.com/search/7662672554084059445",
-   "first_seen": "2026-10-26T18:56:03Z"
-  },
-  {
-   "tier": "A",
-   "track": "swe",
-   "company": "TikTok",
-   "title": "Machine Learning Engineer Intern - Data Search - Visual Search",
-   "location": "San Jose, CA",
-   "season": "Summer 2027",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://lifeattiktok.com/search/7667349591727278341",
-   "first_seen": "2026-10-26T18:56:03Z"
-  },
-  {
-   "tier": "A",
-   "track": "swe",
-   "company": "TikTok",
    "title": "Machine Learning Scientist Intern - Content Ecology - LLM Application",
    "location": "San Jose, CA",
    "season": "Summer 2027",
@@ -5666,19 +5630,7 @@
    "season": "Summer 2027",
    "sponsorship": "Other",
    "source": "simplify",
-   "url": "https://lifeattiktok.com/search/7667933335084124469",
-   "first_seen": "2026-08-04T15:42:58Z"
-  },
-  {
-   "tier": "A",
-   "track": "swe",
-   "company": "TikTok",
-   "title": "Backend Software Engineer Intern - Digital Content Center",
-   "location": "San Jose, CA",
-   "season": "Summer 2027",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://lifeattiktok.com/search/7667934302872537397",
+   "url": "https://lifeattiktok.com/search/7667934635573692725",
    "first_seen": "2026-08-04T15:42:58Z"
   },
   {
@@ -5727,18 +5679,6 @@
    "sponsorship": "Other",
    "source": "simplify",
    "url": "https://lifeattiktok.com/search/7668445566565321013",
-   "first_seen": "2026-08-04T15:42:58Z"
-  },
-  {
-   "tier": "A",
-   "track": "swe",
-   "company": "TikTok",
-   "title": "Frontend Software Engineer Intern - Ads Measurement Signal and Privacy",
-   "location": "San Jose, CA",
-   "season": "Summer 2027",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://lifeattiktok.com/search/7668584161852229893",
    "first_seen": "2026-08-04T15:42:58Z"
   },
   {
@@ -5829,30 +5769,6 @@
    "tier": "A",
    "track": "swe",
    "company": "TikTok",
-   "title": "Data Science Intern - Integrity and Safety",
-   "location": "San Jose, CA",
-   "season": "Summer 2027",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://lifeattiktok.com/search/7669682935444900149",
-   "first_seen": "2026-10-26T18:56:03Z"
-  },
-  {
-   "tier": "A",
-   "track": "swe",
-   "company": "TikTok",
-   "title": "Data Science Intern - TikTok Product",
-   "location": "San Jose, CA",
-   "season": "Summer 2027",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://lifeattiktok.com/search/7669683639101884725",
-   "first_seen": "2026-10-26T18:56:03Z"
-  },
-  {
-   "tier": "A",
-   "track": "swe",
-   "company": "TikTok",
    "title": "Data Scientist Intern - VOD Data",
    "location": "San Jose, CA",
    "season": "Summer 2027",
@@ -5937,18 +5853,6 @@
    "tier": "A",
    "track": "swe",
    "company": "TikTok",
-   "title": "Fullstack Software Engineer Intern - Global E-Commerce - 2027 Summer",
-   "location": "San Jose, CA",
-   "season": "Summer 2027",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://lifeattiktok.com/search/7670738362521520437",
-   "first_seen": "2026-08-07T13:47:34Z"
-  },
-  {
-   "tier": "A",
-   "track": "swe",
-   "company": "TikTok",
    "title": "Frontend Engineer Intern - Ads Interface",
    "location": "San Jose, CA",
    "season": "Summer 2027",
@@ -5956,18 +5860,6 @@
    "source": "simplify",
    "url": "https://lifeattiktok.com/search/7671211313289398581",
    "first_seen": "2026-08-10T14:04:26Z"
-  },
-  {
-   "tier": "A",
-   "track": "pm",
-   "company": "TikTok",
-   "title": "AI Agent Product Manager Intern - Product Infrastructure-Customer Service Platform",
-   "location": "San Jose, CA",
-   "season": "Summer 2027",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://lifeattiktok.com/search/7670010726514493749",
-   "first_seen": "2026-10-26T18:56:03Z"
   },
   {
    "tier": "A",
@@ -6003,18 +5895,6 @@
    "sponsorship": "Other",
    "source": "simplify",
    "url": "https://lifeattiktok.com/search/7672562486917286149",
-   "first_seen": "2026-10-26T18:56:03Z"
-  },
-  {
-   "tier": "A",
-   "track": "swe",
-   "company": "TikTok",
-   "title": "Machine Learning Engineer Intern - E-Commerce Recommendation Foundation",
-   "location": "San Jose, CA",
-   "season": "Summer 2027",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://lifeattiktok.com/search/7672883129493948677",
    "first_seen": "2026-10-26T18:56:03Z"
   },
   {
@@ -6103,18 +5983,6 @@
   },
   {
    "tier": "A",
-   "track": "pm",
-   "company": "TikTok",
-   "title": "Product Manager Intern - Content and Service Ads",
-   "location": "San Jose, CA",
-   "season": "Summer 2027",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://lifeattiktok.com/search/7676283436713593093",
-   "first_seen": "2026-10-26T18:56:03Z"
-  },
-  {
-   "tier": "A",
    "track": "swe",
    "company": "TikTok",
    "title": "Client Solutions Intern",
@@ -6129,48 +5997,12 @@
    "tier": "A",
    "track": "pm",
    "company": "TikTok",
-   "title": "Product Manager Intern - Pgc",
-   "location": "San Jose, CA",
-   "season": "Summer 2027",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://lifeattiktok.com/search/7673365923163638069",
-   "first_seen": "2026-10-26T18:56:03Z"
-  },
-  {
-   "tier": "A",
-   "track": "swe",
-   "company": "TikTok",
-   "title": "Machine Learning Engineer Intern - E-Commerce Knowledge Graph",
-   "location": "San Jose, CA",
-   "season": "Summer 2027",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://lifeattiktok.com/search/7676652813409552645",
-   "first_seen": "2026-10-26T18:56:03Z"
-  },
-  {
-   "tier": "A",
-   "track": "pm",
-   "company": "TikTok",
    "title": "AI Governance Strategy Product Manager Intern - Platform Trust and Ecosystem",
    "location": "San Jose, CA",
    "season": "Summer 2027",
    "sponsorship": "Other",
    "source": "simplify",
    "url": "https://lifeattiktok.com/search/7677493272788683013",
-   "first_seen": "2026-10-26T18:56:03Z"
-  },
-  {
-   "tier": "A",
-   "track": "swe",
-   "company": "TikTok",
-   "title": "Machine Learning Infrastructure Engineer Intern - Ads Infrastructure",
-   "location": "San Jose, CA",
-   "season": "Summer 2027",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://lifeattiktok.com/search/7668881813744191749",
    "first_seen": "2026-10-26T18:56:03Z"
   },
   {
@@ -6271,18 +6103,6 @@
   },
   {
    "tier": "A",
-   "track": "swe",
-   "company": "TikTok",
-   "title": "Research Scientist Intern - Monetization Technology - Ads Core",
-   "location": "San Jose, CA",
-   "season": "Summer 2027",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://lifeattiktok.com/search/7703777085291415813",
-   "first_seen": "2026-11-05T08:43:29Z"
-  },
-  {
-   "tier": "A",
    "track": "pm",
    "company": "TikTok",
    "title": "GEO Content Product Manager Intern",
@@ -6291,18 +6111,6 @@
    "sponsorship": "Other",
    "source": "simplify",
    "url": "https://lifeattiktok.com/search/7696000178264361269",
-   "first_seen": "2026-11-07T07:59:16Z"
-  },
-  {
-   "tier": "A",
-   "track": "swe",
-   "company": "TikTok",
-   "title": "Research Engineer Intern",
-   "location": "San Jose, CA",
-   "season": "",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://lifeattiktok.com/search/7704981006856145205",
    "first_seen": "2026-11-07T07:59:16Z"
   },
   {
@@ -6333,18 +6141,6 @@
    "tier": "A",
    "track": "swe",
    "company": "TikTok",
-   "title": "Client Security & Data Foundation Machine Learning Engineer Intern",
-   "location": "San Jose, CA",
-   "season": "Summer 2027",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://lifeattiktok.com/search/7708750900450134325",
-   "first_seen": "2026-11-16T23:45:17Z"
-  },
-  {
-   "tier": "A",
-   "track": "swe",
-   "company": "TikTok",
    "title": "Research Scientist Intern - Privacy Innovation Lab",
    "location": "San Jose, CA",
    "season": "",
@@ -6352,30 +6148,6 @@
    "source": "simplify",
    "url": "https://lifeattiktok.com/search/7703923326767483141",
    "first_seen": "2026-11-17T08:15:20Z"
-  },
-  {
-   "tier": "A",
-   "track": "swe",
-   "company": "TikTok",
-   "title": "Client Security & Data Foundation Software Engineer Intern - BRIC",
-   "location": "San Jose, CA",
-   "season": "",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://lifeattiktok.com/search/7705023349533346101",
-   "first_seen": "2026-11-23T03:15:20Z"
-  },
-  {
-   "tier": "A",
-   "track": "swe",
-   "company": "TikTok",
-   "title": "AI Agent Research Engineer Project Intern - TikTok Generalized Arch",
-   "location": "San Jose, CA",
-   "season": "Winter 2027",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://lifeattiktok.com/search/7712474541516687621",
-   "first_seen": "2026-12-01T12:15:16Z"
   },
   {
    "tier": "A",
@@ -6393,13 +6165,13 @@
    "tier": "A",
    "track": "swe",
    "company": "TikTok",
-   "title": "Eco & Social Creation Project Intern",
+   "title": "Client Security & Data Foundation Software Engineer - Intern - TikTok BRIC - 2027 Start",
    "location": "San Jose, CA",
-   "season": "Winter 2027",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://lifeattiktok.com/search/7715237361527572741",
-   "first_seen": "2026-12-04T03:45:17Z"
+   "season": "",
+   "sponsorship": "",
+   "source": "speedyapply",
+   "url": "https://lifeattiktok.com/search/7705023349533346101",
+   "first_seen": "2026-11-23T03:15:20Z"
   },
   {
    "tier": "A",
@@ -6424,6 +6196,18 @@
    "source": "speedyapply",
    "url": "https://lifeattiktok.com/search/7670874691332212997",
    "first_seen": "2026-08-20T13:25:29Z"
+  },
+  {
+   "tier": "A",
+   "track": "swe",
+   "company": "TikTok",
+   "title": "Fullstack Software Engineer Intern - Global E-Commerce - 2027 Summer",
+   "location": "San Jose, CA",
+   "season": "",
+   "sponsorship": "",
+   "source": "speedyapply",
+   "url": "https://lifeattiktok.com/search/7670738362521520437",
+   "first_seen": "2026-08-07T13:47:34Z"
   },
   {
    "tier": "A",
@@ -6571,18 +6355,6 @@
   },
   {
    "tier": "A",
-   "track": "pm",
-   "company": "TikTok",
-   "title": "Product Operations Intern - TikTok Shop Apps and API",
-   "location": "Seattle, WA",
-   "season": "Summer 2027",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://lifeattiktok.com/search/7669705525866383621",
-   "first_seen": "2026-10-26T18:56:03Z"
-  },
-  {
-   "tier": "A",
    "track": "swe",
    "company": "TikTok",
    "title": "Software Engineer Intern - Recommendation Architecture - Feeds Infrastructure",
@@ -6603,18 +6375,6 @@
    "sponsorship": "Other",
    "source": "simplify",
    "url": "https://lifeattiktok.com/search/7675847556668295429",
-   "first_seen": "2026-10-26T18:56:03Z"
-  },
-  {
-   "tier": "A",
-   "track": "swe",
-   "company": "TikTok",
-   "title": "Machine Learning Engineer Intern - E-Commerce Knowledge Graph",
-   "location": "Seattle, WA",
-   "season": "Summer 2027",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://lifeattiktok.com/search/7676650607912601861",
    "first_seen": "2026-10-26T18:56:03Z"
   },
   {
@@ -6681,13 +6441,25 @@
    "tier": "A",
    "track": "swe",
    "company": "TikTok",
-   "title": "Machine Learning Engineer Intern - E-Commerce Governance",
+   "title": "Machine Learning Engineer Intern - E-Commerce Knowledge Graph",
    "location": "Seattle, WA",
    "season": "Summer 2027",
    "sponsorship": "Other",
    "source": "simplify",
-   "url": "https://lifeattiktok.com/search/7694366551807265029",
+   "url": "https://lifeattiktok.com/search/7679220954338494773",
    "first_seen": "2026-10-26T18:56:03Z"
+  },
+  {
+   "tier": "A",
+   "track": "swe",
+   "company": "TikTok",
+   "title": "Software Engineer Intern - Global E-commerce-Search - 2027 Fall",
+   "location": "Seattle, WA",
+   "season": "",
+   "sponsorship": "",
+   "source": "speedyapply",
+   "url": "https://lifeattiktok.com/search/7670839752644233525",
+   "first_seen": "2026-08-11T13:38:33Z"
   },
   {
    "tier": "A",
@@ -11120,18 +10892,6 @@
   {
    "tier": "B",
    "track": "swe",
-   "company": "Belvedere Trading",
-   "title": "Quantitative Trading Intern - Summer 2027",
-   "location": "Chicago, Illinois",
-   "season": "Summer 2027",
-   "sponsorship": "unknown",
-   "source": "zshah101",
-   "url": "https://jobs.lever.co/belvederetrading/cbde47db-c60b-4339-a8f4-a8e4f30505ab",
-   "first_seen": "2026-08-07T18:28:06Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
    "company": "Benchling",
    "title": "Software Engineer, Intern (Summer 2027)",
    "location": "San Francisco, CA",
@@ -12909,7 +12669,7 @@
    "tier": "B",
    "track": "swe",
    "company": "CARIAD",
-   "title": "Contract - Intern Engineer, I VLA Triage &  Infrastructure Optimization",
+   "title": "Contract - Intern Engineer, I VLA Triage &  Infrastructure Optimization / \u200bNo Relocation Assistance, Must Be Able To Start Right Away",
    "location": "Mountain View, CA",
    "season": "Not stated",
    "sponsorship": "unknown",
@@ -17416,18 +17176,6 @@
    "source": "zshah101",
    "url": "https://job-boards.greenhouse.io/flowtraders/jobs/8047166",
    "first_seen": "2026-07-17T02:04:04Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
-   "company": "Formulary Financial",
-   "title": "Software Engineering Intern",
-   "location": "New York City (4 days on-site)",
-   "season": "Summer 2027",
-   "sponsorship": "no-sponsorship",
-   "source": "zshah101",
-   "url": "https://jobs.ashbyhq.com/formulary/bbc4fef5-3cff-4879-89bc-65aba1214b04",
-   "first_seen": "2026-11-11T22:45:18Z"
   },
   {
    "tier": "B",
@@ -23973,18 +23721,6 @@
    "tier": "B",
    "track": "swe",
    "company": "Lyft",
-   "title": "Software Engineer Intern, Backend (Summer 2027 - SF)",
-   "location": "San Francisco, CA",
-   "season": "Summer 2027",
-   "sponsorship": "unknown",
-   "source": "zshah101",
-   "url": "https://app.careerpuck.com/job-board/lyft/job/8767726002?gh_jid=8767726002",
-   "first_seen": "2026-09-11T19:41:29Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
-   "company": "Lyft",
    "title": "Applied Scientist Intern (Summer 2027)",
    "location": "San Francisco, CA",
    "season": "Summer 2027",
@@ -24279,18 +24015,6 @@
    "sponsorship": "Other",
    "source": "simplify",
    "url": "https://manulife.wd3.myworkdayjobs.com/en-US/MFCJH_adminJobs/job/Toronto-Ontario/Winter-Co-op-2027---Software-Engineering_JR26081663-1",
-   "first_seen": "2026-10-26T18:56:03Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
-   "company": "Manulife Financial",
-   "title": "Software Engineering Co-op",
-   "location": "Toronto, ON, Canada",
-   "season": "Winter 2027",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://manulife.wd3.myworkdayjobs.com/en-US/MFCJH_adminJobs/job/Toronto-Ontario/Winter-Co-op-2027---Software-Engineering--8-Months-_JR26081664-1",
    "first_seen": "2026-10-26T18:56:03Z"
   },
   {
@@ -24952,18 +24676,6 @@
    "source": "simplify",
    "url": "https://careers.medpace.com/jobs/13130?icims=1&lang=en-us",
    "first_seen": "2026-11-20T11:45:17Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
-   "company": "Merck",
-   "title": "Future Talent Program Co-op - Patient Data Learning",
-   "location": "Cambridge, MA",
-   "season": "Winter 2027, Spring 2027, Summer 2027, Winter 2028",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://msd.wd5.myworkdayjobs.com/searchjobs/job/USA---Massachusetts---Cambridge-320-Bent-Street/XMLNAME-2027-Future-Talent-Program---Patient-Data-Learning---Co-op_R424526",
-   "first_seen": "2026-11-03T01:14:25Z"
   },
   {
    "tier": "B",
@@ -28132,18 +27844,6 @@
    "source": "zshah101",
    "url": "https://jobs.lever.co/palantir/cd64bcd4-50bb-4aeb-a135-4e0487ffd312",
    "first_seen": "2026-11-05T22:27:01Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
-   "company": "Palantir",
-   "title": "Software Engineer, Internship - Query Engines",
-   "location": "New York, NY",
-   "season": "Not stated",
-   "sponsorship": "unknown",
-   "source": "zshah101",
-   "url": "https://jobs.lever.co/palantir/da774f81-c98c-4dcf-9b9c-949fd7d90a13",
-   "first_seen": "2026-10-20T01:32:45Z"
   },
   {
    "tier": "B",
@@ -32013,18 +31713,6 @@
    "tier": "B",
    "track": "swe",
    "company": "Samsung",
-   "title": "Intern, Power-Thermal Simulation Software Engineer",
-   "location": "San Jose, California, United States",
-   "season": "Not stated",
-   "sponsorship": "unknown",
-   "source": "zshah101",
-   "url": "https://job-boards.greenhouse.io/samsungsemiconductor/jobs/8046795003",
-   "first_seen": "2026-10-28T01:41:27Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
-   "company": "Samsung",
    "title": "Intern, Systems Software Engineering",
    "location": "San Jose, California, United States",
    "season": "Not stated",
@@ -32601,42 +32289,6 @@
    "tier": "B",
    "track": "swe",
    "company": "ServiceNow",
-   "title": "Security Engineer Intern",
-   "location": "Kirkland, Washington, United States",
-   "season": "Not stated",
-   "sponsorship": "unknown",
-   "source": "zshah101",
-   "url": "https://jobs.smartrecruiters.com/ServiceNow/744000161592679",
-   "first_seen": "2026-11-14T17:15:16Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
-   "company": "ServiceNow",
-   "title": "AI Identity Intern",
-   "location": "Kirkland, Washington, United States",
-   "season": "Not stated",
-   "sponsorship": "unknown",
-   "source": "zshah101",
-   "url": "https://jobs.smartrecruiters.com/ServiceNow/744000161594249",
-   "first_seen": "2026-11-14T17:15:16Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
-   "company": "ServiceNow",
-   "title": "Security Software Engineer Intern",
-   "location": "Kirkland, Washington, United States",
-   "season": "Not stated",
-   "sponsorship": "unknown",
-   "source": "zshah101",
-   "url": "https://jobs.smartrecruiters.com/ServiceNow/744000162827365",
-   "first_seen": "2026-11-21T00:15:23Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
-   "company": "ServiceNow",
    "title": "Assoc AI Engineering - Cloud Security Automation Intern",
    "location": "Santa Clara, CA",
    "season": "",
@@ -32668,18 +32320,6 @@
    "source": "speedyapply",
    "url": "https://jobs.smartrecruiters.com/ServiceNow/744000155345889-ai-engineering-assoc-software-engineer-internships-summer-2027-bachelors-?oga=true",
    "first_seen": "2026-10-14T18:13:19Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
-   "company": "ServiceNow",
-   "title": "Assoc AI Engineering (Cloud Security Automation) Intern",
-   "location": "Santa Clara, CALIFORNIA, United States",
-   "season": "Not stated",
-   "sponsorship": "unknown",
-   "source": "zshah101",
-   "url": "https://jobs.smartrecruiters.com/ServiceNow/744000161209600",
-   "first_seen": "2026-11-12T03:45:16Z"
   },
   {
    "tier": "B",
@@ -35367,18 +35007,6 @@
    "sponsorship": "Other",
    "source": "simplify",
    "url": "https://lifeattiktok.com/search/7673361736079329541",
-   "first_seen": "2026-10-26T18:56:03Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
-   "company": "TikTok",
-   "title": "Ecosystem Analyst Intern - TikTok LIVE",
-   "location": "LA",
-   "season": "Summer 2027",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://lifeattiktok.com/search/7678985103851407669",
    "first_seen": "2026-10-26T18:56:03Z"
   },
   {
