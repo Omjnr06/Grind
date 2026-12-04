@@ -1,7 +1,7 @@
 {
- "generated_at": "2026-12-04T03:30:19Z",
+ "generated_at": "2026-12-04T03:45:17Z",
  "counts": {
-  "target": 574,
+  "target": 575,
   "relevant": 2619
  },
  "roles": [
@@ -6520,6 +6520,18 @@
    "source": "simplify",
    "url": "https://lifeattiktok.com/search/7712474642816764213",
    "first_seen": "2026-12-01T12:15:16Z"
+  },
+  {
+   "tier": "A",
+   "track": "swe",
+   "company": "TikTok",
+   "title": "Eco & Social Creation Project Intern",
+   "location": "San Jose, CA",
+   "season": "Winter 2027",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://lifeattiktok.com/search/7715237361527572741",
+   "first_seen": "2026-12-04T03:45:17Z"
   },
   {
    "tier": "A",
