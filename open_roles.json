@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-04T02:30:25Z",
+ "generated_at": "2026-12-04T02:45:17Z",
  "counts": {
-  "target": 573,
-  "relevant": 2618
+  "target": 574,
+  "relevant": 2619
  },
  "roles": [
   {
@@ -4000,6 +4000,18 @@
    "source": "vanshb03",
    "url": "https://go.vansh.nyc/G",
    "first_seen": "2026-10-25T11:51:52Z"
+  },
+  {
+   "tier": "A",
+   "track": "swe",
+   "company": "Tesla",
+   "title": "Software Engineer Intern - Robotaxi",
+   "location": "Austin, TX",
+   "season": "Summer 2027",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://www.tesla.com/careers/search/job/291830",
+   "first_seen": "2026-12-04T02:45:17Z"
   },
   {
    "tier": "A",
@@ -19672,6 +19684,18 @@
    "source": "simplify",
    "url": "https://hpe.wd5.myworkdayjobs.com/jobsathpe/job/Milpitas-California-United-States-of-America/HPE-Labs---AI-Enablement-Intern_1217939",
    "first_seen": "2026-11-28T02:15:16Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Hewlett Packard Enterprise",
+   "title": "Research Associate Intern",
+   "location": "Milpitas, CA",
+   "season": "",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://hpe.wd5.myworkdayjobs.com/jobsathpe/job/Milpitas-California-United-States-of-America/HPE-Labs-Research-Associate-Intern_1219930",
+   "first_seen": "2026-12-04T02:45:17Z"
   },
   {
    "tier": "B",
