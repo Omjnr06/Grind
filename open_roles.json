@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-04T16:30:22Z",
+ "generated_at": "2026-12-04T16:45:16Z",
  "counts": {
   "target": 487,
-  "relevant": 2591
+  "relevant": 2594
  },
  "roles": [
   {
@@ -10317,6 +10317,18 @@
    "tier": "B",
    "track": "swe",
    "company": "BlackRock",
+   "title": "Quantitative Master's Intern - Investments - Quantitative Investing",
+   "location": "London, UK",
+   "season": "Summer 2027",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://blackrock.wd1.myworkdayjobs.com/en-US/BlackRock_Professional/job/London-Greater-London/XMLNAME-2027-Quantitative-Masters-Internship-Programme---Investments---Quantitative-Investing---London_R266465",
+   "first_seen": "2026-10-26T18:56:03Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "BlackRock",
    "title": "Summer Internship Program, AMERS (all tracks)",
    "location": "New York, NY (multiple US)",
    "season": "",
@@ -15472,6 +15484,18 @@
    "source": "vanshb03",
    "url": "https://go.vansh.nyc/1mr",
    "first_seen": "2026-11-07T22:41:38Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Entrust",
+   "title": "Applied Science Intern",
+   "location": "London, UK",
+   "season": "",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://entrust.wd1.myworkdayjobs.com/entrustcareers/job/United-Kingdom---London-Onfido/Applied-Science-Intern---London--UK_R004524",
+   "first_seen": "2026-12-04T16:45:16Z"
   },
   {
    "tier": "B",
@@ -24652,6 +24676,18 @@
    "source": "vanshb03",
    "url": "https://go.vansh.nyc/13e",
    "first_seen": "2026-11-01T06:30:48Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Molina Healthcare",
+   "title": "Electronic Data Interchange Intern",
+   "location": "Remote in USA",
+   "season": "Summer 2027",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://hckd.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/2040156",
+   "first_seen": "2026-11-06T17:01:11Z"
   },
   {
    "tier": "B",
