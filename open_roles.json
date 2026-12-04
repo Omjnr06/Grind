@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-04T18:30:20Z",
+ "generated_at": "2026-12-04T18:45:19Z",
  "counts": {
   "target": 486,
-  "relevant": 2586
+  "relevant": 2585
  },
  "roles": [
   {
@@ -36495,18 +36495,6 @@
    "sponsorship": "Other",
    "source": "vanshb03",
    "url": "https://go.vansh.nyc/Sk",
-   "first_seen": "2026-10-26T18:56:03Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
-   "company": "Zipline",
-   "title": "Software Systems Validation Intern",
-   "location": "South San Francisco, CA",
-   "season": "Summer",
-   "sponsorship": "Other",
-   "source": "vanshb03",
-   "url": "https://go.vansh.nyc/Sl",
    "first_seen": "2026-10-26T18:56:03Z"
   },
   {
