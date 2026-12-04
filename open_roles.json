@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-04T19:00:29Z",
+ "generated_at": "2026-12-04T19:15:17Z",
  "counts": {
   "target": 486,
-  "relevant": 2585
+  "relevant": 2584
  },
  "roles": [
   {
@@ -8583,18 +8583,6 @@
    "sponsorship": "Other",
    "source": "vanshb03",
    "url": "https://go.vansh.nyc/3f",
-   "first_seen": "2026-10-25T11:51:52Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
-   "company": "Aquatic Capital",
-   "title": "Software Engineer Intern",
-   "location": "Chicago, IL",
-   "season": "Summer",
-   "sponsorship": "Other",
-   "source": "vanshb03",
-   "url": "https://go.vansh.nyc/35",
    "first_seen": "2026-10-25T11:51:52Z"
   },
   {
@@ -31352,18 +31340,6 @@
   {
    "tier": "B",
    "track": "swe",
-   "company": "Seagate Technology",
-   "title": "Machine Learning for Corporate Strategy Intern",
-   "location": "Remote / United States",
-   "season": "Summer",
-   "sponsorship": "Other",
-   "source": "vanshb03",
-   "url": "https://go.vansh.nyc/Sr",
-   "first_seen": "2026-10-26T18:56:03Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
    "company": "SeatGeek",
    "title": "Software Engineer Intern",
    "location": "New York City, NY",
@@ -35968,6 +35944,18 @@
    "source": "vanshb03",
    "url": "https://go.vansh.nyc/4v",
    "first_seen": "2026-10-25T11:51:52Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Walmart",
+   "title": "Data Science & Data Analytics Intern, Last Mile Delivery",
+   "location": "San Francisco, CA / Remote / United States",
+   "season": "Summer",
+   "sponsorship": "Other",
+   "source": "vanshb03",
+   "url": "https://go.vansh.nyc/1sh",
+   "first_seen": "2026-11-10T23:45:16Z"
   },
   {
    "tier": "B",
