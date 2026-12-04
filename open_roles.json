@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-04T19:30:36Z",
+ "generated_at": "2026-12-04T19:45:30Z",
  "counts": {
   "target": 486,
-  "relevant": 2584
+  "relevant": 2583
  },
  "roles": [
   {
@@ -10264,18 +10264,6 @@
    "source": "simplify",
    "url": "https://birdseyeaccount.bamboohr.com/careers/286/",
    "first_seen": "2026-11-17T07:45:18Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
-   "company": "Blackberry",
-   "title": "Marketing Data & AI Analyst Intern",
-   "location": "Waterloo, ON, Canada",
-   "season": "Winter 2027",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://bb.wd3.myworkdayjobs.com/Student/job/Waterloo-Ontario/Marketing-Data---AI-Analyst-Student--Winter-2027-_20260327",
-   "first_seen": "2026-11-10T03:30:10Z"
   },
   {
    "tier": "B",
