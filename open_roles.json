@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-04T11:00:29Z",
+ "generated_at": "2026-12-04T11:15:25Z",
  "counts": {
   "target": 487,
-  "relevant": 2589
+  "relevant": 2590
  },
  "roles": [
   {
@@ -14096,6 +14096,18 @@
   {
    "tier": "B",
    "track": "swe",
+   "company": "Direct Agents",
+   "title": "AI Development Intern",
+   "location": "NYC",
+   "season": "",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://directagents.applytojob.com/apply/K9hKFnDITa/AI-Development-Intern",
+   "first_seen": "2026-12-01T23:45:17Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
    "company": "Direct Supply",
    "title": "AI Engineer Intern",
    "location": "Remote / United States",
@@ -16438,7 +16450,7 @@
    "track": "swe",
    "company": "Forterra",
    "title": "2027 Intern - Software",
-   "location": "East Palo Alto, CA",
+   "location": "Winter Park, FL / Durham, NC / East Palo Alto, CA / Clarksburg, MD / Arlington County, Arlington, VA",
    "season": "Summer 2027",
    "sponsorship": "unknown",
    "source": "zshah101",
@@ -34617,18 +34629,6 @@
    "tier": "B",
    "track": "swe",
    "company": "Toyota Research Institute",
-   "title": "Robotics Intern - Human-Robot Interaction",
-   "location": "Cambridge, MA",
-   "season": "",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://jobs.lever.co/tri/11da7518-14d4-4960-a3aa-57dc010f3642/apply",
-   "first_seen": "2026-11-06T02:41:14Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
-   "company": "Toyota Research Institute",
    "title": "Robotics Intern - World Action Models for Robot Policy",
    "location": "Cambridge, MA",
    "season": "",
@@ -34684,6 +34684,18 @@
    "source": "simplify",
    "url": "https://jobs.lever.co/tri/7f676d3c-6a86-4b00-a9fd-c1009035fe49/apply",
    "first_seen": "2026-11-18T00:15:18Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Toyota Research Institute",
+   "title": "Robotics Intern - Prototyping and Robotics Operations",
+   "location": "Cambridge, MA",
+   "season": "",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://jobs.lever.co/tri/b2bed6be-16bd-48ee-ba71-215307fa2ab8/apply",
+   "first_seen": "2026-11-18T16:15:32Z"
   },
   {
    "tier": "B",
