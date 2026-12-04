@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-04T17:30:22Z",
+ "generated_at": "2026-12-04T17:45:16Z",
  "counts": {
-  "target": 487,
-  "relevant": 2594
+  "target": 486,
+  "relevant": 2591
  },
  "roles": [
   {
@@ -4876,18 +4876,6 @@
    "source": "vanshb03",
    "url": "https://go.vansh.nyc/18x",
    "first_seen": "2026-08-20T13:25:29Z"
-  },
-  {
-   "tier": "A",
-   "track": "swe",
-   "company": "TikTok",
-   "title": "Software Engineer Intern, Recommendation Infra, Performance Efficiency",
-   "location": "Palo Alto, CA",
-   "season": "Summer",
-   "sponsorship": "Other",
-   "source": "vanshb03",
-   "url": "https://go.vansh.nyc/18s",
-   "first_seen": "2026-11-01T13:46:06Z"
   },
   {
    "tier": "A",
@@ -14560,18 +14548,6 @@
    "source": "simplify",
    "url": "https://draper.wd5.myworkdayjobs.com/Draper_Careers/job/Cambridge-MA/Simulation-Engineering-Intern--Summer-2027-_JR003181",
    "first_seen": "2026-11-28T03:15:17Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
-   "company": "DreamWorks Animation",
-   "title": "Audience Insights & Analytics Intern",
-   "location": "London, UK",
-   "season": "Summer 2027",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://jobs.smartrecruiters.com/NBCUniversal3/744000153373639",
-   "first_seen": "2026-10-26T18:56:03Z"
   },
   {
    "tier": "B",
@@ -28461,18 +28437,6 @@
    "tier": "B",
    "track": "swe",
    "company": "Proofpoint",
-   "title": "Software Engineer Intern - Agentic Security",
-   "location": "Sunnyvale, CA",
-   "season": "",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://proofpoint.wd5.myworkdayjobs.com/proofpointcareers/job/Sunnyvale-CA/Software-Engineering-Intern--Agentic-Security_R15072",
-   "first_seen": "2026-12-02T02:45:15Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
-   "company": "Proofpoint",
    "title": "AI GTM Engineer Intern - Marketing Intelligence",
    "location": "Sunnyvale, CA",
    "season": "Summer 2027",
@@ -30292,18 +30256,6 @@
    "source": "vanshb03",
    "url": "https://go.vansh.nyc/gv",
    "first_seen": "2026-10-25T11:51:52Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
-   "company": "Robert Bosch Venture Capital",
-   "title": "Vision-Language-Action Research Intern - Vision-Language-Action",
-   "location": "Sunnyvale, CA",
-   "season": "",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://jobs.smartrecruiters.com/BoschGroup/744000160212170",
-   "first_seen": "2026-11-06T17:01:11Z"
   },
   {
    "tier": "B",
