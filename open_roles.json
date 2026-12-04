@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-04T23:00:24Z",
+ "generated_at": "2026-12-04T23:12:22Z",
  "counts": {
   "target": 482,
-  "relevant": 2566
+  "relevant": 2565
  },
  "roles": [
   {
@@ -14128,18 +14128,6 @@
    "source": "simplify",
    "url": "https://careers.docusign.com/jobs/30587?icims=1&lang=en-us",
    "first_seen": "2026-11-07T01:52:47Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
-   "company": "Docusign",
-   "title": "Product Data Science Intern",
-   "location": "SF",
-   "season": "",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://careers.docusign.com/jobs/31092?icims=1&lang=en-us",
-   "first_seen": "2026-11-19T23:45:22Z"
   },
   {
    "tier": "B",
