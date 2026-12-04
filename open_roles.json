@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-04T15:00:27Z",
+ "generated_at": "2026-12-04T15:15:16Z",
  "counts": {
   "target": 487,
-  "relevant": 2586
+  "relevant": 2584
  },
  "roles": [
   {
@@ -17517,18 +17517,6 @@
    "tier": "B",
    "track": "swe",
    "company": "GIRO",
-   "title": "Software Development and Artificial Intelligence Intern",
-   "location": "Montreal, QC, Canada",
-   "season": "Winter 2027",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://giro.wd10.myworkdayjobs.com/GIRO/job/Montreal-Rosemont/Hiver-2027---Stagiaire-en-dveloppement-logiciel-et-intelligence-artificielle_R-100000321",
-   "first_seen": "2026-11-18T14:45:17Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
-   "company": "GIRO",
    "title": "Software Developer Intern - Algorithms and Operations Research",
    "location": "Montreal, QC, Canada",
    "season": "Winter 2027",
@@ -30688,18 +30676,6 @@
    "source": "zshah101",
    "url": "https://saabusa.wd1.myworkdayjobs.com/saab_careers/job/East-Syracuse-NY-Collamer/Software-Engineer-Co-Op--Summer-2027-_R-03264-1",
    "first_seen": "2026-09-14T23:27:18Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
-   "company": "Saab",
-   "title": "Software Engineering Co-Op (Summer 2027)",
-   "location": "East Syracuse, NY (Collamer)",
-   "season": "Summer 2027",
-   "sponsorship": "citizens-only",
-   "source": "zshah101",
-   "url": "https://saabusa.wd1.myworkdayjobs.com/saab_careers/job/East-Syracuse-NY-Collamer/Software-Engineering-Co-Op--Summer-2027-_R-03237-1",
-   "first_seen": "2026-09-03T17:12:09Z"
   },
   {
    "tier": "B",
