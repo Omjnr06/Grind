@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-03T23:45:25Z",
+ "generated_at": "2026-12-04T00:00:37Z",
  "counts": {
   "target": 572,
   "relevant": 2611
@@ -19497,6 +19497,18 @@
    "tier": "B",
    "track": "swe",
    "company": "Hewlett Packard (HP)",
+   "title": "Performance Engineering Co-op",
+   "location": "Mountain View, CA",
+   "season": "Summer",
+   "sponsorship": "Other",
+   "source": "vanshb03",
+   "url": "https://go.vansh.nyc/1rR",
+   "first_seen": "2026-11-10T21:39:27Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Hewlett Packard (HP)",
    "title": "Software Engineering Intern, AIML Platform",
    "location": "San Francisco, CA",
    "season": "Summer",
@@ -19864,18 +19876,6 @@
    "source": "vanshb03",
    "url": "https://go.vansh.nyc/1kr",
    "first_seen": "2026-11-06T17:01:11Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
-   "company": "Hitachi",
-   "title": "DevOps Analyst Intern",
-   "location": "Toronto, Canada",
-   "season": "Winter",
-   "sponsorship": "Other",
-   "source": "vanshb03",
-   "url": "https://go.vansh.nyc/1ro",
-   "first_seen": "2026-11-10T18:50:36Z"
   },
   {
    "tier": "B",
