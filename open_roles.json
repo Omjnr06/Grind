@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-04T15:30:23Z",
+ "generated_at": "2026-12-04T15:45:16Z",
  "counts": {
   "target": 487,
-  "relevant": 2584
+  "relevant": 2587
  },
  "roles": [
   {
@@ -11864,6 +11864,30 @@
   {
    "tier": "B",
    "track": "swe",
+   "company": "CareBridge",
+   "title": "Engineering Intern",
+   "location": "Indianapolis, IN / Richmond, VA / Chicago, IL / Mason, OH / Atlanta, GA",
+   "season": "Summer 2027",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://elevancehealth.wd1.myworkdayjobs.com/ANT/job/GA-ATLANTA-740-W-PEACHTREE-ST-NW/Engineering-Undergraduate-Intern---Summer-2027_JR209081-2",
+   "first_seen": "2026-12-04T15:45:16Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "CareBridge",
+   "title": "Engineering Graduate Intern",
+   "location": "Indianapolis, IN / Richmond, VA / Chicago, IL / Mason, OH / Atlanta, GA",
+   "season": "Summer 2027",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://elevancehealth.wd1.myworkdayjobs.com/ANT/job/GA-ATLANTA-740-W-PEACHTREE-ST-NW/Engineering-Graduate-Intern---Summer-2027_JR209082-2",
+   "first_seen": "2026-12-04T15:45:16Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
    "company": "CareSource",
    "title": "2027 Summer Internship Program - Software Engineer",
    "location": "Remote",
@@ -15088,6 +15112,18 @@
    "source": "simplify",
    "url": "https://jobs.lever.co/ekimetrics/8df1a768-c6b0-4082-9c41-b3171c0fb548/apply",
    "first_seen": "2026-10-26T18:56:03Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Ekimetrics",
+   "title": "Data Science & Marketing Effectiveness Intern - 6 Months",
+   "location": "London, UK",
+   "season": "Summer 2027",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://jobs.lever.co/ekimetrics/f7aff57b-db01-4101-8c13-354cb17def1b/apply",
+   "first_seen": "2026-12-04T15:45:16Z"
   },
   {
    "tier": "B",
