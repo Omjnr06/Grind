@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-04T04:00:24Z",
+ "generated_at": "2026-12-04T04:15:21Z",
  "counts": {
   "target": 575,
-  "relevant": 2619
+  "relevant": 2618
  },
  "roles": [
   {
@@ -26224,18 +26224,6 @@
    "source": "sndsh404",
    "url": "https://www.workatastartup.com/jobs/94647",
    "first_seen": "2026-07-17T02:04:04Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
-   "company": "Nasdaq",
-   "title": "Back End Software Developer Co-op",
-   "location": "Toronto, Canada",
-   "season": "Winter",
-   "sponsorship": "Other",
-   "source": "vanshb03",
-   "url": "https://go.vansh.nyc/1wb",
-   "first_seen": "2026-11-12T08:15:19Z"
   },
   {
    "tier": "B",
