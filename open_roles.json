@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-04T00:00:37Z",
+ "generated_at": "2026-12-04T00:15:17Z",
  "counts": {
-  "target": 572,
-  "relevant": 2611
+  "target": 573,
+  "relevant": 2617
  },
  "roles": [
   {
@@ -3784,6 +3784,18 @@
    "source": "simplify",
    "url": "https://apply.careers.microsoft.com/careers/job/1970393557078228",
    "first_seen": "2026-12-01T11:45:16Z"
+  },
+  {
+   "tier": "A",
+   "track": "swe",
+   "company": "Microsoft",
+   "title": "Research Intern - AI for Digital Fabrication: Models, Materials and Machines",
+   "location": "Redmond, WA",
+   "season": "Summer 2027",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://apply.careers.microsoft.com/careers/job/1970393557114605",
+   "first_seen": "2026-12-04T00:15:17Z"
   },
   {
    "tier": "A",
@@ -14061,6 +14073,18 @@
    "tier": "B",
    "track": "swe",
    "company": "CME Group",
+   "title": "Data & Analytics Intern",
+   "location": "Chicago, IL",
+   "season": "Summer 2027",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://cmegroup.wd1.myworkdayjobs.com/en-US/cme_careers/job/Chicago---20-S-Wacker/Data---Analytics-Intern---Summer-2027_35094",
+   "first_seen": "2026-12-04T00:15:17Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "CME Group",
    "title": "Quantitative Data & AI Analytics Intern",
    "location": "NYC",
    "season": "",
@@ -18741,6 +18765,18 @@
    "tier": "B",
    "track": "swe",
    "company": "GlobalFoundries",
+   "title": "Commercial Data & Insights Intern",
+   "location": "Austin, TX / Santa Clara, CA",
+   "season": "Summer 2027",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://globalfoundries.wd1.myworkdayjobs.com/External/job/USA---Texas---Austin/Commercial-Data---Insights-Intern--Summer-2027-_JR-2604230",
+   "first_seen": "2026-12-04T00:15:17Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "GlobalFoundries",
    "title": "AI-Enabled Device Modeling Intern",
    "location": "Malta, NY",
    "season": "Summer 2027",
@@ -23179,6 +23215,18 @@
   },
   {
    "tier": "B",
+   "track": "swe",
+   "company": "Lazard",
+   "title": "AI Engineer Intern",
+   "location": "NYC",
+   "season": "Summer 2027",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://icbpjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/LazardProfessionalCareers/job/6606",
+   "first_seen": "2026-12-04T00:15:17Z"
+  },
+  {
+   "tier": "B",
    "track": "pm",
    "company": "Legrand",
    "title": "Product Management Intern",
@@ -26836,18 +26884,6 @@
    "source": "zshah101",
    "url": "https://ngc.wd1.myworkdayjobs.com/Northrop_Grumman_External_Site/job/United-States-California-Sunnyvale/Engineering-Software-and-Analysis-Intern_R10258772",
    "first_seen": "2026-11-03T01:14:25Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
-   "company": "NorthStar Earth & Space",
-   "title": "Research Intern - AI for Earth Observation",
-   "location": "Montreal, QC, Canada",
-   "season": "Winter 2028",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://northstarearthandspace.bamboohr.com/careers/117/",
-   "first_seen": "2026-11-17T08:15:20Z"
   },
   {
    "tier": "B",
@@ -31690,6 +31726,18 @@
    "track": "swe",
    "company": "RTX",
    "title": "Software Engineer Co-op",
+   "location": "Remote in USA",
+   "season": "",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-TX-RICHARDSON-C17--1717-Cityline-Dr--CITYLINE-C17/Part-Time-Co-op---Software-Engineer---Remote-_01893003",
+   "first_seen": "2026-12-04T00:15:17Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "RTX",
+   "title": "Software Engineer Co-op",
    "location": "Remote in USA / Richardson, TX",
    "season": "",
    "sponsorship": "Other",
@@ -34616,6 +34664,18 @@
   {
    "tier": "B",
    "track": "swe",
+   "company": "TerraByte Green",
+   "title": "AI Engineering Intern",
+   "location": "Vancouver, Canada",
+   "season": "Summer",
+   "sponsorship": "Other",
+   "source": "vanshb03",
+   "url": "https://go.vansh.nyc/1ry",
+   "first_seen": "2026-11-10T18:50:36Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
    "company": "Terranova",
    "title": "Software Engineering Intern",
    "location": "Berkeley, CA",
@@ -35992,6 +36052,18 @@
    "source": "simplify",
    "url": "https://jobs.lever.co/tri/7f676d3c-6a86-4b00-a9fd-c1009035fe49/apply",
    "first_seen": "2026-11-18T00:15:18Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Toyota Research Institute",
+   "title": "Robotics Intern - Tactile Sensing",
+   "location": "Cambridge, MA",
+   "season": "",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://jobs.lever.co/tri/11f5b186-4016-43b8-b180-12ec70f95149/apply",
+   "first_seen": "2026-12-04T00:15:17Z"
   },
   {
    "tier": "B",
@@ -37660,6 +37732,18 @@
    "source": "zshah101",
    "url": "https://emit.fa.ca3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/97952",
    "first_seen": "2026-10-22T21:30:42Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "WSP",
+   "title": "Web Developer Intern",
+   "location": "Vancouver, BC, Canada",
+   "season": "Winter 2027",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://emit.fa.ca3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/100625",
+   "first_seen": "2026-12-04T00:15:17Z"
   },
   {
    "tier": "B",
