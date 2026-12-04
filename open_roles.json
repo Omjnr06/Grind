@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-04T14:45:17Z",
+ "generated_at": "2026-12-04T15:00:27Z",
  "counts": {
   "target": 487,
-  "relevant": 2587
+  "relevant": 2586
  },
  "roles": [
   {
@@ -381,6 +381,18 @@
    "tier": "A",
    "track": "swe",
    "company": "Amazon",
+   "title": "Software Engineering Intern",
+   "location": "San Francisco, California, USA",
+   "season": "Not stated",
+   "sponsorship": "unknown",
+   "source": "zshah101",
+   "url": "https://www.amazon.jobs/en/jobs/10619681/software-engineering-intern",
+   "first_seen": "2026-12-04T08:45:17Z"
+  },
+  {
+   "tier": "A",
+   "track": "swe",
+   "company": "Amazon",
    "title": "Software Developer Engineer Intern",
    "location": "San Jose, CA / San Jos\u00e9 Province, San Jos\u00e9, Costa Rica",
    "season": "",
@@ -736,18 +748,6 @@
    "source": "zshah101",
    "url": "https://www.amazon.jobs/en/jobs/10567914/software-development-engineer-intern-embedded-systems-summer-2027-usa",
    "first_seen": "2026-10-02T20:59:14Z"
-  },
-  {
-   "tier": "A",
-   "track": "swe",
-   "company": "Amazon",
-   "title": "Software Engineer Intern",
-   "location": "SF",
-   "season": "Winter 2027",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://amazon.jobs/en/jobs/10619681/software-engineering-intern",
-   "first_seen": "2026-12-04T08:45:17Z"
   },
   {
    "tier": "A",
@@ -9979,18 +9979,6 @@
   },
   {
    "tier": "B",
-   "track": "swe",
-   "company": "Bask Health",
-   "title": "Machine Learning Engineering Intern",
-   "location": "United States (Remote)",
-   "season": "Not stated",
-   "sponsorship": "unknown",
-   "source": "zshah101",
-   "url": "https://apply.workable.com/bask-health-1/j/71AEBBCADE/",
-   "first_seen": "2026-11-12T20:15:18Z"
-  },
-  {
-   "tier": "B",
    "track": "pm",
    "company": "Bask Health",
    "title": "AI Product Intern",
@@ -10036,6 +10024,18 @@
    "source": "zshah101",
    "url": "https://apply.workable.com/bask-health-1/j/E81C7F7D3B/",
    "first_seen": "2026-11-11T22:45:18Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Bask Health",
+   "title": "Machine Learning Engineering Intern",
+   "location": "United States; Spain; Brazil; Argentina; Egypt (Remote)",
+   "season": "Not stated",
+   "sponsorship": "unknown",
+   "source": "zshah101",
+   "url": "https://apply.workable.com/bask-health-1/j/71AEBBCADE/",
+   "first_seen": "2026-11-12T20:15:18Z"
   },
   {
    "tier": "B",
@@ -31336,18 +31336,6 @@
    "source": "simplify",
    "url": "https://jobs.ashbyhq.com/scout-ai/3b639e39-abd7-4a0c-9bea-e1cd0a72db99/application?embed=true",
    "first_seen": "2026-10-28T01:41:27Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
-   "company": "Scout Space",
-   "title": "Computer Vision (AI/ML) Engineering Intern (Summer 2027)",
-   "location": "Reston, VA - Remote",
-   "season": "Summer 2027",
-   "sponsorship": "citizens-only",
-   "source": "zshah101",
-   "url": "https://job-boards.greenhouse.io/scoutspace/jobs/5489231008",
-   "first_seen": "2026-11-19T15:45:18Z"
   },
   {
    "tier": "B",
