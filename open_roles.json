@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-04T21:30:21Z",
+ "generated_at": "2026-12-04T21:45:16Z",
  "counts": {
   "target": 482,
-  "relevant": 2568
+  "relevant": 2569
  },
  "roles": [
   {
@@ -15040,6 +15040,18 @@
    "source": "simplify",
    "url": "https://elevancehealth.wd1.myworkdayjobs.com/ELV-ET/job/IL-CHICAGO-8600-W-BRYN-MAWR-AVE-10th--11th-FL/Undergraduate-Clinical-Analytics-Intern--Summer-2027_JR210774",
    "first_seen": "2026-11-28T02:15:16Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Elire",
+   "title": "AI Data Science Consulting Intern - Knowledge Graphs & Enterprise Data",
+   "location": "Remote / United States / Minneapolis, MN",
+   "season": "Summer",
+   "sponsorship": "Other",
+   "source": "vanshb03",
+   "url": "https://go.vansh.nyc/1sV",
+   "first_seen": "2026-11-11T06:00:24Z"
   },
   {
    "tier": "B",
