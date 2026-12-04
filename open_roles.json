@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-04T22:00:31Z",
+ "generated_at": "2026-12-04T22:15:18Z",
  "counts": {
   "target": 482,
   "relevant": 2569
@@ -10684,6 +10684,18 @@
    "source": "zshah101",
    "url": "https://bah.wd1.myworkdayjobs.com/bah_jobs/job/Rome-NY/University--2027-Summer-Games-Software-Developer-Intern_R0248141",
    "first_seen": "2026-08-28T23:00:57Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Booz Allen Hamilton",
+   "title": "Data Scientist Intern",
+   "location": "Remote / United States",
+   "season": "Spring",
+   "sponsorship": "Other",
+   "source": "vanshb03",
+   "url": "https://go.vansh.nyc/1sy",
+   "first_seen": "2026-11-11T00:45:17Z"
   },
   {
    "tier": "B",
@@ -34456,18 +34468,6 @@
    "source": "speedyapply_intl",
    "url": "https://job-boards.greenhouse.io/trace3/jobs/8329225?gh_jid=8329225",
    "first_seen": "2026-10-28T19:32:41Z"
-  },
-  {
-   "tier": "B",
-   "track": "pm",
-   "company": "Trade Republic",
-   "title": "Product Operations Intern",
-   "location": "London, UK",
-   "season": "",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://traderepublic.com/en-de/about?jobId=8218005003&gh_jid=8218005003",
-   "first_seen": "2026-12-01T23:45:17Z"
   },
   {
    "tier": "B",
