@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-04T18:00:38Z",
+ "generated_at": "2026-12-04T18:15:18Z",
  "counts": {
   "target": 486,
-  "relevant": 2591
+  "relevant": 2586
  },
  "roles": [
   {
@@ -12969,6 +12969,18 @@
    "tier": "B",
    "track": "swe",
    "company": "Clio",
+   "title": "Software Developer - Co-op",
+   "location": "Toronto, Canada +1",
+   "season": "",
+   "sponsorship": "",
+   "source": "speedyapply_intl",
+   "url": "https://clio.wd3.myworkdayjobs.com/en-US/cliocareersite/job/Toronto/Software-Developer--Co-op_REQ-1577",
+   "first_seen": "2026-07-17T02:04:04Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Clio",
    "title": "Software Developer Co-op",
    "location": "Toronto, Canada / Vancouver, Canada / Calgary, Canada",
    "season": "Winter",
@@ -12976,18 +12988,6 @@
    "source": "vanshb03",
    "url": "https://go.vansh.nyc/1co",
    "first_seen": "2026-11-03T07:55:26Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
-   "company": "Clio",
-   "title": "Software Developer Co-op",
-   "location": "Toronto, ON, Canada / Calgary, AB, Canada / Vancouver, BC, Canada",
-   "season": "Fall 2026, Winter 2026, Spring 2027",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://clio.wd3.myworkdayjobs.com/en-US/ClioCareerSite/job/Toronto/Software-Developer--Co-op_REQ-1577",
-   "first_seen": "2026-07-17T02:04:04Z"
   },
   {
    "tier": "B",
@@ -16156,18 +16156,6 @@
    "source": "zshah101",
    "url": "https://boards.greenhouse.io/faire/jobs/8870975002?gh_jid=8870975002",
    "first_seen": "2026-10-10T00:00:32Z"
-  },
-  {
-   "tier": "B",
-   "track": "pm",
-   "company": "Fanatics",
-   "title": "Product Intern",
-   "location": "London, UK",
-   "season": "Summer 2027",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://job-boards.greenhouse.io/fanaticscollectibles/jobs/4510585009",
-   "first_seen": "2026-11-18T11:45:24Z"
   },
   {
    "tier": "B",
@@ -22360,18 +22348,6 @@
    "source": "simplify",
    "url": "https://leonardocompany.wd3.myworkdayjobs.com/LeonardoCareerSite/job/GB---Luton---Cap-Green-300/Industrial-Placement-Software-Engineer_R0032981",
    "first_seen": "2026-10-26T18:56:03Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
-   "company": "Lettuce Entertain You",
-   "title": "Lettuce Corporate Intern - Marketing Analytics",
-   "location": "Chicago, IL",
-   "season": "Summer 2027",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://careers-leye.icims.com/jobs/3562/job?mobile=true&needsRedirect=false",
-   "first_seen": "2026-12-01T23:45:17Z"
   },
   {
    "tier": "B",
@@ -30669,30 +30645,6 @@
    "tier": "B",
    "track": "swe",
    "company": "Runna",
-   "title": "Full Stack Engineer Intern - Growth",
-   "location": "London, UK",
-   "season": "",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://jobs.ashbyhq.com/runna/0ec22638-34d3-405f-b8d4-418bd9db21a1/application?embed=true",
-   "first_seen": "2026-11-24T00:15:19Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
-   "company": "Runna",
-   "title": "AI Engineer Intern",
-   "location": "London, UK",
-   "season": "",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://jobs.ashbyhq.com/runna/59bd8bad-51db-4ac3-b557-ff65b6dbb56f/application?embed=true",
-   "first_seen": "2026-11-24T00:15:19Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
-   "company": "Runna",
    "title": "Full Stack Engineer Intern - Core App",
    "location": "London, United Kingdom",
    "season": "",
@@ -30736,18 +30688,6 @@
    "source": "zshah101",
    "url": "https://saabusa.wd1.myworkdayjobs.com/saab_careers/job/East-Syracuse-NY-Collamer/Co-Op--Information-Security--Spring---Summer-2027-_R-03409-1",
    "first_seen": "2026-11-04T21:37:26Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
-   "company": "Saab",
-   "title": "Software Engineer Co-Op (Summer 2027)",
-   "location": "East Syracuse, NY (Collamer)",
-   "season": "Summer 2027",
-   "sponsorship": "citizens-only",
-   "source": "zshah101",
-   "url": "https://saabusa.wd1.myworkdayjobs.com/saab_careers/job/East-Syracuse-NY-Collamer/Software-Engineer-Co-Op--Summer-2027-_R-03264-1",
-   "first_seen": "2026-09-14T23:27:18Z"
   },
   {
    "tier": "B",
