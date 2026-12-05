@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-05T13:00:24Z",
+ "generated_at": "2026-12-05T13:15:15Z",
  "counts": {
   "target": 577,
-  "relevant": 2593
+  "relevant": 2594
  },
  "roles": [
   {
@@ -31804,6 +31804,18 @@
    "source": "vanshb03",
    "url": "https://go.vansh.nyc/1oi",
    "first_seen": "2026-11-09T21:03:13Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "SageSure",
+   "title": "Data Operations Engineer Intern",
+   "location": "Jersey City, NJ / Cheshire, CT",
+   "season": "Summer",
+   "sponsorship": "Other",
+   "source": "vanshb03",
+   "url": "https://go.vansh.nyc/1tc",
+   "first_seen": "2026-11-11T06:00:24Z"
   },
   {
    "tier": "B",
