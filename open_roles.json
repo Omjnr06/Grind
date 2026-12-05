@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-05T02:30:24Z",
+ "generated_at": "2026-12-05T02:45:18Z",
  "counts": {
   "target": 577,
-  "relevant": 2595
+  "relevant": 2598
  },
  "roles": [
   {
@@ -9448,6 +9448,18 @@
    "source": "simplify",
    "url": "https://amat.wd1.myworkdayjobs.com/External/job/Santa-ClaraCA/Summer-2027-Data-Finance-Analyst-Intern--Bachelor-s--Santa-Clara--CA-_R2626652",
    "first_seen": "2026-11-28T01:45:15Z"
+  },
+  {
+   "tier": "B",
+   "track": "pm",
+   "company": "Applied Materials",
+   "title": "Product Line Management Intern",
+   "location": "Santa Clara, CA",
+   "season": "Summer 2027",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://amat.wd1.myworkdayjobs.com/External/job/Santa-ClaraCA/Summer-2027-Product-Line-Management-Intern--Bachelor-s--Santa-Clara--CA-_R2632872",
+   "first_seen": "2026-12-05T02:45:18Z"
   },
   {
    "tier": "B",
@@ -33092,6 +33104,18 @@
   {
    "tier": "B",
    "track": "swe",
+   "company": "Snap",
+   "title": "Research Intern",
+   "location": "Bellevue, WA",
+   "season": "Summer 2027",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://wd1.myworkdaysite.com/recruiting/snapchat/snap/job/Bellevue-Washington/Research-Intern---UMAP-2027_R0047689",
+   "first_seen": "2026-12-05T02:45:18Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
    "company": "Snorkel AI",
    "title": "Research Internship \u2014 Human AI Systems",
    "location": "San Francisco, CA (Hybrid)",
@@ -34252,6 +34276,18 @@
    "source": "simplify",
    "url": "https://tencent.wd1.myworkdayjobs.com/Tencent_Careers/job/US-California-Palo-Alto/Hunyuan-Multimodal-Algorithm-Researcher-Intern-Omni-Modal---_R107051",
    "first_seen": "2026-10-31T13:53:54Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Tencent",
+   "title": "Large Model Algorithm Researcher Intern",
+   "location": "Palo Alto, CA",
+   "season": "",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://tencent.wd1.myworkdayjobs.com/OA_Huoshui_Platform/job/US-California-Palo-Alto/Large-Model-Algorithm-Researcher-Intern_R108458",
+   "first_seen": "2026-12-05T02:45:18Z"
   },
   {
    "tier": "B",
