@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-05T03:00:27Z",
+ "generated_at": "2026-12-05T03:15:17Z",
  "counts": {
   "target": 577,
-  "relevant": 2598
+  "relevant": 2601
  },
  "roles": [
   {
@@ -16545,6 +16545,18 @@
    "tier": "B",
    "track": "swe",
    "company": "Epic Games",
+   "title": "Data Science Intern",
+   "location": "Manchester, NH",
+   "season": "Summer",
+   "sponsorship": "Other",
+   "source": "vanshb03",
+   "url": "https://go.vansh.nyc/1t5",
+   "first_seen": "2026-11-11T06:00:24Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Epic Games",
    "title": "Machine Learning Research Intern",
    "location": "Montreal, Canada",
    "season": "Summer",
@@ -27153,6 +27165,18 @@
    "tier": "B",
    "track": "swe",
    "company": "NVIDIA",
+   "title": "Agentic AI Engineer Intern - Summer 2027",
+   "location": "Canada / Santa Clara, CA / United States",
+   "season": "Summer 2027",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Agentic-AI-Engineer-Intern---Summer-2027_JR2028524",
+   "first_seen": "2026-12-05T03:15:17Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "NVIDIA",
    "title": "Software Engineering Intern, AI Agents & Backend Infrastructure",
    "location": "New York, NY",
    "season": "Summer",
@@ -37192,6 +37216,18 @@
    "source": "vanshb03",
    "url": "https://go.vansh.nyc/4v",
    "first_seen": "2026-10-25T11:51:52Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Walmart",
+   "title": "Software Engineer 2 Intern",
+   "location": "Bentonville, AR / Bellevue, WA / Sunnyvale, CA",
+   "season": "Summer 2027",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/USA-ISD-Office---DGTC-AR-BENTONVILLE-Home-Office/Summer-2027-Intern---Software-Engineer-II_R-2630029-1",
+   "first_seen": "2026-10-26T18:56:03Z"
   },
   {
    "tier": "B",
