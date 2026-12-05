@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-05T09:30:20Z",
+ "generated_at": "2026-12-05T09:45:18Z",
  "counts": {
   "target": 577,
-  "relevant": 2600
+  "relevant": 2599
  },
  "roles": [
   {
@@ -13823,10 +13823,10 @@
    "company": "Citco",
    "title": "Software Engineer Intern",
    "location": "Toronto, ON, Canada",
-   "season": "",
+   "season": "Summer",
    "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://fa-euxc-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/18964",
+   "source": "vanshb03",
+   "url": "https://go.vansh.nyc/ca",
    "first_seen": "2026-10-20T23:14:58Z"
   },
   {
@@ -15603,18 +15603,6 @@
    "sponsorship": "Other",
    "source": "simplify",
    "url": "https://jobs.smartrecruiters.com/NBCUniversal3/744000160652809",
-   "first_seen": "2026-11-10T03:30:10Z"
-  },
-  {
-   "tier": "B",
-   "track": "pm",
-   "company": "DreamWorks Animation",
-   "title": "Advertising & Partnerships: Ad Products Intern",
-   "location": "NYC",
-   "season": "Summer 2027",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://jobs.smartrecruiters.com/NBCUniversal3/744000160686479",
    "first_seen": "2026-11-10T03:30:10Z"
   },
   {
