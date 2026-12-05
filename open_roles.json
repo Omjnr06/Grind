@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-05T07:30:20Z",
+ "generated_at": "2026-12-05T07:45:16Z",
  "counts": {
   "target": 577,
-  "relevant": 2599
+  "relevant": 2600
  },
  "roles": [
   {
@@ -29476,6 +29476,18 @@
    "source": "simplify",
    "url": "https://jobs.ashbyhq.com/pramaana-labs/83f179da-9bc8-4146-b217-817b79e78fa0/application?embed=true",
    "first_seen": "2026-10-28T07:24:11Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Preference Model",
+   "title": "Research Fellow - Alignment & Safety",
+   "location": "SF",
+   "season": "Winter 2027, Summer 2027",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://jobs.ashbyhq.com/Preference-Model/07bb70fd-6851-4991-9f09-266a4eb44fa4/application?embed=true",
+   "first_seen": "2026-12-05T07:45:16Z"
   },
   {
    "tier": "B",
