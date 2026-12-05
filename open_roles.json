@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-05T05:00:23Z",
+ "generated_at": "2026-12-05T05:15:17Z",
  "counts": {
   "target": 577,
   "relevant": 2600
@@ -37509,18 +37509,6 @@
    "tier": "B",
    "track": "swe",
    "company": "William Blair",
-   "title": "Agentic AI Development Intern",
-   "location": "Chicago, IL",
-   "season": "Summer",
-   "sponsorship": "Other",
-   "source": "vanshb03",
-   "url": "https://go.vansh.nyc/1t8",
-   "first_seen": "2026-11-11T06:00:24Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
-   "company": "William Blair",
    "title": "Software Engineering Intern - Wit",
    "location": "Chicago, IL",
    "season": "Summer 2027",
@@ -37528,6 +37516,18 @@
    "source": "simplify",
    "url": "https://www.williamblair.com/Careers/job-description?gh_jid=5242287007",
    "first_seen": "2026-10-26T18:56:03Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "William Blair",
+   "title": "Agentic AI Development Intern",
+   "location": "New York, NY",
+   "season": "Summer",
+   "sponsorship": "Other",
+   "source": "vanshb03",
+   "url": "https://go.vansh.nyc/1t8",
+   "first_seen": "2026-11-11T06:00:24Z"
   },
   {
    "tier": "B",
