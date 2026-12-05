@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-05T23:30:20Z",
+ "generated_at": "2026-12-05T23:45:18Z",
  "counts": {
   "target": 577,
-  "relevant": 2582
+  "relevant": 2583
  },
  "roles": [
   {
@@ -22780,6 +22780,18 @@
    "source": "simplify",
    "url": "https://kla.wd1.myworkdayjobs.com/Search/job/Milpitas-CA/Computer-Vision---Algorithm-Engineering-Intern_2643019",
    "first_seen": "2026-12-03T00:45:17Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "KLA",
+   "title": "Materials Science & Data Analytics R&D Intern",
+   "location": "Milpitas, CA",
+   "season": "Winter 2027, Spring 2028, Summer 2028",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://kla.wd1.myworkdayjobs.com/UR/job/Milpitas-CA/Materials-Science---Data-Analytics-R-D-Intern_2643463",
+   "first_seen": "2026-12-05T23:45:18Z"
   },
   {
    "tier": "B",
