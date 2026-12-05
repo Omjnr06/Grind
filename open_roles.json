@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-05T11:00:24Z",
+ "generated_at": "2026-12-05T11:15:15Z",
  "counts": {
   "target": 577,
-  "relevant": 2597
+  "relevant": 2594
  },
  "roles": [
   {
@@ -15544,42 +15544,6 @@
    "source": "simplify",
    "url": "https://draper.wd5.myworkdayjobs.com/Draper_Careers/job/Cambridge-MA/Machine-Intelligence-Intern--Summer-2027-_JR003212",
    "first_seen": "2026-12-05T00:15:17Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
-   "company": "DreamWorks Animation",
-   "title": "Software Engineer Intern",
-   "location": "NYC",
-   "season": "Summer 2027",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://jobs.smartrecruiters.com/NBCUniversal3/744000160659459",
-   "first_seen": "2026-11-10T03:30:10Z"
-  },
-  {
-   "tier": "B",
-   "track": "pm",
-   "company": "DreamWorks Animation",
-   "title": "Streaming Platforms \u2013 Product Management Intern",
-   "location": "NYC",
-   "season": "Summer 2027",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://jobs.smartrecruiters.com/NBCUniversal3/744000160661249",
-   "first_seen": "2026-11-10T03:30:10Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
-   "company": "DreamWorks Animation",
-   "title": "Media Tech: Data \u2013 AI & Machine Learning Intern",
-   "location": "NYC",
-   "season": "Summer 2027",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://jobs.smartrecruiters.com/NBCUniversal3/744000160650767",
-   "first_seen": "2026-11-10T03:30:10Z"
   },
   {
    "tier": "B",
