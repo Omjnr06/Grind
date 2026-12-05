@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-05T13:30:20Z",
+ "generated_at": "2026-12-05T13:33:53Z",
  "counts": {
   "target": 577,
-  "relevant": 2594
+  "relevant": 2595
  },
  "roles": [
   {
@@ -32524,6 +32524,18 @@
    "source": "vanshb03",
    "url": "https://go.vansh.nyc/1gg",
    "first_seen": "2026-10-31T01:49:57Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Seven Research",
+   "title": "Machine Learning Engineer - Summer Intern",
+   "location": "New York",
+   "season": "Not stated",
+   "sponsorship": "unknown",
+   "source": "zshah101",
+   "url": "https://job-boards.greenhouse.io/sevenresearch/jobs/5503416008",
+   "first_seen": "2026-12-05T13:33:53Z"
   },
   {
    "tier": "B",
