@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-05T10:30:19Z",
+ "generated_at": "2026-12-05T10:45:19Z",
  "counts": {
   "target": 577,
-  "relevant": 2596
+  "relevant": 2597
  },
  "roles": [
   {
@@ -34468,6 +34468,18 @@
    "source": "speedyapply",
    "url": "https://jobs.ashbyhq.com/Terranova/8fdce1f7-a1df-4e64-8f10-c78771a399da",
    "first_seen": "2026-07-22T15:15:34Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "TerraPower",
+   "title": "AI Developer Intern - HR Technology & Workforce Intelligence",
+   "location": "Bellevue, WA",
+   "season": "Summer 2027",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://job-boards.greenhouse.io/terrapowerllc/jobs/4535157009",
+   "first_seen": "2026-12-05T00:45:20Z"
   },
   {
    "tier": "B",
