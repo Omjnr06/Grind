@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-05T11:30:27Z",
+ "generated_at": "2026-12-05T11:45:23Z",
  "counts": {
   "target": 577,
-  "relevant": 2594
+  "relevant": 2593
  },
  "roles": [
   {
@@ -15544,18 +15544,6 @@
    "source": "simplify",
    "url": "https://draper.wd5.myworkdayjobs.com/Draper_Careers/job/Cambridge-MA/Machine-Intelligence-Intern--Summer-2027-_JR003212",
    "first_seen": "2026-12-05T00:15:17Z"
-  },
-  {
-   "tier": "B",
-   "track": "pm",
-   "company": "DreamWorks Animation",
-   "title": "Media Tech: Product & Engineering Intern",
-   "location": "NYC",
-   "season": "Summer 2027",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://jobs.smartrecruiters.com/NBCUniversal3/744000160652809",
-   "first_seen": "2026-11-10T03:30:10Z"
   },
   {
    "tier": "B",
