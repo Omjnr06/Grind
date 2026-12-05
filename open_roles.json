@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-05T21:45:17Z",
+ "generated_at": "2026-12-05T22:00:23Z",
  "counts": {
   "target": 577,
   "relevant": 2582
@@ -26047,18 +26047,6 @@
   },
   {
    "tier": "B",
-   "track": "swe",
-   "company": "NBCUniversal",
-   "title": "Advertising & Partnerships: Data Science Internship \u2013 Summer 2027",
-   "location": "New York, NY, United States",
-   "season": "Summer 2027",
-   "sponsorship": "no-sponsorship",
-   "source": "zshah101",
-   "url": "https://jobs.smartrecruiters.com/NBCUniversal3/744000160689930",
-   "first_seen": "2026-11-09T21:03:13Z"
-  },
-  {
-   "tier": "B",
    "track": "pm",
    "company": "NBCUniversal",
    "title": "Media Tech: Product & Engineering Intern",
@@ -30537,13 +30525,25 @@
    "tier": "B",
    "track": "swe",
    "company": "Rescale",
-   "title": "Intern - Software Engineer - AI",
-   "location": "Remote - USA",
-   "season": "",
-   "sponsorship": "",
-   "source": "speedyapply",
+   "title": "Intern - Software Engineer, AI",
+   "location": "Remote (United States)",
+   "season": "Not stated",
+   "sponsorship": "unknown",
+   "source": "zshah101",
    "url": "https://jobs.ashbyhq.com/rescale/bd05ed91-5452-4e83-8698-f1445aa50912",
    "first_seen": "2026-12-05T20:30:19Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Rescale",
+   "title": "Intern - Agentic AI Solutions",
+   "location": "Remote (United States)",
+   "season": "Not stated",
+   "sponsorship": "unknown",
+   "source": "zshah101",
+   "url": "https://jobs.ashbyhq.com/rescale/c89075b5-eee3-4fbd-b104-ac25ae26e4d3",
+   "first_seen": "2026-12-05T22:00:23Z"
   },
   {
    "tier": "B",
@@ -34307,9 +34307,9 @@
    "company": "TerraPower",
    "title": "AI Developer Intern - HR Technology & Workforce Intelligence",
    "location": "Bellevue, WA",
-   "season": "Summer 2027",
-   "sponsorship": "Other",
-   "source": "simplify",
+   "season": "Not stated",
+   "sponsorship": "unknown",
+   "source": "zshah101",
    "url": "https://job-boards.greenhouse.io/terrapowerllc/jobs/4535157009",
    "first_seen": "2026-12-05T00:45:20Z"
   },
@@ -34319,9 +34319,9 @@
    "company": "TerraPower",
    "title": "AI Developer Intern - Finance",
    "location": "Bellevue, WA",
-   "season": "Summer 2027",
-   "sponsorship": "Other",
-   "source": "simplify",
+   "season": "Not stated",
+   "sponsorship": "unknown",
+   "source": "zshah101",
    "url": "https://job-boards.greenhouse.io/terrapowerllc/jobs/4535287009",
    "first_seen": "2026-12-05T00:45:20Z"
   },
@@ -34331,9 +34331,9 @@
    "company": "TerraPower",
    "title": "Digital Twin Developer Intern",
    "location": "Bellevue, WA",
-   "season": "Summer 2027",
-   "sponsorship": "Other",
-   "source": "simplify",
+   "season": "Not stated",
+   "sponsorship": "unknown",
+   "source": "zshah101",
    "url": "https://job-boards.greenhouse.io/terrapowerllc/jobs/4535321009",
    "first_seen": "2026-12-05T00:45:20Z"
   },
