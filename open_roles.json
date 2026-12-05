@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-05T10:00:22Z",
+ "generated_at": "2026-12-05T10:15:16Z",
  "counts": {
   "target": 577,
-  "relevant": 2599
+  "relevant": 2596
  },
  "roles": [
   {
@@ -10808,18 +10808,6 @@
   {
    "tier": "B",
    "track": "swe",
-   "company": "Baseten",
-   "title": "Fellow",
-   "location": "SF",
-   "season": "",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://jobs.ashbyhq.com/baseten/58d7d8e6-86ee-43a1-baec-3dddcb661d51/application?embed=true",
-   "first_seen": "2026-11-21T09:45:15Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
    "company": "Basis Research Institute",
    "title": "Research Intern",
    "location": "Cambridge, MA / NYC",
@@ -13823,10 +13811,10 @@
    "company": "Citco",
    "title": "Software Engineer Intern",
    "location": "Toronto, ON, Canada",
-   "season": "Summer",
+   "season": "",
    "sponsorship": "Other",
-   "source": "vanshb03",
-   "url": "https://go.vansh.nyc/ca",
+   "source": "simplify",
+   "url": "https://fa-euxc-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/18964",
    "first_seen": "2026-10-20T23:14:58Z"
   },
   {
@@ -33632,18 +33620,6 @@
   {
    "tier": "B",
    "track": "swe",
-   "company": "Super",
-   "title": "Data Engineer Intern",
-   "location": "Toronto, ON, Canada",
-   "season": "Winter 2027",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://jobs.ashbyhq.com/super.com/5251792e-093d-42c6-ae9e-08c656e90807/application?embed=true",
-   "first_seen": "2026-11-25T01:45:16Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
    "company": "Survalent",
    "title": "SmartVu Developer Co-op, Quality and Infrastructure",
    "location": "Mississauga, Canada",
@@ -34492,18 +34468,6 @@
    "source": "speedyapply",
    "url": "https://jobs.ashbyhq.com/Terranova/8fdce1f7-a1df-4e64-8f10-c78771a399da",
    "first_seen": "2026-07-22T15:15:34Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
-   "company": "TerraPower",
-   "title": "AI Developer Intern - HR Technology & Workforce Intelligence",
-   "location": "Bellevue, WA",
-   "season": "Summer 2027",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://job-boards.greenhouse.io/terrapowerllc/jobs/4535157009",
-   "first_seen": "2026-12-05T00:45:20Z"
   },
   {
    "tier": "B",
