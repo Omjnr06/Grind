@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-05T21:00:25Z",
+ "generated_at": "2026-12-05T21:15:18Z",
  "counts": {
   "target": 577,
-  "relevant": 2581
+  "relevant": 2582
  },
  "roles": [
   {
@@ -30280,6 +30280,18 @@
    "source": "simplify",
    "url": "https://apply.workable.com/reasonable/j/383AD7E2BA/apply",
    "first_seen": "2026-11-13T11:45:18Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Red Wing Shoe Company",
+   "title": "Data and Analytics Intern",
+   "location": "Palo Alto, CA",
+   "season": "Summer",
+   "sponsorship": "Other",
+   "source": "vanshb03",
+   "url": "https://go.vansh.nyc/1tf",
+   "first_seen": "2026-11-11T06:00:24Z"
   },
   {
    "tier": "B",
