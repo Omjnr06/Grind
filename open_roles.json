@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-05T15:00:25Z",
+ "generated_at": "2026-12-05T15:15:15Z",
  "counts": {
   "target": 577,
-  "relevant": 2595
+  "relevant": 2596
  },
  "roles": [
   {
@@ -31408,6 +31408,18 @@
    "source": "simplify",
    "url": "https://roche.wd3.myworkdayjobs.com/roche-ext/job/Santa-Clara/XMLNAME-2027-Summer-Intern---Product-Definition----Roche-Diagnostic-Solution--RDS---Computational-Science-and-Informatics--CSI----Pathology-Lab-Solution_202611-130687",
    "first_seen": "2026-12-03T03:15:17Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Roche",
+   "title": "Computational Science and Informatics Intern - Computational Science and Informatics - Pathology Lab Solution",
+   "location": "Santa Clara, CA",
+   "season": "Summer 2027",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://roche.wd3.myworkdayjobs.com/roche-ext/job/Santa-Clara/XMLNAME-2027-Summer-Intern---Roche-Diagnostic-Solution--RDS---Computational-Science-and-Informatics--CSI----Pathology-Lab-Solution_202611-129666",
+   "first_seen": "2026-12-05T15:15:15Z"
   },
   {
    "tier": "B",
