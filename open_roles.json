@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-05T00:30:21Z",
+ "generated_at": "2026-12-05T00:45:20Z",
  "counts": {
   "target": 577,
-  "relevant": 2589
+  "relevant": 2595
  },
  "roles": [
   {
@@ -13808,6 +13808,18 @@
   {
    "tier": "B",
    "track": "swe",
+   "company": "Citadel",
+   "title": "Sector Data Scientist Intern",
+   "location": "NYC",
+   "season": "Summer 2027",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://www.citadel.com/careers/details/sector-data-scientist-2027-intern-us/",
+   "first_seen": "2026-10-26T18:56:03Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
    "company": "Citco",
    "title": "Software Engineer Intern",
    "location": "Toronto, ON, Canada",
@@ -21332,18 +21344,6 @@
   {
    "tier": "B",
    "track": "swe",
-   "company": "International",
-   "title": "Artificial Intelligence/Machine Learning Intern",
-   "location": "Syracuse, NY",
-   "season": "Summer",
-   "sponsorship": "Other",
-   "source": "vanshb03",
-   "url": "https://go.vansh.nyc/1sz",
-   "first_seen": "2026-11-11T00:15:19Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
    "company": "Intuit",
    "title": "Software Engineering Intern, Full Stack",
    "location": "United States",
@@ -22424,6 +22424,18 @@
   {
    "tier": "B",
    "track": "swe",
+   "company": "Kensington",
+   "title": "BI/Data Analyst Intern",
+   "location": "Toronto, ON, Canada",
+   "season": "",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://job-boards.greenhouse.io/kensingtontours/jobs/5289223007",
+   "first_seen": "2026-11-09T21:03:13Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
    "company": "KeyBank",
    "title": "2027 Summer Key Technology & Services: Cyber/Information Security Track Internship- Cleveland",
    "location": "Brooklyn, OH",
@@ -23140,6 +23152,18 @@
    "source": "sndsh404",
    "url": "https://pod4.app.loxo.co/job/Mzk2ODktbmxudnJmeGRuOXM0OHE3ZA==",
    "first_seen": "2026-07-17T02:04:04Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "LabCorp",
+   "title": "Financial Analytics & Technology Intern - Financial Analytics Team",
+   "location": "Remote in USA",
+   "season": "Summer 2027",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://labcorp.wd1.myworkdayjobs.com/external/job/Remote_United-States/Intern---Financial-Analytics---Technology_2630761",
+   "first_seen": "2026-12-05T00:45:20Z"
   },
   {
    "tier": "B",
@@ -33849,6 +33873,18 @@
    "tier": "B",
    "track": "swe",
    "company": "T-Mobile",
+   "title": "Software Engineering AI & Data Intelligence Intern",
+   "location": "Bellevue, WA",
+   "season": "Summer 2027",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://tmobile.wd1.myworkdayjobs.com/External/job/Bellevue-Washington/Summer-2027-Software-Engineering--AI---Data-Intelligence-Internship_REQ384364",
+   "first_seen": "2026-12-05T00:45:20Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "T-Mobile",
    "title": "Summer 2027 AI Engineering Internship",
    "location": "Bellevue, Washington",
    "season": "Summer 2027",
@@ -34432,6 +34468,42 @@
    "source": "speedyapply",
    "url": "https://jobs.ashbyhq.com/Terranova/8fdce1f7-a1df-4e64-8f10-c78771a399da",
    "first_seen": "2026-07-22T15:15:34Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "TerraPower",
+   "title": "AI Developer Intern - HR Technology & Workforce Intelligence",
+   "location": "Bellevue, WA",
+   "season": "Summer 2027",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://job-boards.greenhouse.io/terrapowerllc/jobs/4535157009",
+   "first_seen": "2026-12-05T00:45:20Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "TerraPower",
+   "title": "AI Developer Intern - Finance",
+   "location": "Bellevue, WA",
+   "season": "Summer 2027",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://job-boards.greenhouse.io/terrapowerllc/jobs/4535287009",
+   "first_seen": "2026-12-05T00:45:20Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "TerraPower",
+   "title": "Digital Twin Developer Intern",
+   "location": "Bellevue, WA",
+   "season": "Summer 2027",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://job-boards.greenhouse.io/terrapowerllc/jobs/4535321009",
+   "first_seen": "2026-12-05T00:45:20Z"
   },
   {
    "tier": "B",
