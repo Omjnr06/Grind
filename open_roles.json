@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-05T04:00:22Z",
+ "generated_at": "2026-12-05T04:15:25Z",
  "counts": {
   "target": 577,
-  "relevant": 2601
+  "relevant": 2600
  },
  "roles": [
   {
@@ -12752,18 +12752,6 @@
   {
    "tier": "B",
    "track": "swe",
-   "company": "Cantor Fitzgerald",
-   "title": "BGC\u2019s 2027 US Technology Summer Internship \u2013 Infrastructure",
-   "location": "New York, NY, United States",
-   "season": "Summer 2027",
-   "sponsorship": "unknown",
-   "source": "zshah101",
-   "url": "https://hdow.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1003/job/250631",
-   "first_seen": "2026-11-27T09:15:17Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
    "company": "Capgemini",
    "title": "Digital and Technology Solutions Degree Apprentice - Engineering",
    "location": "Telford, UK",
@@ -13041,7 +13029,7 @@
    "tier": "B",
    "track": "swe",
    "company": "CARIAD",
-   "title": "Contract - Intern Engineer, I VLA Triage &  Infrastructure Optimization / \u200bNo Relocation Assistance, Must Be Able To Start Right Away",
+   "title": "Contract - Intern Engineer I, VLA Triage &  Infrastructure Optimization / \u200bNo Relocation Assistance, Must Be Able To Start Right Away",
    "location": "Mountain View, CA",
    "season": "Not stated",
    "sponsorship": "unknown",
