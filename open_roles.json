@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-06T01:30:21Z",
+ "generated_at": "2026-12-06T01:45:21Z",
  "counts": {
   "target": 577,
-  "relevant": 2586
+  "relevant": 2584
  },
  "roles": [
   {
@@ -8871,30 +8871,6 @@
    "sponsorship": "Other",
    "source": "simplify",
    "url": "https://jobs.ashbyhq.com/anthelioncap/5e2ea37b-2369-474e-b717-c24c60976e96/application?embed=true",
-   "first_seen": "2026-10-26T18:56:03Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
-   "company": "Anthropic",
-   "title": "Anthropic Fellows Program - AI Safety",
-   "location": "London, UK / SF / Ontario, Canada / Berkeley, CA / United States",
-   "season": "",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://job-boards.greenhouse.io/anthropic/jobs/5183044008",
-   "first_seen": "2026-11-05T16:51:11Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
-   "company": "Anthropic",
-   "title": "Anthropic Fellows Program - ML Systems & Performance",
-   "location": "London, UK / SF / Remote in USA / Remote in Canada",
-   "season": "",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://job-boards.greenhouse.io/anthropic/jobs/5183051008",
    "first_seen": "2026-10-26T18:56:03Z"
   },
   {
