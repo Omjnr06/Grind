@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-06T09:30:19Z",
+ "generated_at": "2026-12-06T09:45:15Z",
  "counts": {
   "target": 577,
-  "relevant": 2583
+  "relevant": 2584
  },
  "roles": [
   {
@@ -14164,6 +14164,18 @@
    "source": "vanshb03",
    "url": "https://go.vansh.nyc/Mw",
    "first_seen": "2026-09-09T00:36:31Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Colgate-Palmolive",
+   "title": "Key Account Intern",
+   "location": "Woking, UK",
+   "season": "",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://jobs.colgate.com/job/Surrey-Key-Account-Intern-(fmd)-ENG/1455945700/?ats=successfactors",
+   "first_seen": "2026-12-06T09:45:15Z"
   },
   {
    "tier": "B",
