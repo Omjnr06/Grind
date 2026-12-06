@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-06T07:30:19Z",
+ "generated_at": "2026-12-06T07:45:21Z",
  "counts": {
   "target": 577,
-  "relevant": 2585
+  "relevant": 2582
  },
  "roles": [
   {
@@ -23000,18 +23000,6 @@
   {
    "tier": "B",
    "track": "swe",
-   "company": "LabCorp",
-   "title": "Financial Analytics & Technology Intern - Financial Analytics Team",
-   "location": "Remote in USA",
-   "season": "Summer 2027",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://labcorp.wd1.myworkdayjobs.com/external/job/Remote_United-States/Intern---Financial-Analytics---Technology_2630761",
-   "first_seen": "2026-12-05T00:45:20Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
    "company": "Laminar",
    "title": "Technical Intern",
    "location": "San Francisco, CA",
@@ -33621,18 +33609,6 @@
    "tier": "B",
    "track": "swe",
    "company": "Synopsys",
-   "title": "Technical-Engineering Intern",
-   "location": "Sunnyvale, CA",
-   "season": "Summer 2027",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://synopsys.avature.net/careers/JobDetail/19905",
-   "first_seen": "2026-12-01T23:45:17Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
-   "company": "Synopsys",
    "title": "Computational Mechanics & Meshing Intern",
    "location": "Sunnyvale, CA",
    "season": "Summer 2027",
@@ -37012,18 +36988,6 @@
    "source": "vanshb03",
    "url": "https://go.vansh.nyc/4v",
    "first_seen": "2026-10-25T11:51:52Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
-   "company": "Walmart",
-   "title": "Software Engineer 2 Intern",
-   "location": "Bentonville, AR / Bellevue, WA / Sunnyvale, CA",
-   "season": "Summer 2027",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/USA-ISD-Office---DGTC-AR-BENTONVILLE-Home-Office/Summer-2027-Intern---Software-Engineer-II_R-2630029-1",
-   "first_seen": "2026-10-26T18:56:03Z"
   },
   {
    "tier": "B",
