@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-06T01:15:16Z",
+ "generated_at": "2026-12-06T01:30:21Z",
  "counts": {
   "target": 577,
-  "relevant": 2583
+  "relevant": 2586
  },
  "roles": [
   {
@@ -9021,6 +9021,18 @@
    "tier": "B",
    "track": "swe",
    "company": "Apple",
+   "title": "Hardware Engineering Intern",
+   "location": "Findlay, OH / San Antonio, TX",
+   "season": "Summer",
+   "sponsorship": "Other",
+   "source": "vanshb03",
+   "url": "https://go.vansh.nyc/1tl",
+   "first_seen": "2026-11-11T06:00:24Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Apple",
    "title": "Hardware Technologies Engineering Intern",
    "location": "Fountain Inn, SC",
    "season": "Summer",
@@ -9316,18 +9328,6 @@
    "source": "vanshb03",
    "url": "https://go.vansh.nyc/33",
    "first_seen": "2026-10-25T11:51:52Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
-   "company": "Apple",
-   "title": "Hardware Engineering Intern",
-   "location": "United States",
-   "season": "Summer",
-   "sponsorship": "Other",
-   "source": "vanshb03",
-   "url": "https://go.vansh.nyc/1tl",
-   "first_seen": "2026-11-11T06:00:24Z"
   },
   {
    "tier": "B",
@@ -19156,6 +19156,18 @@
    "source": "simplify",
    "url": "https://jobs.ashbyhq.com/happyrobot.ai/875c5335-97a5-4408-a9ae-9fdefdd3b768/application?embed=true",
    "first_seen": "2026-10-26T18:56:03Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Haskell",
+   "title": "AI Engineering Design Intern",
+   "location": "Rosemont, IL / Remote / United States",
+   "season": "Summer",
+   "sponsorship": "Other",
+   "source": "vanshb03",
+   "url": "https://go.vansh.nyc/1tj",
+   "first_seen": "2026-11-11T06:00:24Z"
   },
   {
    "tier": "B",
@@ -37101,6 +37113,18 @@
    "tier": "B",
    "track": "swe",
    "company": "Wellmark",
+   "title": "Cyber Security Intern",
+   "location": "Cambridge, MA / Remote / United States",
+   "season": "Summer",
+   "sponsorship": "Other",
+   "source": "vanshb03",
+   "url": "https://go.vansh.nyc/1to",
+   "first_seen": "2026-11-11T06:00:24Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Wellmark",
    "title": "Software Engineer Intern, Metadata Enablement Team",
    "location": "Remote / United States",
    "season": "Summer",
@@ -37108,6 +37132,18 @@
    "source": "vanshb03",
    "url": "https://go.vansh.nyc/1o8",
    "first_seen": "2026-11-09T10:36:56Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Wellmark",
+   "title": "Software Engineer Intern - User Experience Team",
+   "location": "Remote / United States",
+   "season": "Summer",
+   "sponsorship": "Other",
+   "source": "vanshb03",
+   "url": "https://go.vansh.nyc/1tn",
+   "first_seen": "2026-11-11T06:00:24Z"
   },
   {
    "tier": "B",
