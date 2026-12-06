@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-06T21:00:24Z",
+ "generated_at": "2026-12-06T21:15:16Z",
  "counts": {
   "target": 577,
-  "relevant": 2587
+  "relevant": 2586
  },
  "roles": [
   {
@@ -28444,18 +28444,6 @@
    "source": "simplify",
    "url": "https://jobs.lever.co/parallelwireless/d30be600-d1cd-4579-9875-ac70c72a4426/apply",
    "first_seen": "2026-10-26T18:56:03Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
-   "company": "Parsons",
-   "title": "Computer Engineering Intern",
-   "location": "Remote in USA",
-   "season": "Spring 2027",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://parsons.wd5.myworkdayjobs.com/en-US/search/job/US---Remote-Any-Location/Computer-Engineering---Intern--Spring-2027-_R189303",
-   "first_seen": "2026-12-05T00:15:17Z"
   },
   {
    "tier": "B",
