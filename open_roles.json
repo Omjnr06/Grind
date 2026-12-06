@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-06T10:00:22Z",
+ "generated_at": "2026-12-06T10:15:17Z",
  "counts": {
   "target": 577,
-  "relevant": 2584
+  "relevant": 2585
  },
  "roles": [
   {
@@ -35620,6 +35620,18 @@
    "source": "simplify",
    "url": "https://jobs.lever.co/tri/6c9002a1-6ed1-42b7-829c-5ba6661446ac/apply",
    "first_seen": "2026-11-13T23:45:17Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Toyota Research Institute",
+   "title": "Research Intern - Spatial Intelligence for Robotics",
+   "location": "Cambridge, MA",
+   "season": "",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://jobs.lever.co/tri/2d65fd58-00bb-49bc-b4db-e381df1ebd1e/apply",
+   "first_seen": "2026-11-16T16:15:18Z"
   },
   {
    "tier": "B",
