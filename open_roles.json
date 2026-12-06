@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-06T09:00:21Z",
+ "generated_at": "2026-12-06T09:15:17Z",
  "counts": {
   "target": 577,
-  "relevant": 2582
+  "relevant": 2583
  },
  "roles": [
   {
@@ -37095,6 +37095,18 @@
    "sponsorship": "Other",
    "source": "vanshb03",
    "url": "https://go.vansh.nyc/1tn",
+   "first_seen": "2026-11-11T06:00:24Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Wellmark",
+   "title": "Software Engineer Intern - Technology Healthcare Innovation",
+   "location": "Remote / United States",
+   "season": "Summer",
+   "sponsorship": "Other",
+   "source": "vanshb03",
+   "url": "https://go.vansh.nyc/1tt",
    "first_seen": "2026-11-11T06:00:24Z"
   },
   {
