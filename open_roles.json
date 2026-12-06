@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-06T13:00:23Z",
+ "generated_at": "2026-12-06T13:15:17Z",
  "counts": {
   "target": 577,
-  "relevant": 2586
+  "relevant": 2587
  },
  "roles": [
   {
@@ -7048,6 +7048,18 @@
    "source": "simplify",
    "url": "https://abbott.wd5.myworkdayjobs.com/abbottcareers/job/United-Kingdom---Maidenhead/Commercial-Excellence-Internship--ANI-_31169174",
    "first_seen": "2026-12-04T16:10:11Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "AbbVie",
+   "title": "Business Technology Solutions Intern - Data & Software Engineering",
+   "location": "North Chicago, IL",
+   "season": "Summer",
+   "sponsorship": "Other",
+   "source": "vanshb03",
+   "url": "https://go.vansh.nyc/1tw",
+   "first_seen": "2026-11-11T06:00:24Z"
   },
   {
    "tier": "B",
