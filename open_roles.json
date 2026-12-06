@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-06T11:00:24Z",
+ "generated_at": "2026-12-06T11:15:15Z",
  "counts": {
   "target": 577,
   "relevant": 2586
@@ -14164,6 +14164,18 @@
    "source": "vanshb03",
    "url": "https://go.vansh.nyc/Mw",
    "first_seen": "2026-09-09T00:36:31Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Colgate-Palmolive",
+   "title": "Data Analyst & Visualization Intern",
+   "location": "NYC",
+   "season": "Winter 2027",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://jobs.colgate.com/job/New-York-Data-Analyst-&-Visualization-Intern-NY-10001/1454046500/?ats=successfactors",
+   "first_seen": "2026-12-06T11:15:15Z"
   },
   {
    "tier": "B",
@@ -29272,18 +29284,6 @@
    "source": "simplify",
    "url": "https://jobs.ashbyhq.com/pramaana-labs/83f179da-9bc8-4146-b217-817b79e78fa0/application?embed=true",
    "first_seen": "2026-10-28T07:24:11Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
-   "company": "Preference Model",
-   "title": "Research Fellow - Alignment & Safety",
-   "location": "SF",
-   "season": "Winter 2027, Summer 2027",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://jobs.ashbyhq.com/Preference-Model/07bb70fd-6851-4991-9f09-266a4eb44fa4/application?embed=true",
-   "first_seen": "2026-12-05T07:45:16Z"
   },
   {
    "tier": "B",
