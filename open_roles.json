@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-06T02:34:24Z",
+ "generated_at": "2026-12-06T02:45:16Z",
  "counts": {
   "target": 577,
-  "relevant": 2584
+  "relevant": 2585
  },
  "roles": [
   {
@@ -22348,6 +22348,18 @@
    "source": "simplify",
    "url": "https://jobs.ashbyhq.com/keyrock/99a38fdd-4250-42b9-a92b-5c0f48d563fd/application?embed=true",
    "first_seen": "2026-11-16T23:45:17Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Keyrock",
+   "title": "DeFi Quantitative Research Intern - Digital Assets Market Making",
+   "location": "London, UK / Brussels, Belgium",
+   "season": "Spring 2027",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://jobs.ashbyhq.com/keyrock/c29f8615-0846-4a81-83eb-56dc46522dd1/application?embed=true",
+   "first_seen": "2026-12-06T02:45:16Z"
   },
   {
    "tier": "B",
