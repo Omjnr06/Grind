@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-06T21:30:20Z",
+ "generated_at": "2026-12-06T21:45:18Z",
  "counts": {
   "target": 577,
-  "relevant": 2586
+  "relevant": 2585
  },
  "roles": [
   {
@@ -30232,18 +30232,6 @@
    "source": "vanshb03",
    "url": "https://go.vansh.nyc/1sx",
    "first_seen": "2026-11-11T00:45:17Z"
-  },
-  {
-   "tier": "B",
-   "track": "pm",
-   "company": "Rambus",
-   "title": "Product Engineer Intern",
-   "location": "San Jose, CA",
-   "season": "Summer 2027",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://careers-rambus.icims.com/jobs/23119/job?mobile=true&needsRedirect=false",
-   "first_seen": "2026-11-11T00:15:19Z"
   },
   {
    "tier": "B",
