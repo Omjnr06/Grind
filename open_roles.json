@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-07T16:00:30Z",
+ "generated_at": "2026-12-07T16:15:19Z",
  "counts": {
   "target": 580,
-  "relevant": 2576
+  "relevant": 2577
  },
  "roles": [
   {
@@ -22185,18 +22185,6 @@
    "tier": "B",
    "track": "swe",
    "company": "Jump Trading",
-   "title": "Quantitative Trader Intern",
-   "location": "Chicago, IL / New York, NY",
-   "season": "Summer",
-   "sponsorship": "Other",
-   "source": "vanshb03",
-   "url": "https://go.vansh.nyc/3k",
-   "first_seen": "2026-10-25T11:51:52Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
-   "company": "Jump Trading",
    "title": "Campus Quantitative Trader (Intern)",
    "location": "Chicago; New York",
    "season": "Not stated",
@@ -24004,18 +23992,6 @@
    "source": "zshah101",
    "url": "https://job-boards.greenhouse.io/machindustries/jobs/4420626009",
    "first_seen": "2026-10-06T20:38:56Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
-   "company": "Mackenzie Investments",
-   "title": "AI Program Intern",
-   "location": "Toronto, Canada",
-   "season": "Winter",
-   "sponsorship": "Other",
-   "source": "vanshb03",
-   "url": "https://go.vansh.nyc/1F8",
-   "first_seen": "2026-11-21T00:00:24Z"
   },
   {
    "tier": "B",
@@ -30080,6 +30056,18 @@
   {
    "tier": "B",
    "track": "swe",
+   "company": "Rabobank",
+   "title": "GEM Summer Commodities Intern",
+   "location": "NYC",
+   "season": "Summer 2027",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://wd3.myworkdaysite.com/recruiting/rabobank/jobs/job/New-York-NY/GEM-Summer-Commodities-Intern_JR_00146162",
+   "first_seen": "2026-12-07T16:15:19Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
    "company": "Radiance Technologies",
    "title": "Software Engineer Intern",
    "location": "Chicago, IL",
@@ -31888,6 +31876,18 @@
    "source": "simplify",
    "url": "https://jobs.ashbyhq.com/sfdata/20f37c79-b892-46d9-98d9-3588ab45542c/application?embed=true",
    "first_seen": "2026-11-12T00:15:18Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Saputo",
+   "title": "Business Intelligence Analyst Intern - Finance & HR Solutions",
+   "location": "Montreal, QC, Canada",
+   "season": "",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://saputo.wd5.myworkdayjobs.com/saputo_external_careers/job/Montral-QC/Intern--Business-Intelligence-Analyst-Finance---HR-Solutions_JR68380",
+   "first_seen": "2026-12-07T16:15:19Z"
   },
   {
    "tier": "B",
@@ -36508,6 +36508,18 @@
    "source": "vanshb03",
    "url": "https://go.vansh.nyc/Ls",
    "first_seen": "2026-10-26T18:56:03Z"
+  },
+  {
+   "tier": "B",
+   "track": "pm",
+   "company": "Versant3",
+   "title": "Technology, Product, Design & Engineering Intern",
+   "location": "Montreal, Canada / Quebec City, Canada",
+   "season": "Summer",
+   "sponsorship": "Does Not Offer Sponsorship",
+   "source": "vanshb03",
+   "url": "https://go.vansh.nyc/1tz",
+   "first_seen": "2026-11-11T06:00:24Z"
   },
   {
    "tier": "B",
