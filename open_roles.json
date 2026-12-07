@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-07T10:30:20Z",
+ "generated_at": "2026-12-07T10:45:18Z",
  "counts": {
-  "target": 578,
-  "relevant": 2582
+  "target": 579,
+  "relevant": 2583
  },
  "roles": [
   {
@@ -3904,6 +3904,18 @@
    "source": "vanshb03",
    "url": "https://go.vansh.nyc/17x",
    "first_seen": "2026-11-01T13:46:06Z"
+  },
+  {
+   "tier": "A",
+   "track": "swe",
+   "company": "Microsoft",
+   "title": "Software Engineer Intern - CoreAI",
+   "location": "SF / Redmond, WA / NYC",
+   "season": "Summer 2027",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://apply.careers.microsoft.com/careers/job/1970393557114913",
+   "first_seen": "2026-12-07T10:45:18Z"
   },
   {
    "tier": "A",
@@ -36184,6 +36196,18 @@
    "source": "simplify",
    "url": "https://iaziqy.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/304178",
    "first_seen": "2026-10-28T01:41:27Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "UK Atomic Energy Authority",
+   "title": "Mechatronics Intern - Race",
+   "location": "Abingdon, UK",
+   "season": "",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://jobs.smartrecruiters.com/UKAtomicEnergyAuthority/744000165698490",
+   "first_seen": "2026-12-07T10:45:18Z"
   },
   {
    "tier": "B",
