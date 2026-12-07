@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-07T17:45:16Z",
+ "generated_at": "2026-12-07T18:15:23Z",
  "counts": {
   "target": 579,
-  "relevant": 2579
+  "relevant": 2578
  },
  "roles": [
   {
@@ -13012,18 +13012,6 @@
    "source": "zshah101",
    "url": "https://job-boards.greenhouse.io/cariadinc/jobs/5500796008",
    "first_seen": "2026-12-03T19:15:19Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
-   "company": "CARIAD",
-   "title": "Data Engineer Intern",
-   "location": "Mountain View, CA",
-   "season": "",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://job-boards.greenhouse.io/cariadinc/jobs/5500380008",
-   "first_seen": "2026-12-03T23:45:25Z"
   },
   {
    "tier": "B",
@@ -26709,18 +26697,6 @@
    "tier": "B",
    "track": "swe",
    "company": "NVIDIA",
-   "title": "AI Compiler and Kernel Intern",
-   "location": "Austin, TX",
-   "season": "Summer 2027",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-TX-Austin/AI-Compiler-and-Kernel-Intern---Summer-2027_JR2029220-1",
-   "first_seen": "2026-11-03T15:38:15Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
-   "company": "NVIDIA",
    "title": "Research and Engineering Intern - Agentic Systems Intelligence",
    "location": "Austin, TX / Redmond, WA / Santa Clara, CA",
    "season": "Summer 2027",
@@ -28816,6 +28792,18 @@
    "source": "zshah101",
    "url": "https://pimco.wd1.myworkdayjobs.com/pimco-careers/job/Austin-TX-USA/XMLNAME-2027-Summer-Intern---Technology-Analyst--Software-Engineering_R106745",
    "first_seen": "2026-08-18T15:21:12Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Pinterest",
+   "title": "Software Engineer Intern, AI Enablement",
+   "location": "San Francisco, CA / Seattle, WA",
+   "season": "Summer",
+   "sponsorship": "Other",
+   "source": "vanshb03",
+   "url": "https://go.vansh.nyc/1U7",
+   "first_seen": "2026-12-07T18:15:23Z"
   },
   {
    "tier": "B",
