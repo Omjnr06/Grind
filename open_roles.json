@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-07T12:30:25Z",
+ "generated_at": "2026-12-07T12:45:17Z",
  "counts": {
   "target": 579,
-  "relevant": 2584
+  "relevant": 2583
  },
  "roles": [
   {
@@ -22540,18 +22540,6 @@
    "source": "vanshb03",
    "url": "https://go.vansh.nyc/1mb",
    "first_seen": "2026-11-07T19:03:07Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
-   "company": "KION Group",
-   "title": "Real-Time Software Engineer Intern",
-   "location": "Westhill, UK / Stockport, UK",
-   "season": "",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://kiongroup.wd3.myworkdayjobs.com/en-US/KION_SCS/job/Stockport-United-Kingdom/Campus-visit-Dematic---Placement-student_JR-0082859",
-   "first_seen": "2026-11-02T18:36:52Z"
   },
   {
    "tier": "B",
