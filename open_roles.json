@@ -1,7 +1,7 @@
 {
- "generated_at": "2026-12-07T08:00:30Z",
+ "generated_at": "2026-12-07T08:15:20Z",
  "counts": {
-  "target": 577,
+  "target": 578,
   "relevant": 2583
  },
  "roles": [
@@ -1036,6 +1036,18 @@
    "source": "simplify",
    "url": "https://jobs.apple.com/en-us/details/200694489",
    "first_seen": "2026-11-12T08:15:19Z"
+  },
+  {
+   "tier": "A",
+   "track": "swe",
+   "company": "Apple",
+   "title": "Applied ML Intern - Applied Machine Learning - Developer Publications Intelligence",
+   "location": "London, UK",
+   "season": "",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://jobs.apple.com/en-us/details/200698078",
+   "first_seen": "2026-12-07T08:15:20Z"
   },
   {
    "tier": "A",
