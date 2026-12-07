@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-07T23:05:23Z",
+ "generated_at": "2026-12-07T23:15:16Z",
  "counts": {
   "target": 578,
-  "relevant": 2566
+  "relevant": 2562
  },
  "roles": [
   {
@@ -29541,18 +29541,6 @@
    "tier": "B",
    "track": "swe",
    "company": "Qualcomm",
-   "title": "Deep Learning Research Intern - Interim Engineering Intern - Systems",
-   "location": "Markham, ON, Canada",
-   "season": "Summer 2027",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://qualcomm.eightfold.ai/careers/job/446721828828",
-   "first_seen": "2026-10-28T23:30:45Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
-   "company": "Qualcomm",
    "title": "Deep Learning Research Intern - Embodied AI - Interim Engineering Intern - Systems",
    "location": "Markham, ON, Canada",
    "season": "Summer 2027",
@@ -31107,18 +31095,6 @@
    "sponsorship": "Other",
    "source": "vanshb03",
    "url": "https://go.vansh.nyc/1ib",
-   "first_seen": "2026-11-05T16:51:11Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
-   "company": "Rodan Energy Solutions Inc.",
-   "title": "AI Solutions Specialist Co-op",
-   "location": "Mississauga, Canada",
-   "season": "Winter",
-   "sponsorship": "Other",
-   "source": "vanshb03",
-   "url": "https://go.vansh.nyc/1ic",
    "first_seen": "2026-11-05T16:51:11Z"
   },
   {
@@ -33717,18 +33693,6 @@
    "tier": "B",
    "track": "swe",
    "company": "Tecsys",
-   "title": "Developer Intern",
-   "location": "Montreal, QC, Canada",
-   "season": "",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://apply.workable.com/tecsys/j/D61D5FB9AB/apply",
-   "first_seen": "2026-11-02T18:36:52Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
-   "company": "Tecsys",
    "title": "Intern - Developer",
    "location": "Montr\u00e9al, Canada",
    "season": "",
@@ -36244,18 +36208,6 @@
    "source": "simplify",
    "url": "https://job-boards.eu.greenhouse.io/veeamsoftware/jobs/4955482101",
    "first_seen": "2026-10-26T18:56:03Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
-   "company": "Veeam Software",
-   "title": "Data & Analytics Engineering Intern",
-   "location": "Vancouver, BC, Canada",
-   "season": "Summer",
-   "sponsorship": "Does Not Offer Sponsorship",
-   "source": "vanshb03",
-   "url": "https://go.vansh.nyc/ar",
-   "first_seen": "2026-10-25T11:51:52Z"
   },
   {
    "tier": "B",
