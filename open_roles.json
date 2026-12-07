@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-07T11:45:22Z",
+ "generated_at": "2026-12-07T12:00:27Z",
  "counts": {
   "target": 579,
   "relevant": 2580
@@ -28041,18 +28041,6 @@
    "tier": "B",
    "track": "swe",
    "company": "Palantir",
-   "title": "Year at Palantir - Forward Deployed Software Engineer, Internship - Commercial",
-   "location": "New York, NY (multiple US)",
-   "season": "Not stated",
-   "sponsorship": "unknown",
-   "source": "zshah101",
-   "url": "https://jobs.lever.co/palantir/75cc1c09-8ebd-44c8-b3bc-d122cd1fecb3",
-   "first_seen": "2026-07-17T02:04:04Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
-   "company": "Palantir",
    "title": "Forward Deployed Software Engineer, Internship - Commercial",
    "location": "New York, NY (multiple US)",
    "season": "Not stated",
@@ -28095,6 +28083,18 @@
    "sponsorship": "",
    "source": "sndsh404",
    "url": "https://jobs.lever.co/palantir/373367a9-3160-49d8-b7af-2efec062fad1",
+   "first_seen": "2026-07-17T02:04:04Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Palantir",
+   "title": "Year at Palantir, Forward Deployed Software Engineer Intern \u23f3",
+   "location": "New York, NY (multiple US)",
+   "season": "",
+   "sponsorship": "",
+   "source": "sndsh404",
+   "url": "https://jobs.lever.co/palantir/75cc1c09-8ebd-44c8-b3bc-d122cd1fecb3",
    "first_seen": "2026-07-17T02:04:04Z"
   },
   {
