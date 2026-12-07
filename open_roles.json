@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-07T22:30:21Z",
+ "generated_at": "2026-12-07T22:45:15Z",
  "counts": {
   "target": 578,
-  "relevant": 2568
+  "relevant": 2566
  },
  "roles": [
   {
@@ -29084,18 +29084,6 @@
   {
    "tier": "B",
    "track": "swe",
-   "company": "Proofpoint",
-   "title": "AI GTM Engineer Intern - Marketing Intelligence",
-   "location": "Sunnyvale, CA",
-   "season": "Summer 2027",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://proofpoint.wd5.myworkdayjobs.com/proofpointcareers/job/Sunnyvale-CA/AI-GTM-Engineer-Intern---Marketing-Intelligence_R15080",
-   "first_seen": "2026-12-04T08:15:16Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
    "company": "Prospect Equities",
    "title": "Backend / Frontend Developer Intern",
    "location": "Toronto, Canada",
@@ -34767,18 +34755,6 @@
    "sponsorship": "Other",
    "source": "vanshb03",
    "url": "https://go.vansh.nyc/11y",
-   "first_seen": "2026-10-31T01:49:57Z"
-  },
-  {
-   "tier": "B",
-   "track": "pm",
-   "company": "TikTok",
-   "title": "Product Manager Project Intern, Global Monetization Product and Technology",
-   "location": "Burlington, VT",
-   "season": "Winter",
-   "sponsorship": "Other",
-   "source": "vanshb03",
-   "url": "https://go.vansh.nyc/11x",
    "first_seen": "2026-10-31T01:49:57Z"
   },
   {
