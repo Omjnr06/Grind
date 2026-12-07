@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-07T19:35:40Z",
+ "generated_at": "2026-12-07T19:45:18Z",
  "counts": {
   "target": 579,
-  "relevant": 2570
+  "relevant": 2569
  },
  "roles": [
   {
@@ -26860,18 +26860,6 @@
    "source": "vanshb03",
    "url": "https://go.vansh.nyc/12j",
    "first_seen": "2026-10-31T13:53:54Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
-   "company": "NVIDIA",
-   "title": "Compiler Software Engineering Intern",
-   "location": "San Jose, CA",
-   "season": "Summer",
-   "sponsorship": "Other",
-   "source": "vanshb03",
-   "url": "https://go.vansh.nyc/10p",
-   "first_seen": "2026-10-30T06:38:22Z"
   },
   {
    "tier": "B",
