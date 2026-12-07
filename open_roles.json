@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-07T23:30:20Z",
+ "generated_at": "2026-12-07T23:45:23Z",
  "counts": {
-  "target": 578,
-  "relevant": 2562
+  "target": 579,
+  "relevant": 2568
  },
  "roles": [
   {
@@ -3196,6 +3196,18 @@
    "source": "simplify",
    "url": "https://www.metacareers.com/jobs/2439439363131036",
    "first_seen": "2026-11-05T08:43:29Z"
+  },
+  {
+   "tier": "A",
+   "track": "swe",
+   "company": "Meta",
+   "title": "Embodied AI Intern - Advanced Manufacturing",
+   "location": "Seattle, WA",
+   "season": "",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://www.metacareers.com/jobs/1788979895518004",
+   "first_seen": "2026-12-07T23:45:23Z"
   },
   {
    "tier": "A",
@@ -7084,6 +7096,18 @@
    "source": "vanshb03",
    "url": "https://go.vansh.nyc/1tv",
    "first_seen": "2026-11-11T06:00:24Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "AbbVie",
+   "title": "RDQA External Partner Oversight Intern",
+   "location": "North Chicago, IL",
+   "season": "Summer 2027",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://jobs.smartrecruiters.com/AbbVie/3743990017292445",
+   "first_seen": "2026-12-07T23:45:23Z"
   },
   {
    "tier": "B",
@@ -14020,6 +14044,18 @@
    "source": "simplify",
    "url": "https://jobs.ashbyhq.com/code-metal/11142e81-d4ef-47cd-a1e7-70e650c68fad/application?embed=true",
    "first_seen": "2026-12-05T00:15:17Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "CodeRabbit",
+   "title": "Software Engineer Intern",
+   "location": "SF",
+   "season": "",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://jobs.ashbyhq.com/coderabbit/3e1860f2-46d9-4141-8618-ea8491e2723a/application?embed=true",
+   "first_seen": "2026-12-07T23:45:23Z"
   },
   {
    "tier": "B",
@@ -21213,6 +21249,18 @@
    "tier": "B",
    "track": "swe",
    "company": "Intuitive Surgical",
+   "title": "Computer Vision Engineer Intern",
+   "location": "Sunnyvale, CA",
+   "season": "Summer 2027",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://jobs.smartrecruiters.com/Intuitive/744000165830379",
+   "first_seen": "2026-12-07T23:45:23Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Intuitive Surgical",
    "title": "AI Research Intern",
    "location": "Sunnyvale, CA, United States",
    "season": "Winter 2027",
@@ -21909,6 +21957,18 @@
    "tier": "B",
    "track": "swe",
    "company": "JP Morgan Chase",
+   "title": "Quantitative Research Intern - Markets - Analyst",
+   "location": "NYC",
+   "season": "Summer 2027",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210774038",
+   "first_seen": "2026-08-21T16:22:18Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "JP Morgan Chase",
    "title": "Quantitative Research Intern",
    "location": "NYC",
    "season": "Summer 2027",
@@ -22192,6 +22252,18 @@
    "source": "vanshb03",
    "url": "https://go.vansh.nyc/17B",
    "first_seen": "2026-11-01T13:46:06Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Kensho",
+   "title": "Machine Learning Engineer Intern",
+   "location": "Cambridge, MA / NYC",
+   "season": "Summer 2027",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://spgi.wd5.myworkdayjobs.com/Kensho_Careers/job/Cambridge-MA/Machine-Learning-Engineer---Summer-Intern-2027_331714",
+   "first_seen": "2026-12-07T23:45:23Z"
   },
   {
    "tier": "B",
@@ -25219,6 +25291,18 @@
   },
   {
    "tier": "B",
+   "track": "pm",
+   "company": "Milliman",
+   "title": "AI Product Engineer Intern, CMH Health",
+   "location": "Remote / United States",
+   "season": "Spring",
+   "sponsorship": "Other",
+   "source": "vanshb03",
+   "url": "https://go.vansh.nyc/1Uk",
+   "first_seen": "2026-12-07T23:45:23Z"
+  },
+  {
+   "tier": "B",
    "track": "swe",
    "company": "Mistral AI",
    "title": "AI Scientist Intern",
@@ -25636,18 +25720,6 @@
    "source": "speedyapply",
    "url": "https://motorolasolutions.wd5.myworkdayjobs.com/en-US/careers/job/Greater-Chicago-Area/Software-Engineer-Intern---Summer-2027_R68679",
    "first_seen": "2026-09-28T21:30:12Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
-   "company": "Motorola Solutions",
-   "title": "Global Customer Data Management Intern",
-   "location": "Chicago, IL / Illinois",
-   "season": "Summer 2027",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Chicago-IL/Global-Customer-Data-Management-Intern--2027-Internship-_R70600",
-   "first_seen": "2026-11-28T02:15:16Z"
   },
   {
    "tier": "B",
@@ -31076,18 +31148,6 @@
   {
    "tier": "B",
    "track": "swe",
-   "company": "Rodan Energy Solutions",
-   "title": "AI Solutions Co-op",
-   "location": "Mississauga, ON, Canada",
-   "season": "Winter 2027",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://rodanenergysolutionsinc.applytojob.com/apply/CrbmvnkugD/AI-Solutions-Specialist-Coop-Student-Winter-2027",
-   "first_seen": "2026-11-03T01:14:25Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
    "company": "Rodan Energy Solutions Inc.",
    "title": "Data Operations Engineer AI Co-op",
    "location": "Mississauga, Canada",
@@ -32608,6 +32668,18 @@
    "source": "vanshb03",
    "url": "https://go.vansh.nyc/1u",
    "first_seen": "2026-10-25T11:51:52Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Smartsheet",
+   "title": "Software Engineering Intern, Subscriptions Team",
+   "location": "Bellevue, WA",
+   "season": "Summer",
+   "sponsorship": "Other",
+   "source": "vanshb03",
+   "url": "https://go.vansh.nyc/1Uj",
+   "first_seen": "2026-12-07T23:45:23Z"
   },
   {
    "tier": "B",
@@ -37252,6 +37324,18 @@
    "source": "zshah101",
    "url": "https://job-boards.greenhouse.io/xantium/jobs/4371217009",
    "first_seen": "2026-08-18T10:17:28Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "XPENG Motors",
+   "title": "Research Scientist Intern, Foundation Models, World Models, and Closed-Loop RL",
+   "location": "Santa Clara, CA",
+   "season": "Summer",
+   "sponsorship": "Other",
+   "source": "vanshb03",
+   "url": "https://go.vansh.nyc/1Ul",
+   "first_seen": "2026-12-07T23:45:23Z"
   },
   {
    "tier": "B",
