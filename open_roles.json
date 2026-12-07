@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-07T17:00:24Z",
+ "generated_at": "2026-12-07T17:15:21Z",
  "counts": {
   "target": 580,
-  "relevant": 2578
+  "relevant": 2580
  },
  "roles": [
   {
@@ -19281,6 +19281,18 @@
    "tier": "B",
    "track": "swe",
    "company": "HeartFlow",
+   "title": "Information Security Analyst Intern",
+   "location": "San Francisco, CA",
+   "season": "Summer",
+   "sponsorship": "Other",
+   "source": "vanshb03",
+   "url": "https://go.vansh.nyc/1U4",
+   "first_seen": "2026-12-07T17:15:21Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "HeartFlow",
    "title": "Platform Engineering Intern (Summer 2027)",
    "location": "San Francisco, California",
    "season": "Summer 2027",
@@ -20464,6 +20476,18 @@
    "source": "vanshb03",
    "url": "https://go.vansh.nyc/Lt",
    "first_seen": "2026-10-26T18:56:03Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "iCapital Network",
+   "title": "Data Governance, Engineering and Analytics Intern",
+   "location": "New York, NY",
+   "season": "Summer",
+   "sponsorship": "Other",
+   "source": "vanshb03",
+   "url": "https://go.vansh.nyc/1U3",
+   "first_seen": "2026-12-07T17:15:21Z"
   },
   {
    "tier": "B",
