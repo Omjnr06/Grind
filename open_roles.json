@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-07T19:00:27Z",
+ "generated_at": "2026-12-07T19:35:40Z",
  "counts": {
   "target": 579,
-  "relevant": 2574
+  "relevant": 2570
  },
  "roles": [
   {
@@ -10520,18 +10520,6 @@
   {
    "tier": "B",
    "track": "swe",
-   "company": "Avanade",
-   "title": "Data Engineering Intern",
-   "location": "Ottawa, ON, Canada",
-   "season": "Winter 2027",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://accenture.wd103.myworkdayjobs.com/AvanadeCareers/job/Toronto-40-King-St-W-Corp/Winter-Internship---Canada-2027_R00371984",
-   "first_seen": "2026-12-01T13:15:17Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
    "company": "AVEVA",
    "title": "Software Developer Intern",
    "location": "Cambridge, United Kingdom",
@@ -17372,18 +17360,6 @@
   {
    "tier": "B",
    "track": "swe",
-   "company": "Flare",
-   "title": "Software Developer Intern",
-   "location": "Montreal, QC, Canada",
-   "season": "Winter 2027",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://flare.bamboohr.com/careers/29/",
-   "first_seen": "2026-11-20T15:45:18Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
    "company": "Flow Traders",
    "title": "Quantitative Trading Intern Summer 2027",
    "location": "New York, NY",
@@ -20284,18 +20260,6 @@
    "source": "simplify",
    "url": "https://huaweicanada.recruitee.com/o/intern-researcher-recursive-self-improvement-rsi",
    "first_seen": "2026-11-19T00:15:17Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
-   "company": "Huawei",
-   "title": "Researcher Intern - Physical AI",
-   "location": "Montreal, QC, Canada",
-   "season": "",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://huaweicanada.recruitee.com/o/intern-researcher-physical-ai-1",
-   "first_seen": "2026-12-03T16:15:20Z"
   },
   {
    "tier": "B",
@@ -23212,18 +23176,6 @@
    "source": "simplify",
    "url": "https://relx.wd3.myworkdayjobs.com/en-US/RiskSolutions/job/London-Wall/Intern_R119888",
    "first_seen": "2026-10-26T18:56:03Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
-   "company": "Liberty Mutual",
-   "title": "Analyst Development Intern",
-   "location": "Boston, MA / Seattle, WA / Plano, TX",
-   "season": "Summer 2027",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://campus-libertymutual.icims.com/jobs/122764/job?mobile=true&needsRedirect=false",
-   "first_seen": "2026-11-05T08:43:29Z"
   },
   {
    "tier": "B",
@@ -32445,11 +32397,11 @@
    "tier": "B",
    "track": "swe",
    "company": "Sigma Computing",
-   "title": "Software Engineer Intern - Summer 2027",
+   "title": "Software Engineering Intern - Summer 2027",
    "location": "San Francisco, CA",
-   "season": "Summer 2027",
-   "sponsorship": "Other",
-   "source": "simplify",
+   "season": "",
+   "sponsorship": "",
+   "source": "speedyapply",
    "url": "https://job-boards.greenhouse.io/sigmacomputing/jobs/7850795003",
    "first_seen": "2026-10-07T19:00:10Z"
   },
