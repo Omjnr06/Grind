@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-07T17:30:26Z",
+ "generated_at": "2026-12-07T17:45:16Z",
  "counts": {
-  "target": 580,
-  "relevant": 2580
+  "target": 579,
+  "relevant": 2579
  },
  "roles": [
   {
@@ -4671,18 +4671,6 @@
    "sponsorship": "Other",
    "source": "simplify",
    "url": "https://www.tesla.com/careers/search/job/283128",
-   "first_seen": "2026-10-26T18:56:03Z"
-  },
-  {
-   "tier": "A",
-   "track": "swe",
-   "company": "Tesla",
-   "title": "Content Integration Engineer Intern - Vehicle Firmware",
-   "location": "Palo Alto, CA",
-   "season": "Winter 2027, Spring 2027",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://www.tesla.com/careers/search/job/283220",
    "first_seen": "2026-10-26T18:56:03Z"
   },
   {
@@ -24032,18 +24020,6 @@
   {
    "tier": "B",
    "track": "swe",
-   "company": "Mackenzie Investments",
-   "title": "AI Program Intern",
-   "location": "Toronto, ON, Canada",
-   "season": "Winter 2027",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://careersen-mackenzieinvestments.icims.com/jobs/6446/job?mobile=true&needsRedirect=false",
-   "first_seen": "2026-11-20T23:45:16Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
    "company": "Macy's",
    "title": "Analytics Intern - Multiple Teams",
    "location": "NYC",
@@ -33890,7 +33866,7 @@
    "season": "",
    "sponsorship": "Other",
    "source": "simplify",
-   "url": "https://apply.workable.com/tecsys/j/B6D2B7128A/apply",
+   "url": "https://apply.workable.com/tecsys/j/D61D5FB9AB/apply",
    "first_seen": "2026-11-02T18:36:52Z"
   },
   {
