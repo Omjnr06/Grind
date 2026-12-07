@@ -1,7 +1,7 @@
 {
- "generated_at": "2026-12-07T15:30:25Z",
+ "generated_at": "2026-12-07T15:45:17Z",
  "counts": {
-  "target": 579,
+  "target": 580,
   "relevant": 2576
  },
  "roles": [
@@ -1048,6 +1048,18 @@
    "source": "simplify",
    "url": "https://jobs.apple.com/en-us/details/200698078",
    "first_seen": "2026-12-07T08:15:20Z"
+  },
+  {
+   "tier": "A",
+   "track": "swe",
+   "company": "Apple",
+   "title": "Character Animation with Neural Networks Intern",
+   "location": "London, UK",
+   "season": "",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://jobs.apple.com/en-us/details/200697249",
+   "first_seen": "2026-12-07T15:45:17Z"
   },
   {
    "tier": "A",
@@ -7077,24 +7089,24 @@
    "tier": "B",
    "track": "swe",
    "company": "AbbVie",
-   "title": "Business Technology Solutions Intern - Cloud Engineering",
-   "location": "North Chicago, IL",
+   "title": "Business Technology Solutions Intern - Data & Software Engineering",
+   "location": "Montreal, Canada / Brossard, Canada / Mount Royal, Canada / Saint-Laurent, Canada / Terrebonne, Canada",
    "season": "Summer",
    "sponsorship": "Other",
    "source": "vanshb03",
-   "url": "https://go.vansh.nyc/1tv",
+   "url": "https://go.vansh.nyc/1tw",
    "first_seen": "2026-11-11T06:00:24Z"
   },
   {
    "tier": "B",
    "track": "swe",
    "company": "AbbVie",
-   "title": "Business Technology Solutions Intern - Data & Software Engineering",
+   "title": "Business Technology Solutions Intern - Cloud Engineering",
    "location": "North Chicago, IL",
    "season": "Summer",
    "sponsorship": "Other",
    "source": "vanshb03",
-   "url": "https://go.vansh.nyc/1tw",
+   "url": "https://go.vansh.nyc/1tv",
    "first_seen": "2026-11-11T06:00:24Z"
   },
   {
