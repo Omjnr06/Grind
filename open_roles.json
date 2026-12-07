@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-07T15:00:39Z",
+ "generated_at": "2026-12-07T15:15:17Z",
  "counts": {
   "target": 579,
-  "relevant": 2575
+  "relevant": 2576
  },
  "roles": [
   {
@@ -7072,6 +7072,18 @@
    "source": "simplify",
    "url": "https://abbott.wd5.myworkdayjobs.com/abbottcareers/job/United-Kingdom---Maidenhead/Commercial-Excellence-Internship--ANI-_31169174",
    "first_seen": "2026-12-04T16:10:11Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "AbbVie",
+   "title": "Business Technology Solutions Intern - Cloud Engineering",
+   "location": "North Chicago, IL",
+   "season": "Summer",
+   "sponsorship": "Other",
+   "source": "vanshb03",
+   "url": "https://go.vansh.nyc/1tv",
+   "first_seen": "2026-11-11T06:00:24Z"
   },
   {
    "tier": "B",
