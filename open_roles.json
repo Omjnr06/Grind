@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-07T14:30:29Z",
+ "generated_at": "2026-12-07T14:45:17Z",
  "counts": {
   "target": 579,
-  "relevant": 2578
+  "relevant": 2575
  },
  "roles": [
   {
@@ -8944,18 +8944,6 @@
    "source": "simplify",
    "url": "https://jobs.aon.com/jobs/110099?icims=1",
    "first_seen": "2026-10-22T07:49:31Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
-   "company": "Aon",
-   "title": "Actuarial Consulting Industrial Placement Intern - Actuarial Consulting - Pensions",
-   "location": "Leeds, UK / Epsom, UK / Birmingham, UK / Glasgow, UK / Farnborough, UK",
-   "season": "Summer 2027",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://jobs.aon.com/jobs/108017?icims=1",
-   "first_seen": "2026-11-30T10:15:17Z"
   },
   {
    "tier": "B",
@@ -23697,18 +23685,6 @@
    "tier": "B",
    "track": "swe",
    "company": "LSEG",
-   "title": "Quantitative Services Intern",
-   "location": "London, UK",
-   "season": "Summer 2027",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://lseg.wd3.myworkdayjobs.com/Graduate_Careers/job/London-United-Kingdom/Intern---Quantitative-Services_R0124311-2",
-   "first_seen": "2026-11-03T15:38:15Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
-   "company": "LSEG",
    "title": "Intern - Software Engineer",
    "location": "New York City, United States",
    "season": "Summer 2027",
@@ -23716,18 +23692,6 @@
    "source": "zshah101",
    "url": "https://lseg.wd3.myworkdayjobs.com/Graduate_Careers/job/New-York-City-United-States/Intern---Software-Engineer_R0124266-1",
    "first_seen": "2026-10-14T21:40:34Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
-   "company": "LSEG",
-   "title": "Finance Engineer Intern",
-   "location": "NYC",
-   "season": "Summer 2027",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://lseg.wd3.myworkdayjobs.com/Graduate_Careers/job/New-York-City-United-States/Intern---Finance-Engineer_R0124268",
-   "first_seen": "2026-11-03T15:38:15Z"
   },
   {
    "tier": "B",
