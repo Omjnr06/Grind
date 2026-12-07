@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-07T21:30:20Z",
+ "generated_at": "2026-12-07T21:45:18Z",
  "counts": {
-  "target": 579,
-  "relevant": 2569
+  "target": 578,
+  "relevant": 2570
  },
  "roles": [
   {
@@ -4683,18 +4683,6 @@
    "sponsorship": "Other",
    "source": "simplify",
    "url": "https://www.tesla.com/careers/search/job/283156",
-   "first_seen": "2026-10-26T18:56:03Z"
-  },
-  {
-   "tier": "A",
-   "track": "swe",
-   "company": "Tesla",
-   "title": "Data Engineer Intern - Fleet Analytics",
-   "location": "Palo Alto, CA",
-   "season": "Winter 2027, Spring 2027",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://www.tesla.com/careers/search/job/283138",
    "first_seen": "2026-10-26T18:56:03Z"
   },
   {
@@ -19076,6 +19064,18 @@
   {
    "tier": "B",
    "track": "swe",
+   "company": "GRVTY",
+   "title": "AI Scientist Intern",
+   "location": "Cambridge, MA",
+   "season": "Summer",
+   "sponsorship": "Other",
+   "source": "vanshb03",
+   "url": "https://go.vansh.nyc/1Ub",
+   "first_seen": "2026-12-07T21:45:18Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
    "company": "GSA Capital",
    "title": "Software Developer Intern",
    "location": "London, UK",
@@ -20416,6 +20416,18 @@
    "source": "vanshb03",
    "url": "https://go.vansh.nyc/1U3",
    "first_seen": "2026-12-07T17:15:21Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "iCapital Network",
+   "title": "Platform Infrastructure Intern",
+   "location": "New York, NY",
+   "season": "Summer",
+   "sponsorship": "Other",
+   "source": "vanshb03",
+   "url": "https://go.vansh.nyc/1Ua",
+   "first_seen": "2026-12-07T21:45:18Z"
   },
   {
    "tier": "B",
@@ -27735,18 +27747,6 @@
    "sponsorship": "Other",
    "source": "simplify",
    "url": "https://jobs.smartrecruiters.com/PAConsulting/744000159817990",
-   "first_seen": "2026-11-05T16:51:11Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
-   "company": "PA Consulting",
-   "title": "Data and Decision Intelligence Apprentice",
-   "location": "London, UK",
-   "season": "Fall 2027",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://jobs.smartrecruiters.com/PAConsulting/744000159816244",
    "first_seen": "2026-11-05T16:51:11Z"
   },
   {
