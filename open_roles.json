@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-07T14:00:25Z",
+ "generated_at": "2026-12-07T14:15:24Z",
  "counts": {
   "target": 579,
-  "relevant": 2579
+  "relevant": 2578
  },
  "roles": [
   {
@@ -21124,18 +21124,6 @@
    "source": "simplify",
    "url": "https://intercept.bamboohr.com/careers/49/",
    "first_seen": "2026-11-28T00:15:15Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
-   "company": "Interco",
-   "title": "Software Development Intern, React",
-   "location": "Foster City, CA",
-   "season": "Summer",
-   "sponsorship": "Other",
-   "source": "vanshb03",
-   "url": "https://go.vansh.nyc/Zy",
-   "first_seen": "2026-10-30T00:55:22Z"
   },
   {
    "tier": "B",
