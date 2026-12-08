@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-08T03:00:25Z",
+ "generated_at": "2026-12-08T03:15:18Z",
  "counts": {
-  "target": 575,
-  "relevant": 2593
+  "target": 576,
+  "relevant": 2594
  },
  "roles": [
   {
@@ -1864,6 +1864,18 @@
    "source": "simplify",
    "url": "https://jobs.bytedance.com/en/position/7714218114375764277/detail",
    "first_seen": "2026-12-01T11:15:17Z"
+  },
+  {
+   "tier": "A",
+   "track": "swe",
+   "company": "ByteDance",
+   "title": "Software Engineer Intern - Infrastructure Distributed Storage",
+   "location": "San Jose, CA",
+   "season": "",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://jobs.bytedance.com/en/position/7714139341548554501/detail",
+   "first_seen": "2026-12-08T03:15:18Z"
   },
   {
    "tier": "A",
@@ -22184,18 +22196,6 @@
   {
    "tier": "B",
    "track": "swe",
-   "company": "Judi Health",
-   "title": "Data Engineer Intern",
-   "location": "NYC / Denver, CO",
-   "season": "",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://job-boards.greenhouse.io/judihealth/jobs/5418671008",
-   "first_seen": "2026-10-26T18:56:03Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
    "company": "Jump Trading",
    "title": "Campus Systems Engineer Intern",
    "location": "Chicago, IL",
@@ -26080,6 +26080,18 @@
    "source": "speedyapply_intl",
    "url": "https://ncratleos.wd1.myworkdayjobs.com/en-US/ext_intern_emea/job/DUNDEE-GBR/Software-Engineering-Internship_R1154942-1",
    "first_seen": "2026-10-13T20:44:34Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Nebo",
+   "title": "Full Stack Engineering Intern",
+   "location": "Bellevue, WA",
+   "season": "Summer",
+   "sponsorship": "Other",
+   "source": "vanshb03",
+   "url": "https://go.vansh.nyc/1Uf",
+   "first_seen": "2026-12-07T22:15:17Z"
   },
   {
    "tier": "B",
@@ -33220,6 +33232,18 @@
    "source": "simplify",
    "url": "https://fa-exhh-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/StaplesInc/job/77145",
    "first_seen": "2026-11-25T23:45:16Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "State of Wisconsin Investment Board",
+   "title": "Data Analytics Engineering Intern",
+   "location": "Remote / United States / Princeton, NJ",
+   "season": "Summer",
+   "sponsorship": "Other",
+   "source": "vanshb03",
+   "url": "https://go.vansh.nyc/1uG",
+   "first_seen": "2026-11-11T16:00:25Z"
   },
   {
    "tier": "B",
