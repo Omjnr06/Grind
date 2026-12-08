@@ -1,7 +1,7 @@
 {
- "generated_at": "2026-12-08T08:08:57Z",
+ "generated_at": "2026-12-08T08:15:19Z",
  "counts": {
-  "target": 573,
+  "target": 572,
   "relevant": 2593
  },
  "roles": [
@@ -4971,18 +4971,6 @@
    "sponsorship": "Offers Sponsorship",
    "source": "vanshb03",
    "url": "https://go.vansh.nyc/6l",
-   "first_seen": "2026-10-25T11:51:52Z"
-  },
-  {
-   "tier": "A",
-   "track": "swe",
-   "company": "TikTok",
-   "title": "Software Engineer Intern, TikTok-Social-Friending",
-   "location": "San Francisco, CA",
-   "season": "Summer",
-   "sponsorship": "Other",
-   "source": "vanshb03",
-   "url": "https://go.vansh.nyc/6g",
    "first_seen": "2026-10-25T11:51:52Z"
   },
   {
