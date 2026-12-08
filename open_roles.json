@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-08T12:00:30Z",
+ "generated_at": "2026-12-08T12:15:20Z",
  "counts": {
   "target": 574,
-  "relevant": 2597
+  "relevant": 2595
  },
  "roles": [
   {
@@ -12908,18 +12908,6 @@
   {
    "tier": "B",
    "track": "swe",
-   "company": "CARIAD",
-   "title": "Contract - Intern Engineer I, VLA Triage &  Infrastructure Optimization / \u200bNo Relocation Assistance, Must Be Able To Start Right Away",
-   "location": "Mountain View, CA",
-   "season": "Not stated",
-   "sponsorship": "unknown",
-   "source": "zshah101",
-   "url": "https://job-boards.greenhouse.io/cariadinc/jobs/5500796008",
-   "first_seen": "2026-12-03T19:15:19Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
    "company": "Carpenter Technology",
    "title": "Business Continuity Data Analyst & Reporting Intern",
    "location": "Reading, PA",
@@ -20918,7 +20906,7 @@
    "season": "Summer 2027",
    "sponsorship": "unknown",
    "source": "zshah101",
-   "url": "https://jobs.smartrecruiters.com/InfiniteQuant/744000129235439",
+   "url": "https://jobs.smartrecruiters.com/InfiniteQuant/744000142560129",
    "first_seen": "2026-08-07T03:37:21Z"
   },
   {
@@ -31665,18 +31653,6 @@
    "tier": "B",
    "track": "swe",
    "company": "Samsung",
-   "title": "Generative AI Software Engineer Intern",
-   "location": "San Jose, CA",
-   "season": "",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://job-boards.greenhouse.io/samsungsemiconductor/jobs/8227801003",
-   "first_seen": "2026-12-08T08:08:57Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
-   "company": "Samsung",
    "title": "Intern, Systems Software Engineering",
    "location": "San Jose, California, United States",
    "season": "Not stated",
@@ -31792,6 +31768,18 @@
    "source": "zshah101",
    "url": "https://job-boards.greenhouse.io/samsungsemiconductor/jobs/8221383003",
    "first_seen": "2026-12-03T19:15:19Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Samsung",
+   "title": "Intern, Generative AI Software Engineer",
+   "location": "San Jose, California, United States",
+   "season": "Not stated",
+   "sponsorship": "unknown",
+   "source": "zshah101",
+   "url": "https://job-boards.greenhouse.io/samsungsemiconductor/jobs/8227801003",
+   "first_seen": "2026-12-08T08:08:57Z"
   },
   {
    "tier": "B",
@@ -37972,18 +37960,6 @@
    "source": "simplify",
    "url": "https://jobs.lever.co/zoox/ba1f2937-abf0-4bde-86e9-e302202a6b0e/apply",
    "first_seen": "2026-10-26T18:56:03Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
-   "company": "Zynga",
-   "title": "AI Production Intern",
-   "location": "Austin, TX; New York, NY",
-   "season": "Not stated",
-   "sponsorship": "unknown",
-   "source": "zshah101",
-   "url": "https://job-boards.greenhouse.io/zyngaearlycareers/jobs/6255473004",
-   "first_seen": "2026-12-03T19:15:19Z"
   },
   {
    "tier": "B",
