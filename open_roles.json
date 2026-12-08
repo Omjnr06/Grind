@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-08T00:30:21Z",
+ "generated_at": "2026-12-08T00:45:17Z",
  "counts": {
   "target": 579,
-  "relevant": 2585
+  "relevant": 2595
  },
  "roles": [
   {
@@ -12212,6 +12212,30 @@
   {
    "tier": "B",
    "track": "swe",
+   "company": "Bristol Myers Squibb",
+   "title": "Deep Learning & Foundation Models for Drug Discovery Intern",
+   "location": "Cambridge, MA",
+   "season": "Summer 2027",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://bristolmyerssquibb.wd5.myworkdayjobs.com/bms/job/Cambridge-Crossing---MA---US/Deep-Learning---Foundation-Models-for-Drug-Discovery-Intern--PhD-_R1609297",
+   "first_seen": "2026-12-08T00:45:17Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Bristol Myers Squibb",
+   "title": "Data Science Intern - Data Science - Pharmacometric Programming",
+   "location": "Cambridge, MA / Princeton, NJ",
+   "season": "Summer 2027",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://bristolmyerssquibb.wd5.myworkdayjobs.com/bms/job/Cambridge-Crossing---MA---US/Summer-Intern--Data-Science---Pharmacometric-Programming_R1609303",
+   "first_seen": "2026-12-08T00:45:17Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
    "company": "Brookfield",
    "title": "Artificial Intelligence Intern - Renewable Power & Transition",
    "location": "Toronto, ON, Canada / NYC",
@@ -13642,7 +13666,7 @@
    "track": "swe",
    "company": "Cisco",
    "title": "Software Engineer Intern, Embedded Systems I",
-   "location": "San Jose, CA",
+   "location": "Remote / United States",
    "season": "Summer",
    "sponsorship": "Other",
    "source": "vanshb03",
@@ -17620,6 +17644,18 @@
    "source": "speedyapply_intl",
    "url": "https://gresearch.wd103.myworkdayjobs.com/en-US/g-research/job/London-UK/Software-Engineering-Intern_R3746",
    "first_seen": "2026-09-24T18:30:14Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "G2",
+   "title": "AI Engineering Intern",
+   "location": "Chicago, IL",
+   "season": "Winter 2027",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://jobs.ashbyhq.com/G2/95a9509c-ef18-4386-af96-f9ba88eb8537/application?embed=true",
+   "first_seen": "2026-12-08T00:45:17Z"
   },
   {
    "tier": "B",
@@ -29264,6 +29300,30 @@
   {
    "tier": "B",
    "track": "swe",
+   "company": "Proofpoint",
+   "title": "AI Engineer Intern",
+   "location": "Sunnyvale, CA",
+   "season": "Summer 2027",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://proofpoint.wd5.myworkdayjobs.com/proofpointcareers/job/Sunnyvale-CA/AI-Engineer-Intern_R15099",
+   "first_seen": "2026-12-08T00:45:17Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Proofpoint",
+   "title": "Software Engineer Intern",
+   "location": "Toronto, ON, Canada / Pittsburgh, PA / Draper, UT",
+   "season": "Summer 2027",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://proofpoint.wd5.myworkdayjobs.com/proofpointcareers/job/Draper-UT/Software-Engineer-Intern_R15093",
+   "first_seen": "2026-12-08T00:45:17Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
    "company": "Prospect Equities",
    "title": "Backend / Frontend Developer Intern",
    "location": "Toronto, Canada",
@@ -31348,6 +31408,18 @@
    "source": "vanshb03",
    "url": "https://go.vansh.nyc/Md",
    "first_seen": "2026-10-26T18:56:03Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Royal Bank of Canada",
+   "title": "Data Team Co-op",
+   "location": "Vancouver, BC, Canada",
+   "season": "Summer 2027",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://rbc.wd3.myworkdayjobs.com/ExternalPrivatePostingStudents/job/VANCOUVER-British-Columbia-Canada/XMLNAME-2027-PH-N-Institutional--Summer-Data-Team-Co-Op--4-months-_R-0000194267",
+   "first_seen": "2026-12-08T00:45:17Z"
   },
   {
    "tier": "B",
@@ -33549,6 +33621,18 @@
    "tier": "B",
    "track": "swe",
    "company": "Synopsys",
+   "title": "Technical Engineering Intern",
+   "location": "Austin, TX",
+   "season": "Summer 2027",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://synopsys.avature.net/careers/JobDetail/19910",
+   "first_seen": "2026-12-08T00:45:17Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Synopsys",
    "title": "Software Engineering Intern - Year in Industry",
    "location": "Horsham, UK",
    "season": "Summer 2027",
@@ -33580,6 +33664,18 @@
    "source": "simplify",
    "url": "https://synopsys.avature.net/careers/JobDetail/19943",
    "first_seen": "2026-12-02T23:45:17Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Synopsys",
+   "title": "R&D Intern - AI-Driven FPGA",
+   "location": "Sunnyvale, CA",
+   "season": "Summer 2027",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://synopsys.avature.net/careers/JobDetail/20005",
+   "first_seen": "2026-12-08T00:45:17Z"
   },
   {
    "tier": "B",
@@ -36224,6 +36320,18 @@
   {
    "tier": "B",
    "track": "swe",
+   "company": "Underwriters Laboratories",
+   "title": "Data Science Intern",
+   "location": "Remote in USA",
+   "season": "Summer 2027",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://ulse.wd5.myworkdayjobs.com/ulricareers/job/Remote/Summer-2027-Data-Science-Intern---Fire-Safety-Research-Institute_JR1642-1",
+   "first_seen": "2026-12-08T00:45:17Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
    "company": "United Wholesale Mortgage",
    "title": "Technology Intern Program",
    "location": "Remote / United States",
@@ -37420,6 +37528,18 @@
    "source": "simplify",
    "url": "https://jobs.ashbyhq.com/worldengine/ba22a6ae-9b75-4078-83c4-d908a29ccdd9/application?embed=true",
    "first_seen": "2026-10-28T19:32:41Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Woven",
+   "title": "Software Engineer Intern - Data Search",
+   "location": "London, UK",
+   "season": "",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://jobs.lever.co/woven-by-toyota/3d09d6b6-e9b8-44ae-a59e-d3aba1b8e587/apply",
+   "first_seen": "2026-12-08T00:45:17Z"
   },
   {
    "tier": "B",
