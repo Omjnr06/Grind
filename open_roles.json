@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-08T01:00:24Z",
+ "generated_at": "2026-12-08T01:15:17Z",
  "counts": {
   "target": 579,
-  "relevant": 2595
+  "relevant": 2592
  },
  "roles": [
   {
@@ -8636,18 +8636,6 @@
   {
    "tier": "B",
    "track": "swe",
-   "company": "Amperesand",
-   "title": "AI/ML Engineering Intern",
-   "location": "Sunnyvale, California, United States",
-   "season": "Not stated",
-   "sponsorship": "unknown",
-   "source": "zshah101",
-   "url": "https://job-boards.greenhouse.io/amperesand/jobs/4465899009",
-   "first_seen": "2026-10-23T23:59:17Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
    "company": "Amperity",
    "title": "Software Development Engineer Intern",
    "location": "Seattle, WA",
@@ -9993,18 +9981,6 @@
    "tier": "B",
    "track": "swe",
    "company": "ASML",
-   "title": "Internship - Application Software QA Engineer",
-   "location": "San Jose, CA, USA",
-   "season": "Not stated",
-   "sponsorship": "unknown",
-   "source": "zshah101",
-   "url": "https://asml.wd3.myworkdayjobs.com/asmlext1/job/San-Jose-CA-USA/Internship---Application-Software-QA-Engineer_J-00354565",
-   "first_seen": "2026-10-23T21:39:35Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
-   "company": "ASML",
    "title": "Internship - Frontend Developer",
    "location": "San Jose, CA, USA",
    "season": "Not stated",
@@ -10012,42 +9988,6 @@
    "source": "zshah101",
    "url": "https://asml.wd3.myworkdayjobs.com/asmlext1/job/San-Jose-CA-USA/Internship---Frontend-Developer_J-00354852",
    "first_seen": "2026-10-28T01:41:27Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
-   "company": "ASML",
-   "title": "Internship - Software Engineer In Test (MOD)",
-   "location": "San Jose, CA, USA",
-   "season": "Not stated",
-   "sponsorship": "unknown",
-   "source": "zshah101",
-   "url": "https://asml.wd3.myworkdayjobs.com/asmlext1/job/San-Jose-CA-USA/Internship---Software-Engineer-In-Test--MOD-_J-00354568",
-   "first_seen": "2026-10-23T18:32:26Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
-   "company": "ASML",
-   "title": "Internship - Software Quality Assurance",
-   "location": "San Jose, CA, USA",
-   "season": "Not stated",
-   "sponsorship": "unknown",
-   "source": "zshah101",
-   "url": "https://asml.wd3.myworkdayjobs.com/asmlext1/job/San-Jose-CA-USA/Internship---Software-Quality-Assurance_J-00354562",
-   "first_seen": "2026-10-23T21:39:35Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
-   "company": "ASML",
-   "title": "Internship- Platform Software Engineer In Test",
-   "location": "San Jose, CA, USA",
-   "season": "Not stated",
-   "sponsorship": "unknown",
-   "source": "zshah101",
-   "url": "https://asml.wd3.myworkdayjobs.com/asmlext1/job/San-Jose-CA-USA/Platform-Software-Engineer-In-Test---Internship-_J-00354558",
-   "first_seen": "2026-10-24T03:40:57Z"
   },
   {
    "tier": "B",
@@ -17652,9 +17592,9 @@
    "title": "AI Engineering Intern",
    "location": "Chicago, IL",
    "season": "Winter 2027",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://jobs.ashbyhq.com/G2/95a9509c-ef18-4386-af96-f9ba88eb8537/application?embed=true",
+   "sponsorship": "unknown",
+   "source": "zshah101",
+   "url": "https://jobs.ashbyhq.com/G2/95a9509c-ef18-4386-af96-f9ba88eb8537",
    "first_seen": "2026-12-08T00:45:17Z"
   },
   {
@@ -19148,6 +19088,18 @@
   {
    "tier": "B",
    "track": "swe",
+   "company": "GRVTY",
+   "title": "AI Scientist Intern",
+   "location": "Cambridge, Massachusetts, United States",
+   "season": "Not stated",
+   "sponsorship": "unknown",
+   "source": "zshah101",
+   "url": "https://job-boards.greenhouse.io/grvty/jobs/4538647009",
+   "first_seen": "2026-12-07T21:45:18Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
    "company": "GSA Capital",
    "title": "Software Developer Intern",
    "location": "London, UK",
@@ -19305,11 +19257,23 @@
    "tier": "B",
    "track": "swe",
    "company": "HeartFlow",
-   "title": "Software Development Intern - Reporting and Visualization",
-   "location": "SF",
+   "title": "Information Security Analyst Intern (Summer 2027)",
+   "location": "San Francisco, California",
    "season": "Summer 2027",
-   "sponsorship": "Other",
-   "source": "simplify",
+   "sponsorship": "unknown",
+   "source": "zshah101",
+   "url": "https://job-boards.greenhouse.io/heartflowinc/jobs/6279609004",
+   "first_seen": "2026-12-08T01:15:17Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "HeartFlow",
+   "title": "Software Development Intern (Reporting and Visualization), Summer 2027",
+   "location": "San Francisco, California",
+   "season": "Summer 2027",
+   "sponsorship": "unknown",
+   "source": "zshah101",
    "url": "https://job-boards.greenhouse.io/heartflowinc/jobs/6282222004",
    "first_seen": "2026-12-08T00:15:17Z"
   },
@@ -20505,6 +20469,18 @@
    "tier": "B",
    "track": "swe",
    "company": "iCapital Network",
+   "title": "Platform Infrastructure - Summer 2027 Intern",
+   "location": "New York, New York, United States",
+   "season": "Summer 2027",
+   "sponsorship": "no-sponsorship",
+   "source": "zshah101",
+   "url": "https://job-boards.greenhouse.io/icapitalnetwork/jobs/8958678002",
+   "first_seen": "2026-12-08T01:15:17Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "iCapital Network",
    "title": "Data Governance, Engineering and Analytics Intern",
    "location": "New York, NY",
    "season": "Summer",
@@ -21333,18 +21309,6 @@
    "tier": "B",
    "track": "swe",
    "company": "Intuitive Surgical",
-   "title": "Computer Vision Engineer Intern",
-   "location": "Sunnyvale, CA",
-   "season": "Summer 2027",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://jobs.smartrecruiters.com/Intuitive/744000165830379",
-   "first_seen": "2026-12-07T23:45:23Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
-   "company": "Intuitive Surgical",
    "title": "AI Research Intern",
    "location": "Sunnyvale, CA, United States",
    "season": "Winter 2027",
@@ -21436,6 +21400,18 @@
    "source": "zshah101",
    "url": "https://jobs.smartrecruiters.com/Intuitive/744000164668929",
    "first_seen": "2026-12-02T02:45:15Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Intuitive Surgical",
+   "title": "Computer Vision Engineering Intern",
+   "location": "Sunnyvale, CA, United States (Remote)",
+   "season": "Not stated",
+   "sponsorship": "unknown",
+   "source": "zshah101",
+   "url": "https://jobs.smartrecruiters.com/Intuitive/744000165830379",
+   "first_seen": "2026-12-07T23:45:23Z"
   },
   {
    "tier": "B",
@@ -22209,7 +22185,7 @@
    "tier": "B",
    "track": "swe",
    "company": "JPMorganChase",
-   "title": "2027 Quantitative Research \u2013 Markets \u2013 Summer Internship - Associate\u2013 United States",
+   "title": "2027 Quantitative Research \u2013 Markets \u2013 Summer Internship - Associate \u2013 United States",
    "location": "New York, NY, United States",
    "season": "Summer 2027",
    "sponsorship": "unknown",
@@ -22756,18 +22732,6 @@
    "source": "zshah101",
    "url": "https://kla.wd1.myworkdayjobs.com/Search/job/Milpitas-CA/Software-Engineer-Intern_2642721-1",
    "first_seen": "2026-10-29T16:03:48Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
-   "company": "KLA",
-   "title": "Software Engineering Intern \u2013 AI/ML for Diagnostics & Calibration",
-   "location": "Milpitas, CA",
-   "season": "Not stated",
-   "sponsorship": "unknown",
-   "source": "zshah101",
-   "url": "https://kla.wd1.myworkdayjobs.com/Search/job/Milpitas-CA/Software-Engineering-Intern---AI-ML-for-Diagnostics---Calibration_2642129-1",
-   "first_seen": "2026-10-25T18:29:33Z"
   },
   {
    "tier": "B",
@@ -37544,6 +37508,18 @@
   {
    "tier": "B",
    "track": "swe",
+   "company": "Woven",
+   "title": "Machine Learning Engineer, Vehicle Pose Sensor Fusion (Internship)",
+   "location": "Palo Alto, CA",
+   "season": "Not stated",
+   "sponsorship": "unknown",
+   "source": "zshah101",
+   "url": "https://jobs.lever.co/woven-by-toyota/11749443-9b77-4ab9-8f88-3a60a73fcbcd",
+   "first_seen": "2026-12-08T01:15:17Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
    "company": "WSP",
    "title": "Transportation Data Analyst Intern - Summer 2027",
    "location": "Seattle, WA, United States",
@@ -37648,18 +37624,6 @@
    "source": "vanshb03",
    "url": "https://go.vansh.nyc/1Ul",
    "first_seen": "2026-12-07T23:45:23Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
-   "company": "XPENG Motors",
-   "title": "Research Scientist Intern - Multiple Teams",
-   "location": "Santa Clara, CA",
-   "season": "",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://job-boards.greenhouse.io/xpengmotors/jobs/8975276002",
-   "first_seen": "2026-12-08T00:15:17Z"
   },
   {
    "tier": "B",
