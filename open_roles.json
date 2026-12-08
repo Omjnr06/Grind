@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-08T18:00:30Z",
+ "generated_at": "2026-12-08T18:15:21Z",
  "counts": {
   "target": 573,
-  "relevant": 2598
+  "relevant": 2597
  },
  "roles": [
   {
@@ -13864,18 +13864,6 @@
    "source": "vanshb03",
    "url": "https://go.vansh.nyc/5d",
    "first_seen": "2026-10-25T11:51:52Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
-   "company": "CME Group",
-   "title": "Software Engineering Fellow",
-   "location": "Chicago, IL",
-   "season": "",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://cmegroup.wd1.myworkdayjobs.com/en-US/cme_careers/job/Chicago---20-S-Wacker/Software-Engineering-Fellowship---Summer-2027_34824",
-   "first_seen": "2026-11-13T00:15:16Z"
   },
   {
    "tier": "B",
