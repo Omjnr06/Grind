@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-08T14:30:23Z",
+ "generated_at": "2026-12-08T14:45:18Z",
  "counts": {
   "target": 574,
-  "relevant": 2595
+  "relevant": 2594
  },
  "roles": [
   {
@@ -35332,18 +35332,6 @@
    "source": "simplify",
    "url": "https://tmx.wd3.myworkdayjobs.com/TMX_Careers/job/Toronto---100-Adelaide-St-W/Student-Intern--Developer_R-6770",
    "first_seen": "2026-12-02T23:45:17Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
-   "company": "TobogganLabs",
-   "title": "Data Science Intern",
-   "location": "Montreal, Canada",
-   "season": "Summer",
-   "sponsorship": "Other",
-   "source": "vanshb03",
-   "url": "https://go.vansh.nyc/13r",
-   "first_seen": "2026-11-01T06:30:48Z"
   },
   {
    "tier": "B",
