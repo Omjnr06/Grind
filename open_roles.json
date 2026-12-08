@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-08T02:30:21Z",
+ "generated_at": "2026-12-08T02:45:23Z",
  "counts": {
   "target": 575,
-  "relevant": 2589
+  "relevant": 2593
  },
  "roles": [
   {
@@ -7893,18 +7893,6 @@
    "tier": "B",
    "track": "pm",
    "company": "Altice USA",
-   "title": "Product Management Intern - Video CPE",
-   "location": "Bethpage, NY",
-   "season": "Winter 2027",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://www.optimumcareers.com/job/Bethpage-Intern-Product-Management-Video-CPE-NY-11714/1449511700/?ats=successfactors",
-   "first_seen": "2026-11-10T23:45:16Z"
-  },
-  {
-   "tier": "B",
-   "track": "pm",
-   "company": "Altice USA",
    "title": "Product Management B2B Broadband Services Intern",
    "location": "Bethpage, NY",
    "season": "Winter 2027, Spring 2027, Summer 2027",
@@ -12124,6 +12112,30 @@
    "source": "simplify",
    "url": "https://bristolmyerssquibb.wd5.myworkdayjobs.com/bms/job/Cambridge-Crossing---MA---US/Summer-Intern--Data-Science---Pharmacometric-Programming_R1609303",
    "first_seen": "2026-12-08T00:45:17Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Bristol Myers Squibb",
+   "title": "Spatial Omics Data Platform & AI Agents Intern",
+   "location": "Cambridge, MA / Princeton, NJ",
+   "season": "",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://bristolmyerssquibb.wd5.myworkdayjobs.com/bms/job/Cambridge-Crossing---MA---US/Spatial-Omics-Data-Platform---AI-Agents-Intern_R1609335",
+   "first_seen": "2026-12-08T02:45:23Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Bristol Myers Squibb",
+   "title": "Agentic AI & Enterprise Workflow Automation Intern",
+   "location": "Remote in USA / Princeton, NJ",
+   "season": "",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://bristolmyerssquibb.wd5.myworkdayjobs.com/bms/job/Princeton---NJ---US/Agentic-AI---Enterprise-Workflow-Automation-Intern_R1609336",
+   "first_seen": "2026-12-08T02:45:23Z"
   },
   {
    "tier": "B",
@@ -32792,6 +32804,30 @@
   {
    "tier": "B",
    "track": "swe",
+   "company": "Smartsheet",
+   "title": "Software Engineer Intern - Find Team",
+   "location": "Bellevue, WA",
+   "season": "Summer 2027",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://job-boards.greenhouse.io/smartsheetjobads/jobs/8460665",
+   "first_seen": "2026-12-08T02:45:23Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Smartsheet",
+   "title": "Software Engineering Intern - Vsactual",
+   "location": "Bellevue, WA",
+   "season": "Summer 2027",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://job-boards.greenhouse.io/smartsheetjobads/jobs/8460760",
+   "first_seen": "2026-12-08T02:45:23Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
    "company": "Smartsheet Job Ads",
    "title": "Software Engineering Intern, Table Team",
    "location": "Bellevue, WA",
@@ -37432,6 +37468,18 @@
    "source": "zshah101",
    "url": "https://jobs.lever.co/woven-by-toyota/11749443-9b77-4ab9-8f88-3a60a73fcbcd",
    "first_seen": "2026-12-08T01:15:17Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Woven",
+   "title": "Machine Learning Engineer Intern - Vehicle Pose Sensor Fusion",
+   "location": "Palo Alto, CA",
+   "season": "",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://jobs.lever.co/woven-by-toyota/11749443-9b77-4ab9-8f88-3a60a73fcbcd/apply",
+   "first_seen": "2026-12-08T02:45:23Z"
   },
   {
    "tier": "B",
