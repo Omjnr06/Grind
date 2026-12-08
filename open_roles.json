@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-08T20:30:23Z",
+ "generated_at": "2026-12-08T20:45:17Z",
  "counts": {
   "target": 573,
-  "relevant": 2597
+  "relevant": 2598
  },
  "roles": [
   {
@@ -17524,6 +17524,18 @@
    "source": "simplify",
    "url": "https://job-boards.greenhouse.io/garnerhealth/jobs/6174210004",
    "first_seen": "2026-11-17T09:45:17Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Gastronomous Technologies",
+   "title": "Full Stack Developer Co-op",
+   "location": "Mountain View, CA",
+   "season": "Winter",
+   "sponsorship": "Other",
+   "source": "vanshb03",
+   "url": "https://go.vansh.nyc/1vb",
+   "first_seen": "2026-11-11T21:15:21Z"
   },
   {
    "tier": "B",
