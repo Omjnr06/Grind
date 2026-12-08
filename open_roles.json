@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-08T15:00:28Z",
+ "generated_at": "2026-12-08T15:15:20Z",
  "counts": {
   "target": 574,
   "relevant": 2594
@@ -7120,18 +7120,6 @@
    "source": "simplify",
    "url": "https://accenture.pinpointhq.com/en/postings/97c7121d-21cf-4cfc-aed2-5f4b54e81368?ats=pinpointhq",
    "first_seen": "2026-11-14T08:15:17Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
-   "company": "ACLU Kentucky",
-   "title": "Undergraduate Software Engineer Intern - Technology and Analytics Department-Educate Pod",
-   "location": "NYC",
-   "season": "Winter 2027",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://job-boards.greenhouse.io/acluinternships/jobs/8919540002",
-   "first_seen": "2026-10-28T01:41:27Z"
   },
   {
    "tier": "B",
@@ -17272,6 +17260,18 @@
    "source": "zshah101",
    "url": "https://ats.rippling.com/forterra/jobs/988bc637-2b57-4e15-b594-b2bb4b545395",
    "first_seen": "2026-11-17T00:15:19Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Fortrea",
+   "title": "AIML Rapid Development Studio Intern",
+   "location": "Remote in USA",
+   "season": "Summer 2027",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://fortrea.wd1.myworkdayjobs.com/Fortrea/job/Durham/AIML-Rapid-Development-Studio-Internship_266655",
+   "first_seen": "2026-11-10T03:30:10Z"
   },
   {
    "tier": "B",
