@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-08T11:00:26Z",
+ "generated_at": "2026-12-08T11:15:19Z",
  "counts": {
-  "target": 573,
-  "relevant": 2592
+  "target": 571,
+  "relevant": 2593
  },
  "roles": [
   {
@@ -5577,18 +5577,6 @@
    "tier": "A",
    "track": "swe",
    "company": "TikTok",
-   "title": "Research Scientist Intern - Foundations & Intelligence Service",
-   "location": "San Jose, CA",
-   "season": "Summer 2027",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://lifeattiktok.com/search/7662677746436524293",
-   "first_seen": "2026-10-26T18:56:03Z"
-  },
-  {
-   "tier": "A",
-   "track": "swe",
-   "company": "TikTok",
    "title": "Machine Learning Engineer Intern - Basic Ranking",
    "location": "San Jose, CA",
    "season": "Summer 2027",
@@ -6343,18 +6331,6 @@
   },
   {
    "tier": "A",
-   "track": "pm",
-   "company": "TikTok",
-   "title": "Creative Product Operations Intern - Multiple Teams",
-   "location": "San Jose, CA",
-   "season": "Summer 2027",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://lifeattiktok.com/search/7693727532178229509",
-   "first_seen": "2026-10-26T18:56:03Z"
-  },
-  {
-   "tier": "A",
    "track": "swe",
    "company": "TikTok",
    "title": "Software Engineer Intern - Recommendation Performance Efficiency",
@@ -6904,6 +6880,18 @@
    "source": "simplify",
    "url": "https://jobs.ashbyhq.com/42dot/da2487a2-afa1-464e-9f08-bf448e2b2f3b/application?embed=true",
    "first_seen": "2026-10-28T01:41:27Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "4AG Robotics",
+   "title": "Multidisciplinary Data Analyst Co-op",
+   "location": "British Columbia, Canada / Salmon Arm, BC, Canada",
+   "season": "Winter 2027",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://ats.rippling.com/4ag/jobs/c2c0e361-db18-452c-a7b2-d41f4ec0aacc",
+   "first_seen": "2026-12-03T23:45:25Z"
   },
   {
    "tier": "B",
