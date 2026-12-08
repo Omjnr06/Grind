@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-08T16:00:38Z",
+ "generated_at": "2026-12-08T16:15:19Z",
  "counts": {
   "target": 574,
-  "relevant": 2595
+  "relevant": 2598
  },
  "roles": [
   {
@@ -9808,6 +9808,18 @@
    "source": "simplify",
    "url": "https://job-boards.greenhouse.io/artefactlinkedin/jobs/8958079002",
    "first_seen": "2026-11-23T03:15:20Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Arthur J. Gallagher & Co.",
+   "title": "Actuarial Intern",
+   "location": "Leeds, UK",
+   "season": "Summer 2027",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://jobs.ajg.com/jobs/72275?icims=1&lang=en-us",
+   "first_seen": "2026-12-08T16:15:19Z"
   },
   {
    "tier": "B",
@@ -22892,6 +22904,18 @@
   {
    "tier": "B",
    "track": "swe",
+   "company": "Kroll Bond Rating Agency",
+   "title": "Quantitative Modeling Intern",
+   "location": "NYC",
+   "season": "Summer 2027",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://job-boards.greenhouse.io/krollbondratingagency/jobs/8974231002",
+   "first_seen": "2026-12-08T16:15:19Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
    "company": "L3Harris Technologies",
    "title": "Image Processing Engineer Intern",
    "location": "Palo Alto, CA",
@@ -23944,6 +23968,18 @@
    "source": "simplify",
    "url": "https://ebwh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/93388",
    "first_seen": "2026-10-26T18:56:03Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Madison International Realty",
+   "title": "Business Analytics Intern",
+   "location": "NYC",
+   "season": "Spring 2027",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://madisonint.bamboohr.com/careers/21/",
+   "first_seen": "2026-12-08T16:15:19Z"
   },
   {
    "tier": "B",
