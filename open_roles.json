@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-08T22:30:21Z",
+ "generated_at": "2026-12-08T22:45:15Z",
  "counts": {
-  "target": 573,
-  "relevant": 2601
+  "target": 572,
+  "relevant": 2597
  },
  "roles": [
   {
@@ -2740,18 +2740,6 @@
    "source": "simplify",
    "url": "https://www.metacareers.com/jobs/1125383989877928",
    "first_seen": "2026-11-03T15:38:15Z"
-  },
-  {
-   "tier": "A",
-   "track": "swe",
-   "company": "Meta",
-   "title": "Research Scientist Intern - Synthetic Data for Computer Use Agents",
-   "location": "Menlo Park, CA",
-   "season": "",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://www.metacareers.com/jobs/1667187061776108",
-   "first_seen": "2026-11-07T01:52:47Z"
   },
   {
    "tier": "A",
@@ -12440,18 +12428,6 @@
   {
    "tier": "B",
    "track": "swe",
-   "company": "CAE",
-   "title": "Business Intelligence and Applied AI Intern - Sustainable Procurement",
-   "location": "Montreal, QC, Canada",
-   "season": "Winter 2027",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://cae.wd3.myworkdayjobs.com/career/job/Montreal-St-Laurent/C-GSS-157-Business-Intelligence-and-Applied-AI-Intern---Sustainable-Procurement_124528",
-   "first_seen": "2026-11-28T01:15:17Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
    "company": "CAI",
    "title": "Cybersecurity Analyst Intern",
    "location": "Remote / United States / Stafford, VA",
@@ -20721,18 +20697,6 @@
    "tier": "B",
    "track": "swe",
    "company": "IMC Trading",
-   "title": "Performance Engineer Intern",
-   "location": "Chicago, IL",
-   "season": "Summer",
-   "sponsorship": "Other",
-   "source": "vanshb03",
-   "url": "https://go.vansh.nyc/Oz",
-   "first_seen": "2026-10-26T18:56:03Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
-   "company": "IMC Trading",
    "title": "Hardware Engineer Intern (Summer 2027)",
    "location": "Chicago, IL",
    "season": "",
@@ -25413,18 +25377,6 @@
    "tier": "B",
    "track": "swe",
    "company": "Moderna",
-   "title": "mRNA Design Engineer Co-op",
-   "location": "Cambridge, MA",
-   "season": "Winter 2027",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://modernatx.wd1.myworkdayjobs.com/en-US/M_tx/job/Cambridge-Massachusetts/XMLNAME-2027-Co-Op--mRNA-Design-Engineering_R20125",
-   "first_seen": "2026-11-04T01:23:45Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
-   "company": "Moderna",
    "title": "Investigator Site Budgets & Contracts Co-op - Data Integration & Reporting",
    "location": "Cambridge, MA",
    "season": "",
@@ -29871,18 +29823,6 @@
    "sponsorship": "Other",
    "source": "simplify",
    "url": "https://qualcomm.eightfold.ai/careers/job/446721862429",
-   "first_seen": "2026-10-30T00:55:22Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
-   "company": "Qualcomm",
-   "title": "AI Software Systems Co-op Intern",
-   "location": "Toronto, ON, Canada",
-   "season": "Summer 2027",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://qualcomm.eightfold.ai/careers/job/446721862430",
    "first_seen": "2026-10-30T00:55:22Z"
   },
   {
