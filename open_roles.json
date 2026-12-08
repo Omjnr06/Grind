@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-08T16:15:19Z",
+ "generated_at": "2026-12-08T16:30:31Z",
  "counts": {
   "target": 574,
-  "relevant": 2598
+  "relevant": 2596
  },
  "roles": [
   {
@@ -13545,18 +13545,6 @@
    "tier": "B",
    "track": "swe",
    "company": "Cisco",
-   "title": "Software Engineer Intern, Embedded Systems I",
-   "location": "Remote / United States",
-   "season": "Summer",
-   "sponsorship": "Other",
-   "source": "vanshb03",
-   "url": "https://go.vansh.nyc/1uy",
-   "first_seen": "2026-11-11T11:28:00Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
-   "company": "Cisco",
    "title": "Software Engineer Embedded Systems I - Intern - United States",
    "location": "San Jose, CA +2",
    "season": "",
@@ -13599,18 +13587,6 @@
    "sponsorship": "Other",
    "source": "vanshb03",
    "url": "https://go.vansh.nyc/e3",
-   "first_seen": "2026-10-25T11:51:52Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
-   "company": "Cisco",
-   "title": "Software Engineer Intern, Full Stack / Backend II",
-   "location": "San Jose, CA / Milpitas, CA / Rtp, NC / San Francisco, CA",
-   "season": "Summer",
-   "sponsorship": "Other",
-   "source": "vanshb03",
-   "url": "https://go.vansh.nyc/e4",
    "first_seen": "2026-10-25T11:51:52Z"
   },
   {
