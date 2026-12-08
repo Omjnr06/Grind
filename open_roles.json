@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-08T20:00:29Z",
+ "generated_at": "2026-12-08T20:15:20Z",
  "counts": {
   "target": 573,
-  "relevant": 2594
+  "relevant": 2597
  },
  "roles": [
   {
@@ -29204,6 +29204,18 @@
   {
    "tier": "B",
    "track": "swe",
+   "company": "PTC",
+   "title": "Creo Core Geometry Intern",
+   "location": "Toronto, Canada",
+   "season": "Summer",
+   "sponsorship": "Other",
+   "source": "vanshb03",
+   "url": "https://go.vansh.nyc/1v9",
+   "first_seen": "2026-11-11T20:15:18Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
    "company": "Publicis Groupe",
    "title": "Software Engineer Intern",
    "location": "Chicago, IL",
@@ -31804,6 +31816,30 @@
    "source": "simplify",
    "url": "https://job-boards.greenhouse.io/samsungresearchamericainternship/jobs/8973021002",
    "first_seen": "2026-12-08T00:15:17Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Samsung Research America Internship",
+   "title": "Computational Designer, 3D Specialist Intern",
+   "location": "San Francisco, CA",
+   "season": "Summer",
+   "sponsorship": "Other",
+   "source": "vanshb03",
+   "url": "https://go.vansh.nyc/1V7",
+   "first_seen": "2026-12-08T20:15:20Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Samsung Research America Internship",
+   "title": "Computational Designer Intern",
+   "location": "San Francisco, CA",
+   "season": "Summer",
+   "sponsorship": "Other",
+   "source": "vanshb03",
+   "url": "https://go.vansh.nyc/1V8",
+   "first_seen": "2026-12-08T20:15:20Z"
   },
   {
    "tier": "B",
