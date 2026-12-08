@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-08T22:00:26Z",
+ "generated_at": "2026-12-08T22:15:18Z",
  "counts": {
   "target": 573,
-  "relevant": 2600
+  "relevant": 2601
  },
  "roles": [
   {
@@ -23260,6 +23260,18 @@
    "source": "simplify",
    "url": "https://jobs.ashbyhq.com/light-inc/9079d1ba-a35a-4e4b-9b07-820e85d921b9/application?embed=true",
    "first_seen": "2026-10-28T01:41:27Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Lightmatter",
+   "title": "Laser Firmware Intern",
+   "location": "Sunnyvale, CA",
+   "season": "Summer",
+   "sponsorship": "Other",
+   "source": "vanshb03",
+   "url": "https://go.vansh.nyc/1vf",
+   "first_seen": "2026-11-11T21:45:17Z"
   },
   {
    "tier": "B",
