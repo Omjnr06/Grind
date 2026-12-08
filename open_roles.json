@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-08T23:00:27Z",
+ "generated_at": "2026-12-08T23:15:18Z",
  "counts": {
   "target": 572,
-  "relevant": 2597
+  "relevant": 2595
  },
  "roles": [
   {
@@ -15896,18 +15896,6 @@
   {
    "tier": "B",
    "track": "swe",
-   "company": "Elevance Health",
-   "title": "Undergraduate Clinical Analytics Intern",
-   "location": "Chicago, IL",
-   "season": "Summer 2027",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://elevancehealth.wd1.myworkdayjobs.com/ELV-ET/job/IL-CHICAGO-8600-W-BRYN-MAWR-AVE-10th--11th-FL/Undergraduate-Clinical-Analytics-Intern--Summer-2027_JR210774",
-   "first_seen": "2026-11-28T02:15:16Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
    "company": "Elire",
    "title": "AI Data Science Consulting Intern - Knowledge Graphs & Enterprise Data",
    "location": "Remote / United States / Minneapolis, MN",
@@ -29812,18 +29800,6 @@
    "source": "vanshb03",
    "url": "https://go.vansh.nyc/1pw",
    "first_seen": "2026-11-10T03:30:10Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
-   "company": "Qualcomm",
-   "title": "AI Software Engineering Co-op Intern",
-   "location": "Toronto, ON, Canada",
-   "season": "Summer 2027",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://qualcomm.eightfold.ai/careers/job/446721862429",
-   "first_seen": "2026-10-30T00:55:22Z"
   },
   {
    "tier": "B",
