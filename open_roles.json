@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-08T00:00:24Z",
+ "generated_at": "2026-12-08T00:15:17Z",
  "counts": {
   "target": 579,
-  "relevant": 2568
+  "relevant": 2584
  },
  "roles": [
   {
@@ -13064,6 +13064,18 @@
   {
    "tier": "B",
    "track": "swe",
+   "company": "Cboe",
+   "title": "Data Analyst Co-op Intern - Equities Execution Consulting",
+   "location": "Toronto, ON, Canada",
+   "season": "Winter 2027",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://cboe.wd1.myworkdayjobs.com/External_Career_CBOE/job/Toronto-Canada/Data-Analyst-Intern--Equities-Execution-Consulting---Winter-2027--Co-op-Internship---Toronto_R-4895",
+   "first_seen": "2026-12-08T00:15:17Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
    "company": "Cboe Global Markets",
    "title": "Software Engineer Intern",
    "location": "Chicago, IL +2",
@@ -14872,6 +14884,18 @@
    "source": "sndsh404",
    "url": "https://www.deshaw.com/careers/systems-engineering-intern-new-york-summer-2027-5916",
    "first_seen": "2026-07-17T02:04:04Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Daimler Truck",
+   "title": "Governance, Risk, and Compliance (GRC) Analyst Intern, Cybersecurity",
+   "location": "San Francisco, CA",
+   "season": "Summer",
+   "sponsorship": "Other",
+   "source": "vanshb03",
+   "url": "https://go.vansh.nyc/1uo",
+   "first_seen": "2026-11-11T06:30:21Z"
   },
   {
    "tier": "B",
@@ -17048,18 +17072,6 @@
   {
    "tier": "B",
    "track": "swe",
-   "company": "Faire",
-   "title": "Applied AI/ML Scientist, Intern",
-   "location": "San Francisco, CA",
-   "season": "Winter 2027",
-   "sponsorship": "unknown",
-   "source": "zshah101",
-   "url": "https://boards.greenhouse.io/faire/jobs/8870975002?gh_jid=8870975002",
-   "first_seen": "2026-10-10T00:00:32Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
    "company": "Fanatics",
    "title": "People Intelligence Intern",
    "location": "NYC",
@@ -19185,18 +19197,6 @@
    "tier": "B",
    "track": "swe",
    "company": "HCSC",
-   "title": "Enterprise Data Analyst Intern",
-   "location": "Chicago, IL / Richardson, TX",
-   "season": "",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://hcsc.wd1.myworkdayjobs.com/en-US/HCSC_External/job/IL---Chicago/Early-Careers---Enterprise-Data-Analyst-Intern_R0059505",
-   "first_seen": "2026-10-26T18:56:03Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
-   "company": "HCSC",
    "title": "Early Careers - Cybersecurity Operations Intern",
    "location": "IL - Chicago",
    "season": "Not stated",
@@ -19264,6 +19264,18 @@
    "source": "zshah101",
    "url": "https://job-boards.greenhouse.io/heartflowinc/jobs/6263395004",
    "first_seen": "2026-11-22T01:30:19Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "HeartFlow",
+   "title": "Software Development Intern - Reporting and Visualization",
+   "location": "SF",
+   "season": "Summer 2027",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://job-boards.greenhouse.io/heartflowinc/jobs/6282222004",
+   "first_seen": "2026-12-08T00:15:17Z"
   },
   {
    "tier": "B",
@@ -20289,6 +20301,30 @@
    "tier": "B",
    "track": "swe",
    "company": "Huawei",
+   "title": "Researcher Intern - Physical AI",
+   "location": "Montreal, QC, Canada",
+   "season": "",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://huaweicanada.recruitee.com/o/intern-researcher-physical-ai-1",
+   "first_seen": "2026-12-03T16:15:20Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Huawei",
+   "title": "Researcher Intern - Embodied AI",
+   "location": "Montreal, QC, Canada",
+   "season": "",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://huaweicanada.recruitee.com/o/intern-researcher-embodied-ai-4",
+   "first_seen": "2026-12-08T00:15:17Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Huawei",
    "title": "Researcher Intern",
    "location": "Montreal, QC, Canada / Ottawa, ON, Canada",
    "season": "",
@@ -20500,6 +20536,18 @@
    "source": "simplify",
    "url": "https://job-boards.greenhouse.io/icapitalnetwork/jobs/8958692002",
    "first_seen": "2026-12-03T16:45:19Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "iCapital Network",
+   "title": "Data Governance Intern - Engineering and Analytics",
+   "location": "NYC",
+   "season": "Summer 2027",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://job-boards.greenhouse.io/icapitalnetwork/jobs/8958773002",
+   "first_seen": "2026-12-08T00:15:17Z"
   },
   {
    "tier": "B",
@@ -24872,6 +24920,18 @@
   {
    "tier": "B",
    "track": "swe",
+   "company": "MerQube",
+   "title": "Financial Engineering Intern",
+   "location": "NYC",
+   "season": "Summer 2027",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://job-boards.greenhouse.io/merqube/jobs/4734604006",
+   "first_seen": "2026-12-08T00:15:17Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
    "company": "Mesirow",
    "title": "Software Developer Intern - IT",
    "location": "Chicago, IL",
@@ -25147,6 +25207,18 @@
   },
   {
    "tier": "B",
+   "track": "pm",
+   "company": "Micron Technology",
+   "title": "CMBU Product Management Intern",
+   "location": "San Jose, CA",
+   "season": "",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://micron.wd1.myworkdayjobs.com/External/job/San-Jose-CA/Intern---CMBU-Product-Management_JR115941",
+   "first_seen": "2026-10-28T01:41:27Z"
+  },
+  {
+   "tier": "B",
    "track": "swe",
    "company": "Microsoft",
    "title": "Software Engineer Intern",
@@ -25408,6 +25480,18 @@
    "source": "simplify",
    "url": "https://modernatx.wd1.myworkdayjobs.com/en-US/M_tx/job/Cambridge-Massachusetts/XMLNAME-2027-Co-Op--Investigator-Site-Budgets---Contracts-and-Data-Integration---Reporting_R20170",
    "first_seen": "2026-11-12T23:45:16Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Moderna",
+   "title": "mRNA Design Co-op - mRNA Design Engineering",
+   "location": "Cambridge, MA",
+   "season": "Winter 2027",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://modernatx.wd1.myworkdayjobs.com/en-US/M_tx/job/Cambridge-Massachusetts/XMLNAME-2027-Co-Op--mRNA-Design-Engineering_R20129",
+   "first_seen": "2026-11-28T01:45:15Z"
   },
   {
    "tier": "B",
@@ -28288,6 +28372,18 @@
    "source": "simplify",
    "url": "https://jobs.ashbyhq.com/parspec/aa7b7f63-b31f-47fa-a711-b76d93028e56/application?embed=true",
    "first_seen": "2026-11-10T23:45:16Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Parspec",
+   "title": "Application Engineer Intern",
+   "location": "San Mateo, CA",
+   "season": "Summer 2027",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://jobs.ashbyhq.com/parspec/afbe4cdd-4b98-43c0-a636-c286ae8f2244/application?embed=true",
+   "first_seen": "2026-12-08T00:15:17Z"
   },
   {
    "tier": "B",
@@ -31364,6 +31460,18 @@
   {
    "tier": "B",
    "track": "swe",
+   "company": "S&P Global",
+   "title": "Machine Learning Engineer Intern",
+   "location": "Cambridge, MA / NYC",
+   "season": "Summer 2027",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://spgi.wd5.myworkdayjobs.com/en-US/SPGI_Careers/job/Cambridge-MA/Machine-Learning-Engineer---Summer-Intern-2027_331714-1",
+   "first_seen": "2026-12-08T00:15:17Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
    "company": "Saab",
    "title": "Co-Op, Information Security (Spring - Summer 2027)",
    "location": "East Syracuse, NY (Collamer)",
@@ -31744,6 +31852,18 @@
    "source": "simplify",
    "url": "https://job-boards.greenhouse.io/samsungresearchamericainternship/jobs/8955802002",
    "first_seen": "2026-11-24T00:15:19Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Samsung Research America",
+   "title": "2027 Spring/Summer Intern - Memory and Personalization",
+   "location": "Mountain View, CA",
+   "season": "Spring 2027, Summer 2027",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://job-boards.greenhouse.io/samsungresearchamericainternship/jobs/8973021002",
+   "first_seen": "2026-12-08T00:15:17Z"
   },
   {
    "tier": "B",
@@ -32683,6 +32803,30 @@
   },
   {
    "tier": "B",
+   "track": "pm",
+   "company": "Smartsheet",
+   "title": "Product Management Intern - AI Experiences Team",
+   "location": "Bellevue, WA",
+   "season": "Summer 2027",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://job-boards.greenhouse.io/smartsheetjobads/jobs/8457673",
+   "first_seen": "2026-12-08T00:15:17Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Smartsheet",
+   "title": "Software Engineering Intern - Table Team",
+   "location": "Bellevue, WA",
+   "season": "Summer 2027",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://job-boards.greenhouse.io/smartsheetjobads/jobs/8443526",
+   "first_seen": "2026-12-08T00:15:17Z"
+  },
+  {
+   "tier": "B",
    "track": "swe",
    "company": "Smartsheet Job Ads",
    "title": "Software Engineering Intern, Table Team",
@@ -33172,6 +33316,18 @@
    "source": "vanshb03",
    "url": "https://go.vansh.nyc/1nJ",
    "first_seen": "2026-11-09T10:36:56Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "STV",
+   "title": "Data Analyst Intern",
+   "location": "SF",
+   "season": "Spring 2027",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://stvinc.wd5.myworkdayjobs.com/stv/job/Montgomery-Street-San-Francisco-California/Data-Analyst-Intern---Spring-2027_JR6607-1",
+   "first_seen": "2026-12-08T00:15:17Z"
   },
   {
    "tier": "B",
@@ -34576,6 +34732,18 @@
    "source": "simplify",
    "url": "https://homedepot.wd5.myworkdayjobs.com/CareerDepotCanada/job/CANADA-STORE-SUPPORT-CENTER---7000/Intern--AI-Machine-Learning-Developer_Req195010",
    "first_seen": "2026-12-04T23:45:16Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "The Marzetti Company",
+   "title": "AI Solutions Intern, Human Resources",
+   "location": "San Jose, CA / Palo Alto, CA",
+   "season": "Summer",
+   "sponsorship": "Other",
+   "source": "vanshb03",
+   "url": "https://go.vansh.nyc/1uM",
+   "first_seen": "2026-11-11T16:15:20Z"
   },
   {
    "tier": "B",
@@ -36080,6 +36248,18 @@
   {
    "tier": "B",
    "track": "swe",
+   "company": "University of Phoenix",
+   "title": "Application Engineer Intern",
+   "location": "Remote in USA",
+   "season": "Summer 2027",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://uop.avature.net/careers/JobDetail/26100",
+   "first_seen": "2026-12-08T00:15:17Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
    "company": "University of Texas at Austin",
    "title": "Graduate Assistant - Data - Dell Medical School",
    "location": "Austin, TX",
@@ -37336,6 +37516,18 @@
    "source": "vanshb03",
    "url": "https://go.vansh.nyc/1Ul",
    "first_seen": "2026-12-07T23:45:23Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "XPENG Motors",
+   "title": "Research Scientist Intern - Multiple Teams",
+   "location": "Santa Clara, CA",
+   "season": "",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://job-boards.greenhouse.io/xpengmotors/jobs/8975276002",
+   "first_seen": "2026-12-08T00:15:17Z"
   },
   {
    "tier": "B",
