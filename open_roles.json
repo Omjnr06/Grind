@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-08T07:30:28Z",
+ "generated_at": "2026-12-08T07:45:15Z",
  "counts": {
   "target": 576,
-  "relevant": 2593
+  "relevant": 2592
  },
  "roles": [
   {
@@ -37636,18 +37636,6 @@
    "source": "zshah101",
    "url": "https://zebra.wd501.myworkdayjobs.com/Zebra_careers/job/Holtsville-New-York/XMLNAME-2027-Summer-Internship--US----Software-Engineer_JR103625",
    "first_seen": "2026-10-19T22:57:32Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
-   "company": "Zebra Technologies",
-   "title": "Machine Learning Engineer Intern - WLAN Engineer - Mobile Computing",
-   "location": "Holtsville, NY",
-   "season": "Summer 2027",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://zebra.wd501.myworkdayjobs.com/Zebra_careers/job/Holtsville-New-York/XMLNAME-2027-Summer-Internship--US----WLAN-Engineer--Mobile-Computing_JR103933",
-   "first_seen": "2026-12-03T23:45:25Z"
   },
   {
    "tier": "B",
