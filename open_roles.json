@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-08T09:30:21Z",
+ "generated_at": "2026-12-08T09:45:18Z",
  "counts": {
   "target": 573,
-  "relevant": 2592
+  "relevant": 2593
  },
  "roles": [
   {
@@ -27376,6 +27376,18 @@
    "source": "vanshb03",
    "url": "https://go.vansh.nyc/1ev",
    "first_seen": "2026-11-04T01:23:45Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Odyssey",
+   "title": "Research Intern",
+   "location": "Palo Alto, CA / London, UK",
+   "season": "",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://jobs.ashbyhq.com/odysseyml/85dc0f84-8a0a-45b2-ba70-30364750b5be/application?embed=true",
+   "first_seen": "2026-12-08T09:45:18Z"
   },
   {
    "tier": "B",
