@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-08T08:00:31Z",
+ "generated_at": "2026-12-08T08:08:57Z",
  "counts": {
-  "target": 576,
-  "relevant": 2592
+  "target": 573,
+  "relevant": 2593
  },
  "roles": [
   {
@@ -5133,18 +5133,6 @@
    "tier": "A",
    "track": "swe",
    "company": "TikTok",
-   "title": "Software Engineer Intern, Shoot Experience Optimization",
-   "location": "San Jose, CA",
-   "season": "Summer",
-   "sponsorship": "Other",
-   "source": "vanshb03",
-   "url": "https://go.vansh.nyc/69",
-   "first_seen": "2026-10-25T11:51:52Z"
-  },
-  {
-   "tier": "A",
-   "track": "swe",
-   "company": "TikTok",
    "title": "Software Engineer Intern, Global CRM",
    "location": "San Jose, CA",
    "season": "Summer",
@@ -5247,18 +5235,6 @@
    "sponsorship": "Other",
    "source": "vanshb03",
    "url": "https://go.vansh.nyc/6r",
-   "first_seen": "2026-10-25T11:51:52Z"
-  },
-  {
-   "tier": "A",
-   "track": "swe",
-   "company": "TikTok",
-   "title": "Software Engineer Intern, TikTok-Agentic Creation-AIGC",
-   "location": "San Jose, CA",
-   "season": "Summer",
-   "sponsorship": "Other",
-   "source": "vanshb03",
-   "url": "https://go.vansh.nyc/6u",
    "first_seen": "2026-10-25T11:51:52Z"
   },
   {
@@ -6556,18 +6532,6 @@
    "source": "simplify",
    "url": "https://lifeattiktok.com/search/7715241627905100037",
    "first_seen": "2026-12-05T00:15:17Z"
-  },
-  {
-   "tier": "A",
-   "track": "swe",
-   "company": "TikTok",
-   "title": "Backend Software Engineer Intern, Search",
-   "location": "Santa Clara, CA",
-   "season": "Summer",
-   "sponsorship": "Does Not Offer Sponsorship",
-   "source": "vanshb03",
-   "url": "https://go.vansh.nyc/6h",
-   "first_seen": "2026-10-25T11:51:52Z"
   },
   {
    "tier": "A",
@@ -31672,6 +31636,18 @@
    "source": "simplify",
    "url": "https://job-boards.greenhouse.io/samsungsemiconductor/jobs/8216717003",
    "first_seen": "2026-11-25T01:45:16Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Samsung",
+   "title": "Generative AI Software Engineer Intern",
+   "location": "San Jose, CA",
+   "season": "",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://job-boards.greenhouse.io/samsungsemiconductor/jobs/8227801003",
+   "first_seen": "2026-12-08T08:08:57Z"
   },
   {
    "tier": "B",
