@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-08T17:00:27Z",
+ "generated_at": "2026-12-08T17:15:27Z",
  "counts": {
   "target": 574,
-  "relevant": 2598
+  "relevant": 2597
  },
  "roles": [
   {
@@ -14475,18 +14475,6 @@
    "sponsorship": "Other",
    "source": "vanshb03",
    "url": "https://go.vansh.nyc/e5",
-   "first_seen": "2026-10-25T11:51:52Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
-   "company": "Cryptic Vector",
-   "title": "Full Stack Developer Intern",
-   "location": "San Jose, CA / Milpitas, CA / Research Triangle Park, NC / San Francisco, CA",
-   "season": "Spring",
-   "sponsorship": "Other",
-   "source": "vanshb03",
-   "url": "https://go.vansh.nyc/go",
    "first_seen": "2026-10-25T11:51:52Z"
   },
   {
