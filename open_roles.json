@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-08T15:30:22Z",
+ "generated_at": "2026-12-08T15:45:17Z",
  "counts": {
   "target": 574,
-  "relevant": 2594
+  "relevant": 2595
  },
  "roles": [
   {
@@ -36464,6 +36464,18 @@
   {
    "tier": "B",
    "track": "swe",
+   "company": "Validus Risk Management",
+   "title": "Macro Strategies Intern Co-op",
+   "location": "Toronto, ON, Canada",
+   "season": "Winter 2027",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://apply.workable.com/validus-risk-management/j/61D0F5E0CF/apply",
+   "first_seen": "2026-12-08T15:45:17Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
    "company": "Valmont",
    "title": "Embedded Systems Engineer Intern",
    "location": "South San Francisco, CA",
@@ -36688,18 +36700,6 @@
    "source": "zshah101",
    "url": "https://job-boards.greenhouse.io/viamrobotics/jobs/6185046004",
    "first_seen": "2026-09-09T17:48:15Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
-   "company": "Viatris",
-   "title": "Student Worker Intern",
-   "location": "Remote in USA",
-   "season": "",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://viatris.wd5.myworkdayjobs.com/External/job/United-States-Remote-Office/Student-Worker_R5674339",
-   "first_seen": "2026-10-26T18:56:03Z"
   },
   {
    "tier": "B",
@@ -37072,6 +37072,18 @@
    "source": "simplify",
    "url": "https://jobs.ashbyhq.com/wayve/a3a5deb2-b7d1-42d4-a5d6-adb3907cfe2a/application?embed=true",
    "first_seen": "2026-12-08T11:45:18Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Wayve",
+   "title": "Research Scientist Intern - Reward Models & Reinforcement Learning",
+   "location": "London, UK",
+   "season": "",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://jobs.ashbyhq.com/wayve/05c6e89d-7e3f-4674-a0ba-ba3e151441fc/application?embed=true",
+   "first_seen": "2026-12-08T15:45:17Z"
   },
   {
    "tier": "B",
