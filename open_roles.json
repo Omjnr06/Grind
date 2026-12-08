@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-08T11:30:22Z",
+ "generated_at": "2026-12-08T11:45:18Z",
  "counts": {
-  "target": 571,
-  "relevant": 2593
+  "target": 574,
+  "relevant": 2597
  },
  "roles": [
   {
@@ -4951,6 +4951,18 @@
   },
   {
    "tier": "A",
+   "track": "swe",
+   "company": "TikTok",
+   "title": "Seller Content Project Intern",
+   "location": "NYC",
+   "season": "",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://lifeattiktok.com/search/7699388672743950645",
+   "first_seen": "2026-10-26T18:56:03Z"
+  },
+  {
+   "tier": "A",
    "track": "pm",
    "company": "TikTok",
    "title": "Brand Search Ads Intern",
@@ -5571,6 +5583,18 @@
    "sponsorship": "Other",
    "source": "simplify",
    "url": "https://lifeattiktok.com/search/7629250876813642037",
+   "first_seen": "2026-10-26T18:56:03Z"
+  },
+  {
+   "tier": "A",
+   "track": "swe",
+   "company": "TikTok",
+   "title": "Research Scientist Intern - Foundations & Intelligence Service",
+   "location": "San Jose, CA",
+   "season": "Summer 2027",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://lifeattiktok.com/search/7662677746436524293",
    "first_seen": "2026-10-26T18:56:03Z"
   },
   {
@@ -6327,6 +6351,18 @@
    "sponsorship": "Other",
    "source": "simplify",
    "url": "https://lifeattiktok.com/search/7693732178706974981",
+   "first_seen": "2026-10-26T18:56:03Z"
+  },
+  {
+   "tier": "A",
+   "track": "pm",
+   "company": "TikTok",
+   "title": "Creative Product Operations Intern - Multiple Teams",
+   "location": "San Jose, CA",
+   "season": "Summer 2027",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://lifeattiktok.com/search/7693727532178229509",
    "first_seen": "2026-10-26T18:56:03Z"
   },
   {
@@ -25256,6 +25292,30 @@
   {
    "tier": "B",
    "track": "swe",
+   "company": "Mistral AI",
+   "title": "AI Scientist Intern - Agentic Engineering - AI4Engineering",
+   "location": "London, UK / \u00cele-de-France, France / Amsterdam, Netherlands / Linz, Austria / Munich, Germany",
+   "season": "",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://jobs.ashbyhq.com/mistral.ai/f2443351-6105-44fb-8024-f31b9ba60d0b/application?embed=true",
+   "first_seen": "2026-12-08T11:45:18Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Mistral AI",
+   "title": "AI Scientist Intern - Physics Models",
+   "location": "London, UK / \u00cele-de-France, France / Amsterdam, Netherlands / Linz, Austria / Munich, Germany",
+   "season": "",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://jobs.ashbyhq.com/mistral.ai/36f5f453-92c1-4f55-ac2a-bcfad5ffe2d2/application?embed=true",
+   "first_seen": "2026-12-08T11:45:18Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
    "company": "MITRE",
    "title": "Trustworthy AI Intern",
    "location": "San Francisco, CA",
@@ -35025,6 +35085,18 @@
    "tier": "B",
    "track": "swe",
    "company": "TikTok",
+   "title": "Seller Content Project Intern",
+   "location": "LA",
+   "season": "",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://lifeattiktok.com/search/7699387964317600053",
+   "first_seen": "2026-10-26T18:56:03Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "TikTok",
    "title": "Data Operations Intern",
    "location": "LA",
    "season": "Summer 2027",
@@ -37012,6 +37084,18 @@
    "source": "vanshb03",
    "url": "https://go.vansh.nyc/1t2",
    "first_seen": "2026-10-29T16:03:48Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Wayve",
+   "title": "Research Scientist Intern - GAIA World Models",
+   "location": "London, UK",
+   "season": "",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://jobs.ashbyhq.com/wayve/a3a5deb2-b7d1-42d4-a5d6-adb3907cfe2a/application?embed=true",
+   "first_seen": "2026-12-08T11:45:18Z"
   },
   {
    "tier": "B",
