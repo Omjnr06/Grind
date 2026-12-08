@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-08T23:30:20Z",
+ "generated_at": "2026-12-08T23:45:16Z",
  "counts": {
-  "target": 573,
-  "relevant": 2584
+  "target": 574,
+  "relevant": 2589
  },
  "roles": [
   {
@@ -748,6 +748,18 @@
    "source": "zshah101",
    "url": "https://www.amazon.jobs/en/jobs/10567914/software-development-engineer-intern-embedded-systems-summer-2027-usa",
    "first_seen": "2026-10-02T20:59:14Z"
+  },
+  {
+   "tier": "A",
+   "track": "swe",
+   "company": "Amazon",
+   "title": "Software Engineer Intern",
+   "location": "SF",
+   "season": "Winter 2027",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://amazon.jobs/en/jobs/10622148/software-engineering-intern",
+   "first_seen": "2026-12-08T23:45:16Z"
   },
   {
    "tier": "A",
@@ -10581,6 +10593,18 @@
    "tier": "B",
    "track": "swe",
    "company": "Barclays",
+   "title": "Customer and Digital Data Scientist Intern",
+   "location": "Glasgow, UK",
+   "season": "Summer 2027",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://barclays.wd3.myworkdayjobs.com/External_Career_Site_Barclays/job/Glasgow-Campus/XMLNAME-2027-Customer-and-Digital---Data-Science-Summer-Internship-Programme-Glasgow_JR-0000129291",
+   "first_seen": "2026-12-08T23:45:16Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Barclays",
    "title": "2027 Technology Developer Summer Internship Programme Knutsford",
    "location": "Knutsford, United Kingdom",
    "season": "",
@@ -10660,6 +10684,18 @@
    "source": "simplify",
    "url": "https://jobs.ashbyhq.com/basis-research/efc50ca5-c190-4ef7-ab8a-6b7310b5dd0c/application?embed=true",
    "first_seen": "2026-11-17T23:45:15Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Bask",
+   "title": "Software Engineering Intern",
+   "location": "San Jose, CA / Carlsbad, CA / New York, NY",
+   "season": "Summer",
+   "sponsorship": "Other",
+   "source": "vanshb03",
+   "url": "https://go.vansh.nyc/1vj",
+   "first_seen": "2026-11-11T21:45:17Z"
   },
   {
    "tier": "B",
@@ -11302,24 +11338,12 @@
    "track": "swe",
    "company": "Bloom Energy",
    "title": "Data Science Intern",
-   "location": "San Jose, CA",
+   "location": "San Francisco, CA",
    "season": "Summer",
    "sponsorship": "Other",
    "source": "vanshb03",
    "url": "https://go.vansh.nyc/1vm",
    "first_seen": "2026-11-11T22:15:19Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
-   "company": "Bloom Energy",
-   "title": "AI Solutions Engineer Intern",
-   "location": "San Jose, CA",
-   "season": "Summer",
-   "sponsorship": "Other",
-   "source": "vanshb03",
-   "url": "https://go.vansh.nyc/1vK",
-   "first_seen": "2026-11-12T00:15:18Z"
   },
   {
    "tier": "B",
@@ -22929,6 +22953,18 @@
    "tier": "B",
    "track": "swe",
    "company": "Leidos",
+   "title": "Business Systems AI Intern",
+   "location": "6314 Remote/Teleworker US",
+   "season": "Not stated",
+   "sponsorship": "citizens-only",
+   "source": "zshah101",
+   "url": "https://leidos.wd5.myworkdayjobs.com/External/job/6314-RemoteTeleworker-US/Business-Systems-AI-Intern_R-00193327",
+   "first_seen": "2026-10-07T00:07:08Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Leidos",
    "title": "Cloud Engineering Intern",
    "location": "6314 Remote/Teleworker US",
    "season": "Summer 2027",
@@ -25280,6 +25316,18 @@
   {
    "tier": "B",
    "track": "swe",
+   "company": "MKS Instruments",
+   "title": "Software Engineer Co-op",
+   "location": "New York, NY",
+   "season": "Summer",
+   "sponsorship": "Other",
+   "source": "vanshb03",
+   "url": "https://go.vansh.nyc/1vn",
+   "first_seen": "2026-11-11T22:15:19Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
    "company": "Moderna",
    "title": "mRNA Design Engineering Co-op",
    "location": "Cambridge, MA",
@@ -25312,18 +25360,6 @@
    "source": "simplify",
    "url": "https://modernatx.wd1.myworkdayjobs.com/en-US/M_tx/job/Cambridge-Massachusetts/XMLNAME-2027-Co-Op--Investigator-Site-Budgets---Contracts-and-Data-Integration---Reporting_R20170",
    "first_seen": "2026-11-12T23:45:16Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
-   "company": "Moderna",
-   "title": "mRNA Design Co-op - mRNA Design Engineering",
-   "location": "Cambridge, MA",
-   "season": "Winter 2027",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://modernatx.wd1.myworkdayjobs.com/en-US/M_tx/job/Cambridge-Massachusetts/XMLNAME-2027-Co-Op--mRNA-Design-Engineering_R20129",
-   "first_seen": "2026-11-28T01:45:15Z"
   },
   {
    "tier": "B",
@@ -31700,6 +31736,30 @@
   {
    "tier": "B",
    "track": "swe",
+   "company": "Samsung Research America",
+   "title": "Computational Designer Intern - 3D Specialist",
+   "location": "SF",
+   "season": "Summer 2027",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://job-boards.greenhouse.io/samsungresearchamericainternship/jobs/8963051002",
+   "first_seen": "2026-12-08T23:45:16Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Samsung Research America",
+   "title": "Computational Designer Intern",
+   "location": "SF",
+   "season": "Summer 2027",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://job-boards.greenhouse.io/samsungresearchamericainternship/jobs/8975329002",
+   "first_seen": "2026-12-08T23:45:16Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
    "company": "Samsung Research America Internship",
    "title": "Computational Designer, 3D Specialist Intern",
    "location": "San Francisco, CA",
@@ -34492,6 +34552,18 @@
    "source": "simplify",
    "url": "https://job-boards.greenhouse.io/thealleninstitute/jobs/8404052",
    "first_seen": "2026-11-21T00:15:23Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "The American Housing Corporation",
+   "title": "Software Engineering Intern",
+   "location": "Austin, TX",
+   "season": "Summer 2027",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://jobs.ashbyhq.com/american-housing/b74655eb-0ac4-4603-8fbc-557b14247c9b/application?embed=true",
+   "first_seen": "2026-12-08T23:45:16Z"
   },
   {
    "tier": "B",
