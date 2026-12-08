@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-08T10:30:21Z",
+ "generated_at": "2026-12-08T10:45:18Z",
  "counts": {
   "target": 573,
-  "relevant": 2593
+  "relevant": 2592
  },
  "roles": [
   {
@@ -6904,18 +6904,6 @@
    "source": "simplify",
    "url": "https://jobs.ashbyhq.com/42dot/da2487a2-afa1-464e-9f08-bf448e2b2f3b/application?embed=true",
    "first_seen": "2026-10-28T01:41:27Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
-   "company": "4AG Robotics",
-   "title": "Multidisciplinary Data Analyst Co-op",
-   "location": "British Columbia, Canada / Salmon Arm, BC, Canada",
-   "season": "Winter 2027",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://ats.rippling.com/4ag/jobs/c2c0e361-db18-452c-a7b2-d41f4ec0aacc",
-   "first_seen": "2026-12-03T23:45:25Z"
   },
   {
    "tier": "B",
@@ -15968,18 +15956,6 @@
   {
    "tier": "B",
    "track": "swe",
-   "company": "Electronic Arts",
-   "title": "Data and AI Engineer Intern",
-   "location": "Austin, TX",
-   "season": "Summer 2027",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://jobs.ea.com/en_US/careers/JobDetail/Data-AI-Engineering-Intern-Summer-2027/216238",
-   "first_seen": "2026-10-26T18:56:03Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
    "company": "Elevance Health",
    "title": "Undergraduate Clinical Analytics Intern",
    "location": "Chicago, IL",
@@ -16262,7 +16238,7 @@
    "season": "",
    "sponsorship": "Other",
    "source": "simplify",
-   "url": "https://entrust.wd1.myworkdayjobs.com/entrustcareers/job/United-Kingdom---London-Onfido/Applied-Science-Intern---London--UK_R004525",
+   "url": "https://entrust.wd1.myworkdayjobs.com/entrustcareers/job/United-Kingdom---London-Onfido/Applied-Science-Intern---London--UK_R004524",
    "first_seen": "2026-12-04T16:45:16Z"
   },
   {
@@ -26044,6 +26020,18 @@
    "source": "vanshb03",
    "url": "https://go.vansh.nyc/1nM",
    "first_seen": "2026-11-09T10:36:56Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "NERv Technology Inc. D.B.A. FluidAI Medical",
+   "title": "Data and AI Engineering Associate",
+   "location": "Kitchener, ON, Canada",
+   "season": "",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://ats.rippling.com/fluidai-medical-careers/jobs/e52b9e0d-0c04-42be-8da6-288203e18e52",
+   "first_seen": "2026-10-26T18:56:03Z"
   },
   {
    "tier": "B",
