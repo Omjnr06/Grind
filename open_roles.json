@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-08T16:30:31Z",
+ "generated_at": "2026-12-08T16:45:18Z",
  "counts": {
   "target": 574,
-  "relevant": 2596
+  "relevant": 2598
  },
  "roles": [
   {
@@ -24064,6 +24064,30 @@
    "source": "zshah101",
    "url": "https://marmon.wd501.myworkdayjobs.com/Marmon_Careers/job/Chicago-IL/Intern---AI-Technology-Solutions_JR0000046903",
    "first_seen": "2026-11-07T01:52:47Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Marmon Holdings",
+   "title": "ERP Data Reporting Intern",
+   "location": "Chicago, IL",
+   "season": "Summer 2027",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://marmon.wd501.myworkdayjobs.com/Marmon_Careers/job/Chicago-IL/ERP-Data-Reporting-Intern_JR0000047462-1",
+   "first_seen": "2026-12-08T16:45:18Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Marmon Holdings",
+   "title": "AI Development Intern - Data Services",
+   "location": "Chicago, IL",
+   "season": "Summer 2027",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://marmon.wd501.myworkdayjobs.com/Marmon_Careers/job/Chicago-IL/AI-Development-Intern--Data-Services-Intern_JR0000047460-1",
+   "first_seen": "2026-12-08T16:45:18Z"
   },
   {
    "tier": "B",
