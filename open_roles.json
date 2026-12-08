@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-08T21:30:21Z",
+ "generated_at": "2026-12-08T21:45:20Z",
  "counts": {
   "target": 573,
-  "relevant": 2599
+  "relevant": 2600
  },
  "roles": [
   {
@@ -7396,6 +7396,18 @@
    "source": "vanshb03",
    "url": "https://go.vansh.nyc/ay",
    "first_seen": "2026-10-25T11:51:52Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "AeroVironment",
+   "title": "Software Engineering Intern",
+   "location": "New York, NY / San Francisco, CA",
+   "season": "Summer",
+   "sponsorship": "Other",
+   "source": "vanshb03",
+   "url": "https://go.vansh.nyc/1vd",
+   "first_seen": "2026-11-11T21:15:21Z"
   },
   {
    "tier": "B",
@@ -16785,11 +16797,11 @@
    "tier": "B",
    "track": "swe",
    "company": "F5",
-   "title": "Software Developer Intern",
+   "title": "Software Development Engineer Intern - San Jose - CA",
    "location": "San Jose, CA",
-   "season": "Summer 2027",
-   "sponsorship": "Other",
-   "source": "simplify",
+   "season": "",
+   "sponsorship": "",
+   "source": "speedyapply",
    "url": "https://ffive.wd5.myworkdayjobs.com/en-US/f5jobs/job/San-Jose/Software-Development-Engineer-Intern--San-Jose--CA-_RP1039076",
    "first_seen": "2026-10-07T19:00:10Z"
   },
