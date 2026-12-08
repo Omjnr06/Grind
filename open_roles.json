@@ -1,7 +1,7 @@
 {
- "generated_at": "2026-12-08T08:30:24Z",
+ "generated_at": "2026-12-08T08:45:16Z",
  "counts": {
-  "target": 572,
+  "target": 573,
   "relevant": 2592
  },
  "roles": [
@@ -6808,6 +6808,18 @@
    "source": "simplify",
    "url": "https://lifeattiktok.com/search/7694366551807265029",
    "first_seen": "2026-10-26T18:56:03Z"
+  },
+  {
+   "tier": "A",
+   "track": "swe",
+   "company": "TikTok",
+   "title": "Platform Campaign Project Intern",
+   "location": "Seattle, WA",
+   "season": "",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://lifeattiktok.com/search/7706422460086159669",
+   "first_seen": "2026-11-11T03:15:16Z"
   },
   {
    "tier": "A",
