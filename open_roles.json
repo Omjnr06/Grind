@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-08T10:00:36Z",
+ "generated_at": "2026-12-08T10:15:18Z",
  "counts": {
   "target": 573,
   "relevant": 2593
@@ -15440,18 +15440,6 @@
   {
    "tier": "B",
    "track": "swe",
-   "company": "DriveWealth",
-   "title": "AI Consulting Associate Program People Analytics Intern",
-   "location": "Chicago, IL / NYC",
-   "season": "Summer 2027",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://jobs.ashbyhq.com/drivewealth/85147395-3dfa-4c16-880f-8c7522a538ec/application?embed=true",
-   "first_seen": "2026-11-18T16:15:32Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
    "company": "DRW",
    "title": "Platform Engineer Intern",
    "location": "Chicago, IL",
@@ -16274,7 +16262,7 @@
    "season": "",
    "sponsorship": "Other",
    "source": "simplify",
-   "url": "https://entrust.wd1.myworkdayjobs.com/entrustcareers/job/United-Kingdom---London-Onfido/Applied-Science-Intern---London--UK_R004524",
+   "url": "https://entrust.wd1.myworkdayjobs.com/entrustcareers/job/United-Kingdom---London-Onfido/Applied-Science-Intern---London--UK_R004525",
    "first_seen": "2026-12-04T16:45:16Z"
   },
   {
@@ -26059,15 +26047,15 @@
   },
   {
    "tier": "B",
-   "track": "swe",
-   "company": "NERv Technology Inc. D.B.A. FluidAI Medical",
-   "title": "Data and AI Engineering Associate",
-   "location": "Kitchener, ON, Canada",
-   "season": "",
+   "track": "pm",
+   "company": "Nestle",
+   "title": "Ecommerce Intern",
+   "location": "NYC",
+   "season": "Summer 2027",
    "sponsorship": "Other",
    "source": "simplify",
-   "url": "https://ats.rippling.com/fluidai-medical-careers/jobs/e52b9e0d-0c04-42be-8da6-288203e18e52",
-   "first_seen": "2026-10-26T18:56:03Z"
+   "url": "https://jobdetails.nestle.com/job/New-York-2027-Nespresso-Ecommerce-Internship-NY-10001/1463616833/?ats=successfactors",
+   "first_seen": "2026-12-08T10:15:18Z"
   },
   {
    "tier": "B",
@@ -34912,6 +34900,18 @@
    "source": "speedyapply",
    "url": "https://thomsonreuters.wd5.myworkdayjobs.com/en-US/external_career_site/job/United-States-of-America-Rochester-New-York/Software-Engineer-Co-Op_JREQ203587",
    "first_seen": "2026-09-11T17:12:33Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Thorlabs",
+   "title": "Graduate Software Engineering Scholarship Programme Intern",
+   "location": "Ely, UK",
+   "season": "Summer 2027",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://apply.workable.com/thorlabs/j/B8F04DB426/apply",
+   "first_seen": "2026-12-08T10:15:18Z"
   },
   {
    "tier": "B",
