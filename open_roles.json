@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-08T21:00:27Z",
+ "generated_at": "2026-12-08T21:15:18Z",
  "counts": {
   "target": 573,
-  "relevant": 2598
+  "relevant": 2599
  },
  "roles": [
   {
@@ -17535,6 +17535,18 @@
    "sponsorship": "Other",
    "source": "vanshb03",
    "url": "https://go.vansh.nyc/1vb",
+   "first_seen": "2026-11-11T21:15:21Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Gastronomous Technologies",
+   "title": "Embedded Software Engineer Co-op",
+   "location": "North Chicago, IL",
+   "season": "Winter",
+   "sponsorship": "Other",
+   "source": "vanshb03",
+   "url": "https://go.vansh.nyc/1vc",
    "first_seen": "2026-11-11T21:15:21Z"
   },
   {
