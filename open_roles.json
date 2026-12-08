@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-08T17:30:25Z",
+ "generated_at": "2026-12-08T17:45:17Z",
  "counts": {
-  "target": 574,
-  "relevant": 2597
+  "target": 573,
+  "relevant": 2598
  },
  "roles": [
   {
@@ -1096,18 +1096,6 @@
    "source": "zshah101",
    "url": "https://applebank.wd5.myworkdayjobs.com/applebankcareers/job/New-York-NY/XMLNAME-2027-Summer-Intern--Information-Security_2026-1416",
    "first_seen": "2026-10-08T21:45:53Z"
-  },
-  {
-   "tier": "A",
-   "track": "swe",
-   "company": "Apple Bank",
-   "title": "IT Data Intern - Analytics, & Automation",
-   "location": "NYC",
-   "season": "Summer 2027",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://applebank.wd5.myworkdayjobs.com/applebankcareers/job/New-York-NY/XMLNAME-2027-Summer-Intern--IT-Data--Analytics----Automation_2026-1414",
-   "first_seen": "2026-10-26T18:56:03Z"
   },
   {
    "tier": "A",
@@ -14068,6 +14056,18 @@
    "source": "vanshb03",
    "url": "https://go.vansh.nyc/Mw",
    "first_seen": "2026-09-09T00:36:31Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Coinbase",
+   "title": "Software Engineer Intern",
+   "location": "SF / Bellevue, WA / Mountain View, CA / Vancouver, BC, Canada",
+   "season": "Summer 2027",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://boards.greenhouse.io/embed/job_app?token=8168315",
+   "first_seen": "2026-07-17T02:04:04Z"
   },
   {
    "tier": "B",
