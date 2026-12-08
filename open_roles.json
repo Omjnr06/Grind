@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-08T00:15:17Z",
+ "generated_at": "2026-12-08T00:30:21Z",
  "counts": {
   "target": 579,
-  "relevant": 2584
+  "relevant": 2585
  },
  "roles": [
   {
@@ -25972,6 +25972,18 @@
    "source": "vanshb03",
    "url": "https://go.vansh.nyc/1kH",
    "first_seen": "2026-11-06T22:04:04Z"
+  },
+  {
+   "tier": "B",
+   "track": "pm",
+   "company": "Navy Federal",
+   "title": "Associate Product Security Engineer Intern",
+   "location": "New York, NY",
+   "season": "Summer",
+   "sponsorship": "Other",
+   "source": "vanshb03",
+   "url": "https://go.vansh.nyc/1ur",
+   "first_seen": "2026-11-11T06:30:21Z"
   },
   {
    "tier": "B",
