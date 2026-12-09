@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-09T08:00:24Z",
+ "generated_at": "2026-12-09T08:15:18Z",
  "counts": {
   "target": 574,
-  "relevant": 2595
+  "relevant": 2593
  },
  "roles": [
   {
@@ -748,6 +748,18 @@
    "source": "zshah101",
    "url": "https://www.amazon.jobs/en/jobs/10567914/software-development-engineer-intern-embedded-systems-summer-2027-usa",
    "first_seen": "2026-10-02T20:59:14Z"
+  },
+  {
+   "tier": "A",
+   "track": "swe",
+   "company": "Amazon",
+   "title": "Applied Scientist Intern, Prime Air Flight Sciences \u2014 Vehicle Design, Modeling, & Test,  Vehicle Design & Test, Prime Air-Dev",
+   "location": "Seattle, Washington, USA",
+   "season": "Not stated",
+   "sponsorship": "unknown",
+   "source": "zshah101",
+   "url": "https://www.amazon.jobs/en/jobs/10623992/applied-scientist-intern-prime-air-flight-sciences-vehicle-design-modeling-test-vehicle-design-test-prime-air-dev",
+   "first_seen": "2026-12-09T08:15:18Z"
   },
   {
    "tier": "A",
@@ -4060,18 +4072,6 @@
    "source": "vanshb03",
    "url": "https://go.vansh.nyc/G",
    "first_seen": "2026-10-25T11:51:52Z"
-  },
-  {
-   "tier": "A",
-   "track": "swe",
-   "company": "Spotify",
-   "title": "Research Scientist Intern - Content Platform",
-   "location": "NYC",
-   "season": "Summer 2027",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://jobs.lever.co/spotify/c71bde83-3569-4602-95ef-8bd438f24e56/apply",
-   "first_seen": "2026-12-05T00:15:17Z"
   },
   {
    "tier": "A",
@@ -7641,18 +7641,6 @@
    "tier": "B",
    "track": "swe",
    "company": "Akuna Capital",
-   "title": "Software Engineer Intern - Python, Summer 2027",
-   "location": "Chicago, IL",
-   "season": "Summer 2027",
-   "sponsorship": "unknown",
-   "source": "zshah101",
-   "url": "https://www.akunacapital.com/careers/job/8018853/?gh_jid=8018853",
-   "first_seen": "2026-07-17T02:04:04Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
-   "company": "Akuna Capital",
    "title": "Quantitative Research Intern, Summer 2027",
    "location": "Chicago, IL",
    "season": "Summer 2027",
@@ -10724,6 +10712,42 @@
   {
    "tier": "B",
    "track": "swe",
+   "company": "Base Power",
+   "title": "Software Engineering Intern",
+   "location": "Austin, TX",
+   "season": "Not stated",
+   "sponsorship": "unknown",
+   "source": "zshah101",
+   "url": "https://jobs.ashbyhq.com/base-power/5353ea33-57d4-46fa-9a96-e392a3f841bc",
+   "first_seen": "2026-07-17T02:04:04Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Base Power",
+   "title": "Embedded Software Engineering Intern",
+   "location": "Austin, TX",
+   "season": "Not stated",
+   "sponsorship": "unknown",
+   "source": "zshah101",
+   "url": "https://jobs.ashbyhq.com/base-power/a8ee9a66-e90b-42c2-a4a2-28d997c3e8c7",
+   "first_seen": "2026-07-17T02:04:04Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Base Power",
+   "title": "Quantitative Developer Intern",
+   "location": "Austin, TX",
+   "season": "Not stated",
+   "sponsorship": "unknown",
+   "source": "zshah101",
+   "url": "https://jobs.ashbyhq.com/base-power/b6b2332e-1226-4575-b2c9-9e5258f2540e",
+   "first_seen": "2026-07-22T15:15:34Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
    "company": "Basis Research Institute",
    "title": "Research Intern",
    "location": "Cambridge, MA / NYC",
@@ -12820,30 +12844,6 @@
    "source": "simplify",
    "url": "https://apply.workable.com/capula-investment-management-ltd/j/96EBCF5617/apply",
    "first_seen": "2026-10-26T18:56:03Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
-   "company": "CareBridge",
-   "title": "Engineering Intern",
-   "location": "Indianapolis, IN / Richmond, VA / Chicago, IL / Mason, OH / Atlanta, GA",
-   "season": "Summer 2027",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://elevancehealth.wd1.myworkdayjobs.com/ANT/job/GA-ATLANTA-740-W-PEACHTREE-ST-NW/Engineering-Undergraduate-Intern---Summer-2027_JR209081-2",
-   "first_seen": "2026-12-04T15:45:16Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
-   "company": "CareBridge",
-   "title": "Engineering Graduate Intern",
-   "location": "Indianapolis, IN / Richmond, VA / Chicago, IL / Mason, OH / Atlanta, GA",
-   "season": "Summer 2027",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://elevancehealth.wd1.myworkdayjobs.com/ANT/job/GA-ATLANTA-740-W-PEACHTREE-ST-NW/Engineering-Graduate-Intern---Summer-2027_JR209082-2",
-   "first_seen": "2026-12-04T15:45:16Z"
   },
   {
    "tier": "B",
@@ -15092,18 +15092,6 @@
   {
    "tier": "B",
    "track": "swe",
-   "company": "DLH",
-   "title": "AI & Technology Support Intern (Job 1552)",
-   "location": "United States - Remote",
-   "season": "Not stated",
-   "sponsorship": "unknown",
-   "source": "zshah101",
-   "url": "https://job-boards.greenhouse.io/dlhcorporation/jobs/5316431007",
-   "first_seen": "2026-12-04T22:45:14Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
    "company": "Docusign",
    "title": "Software Engineer Intern",
    "location": "Chicago, IL",
@@ -16012,6 +16000,18 @@
    "source": "simplify",
    "url": "https://hdjq.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26010170",
    "first_seen": "2026-10-27T01:48:12Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Emerson Electric",
+   "title": "Cloud Software Engineering Intern",
+   "location": "Austin, TX, United States",
+   "season": "Not stated",
+   "sponsorship": "no-sponsorship",
+   "source": "zshah101",
+   "url": "https://hdjq.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26008995",
+   "first_seen": "2026-12-09T08:15:18Z"
   },
   {
    "tier": "B",
@@ -23428,18 +23428,6 @@
    "source": "simplify",
    "url": "https://jobs.smartrecruiters.com/LinkedIn3/744000162623368",
    "first_seen": "2026-11-20T02:45:15Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
-   "company": "LinkedIn",
-   "title": "Systems & Infrastructure Engineer Intern, Masters - Summer 2027 (Mountain View, CA)",
-   "location": "Mountain View, CA, United States (Hybrid)",
-   "season": "Summer 2027",
-   "sponsorship": "unknown",
-   "source": "zshah101",
-   "url": "https://jobs.smartrecruiters.com/LinkedIn3/744000161930950",
-   "first_seen": "2026-11-16T23:45:17Z"
   },
   {
    "tier": "B",
@@ -31713,6 +31701,18 @@
    "tier": "B",
    "track": "swe",
    "company": "Samsung Research America",
+   "title": "2027 Summer Intern, ML Research Engineer (AI Agent Security)",
+   "location": "665 Clyde Avenue, Mountain View,  CA, USA",
+   "season": "Summer 2027",
+   "sponsorship": "unknown",
+   "source": "zshah101",
+   "url": "https://job-boards.greenhouse.io/samsungresearchamericainternship/jobs/8971522002",
+   "first_seen": "2026-12-09T02:45:19Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Samsung Research America",
    "title": "2027 Summer Intern, AI Wireless Research",
    "location": "Berkeley Heights, New Jersey, United States",
    "season": "Summer 2027",
@@ -31756,18 +31756,6 @@
    "source": "simplify",
    "url": "https://job-boards.greenhouse.io/samsungresearchamericainternship/jobs/8973021002",
    "first_seen": "2026-12-08T00:15:17Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
-   "company": "Samsung Research America",
-   "title": "Machine Learning Research Engineer Intern - AI Agent Security",
-   "location": "Mountain View, CA",
-   "season": "Summer 2027",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://job-boards.greenhouse.io/samsungresearchamericainternship/jobs/8971522002",
-   "first_seen": "2026-12-09T02:45:19Z"
   },
   {
    "tier": "B",
@@ -37348,18 +37336,6 @@
    "source": "simplify",
    "url": "https://whitecap.wd1.myworkdayjobs.com/careers/job/Corporate-Intern---Product-Data-Management_WCJR-036650",
    "first_seen": "2026-11-13T00:15:16Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
-   "company": "WhiteWater Midstream",
-   "title": "Data Science Intern - Summer 2027",
-   "location": "Austin, TX",
-   "season": "Summer 2027",
-   "sponsorship": "unknown",
-   "source": "zshah101",
-   "url": "https://job-boards.greenhouse.io/whitewatermidstream/jobs/5217853007",
-   "first_seen": "2026-08-26T16:44:31Z"
   },
   {
    "tier": "B",
