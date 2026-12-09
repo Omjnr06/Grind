@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-09T23:30:21Z",
+ "generated_at": "2026-12-09T23:45:17Z",
  "counts": {
-  "target": 571,
-  "relevant": 2579
+  "target": 572,
+  "relevant": 2590
  },
  "roles": [
   {
@@ -808,6 +808,18 @@
    "source": "simplify",
    "url": "https://amazon.jobs/en/jobs/10538066/ml-systems-software-development-engineer-intern-annapurna-labs-2027",
    "first_seen": "2026-10-26T18:56:03Z"
+  },
+  {
+   "tier": "A",
+   "track": "swe",
+   "company": "Amazon",
+   "title": "Robotics Software Development Engineer Intern",
+   "location": "Toronto, ON, Canada",
+   "season": "",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://amazon.jobs/en/jobs/10489593/robotics-software-development-engineer-intern",
+   "first_seen": "2026-12-09T23:45:17Z"
   },
   {
    "tier": "A",
@@ -10448,6 +10460,18 @@
   {
    "tier": "B",
    "track": "swe",
+   "company": "Axon",
+   "title": "2027 US Software Engineering Internship",
+   "location": "Seattle, Washington, United States",
+   "season": "Summer 2027",
+   "sponsorship": "unknown",
+   "source": "zshah101",
+   "url": "https://job-boards.greenhouse.io/axontalentcommunity/jobs/7837133003",
+   "first_seen": "2026-08-07T23:02:00Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
    "company": "AXQ Capital",
    "title": "Quantitative Research Intern (Summer 2027)",
    "location": "New York",
@@ -17672,6 +17696,18 @@
   {
    "tier": "B",
    "track": "swe",
+   "company": "Genentech",
+   "title": "2027 Fall Intern - Multiple Teams",
+   "location": "South SF",
+   "season": "Summer 2027",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://roche.wd3.myworkdayjobs.com/ROG-A2O-GENE/job/South-San-Francisco/XMLNAME-2027-Fall-Intern---Pharmaceutical-Technical-Development---Analytical-Development---Digital-Sciences_202612-131225",
+   "first_seen": "2026-12-09T23:45:17Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
    "company": "Generac",
    "title": "Software Engineer Co-op",
    "location": "Toronto, ON, Canada",
@@ -18412,6 +18448,42 @@
    "source": "vanshb03",
    "url": "https://go.vansh.nyc/1hc",
    "first_seen": "2026-11-05T01:46:59Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Goaly",
+   "title": "AI Research Scientist Intern",
+   "location": "Palo Alto, CA",
+   "season": "Summer 2027",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://jobs.ashbyhq.com/goaly/4d3afb75-c653-4064-94c8-3c12b2259363/application?embed=true",
+   "first_seen": "2026-12-09T23:45:17Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Goaly",
+   "title": "Applied AI Engineer Intern",
+   "location": "Palo Alto, CA",
+   "season": "Summer 2027",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://jobs.ashbyhq.com/goaly/6839db90-003c-4d0c-811a-f1bfebca53db/application?embed=true",
+   "first_seen": "2026-12-09T23:45:17Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Goaly",
+   "title": "Applied AI Engineer Intern \u2014 Summer 2027",
+   "location": "Palo Alto, CA, USA",
+   "season": "Summer 2027",
+   "sponsorship": "offers",
+   "source": "zshah101",
+   "url": "https://jobs.ashbyhq.com/goaly/6839db90-003c-4d0c-811a-f1bfebca53db",
+   "first_seen": "2026-12-09T23:45:17Z"
   },
   {
    "tier": "B",
@@ -20216,6 +20288,18 @@
   {
    "tier": "B",
    "track": "swe",
+   "company": "Hypercubic",
+   "title": "Software Engineer Intern - Backend",
+   "location": "SF",
+   "season": "",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://jobs.ashbyhq.com/hypercubic/3eccd189-8e95-4279-abf5-b790534fca2f/application?embed=true",
+   "first_seen": "2026-12-09T23:45:17Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
    "company": "Hyphenate",
    "title": "Software Engineering Intern",
    "location": "New York, NY",
@@ -20248,6 +20332,18 @@
    "source": "zshah101",
    "url": "https://job-boards.greenhouse.io/icapitalnetwork/jobs/8958678002",
    "first_seen": "2026-12-08T01:15:17Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "iCapital Network",
+   "title": "AI - Summer 2027 Intern",
+   "location": "New York, New York, United States",
+   "season": "Summer 2027",
+   "sponsorship": "no-sponsorship",
+   "source": "zshah101",
+   "url": "https://job-boards.greenhouse.io/icapitalnetwork/jobs/8958792002",
+   "first_seen": "2026-12-09T23:45:17Z"
   },
   {
    "tier": "B",
@@ -24148,6 +24244,18 @@
    "source": "simplify",
    "url": "https://marvell.wd1.myworkdayjobs.com/MarvellCareers2/job/Santa-Clara-CA/AI-Infrastructure-Engineer-Intern--MS---Summer-2027_2604829",
    "first_seen": "2026-11-28T01:15:17Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Marvell",
+   "title": "Legal AI Enablement Intern",
+   "location": "Santa Clara, CA",
+   "season": "Summer 2027",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://marvell.wd1.myworkdayjobs.com/MarvellCareers2/job/Santa-Clara-CA/Legal-Operations-Intern--BS-BA---Summer-2027_2605582",
+   "first_seen": "2026-12-09T23:45:17Z"
   },
   {
    "tier": "B",
@@ -28100,6 +28208,18 @@
   {
    "tier": "B",
    "track": "swe",
+   "company": "Parsons",
+   "title": "Computer Engineering Intern",
+   "location": "Remote in USA",
+   "season": "Spring 2027",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://parsons.wd5.myworkdayjobs.com/en-US/search/job/US---Remote-Any-Location/Computer-Engineering---Intern--Spring-2027-_R189303",
+   "first_seen": "2026-12-05T00:15:17Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
    "company": "Parspec",
    "title": "Applied AI Engineer Intern",
    "location": "Hybrid - San Mateo, California",
@@ -30861,6 +30981,18 @@
    "tier": "B",
    "track": "swe",
    "company": "Roche",
+   "title": "RDS Sequencing Network Intern - Sequencing Software Chapter",
+   "location": "Santa Clara, CA",
+   "season": "Summer 2027",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://roche.wd3.myworkdayjobs.com/roche-ext/job/Santa-Clara/XMLNAME-2027-Summer-Intern---RDS-Sequencing-Network---Sequencing-Software-Chapter_202611-129253",
+   "first_seen": "2026-12-09T23:45:17Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Roche",
    "title": "Assay Bioinformatics Intern, CSI",
    "location": "Toronto, Canada",
    "season": "Summer",
@@ -32584,6 +32716,18 @@
    "source": "zshah101",
    "url": "https://job-boards.greenhouse.io/smartsheetjobads/jobs/8464329",
    "first_seen": "2026-12-09T00:00:33Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Smartsheet",
+   "title": "Software Engineering Internship - Agent Engineering",
+   "location": "Bellevue, WA, USA",
+   "season": "Summer 2027",
+   "sponsorship": "unknown",
+   "source": "zshah101",
+   "url": "https://job-boards.greenhouse.io/smartsheetjobads/jobs/8469895",
+   "first_seen": "2026-12-09T23:45:17Z"
   },
   {
    "tier": "B",
