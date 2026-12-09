@@ -1,7 +1,7 @@
 {
- "generated_at": "2026-12-09T16:00:30Z",
+ "generated_at": "2026-12-09T16:15:17Z",
  "counts": {
-  "target": 573,
+  "target": 572,
   "relevant": 2593
  },
  "roles": [
@@ -171,18 +171,6 @@
    "sponsorship": "Other",
    "source": "simplify",
    "url": "https://amazon.jobs/en/jobs/10598611/software-development-engineer-apprentice-48-month-fixed-term-contract",
-   "first_seen": "2026-11-06T17:01:11Z"
-  },
-  {
-   "tier": "A",
-   "track": "swe",
-   "company": "Amazon",
-   "title": "Software Development Engineer Apprentice",
-   "location": "London, UK",
-   "season": "Fall 2027",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://amazon.jobs/en/jobs/10598608/software-development-engineer-apprentice-42-month-fixed-term-contract",
    "first_seen": "2026-11-06T17:01:11Z"
   },
   {
@@ -15932,6 +15920,18 @@
   {
    "tier": "B",
    "track": "swe",
+   "company": "Elevance Health",
+   "title": "Undergraduate Clinical Analytics Intern",
+   "location": "Chicago, IL",
+   "season": "Summer 2027",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://elevancehealth.wd1.myworkdayjobs.com/en-US/ANT/job/IL-CHICAGO-8600-W-BRYN-MAWR-AVE-10th--11th-FL/Undergraduate-Clinical-Analytics-Intern--Summer-2027_JR210774-2",
+   "first_seen": "2026-12-09T16:15:17Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
    "company": "Elire",
    "title": "AI Data Science Consulting Intern - Knowledge Graphs & Enterprise Data",
    "location": "Remote / United States / Minneapolis, MN",
@@ -16072,18 +16072,6 @@
    "source": "zshah101",
    "url": "https://apply.workable.com/enfos-inc/j/CA15908E0A/",
    "first_seen": "2026-09-04T19:01:45Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
-   "company": "Engelhart",
-   "title": "Data Engineer Intern",
-   "location": "London, UK",
-   "season": "Summer 2027",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://job-boards.greenhouse.io/engelhart/jobs/8430171",
-   "first_seen": "2026-12-02T00:15:25Z"
   },
   {
    "tier": "B",
