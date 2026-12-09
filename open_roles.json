@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-09T23:00:30Z",
+ "generated_at": "2026-12-09T23:15:22Z",
  "counts": {
   "target": 571,
-  "relevant": 2580
+  "relevant": 2579
  },
  "roles": [
   {
@@ -14811,18 +14811,6 @@
    "sponsorship": "Other",
    "source": "vanshb03",
    "url": "https://go.vansh.nyc/Iz",
-   "first_seen": "2026-10-26T18:56:03Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
-   "company": "Decagon",
-   "title": "Engineering Intern",
-   "location": "SF",
-   "season": "Summer 2027",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://jobs.ashbyhq.com/decagon/16529089-a048-4bc3-8456-3f197135e00b/application?embed=true",
    "first_seen": "2026-10-26T18:56:03Z"
   },
   {
