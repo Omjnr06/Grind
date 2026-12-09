@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-09T03:00:26Z",
+ "generated_at": "2026-12-09T03:15:17Z",
  "counts": {
   "target": 577,
-  "relevant": 2596
+  "relevant": 2597
  },
  "roles": [
   {
@@ -33616,6 +33616,18 @@
    "source": "simplify",
    "url": "https://synopsys.avature.net/careers/JobDetail/19805",
    "first_seen": "2026-12-04T07:45:16Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Synopsys",
+   "title": "Technical-Engineering Intern",
+   "location": "Sunnyvale, CA",
+   "season": "Summer 2027",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://synopsys.avature.net/careers/JobDetail/19905",
+   "first_seen": "2026-12-01T23:45:17Z"
   },
   {
    "tier": "B",
