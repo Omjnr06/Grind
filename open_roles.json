@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-09T16:45:17Z",
+ "generated_at": "2026-12-09T17:00:28Z",
  "counts": {
   "target": 572,
-  "relevant": 2593
+  "relevant": 2592
  },
  "roles": [
   {
@@ -10767,18 +10767,6 @@
    "sponsorship": "Other",
    "source": "vanshb03",
    "url": "https://go.vansh.nyc/1vw",
-   "first_seen": "2026-11-12T00:00:25Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
-   "company": "Bask Health",
-   "title": "Backend Engineer Intern",
-   "location": "Remote / United States",
-   "season": "Summer",
-   "sponsorship": "Other",
-   "source": "vanshb03",
-   "url": "https://go.vansh.nyc/1vx",
    "first_seen": "2026-11-12T00:00:25Z"
   },
   {
