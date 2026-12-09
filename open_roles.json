@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-09T01:00:27Z",
+ "generated_at": "2026-12-09T01:15:17Z",
  "counts": {
   "target": 577,
-  "relevant": 2599
+  "relevant": 2598
  },
  "roles": [
   {
@@ -28396,18 +28396,6 @@
    "source": "simplify",
    "url": "https://jobs.ashbyhq.com/patreon/cefe07ab-ba4f-48cc-86b9-a88b1859a95c/application?embed=true",
    "first_seen": "2026-10-26T18:56:03Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
-   "company": "Patreon",
-   "title": "Software Engineering Intern",
-   "location": "Rensselaer, NY",
-   "season": "Summer",
-   "sponsorship": "Other",
-   "source": "vanshb03",
-   "url": "https://go.vansh.nyc/13j",
-   "first_seen": "2026-11-01T06:30:48Z"
   },
   {
    "tier": "B",
