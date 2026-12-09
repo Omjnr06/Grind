@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-09T20:45:18Z",
+ "generated_at": "2026-12-09T21:00:26Z",
  "counts": {
   "target": 571,
-  "relevant": 2582
+  "relevant": 2583
  },
  "roles": [
   {
@@ -12872,6 +12872,18 @@
   {
    "tier": "B",
    "track": "swe",
+   "company": "CARIAD",
+   "title": "Engineer 1 Intern, VLA Planning and Control Deployment",
+   "location": "Mountain View, CA",
+   "season": "Summer",
+   "sponsorship": "Other",
+   "source": "vanshb03",
+   "url": "https://go.vansh.nyc/1wa",
+   "first_seen": "2026-11-12T07:45:18Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
    "company": "Carpenter Technology",
    "title": "Business Continuity Data Analyst & Reporting Intern",
    "location": "Reading, PA",
@@ -18699,18 +18711,6 @@
    "sponsorship": "Other",
    "source": "vanshb03",
    "url": "https://go.vansh.nyc/1cv",
-   "first_seen": "2026-11-03T07:55:26Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
-   "company": "Gordon Food Service",
-   "title": "Data Engineering Intern",
-   "location": "New York, NY / Bethlehem, PA / Holmdel, NJ",
-   "season": "Summer",
-   "sponsorship": "Other",
-   "source": "vanshb03",
-   "url": "https://go.vansh.nyc/1cw",
    "first_seen": "2026-11-03T07:55:26Z"
   },
   {
@@ -25732,6 +25732,18 @@
    "source": "simplify",
    "url": "https://job-boards.greenhouse.io/nasdaq/jobs/4537613009",
    "first_seen": "2026-12-09T00:15:16Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Nasdaq",
+   "title": "Back End Software Developer Co-op",
+   "location": "Toronto, Canada",
+   "season": "Winter",
+   "sponsorship": "Other",
+   "source": "vanshb03",
+   "url": "https://go.vansh.nyc/1wb",
+   "first_seen": "2026-11-12T08:15:19Z"
   },
   {
    "tier": "B",
