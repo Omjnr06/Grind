@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-09T13:30:25Z",
+ "generated_at": "2026-12-09T13:45:17Z",
  "counts": {
   "target": 573,
-  "relevant": 2591
+  "relevant": 2590
  },
  "roles": [
   {
@@ -24447,18 +24447,6 @@
    "sponsorship": "Other",
    "source": "simplify",
    "url": "https://mbda.wd3.myworkdayjobs.com/MBDA-UK/job/Bristol/Software-Engineer---Undergraduate-Placement-2027_R37445",
-   "first_seen": "2026-10-26T18:56:03Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
-   "company": "MBDA",
-   "title": "Weapon Systems Algorithms Engineer - Summer Placement 2027",
-   "location": "Bristol, UK",
-   "season": "",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://mbda.wd3.myworkdayjobs.com/MBDA-UK/job/Bristol/Weapon-Systems-Algorithms-Engineer---Summer-Placement-2027_R37727",
    "first_seen": "2026-10-26T18:56:03Z"
   },
   {
