@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-09T19:00:25Z",
+ "generated_at": "2026-12-09T19:15:19Z",
  "counts": {
   "target": 571,
-  "relevant": 2590
+  "relevant": 2586
  },
  "roles": [
   {
@@ -7647,18 +7647,6 @@
    "sponsorship": "unknown",
    "source": "zshah101",
    "url": "https://job-boards.greenhouse.io/akunacapitaloci/jobs/8065680",
-   "first_seen": "2026-10-29T02:50:53Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
-   "company": "Akuna Capital",
-   "title": "Quantitative Development & Strategy Intern",
-   "location": "Chicago, IL",
-   "season": "Summer 2027",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://job-boards.greenhouse.io/akunacapitaloci/jobs/8066880",
    "first_seen": "2026-10-29T02:50:53Z"
   },
   {
@@ -20877,18 +20865,6 @@
    "tier": "B",
    "track": "swe",
    "company": "Infleqtion",
-   "title": "Quantum Software Intern - Quantum Software",
-   "location": "Chicago, IL",
-   "season": "Summer 2027",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://apply.workable.com/coldquanta/j/EB77DE8198/apply",
-   "first_seen": "2026-10-28T19:32:41Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
-   "company": "Infleqtion",
    "title": "Summer 2027 Internship - Quantum Software (QSW)",
    "location": "Chicago, Illinois, United States",
    "season": "Summer 2027",
@@ -24712,18 +24688,6 @@
    "source": "zshah101",
    "url": "https://job-boards.greenhouse.io/mercury/jobs/6284031004",
    "first_seen": "2026-12-09T00:00:33Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
-   "company": "Meridian Credit Union",
-   "title": "Data and Artificial Intelligence Student Intern",
-   "location": "Etobicoke, ON, Canada / St. Catharines, ON, Canada",
-   "season": "",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://recruiting.ultipro.ca/MER5001MCUL/JobBoard/6c1f133f-d0ac-48cd-a17d-bc54fe044ce3/OpportunityDetail?opportunityId=ea375757-76a7-4b9e-81d0-478ed7beb2e1",
-   "first_seen": "2026-11-20T23:45:16Z"
   },
   {
    "tier": "B",
@@ -35212,18 +35176,6 @@
    "source": "simplify",
    "url": "https://tmx.wd3.myworkdayjobs.com/TMX_Careers/job/Toronto---100-Adelaide-St-W/Student-Intern---Analyst--Market-Insights--WinterTerm-_R-6586",
    "first_seen": "2026-10-30T00:55:22Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
-   "company": "TMX Group",
-   "title": "Developer Intern",
-   "location": "Toronto, ON, Canada",
-   "season": "Winter 2027",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://tmx.wd3.myworkdayjobs.com/TMX_Careers/job/Toronto---100-Adelaide-St-W/Student-Intern--Developer_R-6770",
-   "first_seen": "2026-12-02T23:45:17Z"
   },
   {
    "tier": "B",
