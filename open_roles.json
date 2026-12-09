@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-09T22:00:25Z",
+ "generated_at": "2026-12-09T22:15:16Z",
  "counts": {
   "target": 571,
-  "relevant": 2583
+  "relevant": 2582
  },
  "roles": [
   {
@@ -14383,18 +14383,6 @@
   },
   {
    "tier": "B",
-   "track": "pm",
-   "company": "CrowdStrike",
-   "title": "Product Engineer Intern - Falcon Guardian",
-   "location": "Redmond, WA / Sunnyvale, CA",
-   "season": "Summer 2027",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://crowdstrike.wd5.myworkdayjobs.com/crowdstrikecareers/job/USA---Sunnyvale-CA/Product-Engineering-Intern---Falcon-Guardian_R30622",
-   "first_seen": "2026-11-28T01:45:15Z"
-  },
-  {
-   "tier": "B",
    "track": "swe",
    "company": "Crowe",
    "title": "Data Analytics Developer Intern",
@@ -15032,13 +15020,13 @@
   {
    "tier": "B",
    "track": "swe",
-   "company": "DocuSign",
+   "company": "Docusign",
    "title": "Software Engineer Intern",
    "location": "Seattle, WA",
    "season": "",
    "sponsorship": "Other",
    "source": "simplify",
-   "url": "https://careers.docusign.com/jobs/30484?icims=1",
+   "url": "https://careers.docusign.com/jobs/30488?icims=1",
    "first_seen": "2026-10-22T18:03:53Z"
   },
   {
@@ -20584,6 +20572,18 @@
    "source": "simplify",
    "url": "https://iheartmedia.wd5.myworkdayjobs.com/External_iHM/job/New-York-NY-55th-St/Digital-Product-Management-Intern_Req39758-3",
    "first_seen": "2026-12-04T23:45:16Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Illinois Tool Works",
+   "title": "Software Engineer Intern",
+   "location": "San Francisco, CA",
+   "season": "Summer",
+   "sponsorship": "Other",
+   "source": "vanshb03",
+   "url": "https://go.vansh.nyc/1wD",
+   "first_seen": "2026-11-12T16:15:19Z"
   },
   {
    "tier": "B",
@@ -28972,18 +28972,6 @@
    "source": "vanshb03",
    "url": "https://go.vansh.nyc/1gr",
    "first_seen": "2026-11-04T15:45:13Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
-   "company": "Proofpoint",
-   "title": "AI Engineer Intern",
-   "location": "Sunnyvale, CA",
-   "season": "Summer 2027",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://proofpoint.wd5.myworkdayjobs.com/proofpointcareers/job/Sunnyvale-CA/AI-Engineer-Intern_R15099",
-   "first_seen": "2026-12-08T00:45:17Z"
   },
   {
    "tier": "B",
