@@ -1,7 +1,7 @@
 {
- "generated_at": "2026-12-09T09:30:24Z",
+ "generated_at": "2026-12-09T09:45:19Z",
  "counts": {
-  "target": 574,
+  "target": 572,
   "relevant": 2593
  },
  "roles": [
@@ -5745,18 +5745,6 @@
    "tier": "A",
    "track": "swe",
    "company": "TikTok",
-   "title": "Backend Software Engineer Intern - Digital Content Center",
-   "location": "San Jose, CA",
-   "season": "Summer 2027",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://lifeattiktok.com/search/7667934302872537397",
-   "first_seen": "2026-08-04T15:42:58Z"
-  },
-  {
-   "tier": "A",
-   "track": "swe",
-   "company": "TikTok",
    "title": "Software Engineer Intern - Social Friending",
    "location": "San Jose, CA",
    "season": "Summer 2027",
@@ -6807,18 +6795,6 @@
    "sponsorship": "Other",
    "source": "simplify",
    "url": "https://lifeattiktok.com/search/7694365861943953717",
-   "first_seen": "2026-10-26T18:56:03Z"
-  },
-  {
-   "tier": "A",
-   "track": "swe",
-   "company": "TikTok",
-   "title": "Machine Learning Engineer Intern - E-Commerce Governance",
-   "location": "Seattle, WA",
-   "season": "Summer 2027",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://lifeattiktok.com/search/7694366551807265029",
    "first_seen": "2026-10-26T18:56:03Z"
   },
   {
