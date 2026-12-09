@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-09T07:30:22Z",
+ "generated_at": "2026-12-09T07:45:18Z",
  "counts": {
   "target": 574,
   "relevant": 2595
@@ -16336,6 +16336,18 @@
    "source": "vanshb03",
    "url": "https://go.vansh.nyc/1pv",
    "first_seen": "2026-11-10T03:30:10Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "EPRI",
+   "title": "Energy Supply Student Internship: Data Analytics and Data Science Intern",
+   "location": "Remote in USA / Charlotte, NC",
+   "season": "Summer 2027",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://vhr-epri.wd1.myworkdayjobs.com/epricareers/job/Charlotte-NC/Energy-Supply-Student-Internship--Data-Analytics-and-Data-Science--_REQ-4209",
+   "first_seen": "2026-12-09T07:45:18Z"
   },
   {
    "tier": "B",
@@ -34768,18 +34780,6 @@
    "source": "vanshb03",
    "url": "https://go.vansh.nyc/Oo",
    "first_seen": "2026-10-26T18:56:03Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
-   "company": "The Home Depot",
-   "title": "AI Machine Learning Developer Intern",
-   "location": "Toronto, ON, Canada",
-   "season": "Winter 2027",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://homedepot.wd5.myworkdayjobs.com/CareerDepotCanada/job/CANADA-STORE-SUPPORT-CENTER---7000/Intern--AI-Machine-Learning-Developer_Req195010",
-   "first_seen": "2026-12-04T23:45:16Z"
   },
   {
    "tier": "B",
