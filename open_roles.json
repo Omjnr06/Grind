@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-08T23:45:16Z",
+ "generated_at": "2026-12-09T00:00:33Z",
  "counts": {
-  "target": 574,
-  "relevant": 2589
+  "target": 573,
+  "relevant": 2591
  },
  "roles": [
   {
@@ -748,18 +748,6 @@
    "source": "zshah101",
    "url": "https://www.amazon.jobs/en/jobs/10567914/software-development-engineer-intern-embedded-systems-summer-2027-usa",
    "first_seen": "2026-10-02T20:59:14Z"
-  },
-  {
-   "tier": "A",
-   "track": "swe",
-   "company": "Amazon",
-   "title": "Software Engineer Intern",
-   "location": "SF",
-   "season": "Winter 2027",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://amazon.jobs/en/jobs/10622148/software-engineering-intern",
-   "first_seen": "2026-12-08T23:45:16Z"
   },
   {
    "tier": "A",
@@ -7064,6 +7052,30 @@
   {
    "tier": "B",
    "track": "swe",
+   "company": "AbbVie",
+   "title": "2027 Global Patient Safety Advanced Capabilities & AI Acceleration Intern",
+   "location": "North Chicago, IL, United States (Hybrid)",
+   "season": "Summer 2027",
+   "sponsorship": "unknown",
+   "source": "zshah101",
+   "url": "https://jobs.smartrecruiters.com/AbbVie/3743990017319524",
+   "first_seen": "2026-12-09T00:00:33Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "AbbVie",
+   "title": "2027 RDQA AI Tools Intern",
+   "location": "North Chicago, IL, United States (Hybrid)",
+   "season": "Summer 2027",
+   "sponsorship": "unknown",
+   "source": "zshah101",
+   "url": "https://jobs.smartrecruiters.com/AbbVie/3743990017319561",
+   "first_seen": "2026-12-09T00:00:33Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
    "company": "Abundant",
    "title": "Research Intern Fellow",
    "location": "San Francisco, CA",
@@ -10364,12 +10376,12 @@
   {
    "tier": "B",
    "track": "swe",
-   "company": "Austin Sensing",
+   "company": "Austin Sensing Company",
    "title": "Software Test Engineer Intern",
    "location": "Austin, TX",
-   "season": "",
-   "sponsorship": "",
-   "source": "speedyapply",
+   "season": "Not stated",
+   "sponsorship": "unknown",
+   "source": "zshah101",
    "url": "https://jobs.ashbyhq.com/austinsensing/d22b37f7-0d13-406b-a7aa-527f824d036d",
    "first_seen": "2026-12-08T23:30:20Z"
   },
@@ -17025,18 +17037,6 @@
    "tier": "B",
    "track": "swe",
    "company": "Figma",
-   "title": "Data Engineer Intern (2027)",
-   "location": "San Francisco, CA \u2022 New York, NY",
-   "season": "Summer 2027",
-   "sponsorship": "unknown",
-   "source": "zshah101",
-   "url": "https://boards.greenhouse.io/figma/jobs/6178851004?gh_jid=6178851004",
-   "first_seen": "2026-09-24T00:06:31Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
-   "company": "Figma",
    "title": "Data Science Intern",
    "location": "SF / NYC",
    "season": "Summer 2027",
@@ -23408,6 +23408,18 @@
   {
    "tier": "B",
    "track": "swe",
+   "company": "LinkedIn",
+   "title": "Information Security Engineering Intern (Detection & Response), Summer 2027",
+   "location": "Sunnyvale, CA, United States (Hybrid)",
+   "season": "Summer 2027",
+   "sponsorship": "unknown",
+   "source": "zshah101",
+   "url": "https://jobs.smartrecruiters.com/LinkedIn3/744000166069249",
+   "first_seen": "2026-12-09T00:00:33Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
    "company": "Live Nation Entertainment",
    "title": "Venue Analytics Intern",
    "location": "Chicago, IL",
@@ -24724,6 +24736,18 @@
    "source": "simplify",
    "url": "https://jobs.ashbyhq.com/mercor/2b1a4fd9-300d-4ae9-b5c8-eacba99bf4ae/application?embed=true",
    "first_seen": "2026-10-28T07:24:11Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Mercury",
+   "title": "Software Engineering Intern - Summer 2027",
+   "location": "New York, NY or San Francisco, CA",
+   "season": "Summer 2027",
+   "sponsorship": "unknown",
+   "source": "zshah101",
+   "url": "https://job-boards.greenhouse.io/mercury/jobs/6284031004",
+   "first_seen": "2026-12-09T00:00:33Z"
   },
   {
    "tier": "B",
@@ -31593,18 +31617,6 @@
    "tier": "B",
    "track": "swe",
    "company": "Samsung",
-   "title": "Intern, AI Systems Performance Engineer",
-   "location": "San Jose, California, United States",
-   "season": "Not stated",
-   "sponsorship": "unknown",
-   "source": "zshah101",
-   "url": "https://job-boards.greenhouse.io/samsungsemiconductor/jobs/8202927003",
-   "first_seen": "2026-11-13T22:30:22Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
-   "company": "Samsung",
    "title": "Intern, ML Compiler (Kernel Auto-Tuning)",
    "location": "San Jose, California, United States",
    "season": "Not stated",
@@ -31672,18 +31684,6 @@
    "source": "zshah101",
    "url": "https://job-boards.greenhouse.io/samsungsemiconductor/jobs/8221383003",
    "first_seen": "2026-12-03T19:15:19Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
-   "company": "Samsung",
-   "title": "Intern, Generative AI Software Engineer",
-   "location": "San Jose, California, United States",
-   "season": "Not stated",
-   "sponsorship": "unknown",
-   "source": "zshah101",
-   "url": "https://job-boards.greenhouse.io/samsungsemiconductor/jobs/8227801003",
-   "first_seen": "2026-12-08T08:08:57Z"
   },
   {
    "tier": "B",
@@ -31965,18 +31965,6 @@
    "tier": "B",
    "track": "swe",
    "company": "Schonfeld",
-   "title": "2027 Data Science Intern",
-   "location": "New York, New York, United States",
-   "season": "Summer 2027",
-   "sponsorship": "unknown",
-   "source": "zshah101",
-   "url": "https://job-boards.greenhouse.io/schonfeld/jobs/8171692",
-   "first_seen": "2026-09-04T19:01:45Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
-   "company": "Schonfeld",
    "title": "2027 Cybersecurity Operations Intern",
    "location": "New York, New York, United States",
    "season": "Summer 2027",
@@ -32032,6 +32020,18 @@
    "source": "zshah101",
    "url": "https://jobs.ashbyhq.com/scout-ai/3b639e39-abd7-4a0c-9bea-e1cd0a72db99",
    "first_seen": "2026-10-24T08:23:46Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Scout AI",
+   "title": "Embedded Software Engineer Intern (Summer 2027)",
+   "location": "Sunnyvale, CA",
+   "season": "Summer 2027",
+   "sponsorship": "unknown",
+   "source": "zshah101",
+   "url": "https://jobs.ashbyhq.com/scout-ai/58cb9e6d-c026-4318-8f0f-4f34ca159292",
+   "first_seen": "2026-12-09T00:00:33Z"
   },
   {
    "tier": "B",
@@ -32683,18 +32683,6 @@
   },
   {
    "tier": "B",
-   "track": "swe",
-   "company": "Smartsheet",
-   "title": "Software Engineering Intern - Subscriptions Team",
-   "location": "Bellevue, WA",
-   "season": "Summer 2027",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://job-boards.greenhouse.io/smartsheetur/jobs/8457811",
-   "first_seen": "2026-12-07T23:45:23Z"
-  },
-  {
-   "tier": "B",
    "track": "pm",
    "company": "Smartsheet",
    "title": "Product Management Intern - AI Experiences Team",
@@ -32709,11 +32697,23 @@
    "tier": "B",
    "track": "swe",
    "company": "Smartsheet",
-   "title": "Software Engineering Intern - Table Team",
-   "location": "Bellevue, WA",
+   "title": "Software Engineering Internship - Subscriptions Team",
+   "location": "Bellevue, WA USA",
    "season": "Summer 2027",
-   "sponsorship": "Other",
-   "source": "simplify",
+   "sponsorship": "unknown",
+   "source": "zshah101",
+   "url": "https://job-boards.greenhouse.io/smartsheetur/jobs/8457811",
+   "first_seen": "2026-12-07T23:45:23Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Smartsheet",
+   "title": "Software Engineering Internship, Table Team",
+   "location": "Bellevue, WA, USA",
+   "season": "Summer 2027",
+   "sponsorship": "unknown",
+   "source": "zshah101",
    "url": "https://job-boards.greenhouse.io/smartsheetjobads/jobs/8443526",
    "first_seen": "2026-12-08T00:15:17Z"
   },
@@ -32721,11 +32721,11 @@
    "tier": "B",
    "track": "swe",
    "company": "Smartsheet",
-   "title": "Software Engineer Intern - Find Team",
-   "location": "Bellevue, WA",
+   "title": "Software Engineering Internship, Find Team",
+   "location": "Bellevue, WA, USA",
    "season": "Summer 2027",
-   "sponsorship": "Other",
-   "source": "simplify",
+   "sponsorship": "unknown",
+   "source": "zshah101",
    "url": "https://job-boards.greenhouse.io/smartsheetjobads/jobs/8460665",
    "first_seen": "2026-12-08T02:45:23Z"
   },
@@ -32733,13 +32733,25 @@
    "tier": "B",
    "track": "swe",
    "company": "Smartsheet",
-   "title": "Software Engineering Intern - Vsactual",
-   "location": "Bellevue, WA",
+   "title": "Software Engineering Internship, vsActual",
+   "location": "Bellevue, WA, USA",
    "season": "Summer 2027",
-   "sponsorship": "Other",
-   "source": "simplify",
+   "sponsorship": "unknown",
+   "source": "zshah101",
    "url": "https://job-boards.greenhouse.io/smartsheetjobads/jobs/8460760",
    "first_seen": "2026-12-08T02:45:23Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Smartsheet",
+   "title": "Software Engineering Internship, Knowledge Graph Team",
+   "location": "Bellevue, WA, USA",
+   "season": "Summer 2027",
+   "sponsorship": "unknown",
+   "source": "zshah101",
+   "url": "https://job-boards.greenhouse.io/smartsheetjobads/jobs/8464329",
+   "first_seen": "2026-12-09T00:00:33Z"
   },
   {
    "tier": "B",
