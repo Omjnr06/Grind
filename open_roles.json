@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-09T00:30:21Z",
+ "generated_at": "2026-12-09T00:45:16Z",
  "counts": {
   "target": 577,
-  "relevant": 2597
+  "relevant": 2599
  },
  "roles": [
   {
@@ -17792,6 +17792,18 @@
   {
    "tier": "B",
    "track": "swe",
+   "company": "GEICO",
+   "title": "TDP Software and AI Intern",
+   "location": "Palo Alto, CA / NYC / Bethesda, MD",
+   "season": "Summer 2027",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://geico.wd1.myworkdayjobs.com/en-US/External/job/Bethesda-MD/TDP-Software-and-AI-Internship_R0067024",
+   "first_seen": "2026-12-09T00:45:16Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
    "company": "Gelber Group",
    "title": "Infrastructure Internship (Part-Time School Year / 2027 Graduation)",
    "location": "Chicago, IL",
@@ -17836,6 +17848,18 @@
    "source": "simplify",
    "url": "https://roche.wd3.myworkdayjobs.com/ROG-A2O-GENE/job/South-San-Francisco/XMLNAME-2027-Summer-Intern---Clinical-Pharmacology_202611-129678",
    "first_seen": "2026-11-28T02:15:16Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Generac",
+   "title": "Software Engineer Co-op",
+   "location": "Toronto, ON, Canada",
+   "season": "",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://generac.wd5.myworkdayjobs.com/en-US/external/job/Toronto-Canada/Software-Engineer-co-op_JR19063",
+   "first_seen": "2026-12-09T00:45:16Z"
   },
   {
    "tier": "B",
