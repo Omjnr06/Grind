@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-09T20:00:36Z",
+ "generated_at": "2026-12-09T20:15:19Z",
  "counts": {
-  "target": 570,
-  "relevant": 2584
+  "target": 571,
+  "relevant": 2582
  },
  "roles": [
   {
@@ -6820,6 +6820,18 @@
    "source": "zshah101",
    "url": "https://visa.wd5.myworkdayjobs.com/visa_talent_portal/job/US---Foster-City-CA/Data-Science-Intern--Data-and-AI-Team---Summer-2027_REF089883W-3",
    "first_seen": "2026-11-12T20:15:18Z"
+  },
+  {
+   "tier": "A",
+   "track": "swe",
+   "company": "Waymo",
+   "title": "Infrastructure Software Engineer Intern, Simulation",
+   "location": "Mountain View, CA",
+   "season": "Summer",
+   "sponsorship": "Other",
+   "source": "vanshb03",
+   "url": "https://go.vansh.nyc/1W7",
+   "first_seen": "2026-12-09T20:15:19Z"
   },
   {
    "tier": "A",
@@ -19687,18 +19699,6 @@
   },
   {
    "tier": "B",
-   "track": "pm",
-   "company": "Hootsuite",
-   "title": "Product Management Co-op Intern - Product Management",
-   "location": "London, UK",
-   "season": "Winter 2027",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://job-boards.greenhouse.io/hootsuite/jobs/8435156",
-   "first_seen": "2026-12-01T23:45:17Z"
-  },
-  {
-   "tier": "B",
    "track": "swe",
    "company": "Hootsuite",
    "title": "Software Development Co-op",
@@ -24928,18 +24928,6 @@
    "source": "simplify",
    "url": "https://job-boards.greenhouse.io/method/jobs/8207585003",
    "first_seen": "2026-11-21T00:15:23Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
-   "company": "Metropolitan Transportation Authority",
-   "title": "Ridership Analysis and Modeling Emerging Talent Intern",
-   "location": "NYC",
-   "season": "Spring 2027",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://jobs.jobvite.com/metropolitantransportationauthority/job/oW1PAfw6?nl=1&nl=1&fr=false",
-   "first_seen": "2026-10-26T18:56:03Z"
   },
   {
    "tier": "B",
