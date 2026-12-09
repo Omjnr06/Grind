@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-09T22:30:31Z",
+ "generated_at": "2026-12-09T22:45:16Z",
  "counts": {
   "target": 571,
-  "relevant": 2582
+  "relevant": 2580
  },
  "roles": [
   {
@@ -9343,18 +9343,6 @@
   },
   {
    "tier": "B",
-   "track": "swe",
-   "company": "Applied Materials",
-   "title": "Industrial Engineering Intern",
-   "location": "Santa Clara, CA",
-   "season": "Summer 2027",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://amat.wd1.myworkdayjobs.com/External/job/Santa-ClaraCA/Summer-2027-Industrial-Engineering-Intern--Bachelor-s--Santa-Clara--CA-_R2626710",
-   "first_seen": "2026-10-29T16:03:48Z"
-  },
-  {
-   "tier": "B",
    "track": "pm",
    "company": "Applied Materials",
    "title": "Data Intelligence/Technical Program Manager Intern",
@@ -16624,18 +16612,6 @@
    "source": "zshah101",
    "url": "https://jobs.lever.co/exowatt/86589116-72a5-44f1-893a-1c688d15f2cf",
    "first_seen": "2026-11-24T00:30:19Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
-   "company": "Exowatt",
-   "title": "Software & AI Intern",
-   "location": "Austin, TX",
-   "season": "Spring 2027",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://jobs.lever.co/exowatt/86589116-72a5-44f1-893a-1c688d15f2cf/apply",
-   "first_seen": "2026-11-24T00:15:19Z"
   },
   {
    "tier": "B",
@@ -35132,18 +35108,6 @@
   {
    "tier": "B",
    "track": "swe",
-   "company": "TMX Group",
-   "title": "Analyst \u2013 Market Insights Intern",
-   "location": "Toronto, ON, Canada",
-   "season": "Winter 2027",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://tmx.wd3.myworkdayjobs.com/TMX_Careers/job/Toronto---100-Adelaide-St-W/Student-Intern---Analyst--Market-Insights--WinterTerm-_R-6586",
-   "first_seen": "2026-10-30T00:55:22Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
    "company": "Together AI",
    "title": "Hardware Security Engineer Intern",
    "location": "San Francisco, CA",
@@ -35740,6 +35704,18 @@
    "source": "vanshb03",
    "url": "https://go.vansh.nyc/1lh",
    "first_seen": "2026-11-07T01:52:47Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Trinity Life Sciences",
+   "title": "Data Science Intern",
+   "location": "Waltham, MA / New York, NY",
+   "season": "Summer",
+   "sponsorship": "Other",
+   "source": "vanshb03",
+   "url": "https://go.vansh.nyc/1wF",
+   "first_seen": "2026-11-12T16:45:17Z"
   },
   {
    "tier": "B",
