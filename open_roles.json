@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-09T18:00:26Z",
+ "generated_at": "2026-12-09T18:15:18Z",
  "counts": {
   "target": 571,
-  "relevant": 2593
+  "relevant": 2592
  },
  "roles": [
   {
@@ -15340,18 +15340,6 @@
    "source": "simplify",
    "url": "https://draper.wd5.myworkdayjobs.com/Draper_Careers/job/Cambridge-MA/Simulation-Engineering-Intern--Summer-2027-_JR003181",
    "first_seen": "2026-11-28T03:15:17Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
-   "company": "Draper",
-   "title": "Machine Intelligence Intern",
-   "location": "Cambridge, MA / Remote in USA",
-   "season": "Summer 2027",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://draper.wd5.myworkdayjobs.com/Draper_Careers/job/Cambridge-MA/Machine-Intelligence-Intern--Summer-2027-_JR003212",
-   "first_seen": "2026-12-05T00:15:17Z"
   },
   {
    "tier": "B",
