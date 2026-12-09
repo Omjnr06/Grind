@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-09T01:30:22Z",
+ "generated_at": "2026-12-09T01:45:17Z",
  "counts": {
   "target": 577,
-  "relevant": 2598
+  "relevant": 2597
  },
  "roles": [
   {
@@ -13924,18 +13924,6 @@
    "source": "vanshb03",
    "url": "https://go.vansh.nyc/5d",
    "first_seen": "2026-10-25T11:51:52Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
-   "company": "CME Group",
-   "title": "Data & Analytics Intern",
-   "location": "Chicago, IL",
-   "season": "Summer 2027",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://cmegroup.wd1.myworkdayjobs.com/en-US/cme_careers/job/Chicago---20-S-Wacker/Data---Analytics-Intern---Summer-2027_35094",
-   "first_seen": "2026-12-04T00:15:17Z"
   },
   {
    "tier": "B",
