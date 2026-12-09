@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-09T07:00:26Z",
+ "generated_at": "2026-12-09T07:15:17Z",
  "counts": {
   "target": 574,
-  "relevant": 2596
+  "relevant": 2595
  },
  "roles": [
   {
@@ -26823,18 +26823,6 @@
    "sponsorship": "Other",
    "source": "simplify",
    "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Finance-AI-Engineering-Intern---Summer-2027_JR2029131",
-   "first_seen": "2026-11-28T01:15:17Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
-   "company": "NVIDIA",
-   "title": "Software Engineer Intern - Simulation Technology",
-   "location": "Canada / Santa Clara, CA / United States",
-   "season": "Summer 2027",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Software-Engineering-Intern--Simulation-Technology---Summer-2027_JR2029531",
    "first_seen": "2026-11-28T01:15:17Z"
   },
   {
