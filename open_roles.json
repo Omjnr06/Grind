@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-09T19:30:24Z",
+ "generated_at": "2026-12-09T19:45:20Z",
  "counts": {
-  "target": 571,
-  "relevant": 2586
+  "target": 570,
+  "relevant": 2584
  },
  "roles": [
   {
@@ -5115,18 +5115,6 @@
    "sponsorship": "Does Not Offer Sponsorship",
    "source": "vanshb03",
    "url": "https://go.vansh.nyc/6b",
-   "first_seen": "2026-10-25T11:51:52Z"
-  },
-  {
-   "tier": "A",
-   "track": "swe",
-   "company": "TikTok",
-   "title": "Software Engineer Intern, Growth Innovation",
-   "location": "San Jose, CA",
-   "season": "Summer",
-   "sponsorship": "Other",
-   "source": "vanshb03",
-   "url": "https://go.vansh.nyc/6e",
    "first_seen": "2026-10-25T11:51:52Z"
   },
   {
@@ -13168,18 +13156,6 @@
    "source": "vanshb03",
    "url": "https://go.vansh.nyc/5b",
    "first_seen": "2026-10-25T11:51:52Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
-   "company": "Chicago Trading Company",
-   "title": "Quantitative Trading Intern",
-   "location": "Chicago, IL",
-   "season": "Summer 2027",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://job-boards.greenhouse.io/chicagotradingcampus/jobs/4716930005",
-   "first_seen": "2026-08-06T15:37:52Z"
   },
   {
    "tier": "B",
@@ -35392,18 +35368,6 @@
    "source": "simplify",
    "url": "https://jobs.lever.co/tri/f8c9ed26-4574-4ad2-954b-b7f5ec365495/apply",
    "first_seen": "2026-10-30T22:43:21Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
-   "company": "Toyota Research Institute",
-   "title": "Robotics Intern - Human-Robot Interaction",
-   "location": "Cambridge, MA",
-   "season": "",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://jobs.lever.co/tri/11da7518-14d4-4960-a3aa-57dc010f3642/apply",
-   "first_seen": "2026-11-06T02:41:14Z"
   },
   {
    "tier": "B",
