@@ -1,7 +1,7 @@
 {
- "generated_at": "2026-12-09T06:30:20Z",
+ "generated_at": "2026-12-09T06:45:16Z",
  "counts": {
-  "target": 576,
+  "target": 574,
   "relevant": 2596
  },
  "roles": [
@@ -4066,35 +4066,11 @@
    "track": "swe",
    "company": "Spotify",
    "title": "Research Scientist Intern - Content Platform",
-   "location": "London, UK",
-   "season": "Summer 2027",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://jobs.lever.co/spotify/a7434f24-4a92-4771-9a5e-82d3f73da02f/apply",
-   "first_seen": "2026-12-05T00:15:17Z"
-  },
-  {
-   "tier": "A",
-   "track": "swe",
-   "company": "Spotify",
-   "title": "Research Scientist Intern - Content Platform",
    "location": "NYC",
    "season": "Summer 2027",
    "sponsorship": "Other",
    "source": "simplify",
    "url": "https://jobs.lever.co/spotify/c71bde83-3569-4602-95ef-8bd438f24e56/apply",
-   "first_seen": "2026-12-05T00:15:17Z"
-  },
-  {
-   "tier": "A",
-   "track": "swe",
-   "company": "Spotify",
-   "title": "Research Scientist Intern - Personalization",
-   "location": "NYC",
-   "season": "Summer 2027",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://jobs.lever.co/spotify/47c5651e-c37c-4bcd-bee5-2a1e701b0c94/apply",
    "first_seen": "2026-12-05T00:15:17Z"
   },
   {
