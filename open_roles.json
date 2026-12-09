@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-09T10:30:23Z",
+ "generated_at": "2026-12-09T10:45:24Z",
  "counts": {
-  "target": 571,
-  "relevant": 2591
+  "target": 570,
+  "relevant": 2590
  },
  "roles": [
   {
@@ -5839,18 +5839,6 @@
   },
   {
    "tier": "A",
-   "track": "swe",
-   "company": "TikTok",
-   "title": "Machine Learning Engineer Intern - Commercial AI-CRM and Transaction",
-   "location": "San Jose, CA",
-   "season": "Summer 2027",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://lifeattiktok.com/search/7669702702763018501",
-   "first_seen": "2026-10-26T18:56:03Z"
-  },
-  {
-   "tier": "A",
    "track": "pm",
    "company": "TikTok",
    "title": "Recommendation Product Manager Intern - Content Ecosystem",
@@ -5865,6 +5853,18 @@
    "tier": "A",
    "track": "swe",
    "company": "TikTok",
+   "title": "Machine Learning Engineer Intern - Commerce Ads - Summer 2027",
+   "location": "San Jose, CA",
+   "season": "Summer 2027",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://lifeattiktok.com/search/7669711968043092229",
+   "first_seen": "2026-10-26T18:56:03Z"
+  },
+  {
+   "tier": "A",
+   "track": "swe",
+   "company": "TikTok",
    "title": "Backend Software Engineer Intern - LIVE Foundation Governance Engineering",
    "location": "San Jose, CA",
    "season": "Summer 2027",
@@ -5872,18 +5872,6 @@
    "source": "simplify",
    "url": "https://lifeattiktok.com/search/7667935150530840837",
    "first_seen": "2026-08-04T15:42:58Z"
-  },
-  {
-   "tier": "A",
-   "track": "swe",
-   "company": "TikTok",
-   "title": "Machine Learning Engineer Intern - App Ads and Gaming",
-   "location": "San Jose, CA",
-   "season": "Summer 2027",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://lifeattiktok.com/search/7669709472078170373",
-   "first_seen": "2026-10-26T18:56:03Z"
   },
   {
    "tier": "A",
@@ -6051,18 +6039,6 @@
    "sponsorship": "Other",
    "source": "simplify",
    "url": "https://lifeattiktok.com/search/7670420117406452021",
-   "first_seen": "2026-10-26T18:56:03Z"
-  },
-  {
-   "tier": "A",
-   "track": "pm",
-   "company": "TikTok",
-   "title": "AI Safety Evaluation & Governance Product Manager Intern - Multiple Teams",
-   "location": "San Jose, CA",
-   "season": "Summer 2027",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://lifeattiktok.com/search/7670529537944766773",
    "first_seen": "2026-10-26T18:56:03Z"
   },
   {
@@ -6501,6 +6477,18 @@
    "tier": "A",
    "track": "swe",
    "company": "TikTok",
+   "title": "Software Engineer Intern - TikTok Search Architecture - 2027 Fall",
+   "location": "San Jose, CA",
+   "season": "",
+   "sponsorship": "",
+   "source": "speedyapply",
+   "url": "https://lifeattiktok.com/search/7675524738811218229",
+   "first_seen": "2026-08-20T13:25:29Z"
+  },
+  {
+   "tier": "A",
+   "track": "swe",
+   "company": "TikTok",
    "title": "Backend Software Engineer Intern, Global E-Commerce",
    "location": "Seattle, WA",
    "season": "Summer",
@@ -6543,18 +6531,6 @@
    "sponsorship": "Other",
    "source": "simplify",
    "url": "https://lifeattiktok.com/search/7662684280234232117",
-   "first_seen": "2026-08-04T15:42:58Z"
-  },
-  {
-   "tier": "A",
-   "track": "swe",
-   "company": "TikTok",
-   "title": "Software Engineer Intern - Data Architecture - E-commerce",
-   "location": "Seattle, WA",
-   "season": "Summer 2027",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://lifeattiktok.com/search/7668582146236631349",
    "first_seen": "2026-08-04T15:42:58Z"
   },
   {
@@ -6799,6 +6775,18 @@
   },
   {
    "tier": "A",
+   "track": "pm",
+   "company": "TikTok",
+   "title": "Product Operations Project Intern - Search Model Data",
+   "location": "SF",
+   "season": "Summer 2027",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://lifeattiktok.com/search/7715247750312544517",
+   "first_seen": "2026-12-09T10:45:24Z"
+  },
+  {
+   "tier": "A",
    "track": "swe",
    "company": "Visa",
    "title": "Software Engineer Intern",
@@ -6891,18 +6879,6 @@
    "sponsorship": "Other",
    "source": "simplify",
    "url": "https://ats.rippling.com/4ag/jobs/c2c0e361-db18-452c-a7b2-d41f4ec0aacc",
-   "first_seen": "2026-12-03T23:45:25Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
-   "company": "4AG Robotics",
-   "title": "Robotics Software Co-op",
-   "location": "Salmon Arm, BC, Canada",
-   "season": "Winter 2027",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://ats.rippling.com/4ag/jobs/216e770d-264b-49bf-a67f-e87130de2077",
    "first_seen": "2026-12-03T23:45:25Z"
   },
   {
@@ -22247,7 +22223,7 @@
    "company": "Keyrock",
    "title": "Innovation Quant Developer Intern - DeFi/Corporate Development",
    "location": "London, UK / Brussels, Belgium",
-   "season": "",
+   "season": "Winter 2027",
    "sponsorship": "Other",
    "source": "simplify",
    "url": "https://jobs.ashbyhq.com/keyrock/99a38fdd-4250-42b9-a92b-5c0f48d563fd/application?embed=true",
@@ -27777,13 +27753,13 @@
    "tier": "B",
    "track": "swe",
    "company": "PA Consulting",
-   "title": "Digital Apprentice - Digital - Software Development",
-   "location": "Manchester, UK",
+   "title": "Digital Apprentice - Software Development",
+   "location": "London, UK",
    "season": "Fall 2027",
    "sponsorship": "Other",
    "source": "simplify",
-   "url": "https://jobs.smartrecruiters.com/PAConsulting/744000159818139",
-   "first_seen": "2026-11-05T16:51:11Z"
+   "url": "https://jobs.smartrecruiters.com/PAConsulting/744000166156579",
+   "first_seen": "2026-12-09T10:45:24Z"
   },
   {
    "tier": "B",
@@ -30376,6 +30352,18 @@
    "source": "speedyapply",
    "url": "https://jobs.ashbyhq.com/rilla/0e111ca4-3837-43d2-8507-6030a0dc32d9",
    "first_seen": "2026-09-16T18:36:18Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Riot Games",
+   "title": "Data Engineer Intern",
+   "location": "Remote in USA",
+   "season": "Summer 2027",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://www.riotgames.com/en/work-with-us/job/8356716?gh_jid=8356716",
+   "first_seen": "2026-11-11T08:15:17Z"
   },
   {
    "tier": "B",
@@ -35032,18 +35020,6 @@
    "source": "simplify",
    "url": "https://lifeattiktok.com/search/7699387964317600053",
    "first_seen": "2026-10-26T18:56:03Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
-   "company": "TikTok",
-   "title": "Data Operations Intern",
-   "location": "LA",
-   "season": "Summer 2027",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://lifeattiktok.com/search/7704912455690504453",
-   "first_seen": "2026-11-07T07:59:16Z"
   },
   {
    "tier": "B",
