@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-09T17:30:22Z",
+ "generated_at": "2026-12-09T17:45:24Z",
  "counts": {
-  "target": 572,
-  "relevant": 2592
+  "target": 571,
+  "relevant": 2593
  },
  "roles": [
   {
@@ -4060,18 +4060,6 @@
    "source": "vanshb03",
    "url": "https://go.vansh.nyc/G",
    "first_seen": "2026-10-25T11:51:52Z"
-  },
-  {
-   "tier": "A",
-   "track": "swe",
-   "company": "Tesla",
-   "title": "Software Engineer Intern - Robotaxi",
-   "location": "Austin, TX",
-   "season": "Summer 2027",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://www.tesla.com/careers/search/job/291830",
-   "first_seen": "2026-12-04T02:45:17Z"
   },
   {
    "tier": "A",
@@ -19293,18 +19281,6 @@
    "tier": "B",
    "track": "swe",
    "company": "Hewlett Packard Enterprise",
-   "title": "Research Associate Intern, Systems Architecture Lab",
-   "location": "Milpitas, CA",
-   "season": "Summer",
-   "sponsorship": "Other",
-   "source": "vanshb03",
-   "url": "https://go.vansh.nyc/1w1",
-   "first_seen": "2026-11-12T03:30:20Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
-   "company": "Hewlett Packard Enterprise",
    "title": "Systems Architecture Research Associate Intern - Systems Architecture Lab",
    "location": "Milpitas, CA",
    "season": "",
@@ -19408,6 +19384,18 @@
    "source": "zshah101",
    "url": "https://hpe.wd5.myworkdayjobs.com/Jobsathpe/job/San-Jose-California/AI-ML-Developer-Intern_1217413",
    "first_seen": "2026-10-26T18:56:03Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Hewlett Packard Enterprise",
+   "title": "Research Associate Intern, Systems Architecture Lab",
+   "location": "Santa Clara, CA",
+   "season": "Summer",
+   "sponsorship": "Other",
+   "source": "vanshb03",
+   "url": "https://go.vansh.nyc/1w1",
+   "first_seen": "2026-11-12T03:30:20Z"
   },
   {
    "tier": "B",
@@ -32140,6 +32128,18 @@
    "source": "simplify",
    "url": "https://jobs.ashbyhq.com/serval/d7fb089c-db8a-4877-a5f3-73a09e67f54b/application?embed=true",
    "first_seen": "2026-10-28T14:12:27Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "ServiceNow",
+   "title": "Associate Detection Engineering Intern",
+   "location": "Santa Clara, CA",
+   "season": "Summer",
+   "sponsorship": "Other",
+   "source": "vanshb03",
+   "url": "https://go.vansh.nyc/1w0",
+   "first_seen": "2026-11-12T03:30:20Z"
   },
   {
    "tier": "B",
