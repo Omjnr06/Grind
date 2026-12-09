@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-09T14:30:22Z",
+ "generated_at": "2026-12-09T14:45:20Z",
  "counts": {
   "target": 573,
-  "relevant": 2590
+  "relevant": 2589
  },
  "roles": [
   {
@@ -12892,18 +12892,6 @@
    "source": "vanshb03",
    "url": "https://go.vansh.nyc/1wz",
    "first_seen": "2026-11-12T15:45:18Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
-   "company": "CareSource",
-   "title": "Software Engineer Intern",
-   "location": "Remote in USA",
-   "season": "Summer 2027",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://caresource.wd1.myworkdayjobs.com/caresource/job/Remote/XMLNAME-2027-Summer-Internship-Program---Software-Engineer_R14137",
-   "first_seen": "2026-11-30T23:45:25Z"
   },
   {
    "tier": "B",
