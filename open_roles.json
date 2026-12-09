@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-09T04:00:24Z",
+ "generated_at": "2026-12-09T04:15:18Z",
  "counts": {
   "target": 577,
-  "relevant": 2597
+  "relevant": 2596
  },
  "roles": [
   {
@@ -28384,18 +28384,6 @@
    "source": "speedyapply",
    "url": "https://jobs.ashbyhq.com/patreon/71f644bc-0873-4d62-a599-bd64405d6587",
    "first_seen": "2026-10-20T16:57:30Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
-   "company": "Patreon",
-   "title": "Software Engineer Intern",
-   "location": "SF / NYC",
-   "season": "Summer 2027",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://jobs.ashbyhq.com/patreon/71f644bc-0873-4d62-a599-bd64405d6587/application?embed=true",
-   "first_seen": "2026-10-20T23:14:58Z"
   },
   {
    "tier": "B",
