@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-09T00:00:33Z",
+ "generated_at": "2026-12-09T00:15:16Z",
  "counts": {
-  "target": 573,
-  "relevant": 2591
+  "target": 577,
+  "relevant": 2597
  },
  "roles": [
   {
@@ -4221,6 +4221,18 @@
    "tier": "A",
    "track": "swe",
    "company": "Tesla",
+   "title": "Software Engineer Intern - IT Apps",
+   "location": "Fremont, CA",
+   "season": "Spring 2027",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://www.tesla.com/careers/search/job/282774",
+   "first_seen": "2026-10-26T18:56:03Z"
+  },
+  {
+   "tier": "A",
+   "track": "swe",
+   "company": "Tesla",
    "title": "Machine Learning Engineer Intern - Factory Software",
    "location": "Fremont, CA",
    "season": "Spring 2027",
@@ -4845,6 +4857,30 @@
    "tier": "A",
    "track": "swe",
    "company": "Tesla",
+   "title": "Automated Diagnostics Intern",
+   "location": "Palo Alto, CA",
+   "season": "Summer 2027",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://www.tesla.com/careers/search/job/292511",
+   "first_seen": "2026-12-09T00:15:16Z"
+  },
+  {
+   "tier": "A",
+   "track": "pm",
+   "company": "Tesla",
+   "title": "Product Support Engineer Intern - Service Engineering",
+   "location": "Palo Alto, CA",
+   "season": "Summer 2027",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://www.tesla.com/careers/search/job/292388",
+   "first_seen": "2026-12-09T00:15:16Z"
+  },
+  {
+   "tier": "A",
+   "track": "swe",
+   "company": "Tesla",
    "title": "Data Analyst Intern - People Products",
    "location": "Palo Alto, CA / Austin, TX",
    "season": "Spring 2027",
@@ -4852,6 +4888,18 @@
    "source": "simplify",
    "url": "https://www.tesla.com/careers/search/job/286085",
    "first_seen": "2026-10-26T18:56:03Z"
+  },
+  {
+   "tier": "A",
+   "track": "swe",
+   "company": "Tesla",
+   "title": "Software Engineer Intern - Engineering Automation Software Engineer - Vehicle Engineering",
+   "location": "Palo Alto, CA / Fremont, CA / California",
+   "season": "Summer 2027",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://www.tesla.com/careers/search/job/291577",
+   "first_seen": "2026-12-09T00:15:16Z"
   },
   {
    "tier": "A",
@@ -7076,6 +7124,18 @@
   {
    "tier": "B",
    "track": "swe",
+   "company": "Absci",
+   "title": "AI Research Intern - Antibody Design",
+   "location": "NYC",
+   "season": "Summer 2027",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://jobs.ashbyhq.com/absci/aa2f2821-3aac-473f-8a69-bc29aef8c4f7/application?embed=true",
+   "first_seen": "2026-12-09T00:15:16Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
    "company": "Abundant",
    "title": "Research Intern Fellow",
    "location": "San Francisco, CA",
@@ -8428,6 +8488,18 @@
    "source": "simplify",
    "url": "https://amgen.wd1.myworkdayjobs.com/careers/job/United-States---Remote/Grad-Intern---R-D-TSRS-Data-Sciences-Operations---Analytic--Summer-2027-_R-260585",
    "first_seen": "2026-11-05T08:43:29Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Amgen",
+   "title": "R&D Business Insights & Performance Intern",
+   "location": "Remote in USA",
+   "season": "Summer 2027",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://amgen.wd1.myworkdayjobs.com/careers/job/United-States---Remote/Undergrad-Intern---R-D-Business-Insights---Performance--Summer-2027-_R-263375",
+   "first_seen": "2026-12-09T00:15:16Z"
   },
   {
    "tier": "B",
@@ -13156,6 +13228,18 @@
    "source": "vanshb03",
    "url": "https://go.vansh.nyc/1ex",
    "first_seen": "2026-11-04T01:23:45Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Chemours",
+   "title": "Data Visualization Analyst Intern",
+   "location": "Remote in USA / Wilmington, DE",
+   "season": "Spring 2027",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://chemours.wd103.myworkdayjobs.com/Chemours/job/US---Remote/Data-Visualization-Analyst-Spring-Intern_JR15000",
+   "first_seen": "2026-10-26T18:56:03Z"
   },
   {
    "tier": "B",
@@ -20255,10 +20339,10 @@
    "company": "HUB International",
    "title": "AI Engineering Intern",
    "location": "Chicago, IL",
-   "season": "Summer",
-   "sponsorship": "Other",
-   "source": "vanshb03",
-   "url": "https://go.vansh.nyc/1vr",
+   "season": "Not stated",
+   "sponsorship": "unknown",
+   "source": "zshah101",
+   "url": "https://hubinternational.wd1.myworkdayjobs.com/hubinternational/job/Chicago-IL/AI-Engineering-Intern_R0039470",
    "first_seen": "2026-11-11T22:45:18Z"
   },
   {
@@ -22360,18 +22444,6 @@
    "source": "simplify",
    "url": "https://careers-kinaxis.icims.com/jobs/35343/job?mobile=true&needsRedirect=false",
    "first_seen": "2026-11-05T08:43:29Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
-   "company": "Kinaxis",
-   "title": "Full Stack Developer Intern - C#",
-   "location": "Ottawa, ON, Canada",
-   "season": "Winter 2027",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://kinaxis.jibeapply.com/jobs/35343?icims=1",
-   "first_seen": "2026-10-31T07:44:18Z"
   },
   {
    "tier": "B",
@@ -25828,6 +25900,18 @@
    "source": "sndsh404",
    "url": "https://www.workatastartup.com/jobs/94647",
    "first_seen": "2026-07-17T02:04:04Z"
+  },
+  {
+   "tier": "B",
+   "track": "pm",
+   "company": "Nasdaq",
+   "title": "Product Strategy Intern",
+   "location": "London, UK",
+   "season": "Summer 2027",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://job-boards.greenhouse.io/nasdaq/jobs/4537613009",
+   "first_seen": "2026-12-09T00:15:16Z"
   },
   {
    "tier": "B",
@@ -31064,6 +31148,18 @@
   {
    "tier": "B",
    "track": "swe",
+   "company": "Rochester Regional Health",
+   "title": "Web Applications Co-op",
+   "location": "Rochester, NY / Remote in USA",
+   "season": "",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://rrhs.wd5.myworkdayjobs.com/RRH/job/Riedman---Remote/RIT-Co-op--Web-Applications_REQ_233333",
+   "first_seen": "2026-11-30T15:45:24Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
    "company": "Rockefeller Capital Management",
    "title": "Analyst Intern, Information Security",
    "location": "Remote / United States",
@@ -33477,6 +33573,18 @@
    "tier": "B",
    "track": "swe",
    "company": "Symbotic",
+   "title": "Software Engineer Intern - Front-End",
+   "location": "Austin, TX",
+   "season": "Summer 2027",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://symbotic.wd504.myworkdayjobs.com/Symbotic/job/USA-Austin-TX/Intern--Software-Engineer--Front-End_R8567-1",
+   "first_seen": "2026-11-20T15:45:18Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Symbotic",
    "title": "Intern- Software Engineer - Front-End",
    "location": "Austin, TX",
    "season": "",
@@ -33616,6 +33724,18 @@
    "source": "speedyapply",
    "url": "https://tmobile.wd1.myworkdayjobs.com/en-US/external/job/Bellevue-Washington/Summer-2027-Software-Engineering--AI---Data-Intelligence-Internship_REQ384364",
    "first_seen": "2026-12-05T20:30:19Z"
+  },
+  {
+   "tier": "B",
+   "track": "pm",
+   "company": "T-Mobile",
+   "title": "Product Owner Intern",
+   "location": "Bellevue, WA / Overland Park, KS",
+   "season": "Summer 2027",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://tmobile.wd1.myworkdayjobs.com/External/job/Bellevue-Washington/Summer-2027-Product-Owner-Internship_REQ383605",
+   "first_seen": "2026-12-09T00:15:16Z"
   },
   {
    "tier": "B",
