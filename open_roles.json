@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-10T17:00:34Z",
+ "generated_at": "2026-12-10T17:15:19Z",
  "counts": {
   "target": 572,
-  "relevant": 2581
+  "relevant": 2580
  },
  "roles": [
   {
@@ -12316,18 +12316,6 @@
    "source": "zshah101",
    "url": "https://caci.wd1.myworkdayjobs.com/external/job/Austin-TX-US/Software-Engineer-Intern---Summer-2027_333037",
    "first_seen": "2026-10-03T00:12:18Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
-   "company": "CACI",
-   "title": "Software Engineering Intern",
-   "location": "Chicago, IL",
-   "season": "Fall",
-   "sponsorship": "Does Not Offer Sponsorship",
-   "source": "vanshb03",
-   "url": "https://go.vansh.nyc/3r",
-   "first_seen": "2026-10-25T11:51:52Z"
   },
   {
    "tier": "B",
