@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-10T15:30:24Z",
+ "generated_at": "2026-12-10T15:45:23Z",
  "counts": {
   "target": 573,
-  "relevant": 2577
+  "relevant": 2576
  },
  "roles": [
   {
@@ -16759,6 +16759,18 @@
   },
   {
    "tier": "B",
+   "track": "pm",
+   "company": "Fanatics",
+   "title": "Product Intern",
+   "location": "London, UK",
+   "season": "Summer 2027",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://job-boards.greenhouse.io/fanaticscollectibles/jobs/4510585009",
+   "first_seen": "2026-11-18T11:45:24Z"
+  },
+  {
+   "tier": "B",
    "track": "swe",
    "company": "Fanatics",
    "title": "People Intelligence Intern",
@@ -17228,18 +17240,6 @@
   {
    "tier": "B",
    "track": "swe",
-   "company": "Fussball Club Cincinnati LLC (\u201cFC Cincinnati\u201d)",
-   "title": "Data Analyst Intern",
-   "location": "Toronto, Canada",
-   "season": "Winter",
-   "sponsorship": "Other",
-   "source": "vanshb03",
-   "url": "https://go.vansh.nyc/10v",
-   "first_seen": "2026-10-30T18:50:46Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
    "company": "FUTO",
    "title": "Software Engineer - Internship 2027",
    "location": "Austin, TX",
@@ -17697,11 +17697,11 @@
    "tier": "B",
    "track": "swe",
    "company": "Generac",
-   "title": "Software Engineer Co-op",
-   "location": "Toronto, ON, Canada",
+   "title": "Software Engineer co-op",
+   "location": "Toronto, Canada",
    "season": "",
-   "sponsorship": "Other",
-   "source": "simplify",
+   "sponsorship": "",
+   "source": "speedyapply_intl",
    "url": "https://generac.wd5.myworkdayjobs.com/en-US/external/job/Toronto-Canada/Software-Engineer-co-op_JR19063",
    "first_seen": "2026-12-09T00:45:16Z"
   },
@@ -22144,18 +22144,6 @@
    "source": "sndsh404",
    "url": "https://careers.kearneyco.com/jobs/5168",
    "first_seen": "2026-07-21T14:55:28Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
-   "company": "Keenfinity",
-   "title": "Embedded Firmware Engineer Co-op",
-   "location": "Fairport, NY",
-   "season": "Winter",
-   "sponsorship": "Other",
-   "source": "vanshb03",
-   "url": "https://go.vansh.nyc/17B",
-   "first_seen": "2026-11-01T13:46:06Z"
   },
   {
    "tier": "B",
