@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-10T17:30:22Z",
+ "generated_at": "2026-12-10T17:45:18Z",
  "counts": {
   "target": 572,
-  "relevant": 2580
+  "relevant": 2576
  },
  "roles": [
   {
@@ -11248,18 +11248,6 @@
    "source": "simplify",
    "url": "https://birdseyeaccount.bamboohr.com/careers/286/",
    "first_seen": "2026-11-17T07:45:18Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
-   "company": "Blackberry",
-   "title": "Marketing AI & Automation Student Developer Intern",
-   "location": "Waterloo, ON, Canada",
-   "season": "Winter 2027",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://bb.wd3.myworkdayjobs.com/Student/job/Waterloo-Ontario/Marketing-AI---Automation-Student-Developer---Winter-Term_20260344",
-   "first_seen": "2026-12-10T00:15:17Z"
   },
   {
    "tier": "B",
@@ -24956,18 +24944,6 @@
   {
    "tier": "B",
    "track": "swe",
-   "company": "Metropolitan Transportation Authority",
-   "title": "Operations Analytics and Problem Management",
-   "location": "NYC",
-   "season": "",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://jobs.jobvite.com/metropolitantransportationauthority/job/ohfNAfwD?nl=1&nl=1&fr=false",
-   "first_seen": "2026-11-25T09:45:17Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
    "company": "Microchip Technology",
    "title": "ASIC Verification Engineer Intern",
    "location": "San Jose, CA",
@@ -37783,18 +37759,6 @@
   },
   {
    "tier": "B",
-   "track": "pm",
-   "company": "Zynga",
-   "title": "Product Management Intern",
-   "location": "Toronto, Canada",
-   "season": "Summer",
-   "sponsorship": "Other",
-   "source": "vanshb03",
-   "url": "https://go.vansh.nyc/1N9",
-   "first_seen": "2026-12-01T01:00:26Z"
-  },
-  {
-   "tier": "B",
    "track": "swe",
    "company": "Zynga",
    "title": "Technical Art Intern",
@@ -37803,18 +37767,6 @@
    "sponsorship": "Other",
    "source": "simplify",
    "url": "https://job-boards.greenhouse.io/zyngaearlycareers/jobs/6256039004",
-   "first_seen": "2026-12-01T00:45:15Z"
-  },
-  {
-   "tier": "B",
-   "track": "pm",
-   "company": "Zynga",
-   "title": "Product Management Intern",
-   "location": "Toronto, ON, Canada",
-   "season": "",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://job-boards.greenhouse.io/zyngaearlycareers/jobs/6255474004",
    "first_seen": "2026-12-01T00:45:15Z"
   },
   {
