@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-10T03:00:26Z",
+ "generated_at": "2026-12-10T03:15:17Z",
  "counts": {
   "target": 574,
-  "relevant": 2594
+  "relevant": 2591
  },
  "roles": [
   {
@@ -12849,18 +12849,6 @@
    "tier": "B",
    "track": "swe",
    "company": "Capstone Investment Advisors",
-   "title": "Quant Intern",
-   "location": "London, UK",
-   "season": "Summer 2027",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://job-boards.greenhouse.io/capstoneinvestmentadvisors/jobs/8859054002",
-   "first_seen": "2026-10-26T18:56:03Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
-   "company": "Capstone Investment Advisors",
    "title": "Tech Execution Intern",
    "location": "NYC",
    "season": "Summer 2027",
@@ -25100,18 +25088,6 @@
   {
    "tier": "B",
    "track": "swe",
-   "company": "Metropolitan Transportation Authority",
-   "title": "EAM Value Realization Emerging Talent Intern",
-   "location": "NYC",
-   "season": "Spring 2027",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://jobs.jobvite.com/metropolitantransportationauthority/job/orDQAfwe?nl=1&nl=1&fr=false",
-   "first_seen": "2026-10-26T18:56:03Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
    "company": "Microchip Technology",
    "title": "ASIC Verification Engineer Intern",
    "location": "San Jose, CA",
@@ -33964,18 +33940,6 @@
    "source": "vanshb03",
    "url": "https://go.vansh.nyc/1jl",
    "first_seen": "2026-11-05T22:27:01Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
-   "company": "TD Bank",
-   "title": "Data Science Intern/Co-op",
-   "location": "Toronto, ON, Canada",
-   "season": "Summer 2027",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://td.wd3.myworkdayjobs.com/TD_Bank_Careers/job/TD-Terrace---160-Front-Street-West-Corporate-Toronto-Ontario/AI2-Data-Science-Intern-Co-op--SUMMER-2027-_R_1508772",
-   "first_seen": "2026-12-10T00:15:17Z"
   },
   {
    "tier": "B",
