@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-10T19:30:24Z",
+ "generated_at": "2026-12-10T19:45:17Z",
  "counts": {
   "target": 572,
-  "relevant": 2569
+  "relevant": 2568
  },
  "roles": [
   {
@@ -8836,18 +8836,6 @@
    "source": "speedyapply",
    "url": "https://jobs.gusto.com/postings/anyware-robotics-robotics-infrastructure-software-intern-dc52724f-b401-447c-90ba-07c04b433bde",
    "first_seen": "2026-12-02T10:45:17Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
-   "company": "Aon",
-   "title": "IT / AI Engineer Intern",
-   "location": "Chicago, IL",
-   "season": "Summer 2027",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://jobs.aon.com/jobs/110099?icims=1",
-   "first_seen": "2026-10-22T07:49:31Z"
   },
   {
    "tier": "B",
