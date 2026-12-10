@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-10T06:00:33Z",
+ "generated_at": "2026-12-10T06:15:21Z",
  "counts": {
   "target": 574,
   "relevant": 2592
@@ -13401,18 +13401,6 @@
    "tier": "B",
    "track": "swe",
    "company": "Ciena",
-   "title": "Software Developer Co-op Intern",
-   "location": "Remote in Canada / Qu\u00e9bec City, QC, Canada",
-   "season": "Winter 2027",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://ciena.wd5.myworkdayjobs.com/Careers/job/Quebec/Stagiaire-en-dveloppement-logiciel---Software-developer-Intern-Co-op_R032046",
-   "first_seen": "2026-11-04T01:23:45Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
-   "company": "Ciena",
    "title": "Software Engineer Intern, Security",
    "location": "Remote in USA",
    "season": "Winter",
@@ -24748,6 +24736,18 @@
    "source": "simplify",
    "url": "https://careers.medpace.com/jobs/13130?icims=1&lang=en-us",
    "first_seen": "2026-11-20T11:45:17Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Medpace",
+   "title": "Information Security Intern",
+   "location": "North Reading, MA",
+   "season": "Spring",
+   "sponsorship": "Other",
+   "source": "vanshb03",
+   "url": "https://go.vansh.nyc/1wn",
+   "first_seen": "2026-11-12T11:30:22Z"
   },
   {
    "tier": "B",
