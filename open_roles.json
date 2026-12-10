@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-10T05:00:28Z",
+ "generated_at": "2026-12-10T05:15:18Z",
  "counts": {
   "target": 574,
-  "relevant": 2591
+  "relevant": 2592
  },
  "roles": [
   {
@@ -24700,6 +24700,18 @@
    "source": "simplify",
    "url": "https://medline.wd5.myworkdayjobs.com/en-US/Medline/job/Northfield-Illinois/Product-Management-Intern---Summer-2027_R2616983",
    "first_seen": "2026-10-26T22:57:43Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Medpace",
+   "title": "Software QA Test Engineer Intern",
+   "location": "Fort Worth, TX / Orlando, FL / Owego, NY / Littleton, CO / Middlebury, CT / Arlington, VA",
+   "season": "Spring",
+   "sponsorship": "Other",
+   "source": "vanshb03",
+   "url": "https://go.vansh.nyc/1wm",
+   "first_seen": "2026-11-12T11:30:22Z"
   },
   {
    "tier": "B",
