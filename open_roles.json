@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-10T16:30:24Z",
+ "generated_at": "2026-12-10T16:45:19Z",
  "counts": {
   "target": 572,
-  "relevant": 2580
+  "relevant": 2581
  },
  "roles": [
   {
@@ -28840,6 +28840,18 @@
    "source": "vanshb03",
    "url": "https://go.vansh.nyc/9l",
    "first_seen": "2026-10-25T11:51:52Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Port Authority NY NJ",
+   "title": "Summer Intern - Regional Planning",
+   "location": "NYC",
+   "season": "Summer 2027",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://jobs.jobvite.com/panynj/job/o34cBfwE?nl=1&nl=1&fr=false",
+   "first_seen": "2026-12-10T16:45:19Z"
   },
   {
    "tier": "B",
