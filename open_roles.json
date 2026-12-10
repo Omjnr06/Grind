@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-10T00:00:24Z",
+ "generated_at": "2026-12-10T00:15:17Z",
  "counts": {
-  "target": 572,
-  "relevant": 2590
+  "target": 573,
+  "relevant": 2601
  },
  "roles": [
   {
@@ -3549,18 +3549,6 @@
    "tier": "A",
    "track": "swe",
    "company": "Microsoft",
-   "title": "Data Scientist Intern, CoreAI",
-   "location": "Redmond, WA",
-   "season": "Summer",
-   "sponsorship": "Other",
-   "source": "vanshb03",
-   "url": "https://go.vansh.nyc/1wj",
-   "first_seen": "2026-11-12T10:45:17Z"
-  },
-  {
-   "tier": "A",
-   "track": "swe",
-   "company": "Microsoft",
    "title": "Research Intern - Data Systems",
    "location": "Redmond, WA",
    "season": "",
@@ -3940,6 +3928,18 @@
    "source": "vanshb03",
    "url": "https://go.vansh.nyc/17x",
    "first_seen": "2026-11-01T13:46:06Z"
+  },
+  {
+   "tier": "A",
+   "track": "swe",
+   "company": "Microsoft",
+   "title": "Data Scientist Intern, CoreAI",
+   "location": "Santa Clara, CA",
+   "season": "Summer",
+   "sponsorship": "Other",
+   "source": "vanshb03",
+   "url": "https://go.vansh.nyc/1wj",
+   "first_seen": "2026-11-12T10:45:17Z"
   },
   {
    "tier": "A",
@@ -4900,6 +4900,18 @@
    "source": "simplify",
    "url": "https://lifeattiktok.com/search/7674944387893791029",
    "first_seen": "2026-10-26T18:56:03Z"
+  },
+  {
+   "tier": "A",
+   "track": "swe",
+   "company": "TikTok",
+   "title": "Data Analyst Intern",
+   "location": "London, UK",
+   "season": "Winter 2027",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://lifeattiktok.com/search/7714527106076543285",
+   "first_seen": "2026-12-10T00:15:17Z"
   },
   {
    "tier": "A",
@@ -11024,6 +11036,18 @@
   {
    "tier": "B",
    "track": "swe",
+   "company": "Bayesian Health",
+   "title": "Data Science Intern",
+   "location": "Remote in USA",
+   "season": "Summer 2027",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://jobs.ashbyhq.com/bayesianhealth/4fc0701b-2fd3-4ee0-b39a-04c15e93b269/application?embed=true",
+   "first_seen": "2026-12-10T00:15:17Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
    "company": "BDO",
    "title": "Co-op or Intern - Full-Stack Developer - January 2027",
    "location": "Toronto, Canada +1",
@@ -11260,6 +11284,18 @@
    "source": "simplify",
    "url": "https://birdseyeaccount.bamboohr.com/careers/286/",
    "first_seen": "2026-11-17T07:45:18Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Blackberry",
+   "title": "Marketing AI & Automation Student Developer Intern",
+   "location": "Waterloo, ON, Canada",
+   "season": "Winter 2027",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://bb.wd3.myworkdayjobs.com/Student/job/Waterloo-Ontario/Marketing-AI---Automation-Student-Developer---Winter-Term_20260344",
+   "first_seen": "2026-12-10T00:15:17Z"
   },
   {
    "tier": "B",
@@ -12187,6 +12223,18 @@
   },
   {
    "tier": "B",
+   "track": "pm",
+   "company": "Businessolver",
+   "title": "Product Manager Intern - Accounting Majors",
+   "location": "Remote in USA",
+   "season": "",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://www.businessolver.com/careers/openings/?gh_jid=8360510",
+   "first_seen": "2026-10-26T18:56:03Z"
+  },
+  {
+   "tier": "B",
    "track": "swe",
    "company": "ByteDance",
    "title": "Research Scientist Intern - Multimedia Streaming",
@@ -12952,6 +13000,18 @@
    "source": "simplify",
    "url": "https://cat.wd5.myworkdayjobs.com/CaterpillarCareers/job/Peterborough-United-Kingdom/Digital-Test-Systems-Apprentice--Level-6_R0000401096",
    "first_seen": "2026-12-01T03:15:16Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Caterpillar",
+   "title": "Corporate Intern - Autonomy & Intelligent Systems Engineering",
+   "location": "SF / Irving, TX / Tucson, AZ / Illinois",
+   "season": "Summer 2027",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://cat.wd5.myworkdayjobs.com/CaterpillarCareers/job/Irving-Texas/XMLNAME-2027-Summer-Corporate-Intern---Autonomy---Intelligent-Systems-Engineering--AISE-_R0000409025-1",
+   "first_seen": "2026-12-10T00:15:17Z"
   },
   {
    "tier": "B",
@@ -15908,6 +15968,18 @@
   {
    "tier": "B",
    "track": "swe",
+   "company": "Emerson Collective",
+   "title": "Data Intern",
+   "location": "Chicago, IL",
+   "season": "Summer 2027",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://jobs.lever.co/emersoncollective/5209b0ac-a8a3-4280-a9b3-92086a2482b5/apply",
+   "first_seen": "2026-12-10T00:15:17Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
    "company": "Emerson Electric",
    "title": "Sales and Operations Planning Intern",
    "location": "Austin, TX",
@@ -17132,6 +17204,18 @@
   {
    "tier": "B",
    "track": "swe",
+   "company": "Fonds de solidarit\u00e9 FTQ",
+   "title": "Business Intelligence and M365 Solutions Intern",
+   "location": "Montreal, QC, Canada",
+   "season": "",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://fondsftq.wd10.myworkdayjobs.com/sitecarriere_externe/job/Fonds-de-solidarit-FTQ--Sige-social---Montral-Canada/Stagiaire-en-intelligence-d-affaires-et-solutions-M365_DP5874",
+   "first_seen": "2026-11-13T16:15:17Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
    "company": "Forterra",
    "title": "2027 Intern - Software",
    "location": "Winter Park, FL / Durham, NC / East Palo Alto, CA / Clarksburg, MD / Arlington County, Arlington, VA",
@@ -17152,6 +17236,42 @@
    "source": "simplify",
    "url": "https://fortrea.wd1.myworkdayjobs.com/Fortrea/job/Durham/AIML-Rapid-Development-Studio-Internship_266655",
    "first_seen": "2026-11-10T03:30:10Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Forward Networks",
+   "title": "AI Engineering Intern",
+   "location": "Santa Clara, CA",
+   "season": "Summer 2027",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://job-boards.greenhouse.io/forwardnetworks/jobs/8228732003",
+   "first_seen": "2026-12-10T00:15:17Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Forward Networks",
+   "title": "Software Engineer Intern - Java - Apps Team",
+   "location": "Santa Clara, CA",
+   "season": "Summer 2027",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://job-boards.greenhouse.io/forwardnetworks/jobs/8228746003",
+   "first_seen": "2026-12-10T00:15:17Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Forward Networks",
+   "title": "Productivity Engineering Intern",
+   "location": "Santa Clara, CA",
+   "season": "Summer 2027",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://job-boards.greenhouse.io/forwardnetworks/jobs/8228737003",
+   "first_seen": "2026-12-10T00:15:17Z"
   },
   {
    "tier": "B",
@@ -18964,6 +19084,18 @@
    "source": "simplify",
    "url": "https://job-boards.greenhouse.io/gsacapital/jobs/8570661002",
    "first_seen": "2026-11-10T18:50:36Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Halyard",
+   "title": "AI Operator Co-op",
+   "location": "Toronto, ON, Canada",
+   "season": "",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://halyard.bamboohr.com/careers/171/",
+   "first_seen": "2026-12-10T00:15:17Z"
   },
   {
    "tier": "B",
@@ -24254,7 +24386,7 @@
    "season": "Summer 2027",
    "sponsorship": "Other",
    "source": "simplify",
-   "url": "https://marvell.wd1.myworkdayjobs.com/MarvellCareers2/job/Santa-Clara-CA/Legal-Operations-Intern--BS-BA---Summer-2027_2605582",
+   "url": "https://marvell.wd1.myworkdayjobs.com/MarvellCareers/job/Santa-Clara-CA/Legal-Operations-Intern--BS-BA---Summer-2027_2605582-1",
    "first_seen": "2026-12-09T23:45:17Z"
   },
   {
@@ -31161,6 +31293,18 @@
    "tier": "B",
    "track": "swe",
    "company": "Royal Bank of Canada",
+   "title": "Data Analyst Intern - Personal Banking",
+   "location": "Toronto, ON, Canada",
+   "season": "Summer 2027",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://rbc.wd3.myworkdayjobs.com/ExternalPrivatePostingStudents/job/TORONTO-Ontario-Canada/Summer-2027-Student---Data-Analyst--Personal-Banking_R-0000194713",
+   "first_seen": "2026-12-10T00:15:17Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Royal Bank of Canada",
    "title": "Data Team Co-op",
    "location": "Vancouver, BC, Canada",
    "season": "Summer 2027",
@@ -33880,6 +34024,18 @@
    "source": "vanshb03",
    "url": "https://go.vansh.nyc/1jl",
    "first_seen": "2026-11-05T22:27:01Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "TD Bank",
+   "title": "Data Science Intern/Co-op",
+   "location": "Toronto, ON, Canada",
+   "season": "Summer 2027",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://td.wd3.myworkdayjobs.com/TD_Bank_Careers/job/TD-Terrace---160-Front-Street-West-Corporate-Toronto-Ontario/AI2-Data-Science-Intern-Co-op--SUMMER-2027-_R_1508772",
+   "first_seen": "2026-12-10T00:15:17Z"
   },
   {
    "tier": "B",
@@ -37540,18 +37696,6 @@
    "source": "vanshb03",
    "url": "https://go.vansh.nyc/1Ul",
    "first_seen": "2026-12-07T23:45:23Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
-   "company": "Xterra AI",
-   "title": "Research Scientist Intern",
-   "location": "SF",
-   "season": "",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://jobs.ashbyhq.com/xterra%20ai/bc481f5a-3365-4048-8533-0c7728db512b/application?embed=true",
-   "first_seen": "2026-10-28T07:24:11Z"
   },
   {
    "tier": "B",
