@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-10T15:00:28Z",
+ "generated_at": "2026-12-10T15:15:18Z",
  "counts": {
   "target": 573,
-  "relevant": 2580
+  "relevant": 2577
  },
  "roles": [
   {
@@ -18956,18 +18956,6 @@
   {
    "tier": "B",
    "track": "swe",
-   "company": "Halyard",
-   "title": "AI Operator Co-op",
-   "location": "Toronto, ON, Canada",
-   "season": "",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://halyard.bamboohr.com/careers/171/",
-   "first_seen": "2026-12-10T00:15:17Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
    "company": "Hammond Power Solutions",
    "title": "HRIS & Data Analytics Co-op",
    "location": "Guelph, ON, Canada",
@@ -23205,18 +23193,6 @@
    "tier": "B",
    "track": "swe",
    "company": "Lila Sciences",
-   "title": "Robot Perception & State Estimation Co-op",
-   "location": "Cambridge, MA",
-   "season": "Spring 2027",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://job-boards.greenhouse.io/lilasciences/jobs/4467398009",
-   "first_seen": "2026-10-27T18:40:07Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
-   "company": "Lila Sciences",
    "title": "Finance Co-op",
    "location": "Cambridge, MA",
    "season": "",
@@ -23596,18 +23572,6 @@
    "source": "simplify",
    "url": "https://lumentum.wd5.myworkdayjobs.com/LITE/job/USA---CA---San-Jose-Ridder/Internship---Data-Science---Analytics_20261771",
    "first_seen": "2026-11-23T03:15:20Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
-   "company": "Lumerate",
-   "title": "Data Associate Intern",
-   "location": "Canada / Remote in Canada",
-   "season": "Winter 2027",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://lumerate.breezy.hr/p/baf2283496ad/apply",
-   "first_seen": "2026-10-28T01:41:27Z"
   },
   {
    "tier": "B",
