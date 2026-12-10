@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-10T21:30:21Z",
+ "generated_at": "2026-12-10T21:45:25Z",
  "counts": {
   "target": 572,
-  "relevant": 2568
+  "relevant": 2567
  },
  "roles": [
   {
@@ -16844,18 +16844,6 @@
   {
    "tier": "B",
    "track": "swe",
-   "company": "FHLBank Chicago",
-   "title": "AI Intern",
-   "location": "Chicago, IL",
-   "season": "Summer 2027",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://fhlbc.wd1.myworkdayjobs.com/search/job/Chicago/Summer-Internship---AI-Intern_R2600477",
-   "first_seen": "2026-10-26T18:56:03Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
    "company": "FightCamp",
    "title": "Developer Productivity Intern - Winter 2027",
    "location": "San Jose, CA",
@@ -21050,7 +21038,7 @@
    "season": "Summer 2027",
    "sponsorship": "Other",
    "source": "simplify",
-   "url": "https://careers-ice.icims.com/jobs/14101/job?mobile=true&needsRedirect=false",
+   "url": "https://ice.jibeapply.com/jobs/14101?icims=1",
    "first_seen": "2026-10-31T07:44:18Z"
   },
   {
