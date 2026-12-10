@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-10T00:30:21Z",
+ "generated_at": "2026-12-10T00:45:19Z",
  "counts": {
   "target": 573,
-  "relevant": 2602
+  "relevant": 2610
  },
  "roles": [
   {
@@ -7353,6 +7353,18 @@
    "tier": "B",
    "track": "swe",
    "company": "Adobe",
+   "title": "Technical Support Consultant Intern",
+   "location": "San Jose, CA",
+   "season": "",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://adobe.wd5.myworkdayjobs.com/external_experienced/job/San-Jose/XMLNAME-2027-University-Graduate---Technical-Support-Consultant_R172785",
+   "first_seen": "2026-10-29T16:03:48Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Adobe",
    "title": "Machine Learning Engineer Intern",
    "location": "Seattle, WA / SF / Austin, TX / San Jose, CA / NYC / Lehi, UT",
    "season": "Summer 2027",
@@ -9892,6 +9904,18 @@
    "source": "simplify",
    "url": "https://asml.wd3.myworkdayjobs.com/asmlext1/job/San-Jose-CA-USA/Internship---Data-Analyst_J-00355833",
    "first_seen": "2026-11-28T01:45:15Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "ASML",
+   "title": "Algorithm/Deep Learning Intern",
+   "location": "San Jose, CA",
+   "season": "",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://asml.wd3.myworkdayjobs.com/asmlext1/job/San-Jose-CA-USA/Internship-Algorithm-Deep-Learning_J-00359297",
+   "first_seen": "2026-12-10T00:45:19Z"
   },
   {
    "tier": "B",
@@ -14325,6 +14349,18 @@
    "tier": "B",
    "track": "pm",
    "company": "Constellation Brands",
+   "title": "Sales Enablement Product Management Intern",
+   "location": "Rochester, NY / Chicago, IL / San Antonio, TX",
+   "season": "",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://cbrands.wd5.myworkdayjobs.com/en-US/CBI_External_Careers/job/Rochester-New-York/Intern--Sales-Enablement-Product-Management_R-41858",
+   "first_seen": "2026-12-10T00:45:19Z"
+  },
+  {
+   "tier": "B",
+   "track": "pm",
+   "company": "Constellation Brands",
    "title": "Digital Manufacturing Technology Intern",
    "location": "Rochester, NY / San Antonio, TX",
    "season": "",
@@ -14932,6 +14968,30 @@
    "source": "simplify",
    "url": "https://job-boards.greenhouse.io/dept/jobs/8414501",
    "first_seen": "2026-11-26T15:45:23Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "DFX5",
+   "title": "AI Engineer Intern",
+   "location": "Toronto, ON, Canada",
+   "season": "",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://dfx5hq.bamboohr.com/careers/67/",
+   "first_seen": "2026-12-10T00:45:19Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "DFX5",
+   "title": "AWS Developer Intern",
+   "location": "Toronto, ON, Canada",
+   "season": "",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://dfx5hq.bamboohr.com/careers/69/",
+   "first_seen": "2026-12-10T00:45:19Z"
   },
   {
    "tier": "B",
@@ -32336,6 +32396,18 @@
   {
    "tier": "B",
    "track": "swe",
+   "company": "SharkNinja",
+   "title": "Data Science Intern",
+   "location": "Toronto, Canada",
+   "season": "Summer",
+   "sponsorship": "Other",
+   "source": "vanshb03",
+   "url": "https://go.vansh.nyc/1wu",
+   "first_seen": "2026-11-12T15:15:19Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
    "company": "Sharp Electronics",
    "title": "IT AI Intern",
    "location": "Sunnyvale, CA",
@@ -32812,6 +32884,18 @@
    "source": "simplify",
    "url": "https://job-boards.greenhouse.io/smartsheetjobads/jobs/8457673",
    "first_seen": "2026-12-08T00:15:17Z"
+  },
+  {
+   "tier": "B",
+   "track": "pm",
+   "company": "Smartsheet",
+   "title": "Product Management Intern - Vsactual Team",
+   "location": "Bellevue, WA",
+   "season": "Summer 2027",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://job-boards.greenhouse.io/smartsheetur/jobs/8471315",
+   "first_seen": "2026-12-10T00:45:19Z"
   },
   {
    "tier": "B",
@@ -33304,6 +33388,18 @@
    "source": "vanshb03",
    "url": "https://go.vansh.nyc/1uG",
    "first_seen": "2026-11-11T16:00:25Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "State Street",
+   "title": "AI Engineer Intern",
+   "location": "Cambridge, MA",
+   "season": "Winter 2027, Summer 2027",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://statestreet.wd1.myworkdayjobs.com/Global/job/Cambridge-Massachusetts/AI-Engineering-Intern---Full-time-Internship--Jan---June-2027-_R-801273",
+   "first_seen": "2026-11-28T01:15:17Z"
   },
   {
    "tier": "B",
