@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-10T16:00:26Z",
+ "generated_at": "2026-12-10T16:15:17Z",
  "counts": {
-  "target": 573,
-  "relevant": 2576
+  "target": 572,
+  "relevant": 2580
  },
  "roles": [
   {
@@ -904,18 +904,6 @@
    "source": "earlycareers_eu",
    "url": "https://www.linkedin.com/jobs/view/4481117448",
    "first_seen": "2026-10-22T13:18:13Z"
-  },
-  {
-   "tier": "A",
-   "track": "swe",
-   "company": "Apple",
-   "title": "Machine Learning Research Intern - Speech-to-Speech Translation",
-   "location": "Cambridge, UK",
-   "season": "",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://jobs.apple.com/en-us/details/200690125",
-   "first_seen": "2026-10-27T01:48:12Z"
   },
   {
    "tier": "A",
@@ -12784,6 +12772,30 @@
    "source": "vanshb03",
    "url": "https://go.vansh.nyc/I",
    "first_seen": "2026-10-25T11:51:52Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Capital One",
+   "title": "Data Scientist Intern",
+   "location": "Toronto, ON, Canada",
+   "season": "Summer 2027",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/Toronto-ON/Intern--Data-Scientist---Summer-2027_R1002165-1",
+   "first_seen": "2026-12-10T16:15:17Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Capital One",
+   "title": "Data Analytics Engineering Intern - Summer 2027",
+   "location": "Toronto, ON, Canada",
+   "season": "Summer 2027",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/Toronto-ON/Intern--Data-Analytics-Engineering---Summer-2027_R1006563-1",
+   "first_seen": "2026-12-10T16:15:17Z"
   },
   {
    "tier": "B",
@@ -31077,6 +31089,18 @@
    "tier": "B",
    "track": "swe",
    "company": "Royal Bank of Canada",
+   "title": "Wealth Management Technology/Developer Intern",
+   "location": "Toronto, ON, Canada / Vancouver, BC, Canada",
+   "season": "Summer 2027",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://rbc.wd3.myworkdayjobs.com/ExternalPrivatePostingStudents/job/TORONTO-Ontario-Canada/XMLNAME-2027-Wealth-Management--Summer-Technology-Developer--4-16-months-_R-0000194752",
+   "first_seen": "2026-12-10T16:15:17Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Royal Bank of Canada",
    "title": "Data Team Co-op",
    "location": "Vancouver, BC, Canada",
    "season": "Summer 2027",
@@ -31120,6 +31144,18 @@
    "source": "vanshb03",
    "url": "https://go.vansh.nyc/d4",
    "first_seen": "2026-10-25T11:51:52Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "RTX",
+   "title": "Software Engineer Co-op",
+   "location": "Remote in USA",
+   "season": "",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-TX-RICHARDSON-C17--1717-Cityline-Dr--CITYLINE-C17/Part-Time-Co-op---Software-Engineer---Remote-_01893003",
+   "first_seen": "2026-12-04T00:15:17Z"
   },
   {
    "tier": "B",
@@ -33429,13 +33465,13 @@
    "tier": "B",
    "track": "swe",
    "company": "Synopsys",
-   "title": "Technical-Engineering Intern",
+   "title": "Technical Engineering Intern",
    "location": "Sunnyvale, CA",
    "season": "Summer 2027",
    "sponsorship": "Other",
    "source": "simplify",
-   "url": "https://synopsys.avature.net/careers/JobDetail/19905",
-   "first_seen": "2026-12-01T23:45:17Z"
+   "url": "https://synopsys.avature.net/careers/JobDetail/19536",
+   "first_seen": "2026-10-31T01:49:57Z"
   },
   {
    "tier": "B",
