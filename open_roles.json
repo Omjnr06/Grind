@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-10T00:15:17Z",
+ "generated_at": "2026-12-10T00:30:21Z",
  "counts": {
   "target": 573,
-  "relevant": 2601
+  "relevant": 2602
  },
  "roles": [
   {
@@ -19840,6 +19840,18 @@
    "source": "simplify",
    "url": "https://icfcjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Aerospace/job/127878",
    "first_seen": "2026-11-20T08:15:18Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Honeywell Aerospace",
+   "title": "Embedded Engineering Intern",
+   "location": "Toronto, Canada",
+   "season": "Summer",
+   "sponsorship": "Does Not Offer Sponsorship",
+   "source": "vanshb03",
+   "url": "https://go.vansh.nyc/1ws",
+   "first_seen": "2026-11-12T13:15:16Z"
   },
   {
    "tier": "B",
