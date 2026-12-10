@@ -1,7 +1,7 @@
 {
- "generated_at": "2026-12-10T10:00:33Z",
+ "generated_at": "2026-12-10T10:15:17Z",
  "counts": {
-  "target": 574,
+  "target": 573,
   "relevant": 2588
  },
  "roles": [
@@ -2776,18 +2776,6 @@
    "source": "simplify",
    "url": "https://www.metacareers.com/jobs/1414987577372371",
    "first_seen": "2026-11-07T01:52:47Z"
-  },
-  {
-   "tier": "A",
-   "track": "swe",
-   "company": "Meta",
-   "title": "Research Scientist Intern - Language and Agents",
-   "location": "Menlo Park, CA / Bellevue, WA",
-   "season": "",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://www.metacareers.com/jobs/2168438160696161",
-   "first_seen": "2026-10-26T18:56:03Z"
   },
   {
    "tier": "A",
@@ -26071,18 +26059,6 @@
   },
   {
    "tier": "B",
-   "track": "swe",
-   "company": "NERv Technology Inc. D.B.A. FluidAI Medical",
-   "title": "Data and AI Engineering Associate",
-   "location": "Kitchener, ON, Canada",
-   "season": "",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://ats.rippling.com/fluidai-medical-careers/jobs/e52b9e0d-0c04-42be-8da6-288203e18e52",
-   "first_seen": "2026-10-26T18:56:03Z"
-  },
-  {
-   "tier": "B",
    "track": "pm",
    "company": "Nestle",
    "title": "Ecommerce Intern",
@@ -27604,6 +27580,18 @@
    "source": "simplify",
    "url": "https://boards.greenhouse.io/opensesame/jobs/8418204",
    "first_seen": "2026-11-26T02:45:24Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "OpenSesame",
+   "title": "AI Intern",
+   "location": "Remote in USA",
+   "season": "Summer 2027",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://boards.greenhouse.io/opensesame/jobs/8435502",
+   "first_seen": "2026-12-10T10:15:17Z"
   },
   {
    "tier": "B",
@@ -31327,14 +31315,14 @@
   },
   {
    "tier": "B",
-   "track": "pm",
+   "track": "swe",
    "company": "SageSure",
-   "title": "Software Product Management Intern",
+   "title": "Data Scientist Intern",
    "location": "Chicago, IL / Jersey City, NJ / Mountain View, CA",
    "season": "",
    "sponsorship": "Other",
    "source": "simplify",
-   "url": "https://www.sagesure.com/careers/current-job-openings/?gh_jid=4719520006",
+   "url": "https://www.sagesure.com/careers/current-job-openings/?gh_jid=4719514006",
    "first_seen": "2026-10-10T20:11:20Z"
   },
   {
