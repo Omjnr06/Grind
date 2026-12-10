@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-10T12:30:28Z",
+ "generated_at": "2026-12-10T12:45:19Z",
  "counts": {
   "target": 573,
-  "relevant": 2582
+  "relevant": 2581
  },
  "roles": [
   {
@@ -33820,18 +33820,6 @@
    "source": "vanshb03",
    "url": "https://go.vansh.nyc/fg",
    "first_seen": "2026-10-25T11:51:52Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
-   "company": "TD Bank",
-   "title": "Technology Intern",
-   "location": "Belfast, UK",
-   "season": "Summer 2027",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://td.wd3.myworkdayjobs.com/TD_Bank_Careers/job/Belfast-United-Kingdom/XMLNAME-2027-Summer-Internship---Technology_R_1518241",
-   "first_seen": "2026-10-28T23:30:45Z"
   },
   {
    "tier": "B",
