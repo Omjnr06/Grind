@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-10T18:30:23Z",
+ "generated_at": "2026-12-10T18:45:17Z",
  "counts": {
   "target": 572,
-  "relevant": 2573
+  "relevant": 2570
  },
  "roles": [
   {
@@ -7843,18 +7843,6 @@
   },
   {
    "tier": "B",
-   "track": "pm",
-   "company": "Altice USA",
-   "title": "Product Management B2B Broadband Services Intern",
-   "location": "Bethpage, NY",
-   "season": "Winter 2027, Spring 2027, Summer 2027",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://www.optimumcareers.com/job/Bethpage-Intern-Product-Management-B2B-Broadband-Services-NY-11714/1449513100/?ats=successfactors",
-   "first_seen": "2026-11-10T23:45:16Z"
-  },
-  {
-   "tier": "B",
    "track": "swe",
    "company": "Amazon",
    "title": "2027 Software Dev Engineer Intern - Netherlands",
@@ -14734,11 +14722,11 @@
    "track": "swe",
    "company": "DataRobot",
    "title": "Software Design Engineer Intern",
-   "location": "Boston, MA / Seattle, WA / SF / Ontario, Canada",
+   "location": "Remote - Boston, MA +3",
    "season": "",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://datarobot.wd1.myworkdayjobs.com/en-US/DataRobot_External_Careers/job/Boston-Massachusetts-US/Software-Design-Engineer-Intern_R-102764",
+   "sponsorship": "",
+   "source": "speedyapply",
+   "url": "https://datarobot.wd1.myworkdayjobs.com/en-US/datarobot_external_careers/job/Boston-Massachusetts-US/Software-Design-Engineer-Intern_R-102764",
    "first_seen": "2026-11-07T01:52:47Z"
   },
   {
@@ -22732,18 +22720,6 @@
    "source": "simplify",
    "url": "https://careers.kpmg.ca/jobs/38148?icims=1&lang=en-us",
    "first_seen": "2026-11-24T23:45:22Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
-   "company": "KRAFTON",
-   "title": "UI Programming Intern",
-   "location": "Montreal, QC, Canada",
-   "season": "",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://job-boards.greenhouse.io/studiokraftonboard/jobs/8906470002",
-   "first_seen": "2026-10-25T06:24:29Z"
   },
   {
    "tier": "B",
@@ -34780,18 +34756,6 @@
    "source": "simplify",
    "url": "https://apply.workable.com/thorlabs/j/B8F04DB426/apply",
    "first_seen": "2026-12-08T10:15:18Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
-   "company": "Thornton Tomasetti",
-   "title": "AI & Computer Vision Intern",
-   "location": "NYC",
-   "season": "Summer 2027",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://tt.wd503.myworkdayjobs.com/thorntontomasetti/job/New-York-NY-USA/AI---Computer-Vision-Intern_R7675",
-   "first_seen": "2026-11-30T23:45:25Z"
   },
   {
    "tier": "B",
