@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-10T13:30:25Z",
+ "generated_at": "2026-12-10T13:45:17Z",
  "counts": {
   "target": 573,
-  "relevant": 2581
+  "relevant": 2580
  },
  "roles": [
   {
@@ -31168,18 +31168,6 @@
    "source": "vanshb03",
    "url": "https://go.vansh.nyc/d4",
    "first_seen": "2026-10-25T11:51:52Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
-   "company": "RTX",
-   "title": "Software Engineer Co-op",
-   "location": "Remote in USA",
-   "season": "",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-TX-RICHARDSON-C17--1717-Cityline-Dr--CITYLINE-C17/Part-Time-Co-op---Software-Engineer---Remote-_01893003",
-   "first_seen": "2026-12-04T00:15:17Z"
   },
   {
    "tier": "B",
