@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-10T11:00:27Z",
+ "generated_at": "2026-12-10T11:15:17Z",
  "counts": {
   "target": 573,
-  "relevant": 2587
+  "relevant": 2589
  },
  "roles": [
   {
@@ -6904,6 +6904,18 @@
    "source": "simplify",
    "url": "https://jobs.ashbyhq.com/42dot/da2487a2-afa1-464e-9f08-bf448e2b2f3b/application?embed=true",
    "first_seen": "2026-10-28T01:41:27Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "4AG Robotics",
+   "title": "Multidisciplinary Data Analyst Co-op",
+   "location": "British Columbia, Canada / Salmon Arm, BC, Canada",
+   "season": "Winter 2027",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://ats.rippling.com/4ag/jobs/c2c0e361-db18-452c-a7b2-d41f4ec0aacc",
+   "first_seen": "2026-12-03T23:45:25Z"
   },
   {
    "tier": "B",
@@ -26504,6 +26516,18 @@
   {
    "tier": "B",
    "track": "swe",
+   "company": "North Atlantic Industries",
+   "title": "Full Stack Software Engineer Intern - Summer 2027",
+   "location": "Bohemia, NY",
+   "season": "Summer 2027",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://recruiting.paylocity.com/Recruiting/Jobs/Details/4501054",
+   "first_seen": "2026-10-26T18:56:03Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
    "company": "Northrop Grumman",
    "title": "Software Engineer Intern",
    "location": "Seattle, WA / Remote in USA",
@@ -27549,12 +27573,12 @@
    "tier": "B",
    "track": "swe",
    "company": "OpenSesame",
-   "title": "Software Engineering Internship - Summer 2027",
-   "location": "Remote",
-   "season": "",
-   "sponsorship": "",
-   "source": "speedyapply_intl",
-   "url": "https://boards.greenhouse.io/opensesame/jobs/8418272?gh_jid=8418272",
+   "title": "Software Engineer Intern",
+   "location": "Remote in USA",
+   "season": "Summer 2027",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://boards.greenhouse.io/opensesame/jobs/8418272",
    "first_seen": "2026-11-26T02:45:24Z"
   },
   {
