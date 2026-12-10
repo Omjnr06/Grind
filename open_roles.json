@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-10T14:00:29Z",
+ "generated_at": "2026-12-10T14:15:19Z",
  "counts": {
   "target": 573,
-  "relevant": 2580
+  "relevant": 2579
  },
  "roles": [
   {
@@ -26608,18 +26608,6 @@
    "source": "vanshb03",
    "url": "https://go.vansh.nyc/1re",
    "first_seen": "2026-11-10T18:50:36Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
-   "company": "Nutanix",
-   "title": "Software Engineer Intern",
-   "location": "Cambridge, UK",
-   "season": "Summer 2027",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://jobs.jobvite.com/nutanix/job/otr1Afwf?nl=1&nl=1&fr=false",
-   "first_seen": "2026-11-04T21:37:26Z"
   },
   {
    "tier": "B",
