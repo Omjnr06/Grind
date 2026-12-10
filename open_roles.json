@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-10T22:00:26Z",
+ "generated_at": "2026-12-10T22:15:19Z",
  "counts": {
-  "target": 572,
-  "relevant": 2567
+  "target": 571,
+  "relevant": 2566
  },
  "roles": [
   {
@@ -2872,18 +2872,6 @@
    "source": "simplify",
    "url": "https://www.metacareers.com/jobs/1625515955324134",
    "first_seen": "2026-10-28T01:41:27Z"
-  },
-  {
-   "tier": "A",
-   "track": "swe",
-   "company": "Meta",
-   "title": "Research Scientist Intern - ML Innovation for Products",
-   "location": "Menlo Park, CA / Sunnyvale, CA",
-   "season": "",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://www.metacareers.com/jobs/1060093353751700",
-   "first_seen": "2026-11-04T15:45:13Z"
   },
   {
    "tier": "A",
@@ -12404,18 +12392,6 @@
   {
    "tier": "B",
    "track": "swe",
-   "company": "CAE",
-   "title": "Full Stack Developer Intern - Training Center Operations Experience",
-   "location": "Montreal, QC, Canada",
-   "season": "",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://cae.wd3.myworkdayjobs.com/career/job/Montreal-St-Laurent/Stagiaire---Dveloppeur-Full-Stack_123907-1",
-   "first_seen": "2026-10-26T18:56:03Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
    "company": "CAI",
    "title": "Cybersecurity Analyst Intern",
    "location": "Remote / United States / Stafford, VA",
@@ -17036,18 +17012,6 @@
   {
    "tier": "B",
    "track": "swe",
-   "company": "Fonds de solidarit\u00e9 FTQ",
-   "title": "Business Intelligence and M365 Solutions Intern",
-   "location": "Montreal, QC, Canada",
-   "season": "",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://fondsftq.wd10.myworkdayjobs.com/sitecarriere_externe/job/Fonds-de-solidarit-FTQ--Sige-social---Montral-Canada/Stagiaire-en-intelligence-d-affaires-et-solutions-M365_DP5874",
-   "first_seen": "2026-11-13T16:15:17Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
    "company": "Forterra",
    "title": "2027 Intern - Software",
    "location": "Winter Park, FL / Durham, NC / East Palo Alto, CA / Clarksburg, MD / Arlington County, Arlington, VA",
@@ -21064,6 +21028,18 @@
    "source": "vanshb03",
    "url": "https://go.vansh.nyc/1k6",
    "first_seen": "2026-11-06T17:01:11Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "International Motors",
+   "title": "IT Security Intern",
+   "location": "San Francisco, CA",
+   "season": "Summer",
+   "sponsorship": "Other",
+   "source": "vanshb03",
+   "url": "https://go.vansh.nyc/1xa",
+   "first_seen": "2026-11-12T20:00:24Z"
   },
   {
    "tier": "B",
@@ -35132,18 +35108,6 @@
   {
    "tier": "B",
    "track": "swe",
-   "company": "Tonic",
-   "title": "Forward Deployed Engineer Co-op - Data De-Identification",
-   "location": "Remote in USA",
-   "season": "",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://jobs.ashbyhq.com/tonicai/e632d472-fbd2-475a-9878-536c0eacb5e9/application?embed=true",
-   "first_seen": "2026-11-10T03:30:10Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
    "company": "Toshiba International Corporation",
    "title": "Firmware Engineer Intern",
    "location": "San Jose, CA",
@@ -36124,6 +36088,18 @@
    "source": "vanshb03",
    "url": "https://go.vansh.nyc/fq",
    "first_seen": "2026-10-25T11:51:52Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "US Internships Public Careers Site",
+   "title": "Undergraduate Frontend Software Engineering Intern",
+   "location": "Los Angeles, CA / San Mateo, CA",
+   "season": "Summer",
+   "sponsorship": "Other",
+   "source": "vanshb03",
+   "url": "https://go.vansh.nyc/1xb",
+   "first_seen": "2026-11-12T20:00:24Z"
   },
   {
    "tier": "B",
