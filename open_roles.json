@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-10T19:00:29Z",
+ "generated_at": "2026-12-10T19:15:19Z",
  "counts": {
   "target": 572,
-  "relevant": 2570
+  "relevant": 2569
  },
  "roles": [
   {
@@ -12820,6 +12820,18 @@
    "source": "vanshb03",
    "url": "https://go.vansh.nyc/1wz",
    "first_seen": "2026-11-12T15:45:18Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "CarGurus",
+   "title": "Data Platform Engineer Intern",
+   "location": "New York, NY",
+   "season": "Summer",
+   "sponsorship": "Other",
+   "source": "vanshb03",
+   "url": "https://go.vansh.nyc/1x3",
+   "first_seen": "2026-11-12T20:00:24Z"
   },
   {
    "tier": "B",
@@ -34652,18 +34664,6 @@
   {
    "tier": "B",
    "track": "swe",
-   "company": "The Tech Interactive",
-   "title": "STEM Impact & Data Reporting Intern",
-   "location": "San Jose, CA",
-   "season": "Winter 2027, Spring 2027",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://ats.rippling.com/the-tech/jobs/1681a3cc-c0d0-4161-8fcc-6edac78f0475",
-   "first_seen": "2026-11-25T02:15:18Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
    "company": "The Trade Desk",
    "title": "2027 North America Software Engineering Internship",
    "location": "Bellevue; Boulder; Denver; Irvine; New York; Seattle",
@@ -36436,18 +36436,6 @@
    "source": "simplify",
    "url": "https://simplify.jobs/p/4712ce89-b48c-4c1c-9db2-5b03917f8bb2",
    "first_seen": "2026-10-26T18:56:03Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
-   "company": "Virtu Financial",
-   "title": "Software Engineer Intern - Software Engineer",
-   "location": "Austin, TX / NYC",
-   "season": "Summer 2027",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://job-boards.greenhouse.io/virtu/jobs/8624410002",
-   "first_seen": "2026-07-21T16:16:46Z"
   },
   {
    "tier": "B",
