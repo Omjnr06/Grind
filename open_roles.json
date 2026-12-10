@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-10T07:00:24Z",
+ "generated_at": "2026-12-10T07:15:19Z",
  "counts": {
   "target": 574,
-  "relevant": 2590
+  "relevant": 2589
  },
  "roles": [
   {
@@ -22756,18 +22756,6 @@
    "source": "speedyapply",
    "url": "https://kla.wd1.myworkdayjobs.com/en-US/search/job/Milpitas-CA/Software-Quality-Engineering-Intern_2642233-2",
    "first_seen": "2026-12-02T10:45:17Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
-   "company": "KLA",
-   "title": "Software Application Engineer Intern",
-   "location": "Milpitas, CA / Austin, TX",
-   "season": "",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://kla.wd1.myworkdayjobs.com/Search/job/Austin-TX/Software-Application-Engineer-Intern_2643260-1",
-   "first_seen": "2026-12-03T13:15:18Z"
   },
   {
    "tier": "B",
