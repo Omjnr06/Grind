@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-10T23:30:22Z",
+ "generated_at": "2026-12-10T23:45:17Z",
  "counts": {
-  "target": 571,
-  "relevant": 2563
+  "target": 572,
+  "relevant": 2567
  },
  "roles": [
   {
@@ -3880,6 +3880,18 @@
    "source": "simplify",
    "url": "https://apply.careers.microsoft.com/careers/job/1970393557076159",
    "first_seen": "2026-11-20T00:15:18Z"
+  },
+  {
+   "tier": "A",
+   "track": "swe",
+   "company": "Microsoft",
+   "title": "Research Intern - Compiler and Runtime Optimization of LLM Inference",
+   "location": "Redmond, WA / Mountain View, CA / United States",
+   "season": "Summer 2027",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://apply.careers.microsoft.com/careers/job/1970393557132582",
+   "first_seen": "2026-12-10T23:45:17Z"
   },
   {
    "tier": "A",
@@ -24488,6 +24500,18 @@
   {
    "tier": "B",
    "track": "swe",
+   "company": "Medpace",
+   "title": "Clinical Informatics Co-op",
+   "location": "Vancouver, Canada",
+   "season": "Spring",
+   "sponsorship": "Other",
+   "source": "vanshb03",
+   "url": "https://go.vansh.nyc/1xk",
+   "first_seen": "2026-11-12T20:00:24Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
    "company": "Mercor",
    "title": "Research Engineer Intern, Benchmarking",
    "location": "San Francisco, CA",
@@ -30993,6 +31017,18 @@
    "tier": "B",
    "track": "swe",
    "company": "RTX",
+   "title": "Networking Research Engineer Intern",
+   "location": "Cambridge, MA",
+   "season": "Summer 2027",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-MA-CAMBRIDGE-BBN06--10--50-Moulton-St--MOULTON-B6/Networking-Research-Engineer---Summer-2027-Intern_01892546",
+   "first_seen": "2026-12-10T23:45:17Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "RTX",
    "title": "Software Engineer Intern",
    "location": "Mississauga, Canada",
    "season": "Summer",
@@ -31480,6 +31516,18 @@
    "source": "simplify",
    "url": "https://job-boards.greenhouse.io/samsungresearchamericainternship/jobs/8973021002",
    "first_seen": "2026-12-08T00:15:17Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Samsung Research America",
+   "title": "Software Engineer Intern - Knox Security",
+   "location": "Mountain View, CA",
+   "season": "Summer 2027",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://job-boards.greenhouse.io/samsungresearchamericainternship/jobs/8976875002",
+   "first_seen": "2026-12-10T23:45:17Z"
   },
   {
    "tier": "B",
@@ -32476,6 +32524,18 @@
    "source": "simplify",
    "url": "https://job-boards.greenhouse.io/smartsheetur/jobs/8471315",
    "first_seen": "2026-12-10T00:45:19Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Smartsheet",
+   "title": "Software Engineer Intern - Resource Management Team",
+   "location": "Bellevue, WA",
+   "season": "Summer 2027",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://job-boards.greenhouse.io/smartsheetjobads/jobs/8473930",
+   "first_seen": "2026-12-10T23:45:17Z"
   },
   {
    "tier": "B",
