@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-10T02:00:25Z",
+ "generated_at": "2026-12-10T02:15:17Z",
  "counts": {
   "target": 573,
-  "relevant": 2610
+  "relevant": 2608
  },
  "roles": [
   {
@@ -28376,18 +28376,6 @@
   {
    "tier": "B",
    "track": "swe",
-   "company": "Parabola",
-   "title": "Engineer Intern",
-   "location": "SF / NYC",
-   "season": "Winter 2027",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://jobs.ashbyhq.com/parabola-io/ec64d31c-ca7e-4633-b279-1589c53d7eb0/application?embed=true",
-   "first_seen": "2026-11-11T23:45:17Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
    "company": "Paragon",
    "title": "Forward Deployed Engineer Intern",
    "location": "San Francisco, CA",
@@ -28408,18 +28396,6 @@
    "source": "simplify",
    "url": "https://jobs.lever.co/parallelwireless/d30be600-d1cd-4579-9875-ac70c72a4426/apply",
    "first_seen": "2026-10-26T18:56:03Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
-   "company": "Parsons",
-   "title": "Computer Engineering Intern",
-   "location": "Remote in USA",
-   "season": "Spring 2027",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://parsons.wd5.myworkdayjobs.com/en-US/search/job/US---Remote-Any-Location/Computer-Engineering---Intern--Spring-2027-_R189303",
-   "first_seen": "2026-12-05T00:15:17Z"
   },
   {
    "tier": "B",
