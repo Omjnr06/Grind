@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-10T06:30:20Z",
+ "generated_at": "2026-12-10T06:45:16Z",
  "counts": {
   "target": 574,
-  "relevant": 2592
+  "relevant": 2590
  },
  "roles": [
   {
@@ -26841,18 +26841,6 @@
    "tier": "B",
    "track": "swe",
    "company": "NVIDIA",
-   "title": "Developer Technology Intern",
-   "location": "Canada / Santa Clara, CA / United States",
-   "season": "Summer 2027",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Developer-Technology-Intern--AI---Summer-2027_JR2030178",
-   "first_seen": "2026-11-28T01:15:17Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
-   "company": "NVIDIA",
    "title": "Agentic AI Engineer Intern - Summer 2027",
    "location": "Canada / Santa Clara, CA / United States",
    "season": "Summer 2027",
@@ -34780,18 +34768,6 @@
    "source": "zshah101",
    "url": "https://thehartford.wd5.myworkdayjobs.com/Careers_External/job/Chicago-IL/Tech---Data-Program-Summer-2027---Data-Engineer-Intern--Chicago-_R2626650",
    "first_seen": "2026-08-26T20:21:54Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
-   "company": "The Hartford",
-   "title": "Data Science Intern - Summer 2027",
-   "location": "Chicago, IL / Charlotte, NC / Hartford, CT",
-   "season": "Summer 2027",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://thehartford.wd5.myworkdayjobs.com/Careers_External/job/Hartford-CT/Data-Science-Intern---Summer-2027_R2627114",
-   "first_seen": "2026-10-26T18:56:03Z"
   },
   {
    "tier": "B",
