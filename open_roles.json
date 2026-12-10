@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-10T14:30:27Z",
+ "generated_at": "2026-12-10T14:45:18Z",
  "counts": {
   "target": 573,
-  "relevant": 2579
+  "relevant": 2580
  },
  "roles": [
   {
@@ -19708,6 +19708,18 @@
    "source": "simplify",
    "url": "https://icfcjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Aerospace/job/127878",
    "first_seen": "2026-11-20T08:15:18Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Honeywell Aerospace",
+   "title": "Software AI Intern",
+   "location": "Toronto, Canada",
+   "season": "Summer",
+   "sponsorship": "Does Not Offer Sponsorship",
+   "source": "vanshb03",
+   "url": "https://go.vansh.nyc/1wr",
+   "first_seen": "2026-11-12T13:15:16Z"
   },
   {
    "tier": "B",
