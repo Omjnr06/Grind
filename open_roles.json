@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-10T09:30:24Z",
+ "generated_at": "2026-12-10T09:45:20Z",
  "counts": {
   "target": 574,
-  "relevant": 2589
+  "relevant": 2588
  },
  "roles": [
   {
@@ -9856,18 +9856,6 @@
    "source": "simplify",
    "url": "https://job-boards.greenhouse.io/artefactlinkedin/jobs/8958079002",
    "first_seen": "2026-11-23T03:15:20Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
-   "company": "Arthur J. Gallagher & Co.",
-   "title": "Actuarial Intern",
-   "location": "Leeds, UK",
-   "season": "Summer 2027",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://jobs.ajg.com/jobs/72275?icims=1&lang=en-us",
-   "first_seen": "2026-12-08T16:15:19Z"
   },
   {
    "tier": "B",
