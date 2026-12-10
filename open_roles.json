@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-10T11:45:17Z",
+ "generated_at": "2026-12-10T12:00:25Z",
  "counts": {
   "target": 573,
-  "relevant": 2589
+  "relevant": 2582
  },
  "roles": [
   {
@@ -7648,42 +7648,6 @@
    "source": "zshah101",
    "url": "https://www.akunacapital.com/careers/job/8036614/?gh_jid=8036614",
    "first_seen": "2026-07-24T09:31:28Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
-   "company": "Akuna Capital",
-   "title": "Quantitative Research Intern, Summer 2027 | Georgia Institute of Technology",
-   "location": "Chicago, IL",
-   "season": "Summer 2027",
-   "sponsorship": "unknown",
-   "source": "zshah101",
-   "url": "https://job-boards.greenhouse.io/akunacapitaloci/jobs/8065656",
-   "first_seen": "2026-10-29T02:50:53Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
-   "company": "Akuna Capital",
-   "title": "Quantitative Research Intern, Summer 2027 | Massachusetts Institute of Technology",
-   "location": "Chicago, IL",
-   "season": "Summer 2027",
-   "sponsorship": "unknown",
-   "source": "zshah101",
-   "url": "https://job-boards.greenhouse.io/akunacapitaloci/jobs/8065670",
-   "first_seen": "2026-10-29T02:50:53Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
-   "company": "Akuna Capital",
-   "title": "Quantitative Research Intern, Summer 2027 | Columbia University",
-   "location": "Chicago, IL",
-   "season": "Summer 2027",
-   "sponsorship": "unknown",
-   "source": "zshah101",
-   "url": "https://job-boards.greenhouse.io/akunacapitaloci/jobs/8065680",
-   "first_seen": "2026-10-29T02:50:53Z"
   },
   {
    "tier": "B",
@@ -15340,18 +15304,6 @@
    "source": "simplify",
    "url": "https://draper.wd5.myworkdayjobs.com/Draper_Careers/job/Cambridge-MA/Simulation-Engineering-Intern--Summer-2027-_JR003181",
    "first_seen": "2026-11-28T03:15:17Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
-   "company": "DriveWealth",
-   "title": "AI Consulting Associate Program (AI CAP) People Analytics Intern, Summer 2027",
-   "location": "Chicago, IL",
-   "season": "Summer 2027",
-   "sponsorship": "no-sponsorship",
-   "source": "zshah101",
-   "url": "https://jobs.ashbyhq.com/drivewealth/85147395-3dfa-4c16-880f-8c7522a538ec",
-   "first_seen": "2026-11-27T09:15:17Z"
   },
   {
    "tier": "B",
@@ -32721,18 +32673,6 @@
    "tier": "B",
    "track": "swe",
    "company": "Smartsheet",
-   "title": "Software Engineering Internship, Find Team",
-   "location": "Bellevue, WA, USA",
-   "season": "Summer 2027",
-   "sponsorship": "unknown",
-   "source": "zshah101",
-   "url": "https://job-boards.greenhouse.io/smartsheetjobads/jobs/8460665",
-   "first_seen": "2026-12-08T02:45:23Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
-   "company": "Smartsheet",
    "title": "Software Engineering Internship, vsActual",
    "location": "Bellevue, WA, USA",
    "season": "Summer 2027",
@@ -35433,18 +35373,6 @@
    "tier": "B",
    "track": "swe",
    "company": "Toyota Research Institute",
-   "title": "Automated Driving Advanced Development Intern, Machine Learning Research (Cambridge)",
-   "location": "Cambridge, MA",
-   "season": "Not stated",
-   "sponsorship": "unknown",
-   "source": "zshah101",
-   "url": "https://jobs.lever.co/tri/3a7510ff-7cef-4d6e-8c32-0b6e6b8a2476",
-   "first_seen": "2026-11-22T01:30:19Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
-   "company": "Toyota Research Institute",
    "title": "Accelerated Science Intern, Machine Learning/Agentic AI",
    "location": "Cambridge, MA",
    "season": "Not stated",
@@ -36616,18 +36544,6 @@
    "source": "vanshb03",
    "url": "https://go.vansh.nyc/g4",
    "first_seen": "2026-10-25T11:51:52Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
-   "company": "Viam",
-   "title": "Software Engineering Intern (Summer 2027)",
-   "location": "New York, NY",
-   "season": "Summer 2027",
-   "sponsorship": "unknown",
-   "source": "zshah101",
-   "url": "https://job-boards.greenhouse.io/viamrobotics/jobs/6185046004",
-   "first_seen": "2026-09-09T17:48:15Z"
   },
   {
    "tier": "B",
