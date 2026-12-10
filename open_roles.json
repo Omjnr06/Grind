@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-10T18:00:27Z",
+ "generated_at": "2026-12-10T18:15:18Z",
  "counts": {
   "target": 572,
-  "relevant": 2576
+  "relevant": 2573
  },
  "roles": [
   {
@@ -11265,18 +11265,6 @@
    "tier": "B",
    "track": "swe",
    "company": "BlackRock",
-   "title": "Quantitative Master's Intern - Investments - Quantitative Investing",
-   "location": "London, UK",
-   "season": "Summer 2027",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://blackrock.wd1.myworkdayjobs.com/en-US/BlackRock_Professional/job/London-Greater-London/XMLNAME-2027-Quantitative-Masters-Internship-Programme---Investments---Quantitative-Investing---London_R266465",
-   "first_seen": "2026-10-26T18:56:03Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
-   "company": "BlackRock",
    "title": "Summer Internship Program, AMERS (all tracks)",
    "location": "New York, NY (multiple US)",
    "season": "",
@@ -17457,18 +17445,6 @@
    "tier": "B",
    "track": "swe",
    "company": "GCM Grosvenor",
-   "title": "Cybersecurity Intern",
-   "location": "Chicago, IL",
-   "season": "Summer",
-   "sponsorship": "Other",
-   "source": "vanshb03",
-   "url": "https://go.vansh.nyc/10U",
-   "first_seen": "2026-10-30T18:50:46Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
-   "company": "GCM Grosvenor",
    "title": "2027 Software Engineering Summer Intern",
    "location": "Chicago, Illinois, United States",
    "season": "Summer 2027",
@@ -17488,18 +17464,6 @@
    "source": "zshah101",
    "url": "https://job-boards.greenhouse.io/gcmgrosvenor/jobs/8035929003",
    "first_seen": "2026-10-30T18:50:46Z"
-  },
-  {
-   "tier": "B",
-   "track": "pm",
-   "company": "GCM Grosvenor",
-   "title": "IT Product & Strategy Intern",
-   "location": "Vancouver, Canada",
-   "season": "Summer",
-   "sponsorship": "Other",
-   "source": "vanshb03",
-   "url": "https://go.vansh.nyc/gb",
-   "first_seen": "2026-10-25T11:51:52Z"
   },
   {
    "tier": "B",
