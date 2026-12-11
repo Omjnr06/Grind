@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-11T02:00:23Z",
+ "generated_at": "2026-12-11T02:15:28Z",
  "counts": {
-  "target": 573,
-  "relevant": 2596
+  "target": 572,
+  "relevant": 2593
  },
  "roles": [
   {
@@ -2355,18 +2355,6 @@
    "sponsorship": "Other",
    "source": "simplify",
    "url": "https://jobs.intuit.com/job/mountain-view/summer-2027-phd-ai-research-intern/27595/100620927776",
-   "first_seen": "2026-10-26T18:56:03Z"
-  },
-  {
-   "tier": "A",
-   "track": "swe",
-   "company": "Intuit",
-   "title": "Business Data Analyst Intern - Strategy & Planning",
-   "location": "Mountain View, CA",
-   "season": "Summer 2027",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://jobs.intuit.com/job/mountain-view/summer-2027-business-data-analyst-intern-strategy-and-planning/27595/101410847360",
    "first_seen": "2026-10-26T18:56:03Z"
   },
   {
@@ -9801,18 +9789,6 @@
    "tier": "B",
    "track": "swe",
    "company": "Ascension",
-   "title": "Technology Analyst Intern",
-   "location": "Remote in USA",
-   "season": "",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://jobs.ascension.org/us/en/job/33927",
-   "first_seen": "2026-12-09T11:45:15Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
-   "company": "Ascension",
    "title": "Data Science Intern",
    "location": "Remote in USA",
    "season": "",
@@ -12855,18 +12831,6 @@
    "sponsorship": "Other",
    "source": "vanshb03",
    "url": "https://go.vansh.nyc/1x3",
-   "first_seen": "2026-11-12T20:00:24Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
-   "company": "CarGurus",
-   "title": "Data Analytics Engineer Intern",
-   "location": "San Mateo, CA",
-   "season": "Summer",
-   "sponsorship": "Other",
-   "source": "vanshb03",
-   "url": "https://go.vansh.nyc/1xc",
    "first_seen": "2026-11-12T20:00:24Z"
   },
   {
@@ -30531,18 +30495,6 @@
    "sponsorship": "Other",
    "source": "simplify",
    "url": "https://careers.rivian.com/jobs/33746?icims=1",
-   "first_seen": "2026-10-26T18:56:03Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
-   "company": "Rivian",
-   "title": "Software Engineer Intern Co-op - Design Automation",
-   "location": "Palo Alto, CA",
-   "season": "Spring 2027",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://careers.rivian.com/jobs/33748?icims=1",
    "first_seen": "2026-10-26T18:56:03Z"
   },
   {
