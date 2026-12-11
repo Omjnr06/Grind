@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-11T02:30:21Z",
+ "generated_at": "2026-12-11T02:45:20Z",
  "counts": {
-  "target": 572,
-  "relevant": 2593
+  "target": 573,
+  "relevant": 2595
  },
  "roles": [
   {
@@ -4065,6 +4065,18 @@
    "tier": "A",
    "track": "swe",
    "company": "Tesla",
+   "title": "Software Engineer Intern - Robotaxi",
+   "location": "Austin, TX",
+   "season": "Summer 2027",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://www.tesla.com/careers/search/job/291830",
+   "first_seen": "2026-12-04T02:45:17Z"
+  },
+  {
+   "tier": "A",
+   "track": "swe",
+   "company": "Tesla",
    "title": "Software Engineer Intern, Information Security",
    "location": "Bellevue, WA",
    "season": "Winter",
@@ -6988,6 +7000,30 @@
    "source": "simplify",
    "url": "https://abbott.wd5.myworkdayjobs.com/abbottcareers/job/United-Kingdom---Maidenhead/Commercial-Excellence-Internship--ANI-_31169174",
    "first_seen": "2026-12-04T16:10:11Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Abbott",
+   "title": "Statistical Programmer Intern - Year in industry placement",
+   "location": "Witney, UK",
+   "season": "Summer 2027",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://abbott.wd5.myworkdayjobs.com/abbottcareers/job/United-Kingdom---Witney/Statistical-Programmer-Internship---Year-in-industry-placement---start-mid-2027_31168429",
+   "first_seen": "2026-12-11T02:45:20Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Abbott",
+   "title": "Statistician Intern",
+   "location": "Witney, UK",
+   "season": "Summer 2027",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://abbott.wd5.myworkdayjobs.com/abbottcareers/job/United-Kingdom---Witney/Statistician-Internship---Year-in-industry-placement---start-mid-2027_31169596",
+   "first_seen": "2026-12-11T02:45:20Z"
   },
   {
    "tier": "B",
@@ -13408,18 +13444,6 @@
    "source": "sndsh404",
    "url": "https://www.ycombinator.com/companies/circleback/jobs/QMpriul-software-engineering-intern-summer-2027",
    "first_seen": "2026-07-17T02:04:04Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
-   "company": "Circleback",
-   "title": "Software Engineer Intern",
-   "location": "SF",
-   "season": "Summer 2027",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://jobs.ashbyhq.com/circleback/2bb6be67-d1a8-42f7-bb1b-64ee36bf613f/application?embed=true",
-   "first_seen": "2026-10-26T18:56:03Z"
   },
   {
    "tier": "B",
@@ -26793,6 +26817,18 @@
    "tier": "B",
    "track": "swe",
    "company": "NVIDIA",
+   "title": "Research Intern - AI Agent Evaluation and Generation",
+   "location": "Canada / Santa Clara, CA / United States",
+   "season": "Summer 2027",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Research-Intern--AI-Agent-Evaluation-and-Generation---Summer-2027_JR2030956",
+   "first_seen": "2026-12-11T02:45:20Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "NVIDIA",
    "title": "Software Engineering Intern, AI Agents & Backend Infrastructure",
    "location": "New York, NY",
    "season": "Summer",
@@ -28696,6 +28732,18 @@
    "source": "simplify",
    "url": "https://jobs.lever.co/pivotal/092eb283-16ac-4f68-a6e9-b6a0a9564067/apply",
    "first_seen": "2026-11-20T00:15:18Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Planet Labs",
+   "title": "Software Engineer Intern - Enterprise AI",
+   "location": "SF",
+   "season": "Summer 2027",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://job-boards.greenhouse.io/planetlabs/jobs/8448489",
+   "first_seen": "2026-12-11T02:45:20Z"
   },
   {
    "tier": "B",
@@ -37720,18 +37768,6 @@
    "source": "speedyapply",
    "url": "https://www.zipline.com/open-roles/8020863003?gh_jid=8020863003",
    "first_seen": "2026-10-10T20:11:20Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
-   "company": "Zipline",
-   "title": "Maps Intern - Summer 2027",
-   "location": "South SF",
-   "season": "Summer 2027",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://www.zipline.com/open-roles?gh_jid=7980866003",
-   "first_seen": "2026-07-17T02:04:04Z"
   },
   {
    "tier": "B",
