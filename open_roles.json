@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-11T05:00:25Z",
+ "generated_at": "2026-12-11T05:15:17Z",
  "counts": {
   "target": 566,
-  "relevant": 2593
+  "relevant": 2595
  },
  "roles": [
   {
@@ -10376,18 +10376,6 @@
   {
    "tier": "B",
    "track": "swe",
-   "company": "Axon",
-   "title": "2027 US Software Engineering Internship",
-   "location": "Seattle, Washington, United States",
-   "season": "Summer 2027",
-   "sponsorship": "unknown",
-   "source": "zshah101",
-   "url": "https://job-boards.greenhouse.io/axontalentcommunity/jobs/7837133003",
-   "first_seen": "2026-08-07T23:02:00Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
    "company": "AXQ Capital",
    "title": "Quantitative Research Intern (Summer 2027)",
    "location": "New York",
@@ -12940,6 +12928,18 @@
    "source": "simplify",
    "url": "https://lthc.wd1.myworkdayjobs.com/CDPHPCareers/job/Rochester/College-Intern---Spring-2027---AI-Engineering--Multiple-Openings-Available-_JR104463",
    "first_seen": "2026-12-11T00:15:17Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Celonis",
+   "title": "Summernaut Program - AI & Management Consulting (Value Engineering) Summer Intern",
+   "location": "New York, US, New York",
+   "season": "Not stated",
+   "sponsorship": "no-sponsorship",
+   "source": "zshah101",
+   "url": "https://job-boards.greenhouse.io/celonis/jobs/8225282003?gh_jid=8225282003",
+   "first_seen": "2026-12-11T05:15:17Z"
   },
   {
    "tier": "B",
@@ -15832,6 +15832,30 @@
    "source": "simplify",
    "url": "https://jobs.lever.co/emersoncollective/5209b0ac-a8a3-4280-a9b3-92086a2482b5/apply",
    "first_seen": "2026-12-10T00:15:17Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Emerson Collective",
+   "title": "Summer Intern, Technology: CRM AI Enablement",
+   "location": "New York, NY",
+   "season": "Summer 2027",
+   "sponsorship": "unknown",
+   "source": "zshah101",
+   "url": "https://jobs.lever.co/emersoncollective/1e5ff080-8cf0-44e8-99cc-5beffd70daa9",
+   "first_seen": "2026-12-11T05:15:17Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Emerson Collective",
+   "title": "Summer Intern, XQ Institute: Education Programming",
+   "location": "Oakland, CA",
+   "season": "Summer 2027",
+   "sponsorship": "unknown",
+   "source": "zshah101",
+   "url": "https://jobs.lever.co/emersoncollective/0f25cff3-9909-4ed2-a01a-f4b49dd4c56e",
+   "first_seen": "2026-12-11T05:15:17Z"
   },
   {
    "tier": "B",
@@ -28676,12 +28700,12 @@
   {
    "tier": "B",
    "track": "swe",
-   "company": "Planet Labs",
-   "title": "Software Engineer Intern - Enterprise AI",
-   "location": "SF",
+   "company": "Planet",
+   "title": "Intern, Software Engineer - Enterprise AI",
+   "location": "San Francisco, CA",
    "season": "Summer 2027",
-   "sponsorship": "Other",
-   "source": "simplify",
+   "sponsorship": "unknown",
+   "source": "zshah101",
    "url": "https://job-boards.greenhouse.io/planetlabs/jobs/8448489",
    "first_seen": "2026-12-11T02:45:20Z"
   },
@@ -31737,6 +31761,18 @@
    "tier": "B",
    "track": "swe",
    "company": "Samsung Research America",
+   "title": "2027 Summer Intern, Software Engineer, Knox Security",
+   "location": "665 Clyde Avenue, Mountain View,  CA, USA",
+   "season": "Summer 2027",
+   "sponsorship": "unknown",
+   "source": "zshah101",
+   "url": "https://job-boards.greenhouse.io/samsungresearchamericainternship/jobs/8976875002",
+   "first_seen": "2026-12-10T23:45:17Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Samsung Research America",
    "title": "2027 Summer Intern, AI Wireless Research",
    "location": "Berkeley Heights, New Jersey, United States",
    "season": "Summer 2027",
@@ -31780,18 +31816,6 @@
    "source": "simplify",
    "url": "https://job-boards.greenhouse.io/samsungresearchamericainternship/jobs/8973021002",
    "first_seen": "2026-12-08T00:15:17Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
-   "company": "Samsung Research America",
-   "title": "Software Engineer Intern - Knox Security",
-   "location": "Mountain View, CA",
-   "season": "Summer 2027",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://job-boards.greenhouse.io/samsungresearchamericainternship/jobs/8976875002",
-   "first_seen": "2026-12-10T23:45:17Z"
   },
   {
    "tier": "B",
@@ -32793,18 +32817,6 @@
    "tier": "B",
    "track": "swe",
    "company": "Smartsheet",
-   "title": "Software Engineer Intern - Resource Management Team",
-   "location": "Bellevue, WA",
-   "season": "Summer 2027",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://job-boards.greenhouse.io/smartsheetjobads/jobs/8473930",
-   "first_seen": "2026-12-10T23:45:17Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
-   "company": "Smartsheet",
    "title": "Software Engineering Internship - Subscriptions Team",
    "location": "Bellevue, WA USA",
    "season": "Summer 2027",
@@ -32860,6 +32872,18 @@
    "source": "zshah101",
    "url": "https://job-boards.greenhouse.io/smartsheetjobads/jobs/8469895",
    "first_seen": "2026-12-09T23:45:17Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Smartsheet",
+   "title": "Software Engineering Internship, Resource Management Team",
+   "location": "Bellevue, WA, USA",
+   "season": "Summer 2027",
+   "sponsorship": "unknown",
+   "source": "zshah101",
+   "url": "https://job-boards.greenhouse.io/smartsheetjobads/jobs/8473930",
+   "first_seen": "2026-12-10T23:45:17Z"
   },
   {
    "tier": "B",
@@ -36657,18 +36681,6 @@
    "tier": "B",
    "track": "swe",
    "company": "Virtu Financial",
-   "title": "2027 Internship - Frontend Engineer (UI)",
-   "location": "New York",
-   "season": "Summer 2027",
-   "sponsorship": "unknown",
-   "source": "zshah101",
-   "url": "https://job-boards.greenhouse.io/virtu/jobs/8657500002",
-   "first_seen": "2026-07-29T22:50:23Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
-   "company": "Virtu Financial",
    "title": "Frontend & User Experience Intern",
    "location": "New York, NY",
    "season": "Summer",
@@ -37300,6 +37312,18 @@
    "source": "vanshb03",
    "url": "https://go.vansh.nyc/1t8",
    "first_seen": "2026-11-11T06:00:24Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Winklevoss Capital",
+   "title": "Software Engineering Intern",
+   "location": "New York City",
+   "season": "Summer 2027",
+   "sponsorship": "unknown",
+   "source": "zshah101",
+   "url": "https://jobs.ashbyhq.com/winklevosscapital/993a02c3-0169-40e9-90d9-89ab73a4ec28",
+   "first_seen": "2026-12-11T05:15:17Z"
   },
   {
    "tier": "B",
