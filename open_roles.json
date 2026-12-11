@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-11T13:30:22Z",
+ "generated_at": "2026-12-11T13:45:19Z",
  "counts": {
-  "target": 571,
-  "relevant": 2604
+  "target": 570,
+  "relevant": 2603
  },
  "roles": [
   {
@@ -5500,18 +5500,6 @@
    "source": "vanshb03",
    "url": "https://go.vansh.nyc/1k2",
    "first_seen": "2026-11-06T17:01:11Z"
-  },
-  {
-   "tier": "A",
-   "track": "swe",
-   "company": "TikTok",
-   "title": "Research Scientist Intern - TikTok Search / Generative AI - LLM",
-   "location": "San Jose, CA",
-   "season": "Summer 2027",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://lifeattiktok.com/search/7629250876813642037",
-   "first_seen": "2026-10-26T18:56:03Z"
   },
   {
    "tier": "A",
@@ -33412,18 +33400,6 @@
    "source": "vanshb03",
    "url": "https://go.vansh.nyc/1uG",
    "first_seen": "2026-11-11T16:00:25Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
-   "company": "State Street",
-   "title": "AI Engineer Intern",
-   "location": "Cambridge, MA",
-   "season": "Winter 2027, Summer 2027",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://statestreet.wd1.myworkdayjobs.com/Global/job/Cambridge-Massachusetts/AI-Engineering-Intern---Full-time-Internship--Jan---June-2027-_R-801273",
-   "first_seen": "2026-11-28T01:15:17Z"
   },
   {
    "tier": "B",
