@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-11T13:00:27Z",
+ "generated_at": "2026-12-11T13:15:19Z",
  "counts": {
   "target": 571,
-  "relevant": 2603
+  "relevant": 2604
  },
  "roles": [
   {
@@ -34876,6 +34876,18 @@
    "source": "simplify",
    "url": "https://job-boards.greenhouse.io/thebrattlegroup/jobs/4736066005",
    "first_seen": "2026-10-26T18:56:03Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "The Clearing House",
+   "title": "Identity and Access Management Intern",
+   "location": "New York, NY",
+   "season": "Summer",
+   "sponsorship": "Other",
+   "source": "vanshb03",
+   "url": "https://go.vansh.nyc/1Y8",
+   "first_seen": "2026-12-11T13:15:19Z"
   },
   {
    "tier": "B",
