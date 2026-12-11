@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-11T09:30:24Z",
+ "generated_at": "2026-12-11T09:45:18Z",
  "counts": {
-  "target": 572,
-  "relevant": 2601
+  "target": 569,
+  "relevant": 2603
  },
  "roles": [
   {
@@ -3273,18 +3273,6 @@
    "tier": "A",
    "track": "swe",
    "company": "Meta",
-   "title": "Research Scientist Intern - FAIR Chemistry",
-   "location": "SF",
-   "season": "",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://www.metacareers.com/jobs/2162858564439476",
-   "first_seen": "2026-10-26T18:56:03Z"
-  },
-  {
-   "tier": "A",
-   "track": "swe",
-   "company": "Meta",
    "title": "Research Scientist Intern - GenAI Safety",
    "location": "SF / Menlo Park, CA",
    "season": "",
@@ -6417,18 +6405,6 @@
    "tier": "A",
    "track": "swe",
    "company": "TikTok",
-   "title": "AI Agent Research Engineer Project Intern - TikTok Generalized Arch",
-   "location": "San Jose, CA",
-   "season": "Winter 2027",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://lifeattiktok.com/search/7712474541516687621",
-   "first_seen": "2026-12-01T12:15:16Z"
-  },
-  {
-   "tier": "A",
-   "track": "swe",
-   "company": "TikTok",
    "title": "AI Agent Research Engineer Intern",
    "location": "San Jose, CA",
    "season": "Winter 2027",
@@ -6639,18 +6615,6 @@
    "sponsorship": "Other",
    "source": "simplify",
    "url": "https://lifeattiktok.com/search/7672881840860940597",
-   "first_seen": "2026-10-26T18:56:03Z"
-  },
-  {
-   "tier": "A",
-   "track": "pm",
-   "company": "TikTok",
-   "title": "Product Operations Intern - TikTok Shop Apps and API",
-   "location": "Seattle, WA",
-   "season": "Summer 2027",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://lifeattiktok.com/search/7669705525866383621",
    "first_seen": "2026-10-26T18:56:03Z"
   },
   {
@@ -7564,6 +7528,18 @@
    "source": "vanshb03",
    "url": "https://go.vansh.nyc/1lt",
    "first_seen": "2026-11-07T01:52:47Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "AfterQuery",
+   "title": "Research Fellow",
+   "location": "SF",
+   "season": "",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://jobs.ashbyhq.com/AfterQuery/b1794d2c-fdbf-4165-a244-9e3ccc9cc800/application?embed=true",
+   "first_seen": "2026-10-26T18:56:03Z"
   },
   {
    "tier": "B",
@@ -10732,6 +10708,18 @@
    "source": "simplify",
    "url": "https://jobs.ashbyhq.com/basecamp-research/2edcd7c2-c7ec-498c-8124-9516977a13b2/application?embed=true",
    "first_seen": "2026-12-11T00:15:17Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Baseten",
+   "title": "Fellow",
+   "location": "SF",
+   "season": "",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://jobs.ashbyhq.com/baseten/58d7d8e6-86ee-43a1-baec-3dddcb661d51/application?embed=true",
+   "first_seen": "2026-11-21T09:45:15Z"
   },
   {
    "tier": "B",
