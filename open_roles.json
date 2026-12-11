@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-11T17:30:23Z",
+ "generated_at": "2026-12-11T17:45:19Z",
  "counts": {
   "target": 573,
-  "relevant": 2609
+  "relevant": 2608
  },
  "roles": [
   {
@@ -38151,18 +38151,6 @@
    "sponsorship": "Other",
    "source": "simplify",
    "url": "https://job-boards.greenhouse.io/zyngaearlycareers/jobs/6266006004",
-   "first_seen": "2026-12-01T00:45:15Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
-   "company": "Zynga",
-   "title": "Yield Analyst Intern",
-   "location": "San Mateo, CA",
-   "season": "",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://job-boards.greenhouse.io/zyngaearlycareers/jobs/6255459004",
    "first_seen": "2026-12-01T00:45:15Z"
   },
   {
