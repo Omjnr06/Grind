@@ -1,7 +1,7 @@
 {
- "generated_at": "2026-12-11T06:00:25Z",
+ "generated_at": "2026-12-11T06:15:17Z",
  "counts": {
-  "target": 562,
+  "target": 559,
   "relevant": 2598
  },
  "roles": [
@@ -5769,18 +5769,6 @@
    "tier": "A",
    "track": "swe",
    "company": "TikTok",
-   "title": "Software Engineer Intern - Effects Performance",
-   "location": "San Jose, CA",
-   "season": "Summer 2027",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://lifeattiktok.com/search/7668725183121000757",
-   "first_seen": "2026-08-04T15:42:58Z"
-  },
-  {
-   "tier": "A",
-   "track": "swe",
-   "company": "TikTok",
    "title": "Machine Learning Engineer Intern - Commercial AI-CRM and Transaction",
    "location": "San Jose, CA",
    "season": "Summer 2027",
@@ -6111,18 +6099,6 @@
    "sponsorship": "Other",
    "source": "simplify",
    "url": "https://lifeattiktok.com/search/7673365923163638069",
-   "first_seen": "2026-10-26T18:56:03Z"
-  },
-  {
-   "tier": "A",
-   "track": "swe",
-   "company": "TikTok",
-   "title": "Machine Learning Engineer Intern - E-Commerce Knowledge Graph",
-   "location": "San Jose, CA",
-   "season": "Summer 2027",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://lifeattiktok.com/search/7676652813409552645",
    "first_seen": "2026-10-26T18:56:03Z"
   },
   {
@@ -6531,18 +6507,6 @@
    "sponsorship": "Other",
    "source": "simplify",
    "url": "https://lifeattiktok.com/search/7672881840860940597",
-   "first_seen": "2026-10-26T18:56:03Z"
-  },
-  {
-   "tier": "A",
-   "track": "pm",
-   "company": "TikTok",
-   "title": "Product Operations Intern - TikTok Shop Apps and API",
-   "location": "Seattle, WA",
-   "season": "Summer 2027",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://lifeattiktok.com/search/7669705525866383621",
    "first_seen": "2026-10-26T18:56:03Z"
   },
   {
