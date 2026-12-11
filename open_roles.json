@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-11T00:00:29Z",
+ "generated_at": "2026-12-11T00:15:17Z",
  "counts": {
-  "target": 572,
-  "relevant": 2567
+  "target": 573,
+  "relevant": 2582
  },
  "roles": [
   {
@@ -484,6 +484,18 @@
    "source": "simplify",
    "url": "https://amazon.jobs/en/jobs/10491935/2027-amazon-leadership-accelerator-ala-product-manager-internship",
    "first_seen": "2026-10-26T18:56:03Z"
+  },
+  {
+   "tier": "A",
+   "track": "swe",
+   "company": "Amazon",
+   "title": "Applied Scientist Intern",
+   "location": "Seattle, WA",
+   "season": "Summer 2027",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://amazon.jobs/en/jobs/10597127/2027-applied-scientist-intern-phd-student-science-recruiting",
+   "first_seen": "2026-12-11T00:15:17Z"
   },
   {
    "tier": "A",
@@ -8732,6 +8744,18 @@
   {
    "tier": "B",
    "track": "swe",
+   "company": "Ancestry",
+   "title": "Applied AI Science Co-op - Agentic Personalization",
+   "location": "Remote in USA",
+   "season": "Spring 2027",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://ancestry.wd501.myworkdayjobs.com/Careers/job/Remote/AI-Discovery-Co-Op---Agentic-Personalization_R003511",
+   "first_seen": "2026-12-11T00:15:17Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
    "company": "Anduril",
    "title": "Software Engineer Intern",
    "location": "Atlanta, GA / Boston, MA / Costa Mesa, CA / Irvine, CA / Reston, VA / Seattle, WA",
@@ -9788,6 +9812,18 @@
   {
    "tier": "B",
    "track": "swe",
+   "company": "Ascension",
+   "title": "Data Science Intern",
+   "location": "Remote in USA",
+   "season": "",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://jobs.ascension.org/us/en/job/38800",
+   "first_seen": "2026-12-11T00:15:17Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
    "company": "ASML",
    "title": "Internship - EUV Data Science and Analytics",
    "location": "Austin, TX, USA",
@@ -10672,6 +10708,18 @@
    "source": "zshah101",
    "url": "https://jobs.ashbyhq.com/base-power/b6b2332e-1226-4575-b2c9-9e5258f2540e",
    "first_seen": "2026-07-22T15:15:34Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Basecamp Research",
+   "title": "AI for Biology Fellow",
+   "location": "London, UK",
+   "season": "Spring 2027, Summer 2027",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://jobs.ashbyhq.com/basecamp-research/2edcd7c2-c7ec-498c-8124-9516977a13b2/application?embed=true",
+   "first_seen": "2026-12-11T00:15:17Z"
   },
   {
    "tier": "B",
@@ -12956,6 +13004,18 @@
   {
    "tier": "B",
    "track": "swe",
+   "company": "CDPHP",
+   "title": "College Intern - AI Engineering",
+   "location": "Rochester, NY / De Witt, NY / Utica, NY / Albany, NY / Binghamton, NY / Buffalo, NY",
+   "season": "Spring 2027",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://lthc.wd1.myworkdayjobs.com/CDPHPCareers/job/Rochester/College-Intern---Spring-2027---AI-Engineering--Multiple-Openings-Available-_JR104463",
+   "first_seen": "2026-12-11T00:15:17Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
    "company": "Cencora",
    "title": "Software Intern",
    "location": "Remote, USA",
@@ -13300,6 +13360,18 @@
    "source": "vanshb03",
    "url": "https://go.vansh.nyc/cp",
    "first_seen": "2026-10-25T11:51:52Z"
+  },
+  {
+   "tier": "B",
+   "track": "pm",
+   "company": "Cigna Group",
+   "title": "Managed Care Pharmacy Resident - Product Strategy & Development",
+   "location": "Bloomington, MN / Remote in USA / Morris Plains, NJ / St. Louis, MO",
+   "season": "",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://cigna.wd5.myworkdayjobs.com/cignacareers/job/United-States-Work-at-Home/Managed-Care-Resident---Evernorth---Remote-Hybrid--Product-Strategy---Development-_26015016",
+   "first_seen": "2026-12-11T00:15:17Z"
   },
   {
    "tier": "B",
@@ -14320,6 +14392,18 @@
    "source": "zshah101",
    "url": "https://cox.wd1.myworkdayjobs.com/Cox_External_Career_Site_1/job/Long-Island-NY/Software-Engineering-Intern---Summer-2027--North-Hills--NY-_R202682171-1",
    "first_seen": "2026-09-09T17:48:15Z"
+  },
+  {
+   "tier": "B",
+   "track": "pm",
+   "company": "CrowdStrike",
+   "title": "IT Launch Intern",
+   "location": "Austin, TX / Redmond, WA / Sunnyvale, CA",
+   "season": "Summer 2027",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://crowdstrike.wd5.myworkdayjobs.com/crowdstrikecareers/job/USA---Sunnyvale-CA/IT-Launch-Intern--Summer-2027-_R31046",
+   "first_seen": "2026-12-11T00:15:17Z"
   },
   {
    "tier": "B",
@@ -15788,6 +15872,18 @@
   {
    "tier": "B",
    "track": "swe",
+   "company": "Elk Valley Resources",
+   "title": "Business Administration Co-op - Maintenance Excellence",
+   "location": "Sparwood, BC, Canada",
+   "season": "Summer 2027",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://jobs.lever.co/evr/8abe681c-83b1-4652-a2fe-b2a7c0c9d0b6/apply",
+   "first_seen": "2026-12-11T00:15:17Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
    "company": "Ellipsis Labs",
    "title": "Software Engineer - 2027 Interns",
    "location": "New York, New York",
@@ -16516,6 +16612,18 @@
    "source": "zshah101",
    "url": "https://jobs.ashbyhq.com/exa/a9e01521-66f1-481b-89da-ec01d4620f16",
    "first_seen": "2026-08-13T09:31:13Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Excellus BCBS",
+   "title": "College Intern - AI Engineering",
+   "location": "Rochester, NY / De Witt, NY / Utica, NY / Albany, NY / Binghamton, NY / Buffalo, NY",
+   "season": "Spring 2027",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://lthc.wd1.myworkdayjobs.com/ExcellusBCBSCareers/job/Rochester/College-Intern---Spring-2027---AI-Engineering--Multiple-Openings-Available-_JR104463-2",
+   "first_seen": "2026-12-11T00:15:17Z"
   },
   {
    "tier": "B",
@@ -20168,6 +20276,18 @@
   {
    "tier": "B",
    "track": "swe",
+   "company": "Humble Robotics",
+   "title": "Autonomy Engineer Intern - Data",
+   "location": "SF",
+   "season": "Summer 2027",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://jobs.lever.co/humble-robotics/01948ad0-47d3-48c0-9961-340c0d8e6aeb/apply",
+   "first_seen": "2026-12-11T00:15:17Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
    "company": "Hunt Oil Company",
    "title": "Application Developer Intern",
    "location": "Toronto, Canada",
@@ -22748,18 +22868,6 @@
   {
    "tier": "B",
    "track": "swe",
-   "company": "Latent Defense",
-   "title": "Software Engineer Intern",
-   "location": "NYC",
-   "season": "",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://jobs.ashbyhq.com/latent%20defense/54841e7d-d80a-4c2f-8c44-d492fe8eb487/application?embed=true",
-   "first_seen": "2026-10-28T14:12:27Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
    "company": "LAXIR",
    "title": "Junior Full-Stack Engineer Intern",
    "location": "Remote / United States",
@@ -23668,6 +23776,42 @@
    "source": "zshah101",
    "url": "https://job-boards.greenhouse.io/machindustries/jobs/4420626009",
    "first_seen": "2026-10-06T20:38:56Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Mackenzie Investments",
+   "title": "Data Science Intern",
+   "location": "Toronto, ON, Canada",
+   "season": "Summer 2027",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://careersen-mackenzieinvestments.icims.com/jobs/6746/job?mobile=true&needsRedirect=false",
+   "first_seen": "2026-12-11T00:15:17Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Mackenzie Investments",
+   "title": "Data Engineer Intern - Pod Data Enablement",
+   "location": "Toronto, ON, Canada",
+   "season": "Summer 2027",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://careersen-mackenzieinvestments.icims.com/jobs/6750/job?mobile=true&needsRedirect=false",
+   "first_seen": "2026-12-11T00:15:17Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Mackenzie Investments",
+   "title": "Summer Intern - Multiple Teams",
+   "location": "Winnipeg, MB, Canada / Toronto, ON, Canada",
+   "season": "Summer 2027",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://careersen-mackenzieinvestments.icims.com/jobs/6759/job?mobile=true&needsRedirect=false",
+   "first_seen": "2026-12-11T00:15:17Z"
   },
   {
    "tier": "B",
@@ -30847,6 +30991,30 @@
   },
   {
    "tier": "B",
+   "track": "swe",
+   "company": "Rockwell Automation",
+   "title": "Robotics Integration & Development Co-op",
+   "location": "Waterloo, ON, Canada",
+   "season": "Spring 2027",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://rockwellautomation.wd1.myworkdayjobs.com/External-Rockwell-Automation-Early-Careers/job/Waterloo-Ontario-Canada/Co-op--Robotics-Integration---Development--May---Aug-2027-_R26-9443",
+   "first_seen": "2026-12-11T00:15:17Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Rockwell Automation",
+   "title": "Robotics Research Co-op - Computer Vision",
+   "location": "Waterloo, ON, Canada",
+   "season": "Summer 2027",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://rockwellautomation.wd1.myworkdayjobs.com/External-Rockwell-Automation-Early-Careers/job/Waterloo-Ontario-Canada/Co-op--Robotics-Research---Computer-Vision--Summer-2027-_R26-9111",
+   "first_seen": "2026-12-11T00:15:17Z"
+  },
+  {
+   "tier": "B",
    "track": "pm",
    "company": "ROCKWOOL Group",
    "title": "Associate Product Management Intern",
@@ -37076,6 +37244,18 @@
   {
    "tier": "B",
    "track": "swe",
+   "company": "Winklevoss Capital",
+   "title": "Software Engineer Intern",
+   "location": "NYC",
+   "season": "Summer 2027",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://jobs.ashbyhq.com/winklevosscapital/993a02c3-0169-40e9-90d9-89ab73a4ec28/application?embed=true",
+   "first_seen": "2026-12-11T00:15:17Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
    "company": "Woolpert",
    "title": "Aviation Modeling & Simulation Intern",
    "location": "San Rafael, CA / Berkeley, CA",
@@ -37336,6 +37516,18 @@
    "source": "zshah101",
    "url": "https://zebra.wd501.myworkdayjobs.com/Zebra_careers/job/Holtsville-New-York/XMLNAME-2027-Summer-Internship--US----Software-Engineer_JR103625",
    "first_seen": "2026-10-19T22:57:32Z"
+  },
+  {
+   "tier": "B",
+   "track": "pm",
+   "company": "Zebra Technologies",
+   "title": "Product Management Intern - Advanced Data Capture",
+   "location": "Holtsville, NY",
+   "season": "Summer 2027",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://zebra.wd501.myworkdayjobs.com/Zebra_careers/job/Holtsville-New-York/XMLNAME-2027-Summer-Internship--US----Product-Management--Advanced-Data-Capture_JR103648",
+   "first_seen": "2026-12-11T00:15:17Z"
   },
   {
    "tier": "B",
