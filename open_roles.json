@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-11T19:45:20Z",
+ "generated_at": "2026-12-11T20:00:25Z",
  "counts": {
   "target": 573,
-  "relevant": 2600
+  "relevant": 2599
  },
  "roles": [
   {
@@ -36904,18 +36904,6 @@
    "source": "simplify",
    "url": "https://visa.wd5.myworkdayjobs.com/Visa_Early_Careers/job/GB---Belfast-United-Kingdom/Software-Engineer-Placement-Year_REF088379W",
    "first_seen": "2026-10-26T18:56:03Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
-   "company": "Visa",
-   "title": "Network and Security Engineering Intern",
-   "location": "Cambridge, MA / San Francisco, CA",
-   "season": "Summer",
-   "sponsorship": "Does Not Offer Sponsorship",
-   "source": "vanshb03",
-   "url": "https://go.vansh.nyc/Xh",
-   "first_seen": "2026-10-28T14:12:27Z"
   },
   {
    "tier": "B",
