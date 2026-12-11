@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-11T03:15:17Z",
+ "generated_at": "2026-12-11T03:30:25Z",
  "counts": {
   "target": 572,
-  "relevant": 2596
+  "relevant": 2597
  },
  "roles": [
   {
@@ -23812,6 +23812,18 @@
    "source": "simplify",
    "url": "https://app.careerpuck.com/job-board/lyft/job/8797376002?gh_jid=8797376002",
    "first_seen": "2026-10-26T18:56:03Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Lynco Products",
+   "title": "Full Stack Software Development Intern",
+   "location": "Toronto, Canada",
+   "season": "Spring",
+   "sponsorship": "Other",
+   "source": "vanshb03",
+   "url": "https://go.vansh.nyc/1xd",
+   "first_seen": "2026-11-12T20:00:24Z"
   },
   {
    "tier": "B",
