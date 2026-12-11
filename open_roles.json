@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-11T18:00:27Z",
+ "generated_at": "2026-12-11T18:15:20Z",
  "counts": {
   "target": 573,
-  "relevant": 2608
+  "relevant": 2605
  },
  "roles": [
   {
@@ -14335,18 +14335,6 @@
   },
   {
    "tier": "B",
-   "track": "pm",
-   "company": "Constellation Brands",
-   "title": "IT Intern - Marketing Technology Product Management",
-   "location": "Rochester, NY / Chicago, IL",
-   "season": "",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://cbrands.wd5.myworkdayjobs.com/en-US/CBI_External_Careers/job/Rochester-New-York/Intern--IT---Marketing-Technology-Product-Management_R-41678",
-   "first_seen": "2026-11-10T03:30:10Z"
-  },
-  {
-   "tier": "B",
    "track": "swe",
    "company": "Constellation Brands",
    "title": "Data Governance Intern",
@@ -26287,18 +26275,6 @@
   },
   {
    "tier": "B",
-   "track": "pm",
-   "company": "Nestle",
-   "title": "Ecommerce Intern",
-   "location": "NYC",
-   "season": "Summer 2027",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://jobdetails.nestle.com/job/New-York-2027-Nespresso-Ecommerce-Internship-NY-10001/1463616833/?ats=successfactors",
-   "first_seen": "2026-12-08T10:15:18Z"
-  },
-  {
-   "tier": "B",
    "track": "swe",
    "company": "NetApp",
    "title": "Software Engineer Intern, Systems",
@@ -38163,18 +38139,6 @@
    "sponsorship": "Other",
    "source": "simplify",
    "url": "https://job-boards.greenhouse.io/zyngaearlycareers/jobs/6256039004",
-   "first_seen": "2026-12-01T00:45:15Z"
-  },
-  {
-   "tier": "B",
-   "track": "pm",
-   "company": "Zynga",
-   "title": "Product Manager Intern",
-   "location": "Toronto, ON, Canada",
-   "season": "",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://job-boards.greenhouse.io/zyngaearlycareers/jobs/6264895004",
    "first_seen": "2026-12-01T00:45:15Z"
   }
  ]
