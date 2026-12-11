@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-11T01:00:23Z",
+ "generated_at": "2026-12-11T01:15:21Z",
  "counts": {
   "target": 573,
-  "relevant": 2595
+  "relevant": 2596
  },
  "roles": [
   {
@@ -13828,6 +13828,18 @@
    "source": "vanshb03",
    "url": "https://go.vansh.nyc/5d",
    "first_seen": "2026-10-25T11:51:52Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Clyde Companies",
+   "title": "Application Development Intern",
+   "location": "Sunnyvale, CA",
+   "season": "Summer",
+   "sponsorship": "Other",
+   "source": "vanshb03",
+   "url": "https://go.vansh.nyc/1xW",
+   "first_seen": "2026-11-12T23:30:19Z"
   },
   {
    "tier": "B",
