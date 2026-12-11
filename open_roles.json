@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-11T23:00:30Z",
+ "generated_at": "2026-12-11T23:15:24Z",
  "counts": {
   "target": 571,
-  "relevant": 2599
+  "relevant": 2598
  },
  "roles": [
   {
@@ -14432,6 +14432,18 @@
   {
    "tier": "B",
    "track": "swe",
+   "company": "Cotiviti",
+   "title": "Generative AI/Agentic AI/Research Intern",
+   "location": "Remote in USA",
+   "season": "",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://careers-cotiviti.icims.com/jobs/18929/job?mobile=true&needsRedirect=false",
+   "first_seen": "2026-12-11T23:15:24Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
    "company": "Courier Health",
    "title": "Software Engineering Intern (Summer 2027)",
    "location": "New York, New York, United States",
@@ -16420,18 +16432,6 @@
    "source": "vanshb03",
    "url": "https://go.vansh.nyc/1q3",
    "first_seen": "2026-11-10T11:44:35Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
-   "company": "Equitable Bank",
-   "title": "Credit Risk Intern",
-   "location": "Toronto, ON, Canada",
-   "season": "Winter 2027",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://jobs.lever.co/eqbank/de711d74-f78a-4cdd-a4a1-fdaa6e6602c3/apply",
-   "first_seen": "2026-10-26T18:56:03Z"
   },
   {
    "tier": "B",
@@ -30621,18 +30621,6 @@
    "tier": "B",
    "track": "swe",
    "company": "Rivian",
-   "title": "Software Engineer Co-op Intern - Product Development Portal",
-   "location": "Palo Alto, CA",
-   "season": "Spring 2027",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://careers.rivian.com/jobs/33745?icims=1",
-   "first_seen": "2026-10-26T18:56:03Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
-   "company": "Rivian",
    "title": "Software Engineer Intern Co-op - Product Lifecycle Management",
    "location": "Palo Alto, CA",
    "season": "Winter 2027",
@@ -32277,11 +32265,11 @@
    "tier": "B",
    "track": "swe",
    "company": "SeatGeek",
-   "title": "Software Engineer Intern",
+   "title": "Software Engineer - Internship",
    "location": "New York City, NY",
-   "season": "Summer 2028",
-   "sponsorship": "Other",
-   "source": "simplify",
+   "season": "",
+   "sponsorship": "",
+   "source": "speedyapply",
    "url": "https://seatgeek.com/jobs/8227553?gh_jid=8227553",
    "first_seen": "2026-09-24T18:30:14Z"
   },
