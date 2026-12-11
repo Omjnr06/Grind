@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-11T07:30:21Z",
+ "generated_at": "2026-12-11T07:45:20Z",
  "counts": {
-  "target": 555,
-  "relevant": 2597
+  "target": 554,
+  "relevant": 2596
  },
  "roles": [
   {
@@ -5884,18 +5884,6 @@
    "source": "simplify",
    "url": "https://lifeattiktok.com/search/7670420287191517493",
    "first_seen": "2026-10-26T18:56:03Z"
-  },
-  {
-   "tier": "A",
-   "track": "swe",
-   "company": "TikTok",
-   "title": "Software Engineer Intern - Foundation Platform",
-   "location": "San Jose, CA",
-   "season": "Summer 2027",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://lifeattiktok.com/search/7670281449668905269",
-   "first_seen": "2026-08-06T15:37:52Z"
   },
   {
    "tier": "A",
@@ -28900,18 +28888,6 @@
    "source": "speedyapply",
    "url": "https://priceline.wd1.myworkdayjobs.com/en-US/priceline-collegehiring/job/New-York/Software-Engineering---Web-Javascript--Northeastern-Co-op-_R5818",
    "first_seen": "2026-09-19T16:36:57Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
-   "company": "PricewaterhouseCoopers (PwC)",
-   "title": "State and Local Tax Intern - Salt - Data Engineering",
-   "location": "Houston, TX / Washington, DC / Dallas, TX / Rosemont, IL / Chicago, IL / NYC",
-   "season": "Summer 2027",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://pwc.wd3.myworkdayjobs.com/en-US/US_Entry_Level_Careers/job/IL-Rosemont/State-and-Local-Tax--SALT----Data-Engineering---Intern---Summer-2027_756411WD",
-   "first_seen": "2026-12-01T23:45:17Z"
   },
   {
    "tier": "B",
