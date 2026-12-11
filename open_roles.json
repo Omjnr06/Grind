@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-11T10:00:25Z",
+ "generated_at": "2026-12-11T10:15:18Z",
  "counts": {
-  "target": 569,
-  "relevant": 2603
+  "target": 571,
+  "relevant": 2602
  },
  "roles": [
   {
@@ -6427,6 +6427,18 @@
   },
   {
    "tier": "A",
+   "track": "pm",
+   "company": "TikTok",
+   "title": "Product Operations Project Intern - Search Model Data",
+   "location": "San Jose, CA",
+   "season": "Summer 2027",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://lifeattiktok.com/search/7715241627905100037",
+   "first_seen": "2026-12-05T00:15:17Z"
+  },
+  {
+   "tier": "A",
    "track": "swe",
    "company": "TikTok",
    "title": "Machine Learning Engineer Project Intern - Global Monetization Product and Technology",
@@ -6748,6 +6760,18 @@
    "source": "simplify",
    "url": "https://lifeattiktok.com/search/7706422460086159669",
    "first_seen": "2026-11-11T03:15:16Z"
+  },
+  {
+   "tier": "A",
+   "track": "swe",
+   "company": "TikTok",
+   "title": "Software Engineer Intern - Recommendation Architecture - Feeds Infrastructure - 2027 Fall",
+   "location": "Seattle, WA",
+   "season": "",
+   "sponsorship": "",
+   "source": "speedyapply",
+   "url": "https://lifeattiktok.com/search/7674029284224092421",
+   "first_seen": "2026-08-20T13:25:29Z"
   },
   {
    "tier": "A",
@@ -9856,18 +9880,6 @@
    "source": "vanshb03",
    "url": "https://go.vansh.nyc/1pk",
    "first_seen": "2026-11-10T03:30:10Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
-   "company": "ASML",
-   "title": "AI Engineer Co-op Intern",
-   "location": "San Jose, CA",
-   "season": "",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://asml.wd3.myworkdayjobs.com/asmlext1/job/San-Jose-CA-USA/Internship-Co-Op--AI-Engineer_J-00358477",
-   "first_seen": "2026-11-28T01:45:15Z"
   },
   {
    "tier": "B",
@@ -13846,7 +13858,7 @@
    "track": "swe",
    "company": "Clyde Companies",
    "title": "Application Development Intern",
-   "location": "Sunnyvale, CA",
+   "location": "San Francisco, CA / San Jose, CA",
    "season": "Summer",
    "sponsorship": "Other",
    "source": "vanshb03",
