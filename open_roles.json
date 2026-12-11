@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-11T23:30:31Z",
+ "generated_at": "2026-12-11T23:45:18Z",
  "counts": {
   "target": 571,
-  "relevant": 2598
+  "relevant": 2604
  },
  "roles": [
   {
@@ -3172,18 +3172,6 @@
    "source": "simplify",
    "url": "https://www.metacareers.com/jobs/2439439363131036",
    "first_seen": "2026-11-05T08:43:29Z"
-  },
-  {
-   "tier": "A",
-   "track": "swe",
-   "company": "Meta",
-   "title": "Embodied AI Intern - Advanced Manufacturing",
-   "location": "Seattle, WA",
-   "season": "",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://www.metacareers.com/jobs/1788979895518004",
-   "first_seen": "2026-12-07T23:45:23Z"
   },
   {
    "tier": "A",
@@ -6472,6 +6460,18 @@
    "source": "simplify",
    "url": "https://lifeattiktok.com/search/7717552744619428101",
    "first_seen": "2026-12-11T08:45:18Z"
+  },
+  {
+   "tier": "A",
+   "track": "pm",
+   "company": "TikTok",
+   "title": "AI Product Manager Intern",
+   "location": "San Jose, CA",
+   "season": "Summer 2027",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://lifeattiktok.com/search/7717548092419442949",
+   "first_seen": "2026-12-11T23:45:18Z"
   },
   {
    "tier": "A",
@@ -13929,6 +13929,18 @@
    "tier": "B",
    "track": "swe",
    "company": "CME Group",
+   "title": "Applied AI Research Intern",
+   "location": "Chicago, IL",
+   "season": "Summer 2027, Fall 2027, Spring 2028",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://cmegroup.wd1.myworkdayjobs.com/en-US/cme_careers/job/Chicago---20-S-Wacker/Applied-AI-Research-Internship---Year-Round_35121",
+   "first_seen": "2026-12-11T23:45:18Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "CME Group",
    "title": "Quantitative Data & AI Analytics Intern",
    "location": "NYC",
    "season": "",
@@ -17812,6 +17824,42 @@
    "source": "simplify",
    "url": "https://roche.wd3.myworkdayjobs.com/ROG-A2O-GENE/job/South-San-Francisco/XMLNAME-2027-Summer-and-Fall-Intern---Scientific-Reasoning---Agents--Prescient-Design_202612-131027",
    "first_seen": "2026-12-11T16:15:19Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Genentech",
+   "title": "Generative AI & Scientific Reasoning Intern - AI for Biology Translation - Aibt",
+   "location": "South SF",
+   "season": "Summer 2027",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://roche.wd3.myworkdayjobs.com/ROG-A2O-GENE/job/South-San-Francisco/XMLNAME-2027-Summer-Intern---Generative-AI---Scientific-Reasoning---AI-for-Biology-Translation--AIBT-_202612-131185",
+   "first_seen": "2026-12-11T23:45:18Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Genentech",
+   "title": "Technical Development Intern - Pharma - Engineering and Computer Science Focus",
+   "location": "South SF",
+   "season": "Summer 2027",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://roche.wd3.myworkdayjobs.com/ROG-A2O-GENE/job/South-San-Francisco/XMLNAME-2027-Fall-Intern---Pharma-Technical-Development---Engineering-and-Computer-Science-Focus_202612-131522",
+   "first_seen": "2026-12-11T23:45:18Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Genentech",
+   "title": "2027 Summer Intern - AIBT",
+   "location": "South SF",
+   "season": "Summer 2027",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://roche.wd3.myworkdayjobs.com/ROG-A2O-GENE/job/South-San-Francisco/XMLNAME-2027-Summer-Intern---AIBT_202612-131320",
+   "first_seen": "2026-12-11T23:45:18Z"
   },
   {
    "tier": "B",
@@ -23108,6 +23156,18 @@
   {
    "tier": "B",
    "track": "swe",
+   "company": "Lawrence Berkeley National Laboratory",
+   "title": "Environmental Data Management Student Assistant Intern",
+   "location": "Berkeley, CA",
+   "season": "Winter 2027",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://lbl.taleo.net/careersection/5/jobdetail.ftl?job=107993",
+   "first_seen": "2026-12-11T23:45:18Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
    "company": "LAXIR",
    "title": "Junior Full-Stack Engineer Intern",
    "location": "Remote / United States",
@@ -24508,6 +24568,18 @@
    "source": "vanshb03",
    "url": "https://go.vansh.nyc/gm",
    "first_seen": "2026-10-25T11:51:52Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Mastercard",
+   "title": "Software Engineer Intern",
+   "location": "Toronto, ON, Canada",
+   "season": "Summer 2027",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://mastercard.wd1.myworkdayjobs.com/Campus/job/Toronto-Canada/Software-Engineer-Intern--Summer-2027---Toronto--Canada_R-287619",
+   "first_seen": "2026-12-11T23:45:18Z"
   },
   {
    "tier": "B",
@@ -31989,18 +32061,6 @@
    "tier": "B",
    "track": "swe",
    "company": "Samsung Semiconductor",
-   "title": "Systems Software Engineering Intern",
-   "location": "San Jose, CA",
-   "season": "Summer",
-   "sponsorship": "Other",
-   "source": "vanshb03",
-   "url": "https://go.vansh.nyc/17G",
-   "first_seen": "2026-11-01T13:46:06Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
-   "company": "Samsung Semiconductor",
    "title": "SSD Firmware Development Intern",
    "location": "San Jose, CA",
    "season": "Summer",
@@ -33820,6 +33880,18 @@
    "source": "simplify",
    "url": "https://synopsys.avature.net/careers/JobDetail/20005",
    "first_seen": "2026-12-08T00:45:17Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Synopsys",
+   "title": "Agentic AI Intern",
+   "location": "Sunnyvale, CA",
+   "season": "Summer 2027",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://synopsys.avature.net/careers/JobDetail/20082",
+   "first_seen": "2026-12-11T23:45:18Z"
   },
   {
    "tier": "B",
