@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-11T16:00:33Z",
+ "generated_at": "2026-12-11T16:15:19Z",
  "counts": {
-  "target": 570,
-  "relevant": 2602
+  "target": 571,
+  "relevant": 2608
  },
  "roles": [
   {
@@ -5505,6 +5505,18 @@
    "tier": "A",
    "track": "swe",
    "company": "TikTok",
+   "title": "Research Scientist Intern - TikTok Search / Generative AI - LLM",
+   "location": "San Jose, CA",
+   "season": "Summer 2027",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://lifeattiktok.com/search/7629250876813642037",
+   "first_seen": "2026-10-26T18:56:03Z"
+  },
+  {
+   "tier": "A",
+   "track": "swe",
+   "company": "TikTok",
    "title": "Research Scientist Intern - Foundations & Intelligence Service",
    "location": "San Jose, CA",
    "season": "Summer 2027",
@@ -7672,6 +7684,30 @@
    "source": "vanshb03",
    "url": "https://go.vansh.nyc/1kc",
    "first_seen": "2026-11-06T17:01:11Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Alayacare",
+   "title": "Fullstack Developer Intern",
+   "location": "Montreal, Canada",
+   "season": "Summer",
+   "sponsorship": "Other",
+   "source": "vanshb03",
+   "url": "https://go.vansh.nyc/1Yd",
+   "first_seen": "2026-12-11T16:15:19Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Alayacare",
+   "title": "Fullstack Developer Intern",
+   "location": "Montreal, QC, Canada",
+   "season": "Summer 2027",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://alayacare.com/open-positions?gh_jid=8982651002",
+   "first_seen": "2026-08-07T13:47:34Z"
   },
   {
    "tier": "B",
@@ -16592,18 +16628,6 @@
   {
    "tier": "B",
    "track": "swe",
-   "company": "EUNA Solutions",
-   "title": "Associate AI-Enablement Developer Co-op",
-   "location": "Oakville, ON, Canada",
-   "season": "Winter 2027",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://euna.bamboohr.com/careers/822/",
-   "first_seen": "2026-11-20T00:15:18Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
    "company": "european tech recruit",
    "title": "open to graduates - software research engineer (paye) - retrieval and agent intelligence - software development / llm / ai agents / rag / python",
    "location": "edinburgh, scotland, united kingdom",
@@ -17188,18 +17212,6 @@
    "source": "zshah101",
    "url": "https://ats.rippling.com/forterra/jobs/988bc637-2b57-4e15-b594-b2bb4b545395",
    "first_seen": "2026-11-17T00:15:19Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
-   "company": "Fortrea",
-   "title": "AIML Rapid Development Studio Intern",
-   "location": "Remote in USA",
-   "season": "Summer 2027",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://fortrea.wd1.myworkdayjobs.com/Fortrea/job/Durham/AIML-Rapid-Development-Studio-Internship_266655",
-   "first_seen": "2026-11-10T03:30:10Z"
   },
   {
    "tier": "B",
@@ -17816,6 +17828,18 @@
   {
    "tier": "B",
    "track": "swe",
+   "company": "Genentech",
+   "title": "Scientific Reasoning & Agents Intern",
+   "location": "South SF",
+   "season": "Summer 2027, Fall 2027",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://roche.wd3.myworkdayjobs.com/ROG-A2O-GENE/job/South-San-Francisco/XMLNAME-2027-Summer-and-Fall-Intern---Scientific-Reasoning---Agents--Prescient-Design_202612-131027",
+   "first_seen": "2026-12-11T16:15:19Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
    "company": "General Dynamics Information Technology",
    "title": "Systems Engineer Intern",
    "location": "Redmond, WA",
@@ -18220,6 +18244,18 @@
    "source": "simplify",
    "url": "https://jobs.ashbyhq.com/geniusai/06198681-5c9d-40fa-aa68-ac92b65227c4/application?embed=true",
    "first_seen": "2026-10-30T00:55:22Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Genius Sports",
+   "title": "Engineering Intern",
+   "location": "NYC",
+   "season": "Summer 2027",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://boards.greenhouse.io/geniussports/jobs/7988854003",
+   "first_seen": "2026-12-11T16:15:19Z"
   },
   {
    "tier": "B",
@@ -20392,6 +20428,54 @@
    "source": "simplify",
    "url": "https://huaweicanada.recruitee.com/o/intern-engineer-ai",
    "first_seen": "2026-11-13T03:15:16Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Huawei",
+   "title": "Engineer Intern - ML Infrastructure",
+   "location": "Waterloo, ON, Canada",
+   "season": "",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://huaweicanada.recruitee.com/o/intern-engineer-ml-infrastructure",
+   "first_seen": "2026-12-11T16:15:19Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Huawei",
+   "title": "Engineer Intern - Inference Runtime",
+   "location": "Waterloo, ON, Canada",
+   "season": "",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://huaweicanada.recruitee.com/o/intern-engineer-inference-runtime",
+   "first_seen": "2026-12-11T16:15:19Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Huawei",
+   "title": "Engineer Intern - GPU Performance",
+   "location": "Waterloo, ON, Canada",
+   "season": "",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://huaweicanada.recruitee.com/o/intern-engineer-gpu-performance",
+   "first_seen": "2026-12-11T16:15:19Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Huawei",
+   "title": "Engineer Intern - AI Evaluation",
+   "location": "Waterloo, ON, Canada",
+   "season": "",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://huaweicanada.recruitee.com/o/intern-engineer-ai-evaluation",
+   "first_seen": "2026-12-11T16:15:19Z"
   },
   {
    "tier": "B",
@@ -25358,7 +25442,7 @@
    "season": "Spring 2027",
    "sponsorship": "Other",
    "source": "simplify",
-   "url": "https://recruiting2.ultipro.com/MIL1017/JobBoard/f54234e9-dfde-b183-fd20-4fbdb19cba7a/OpportunityDetail?opportunityId=4f353716-eb67-4f11-a274-efee2100be07",
+   "url": "https://recruiting2.ultipro.com/MIL1017/JobBoard/f54234e9-dfde-b183-fd20-4fbdb19cba7a/OpportunityDetail?opportunityId=d159c041-eb0e-4505-913f-aa006818d620",
    "first_seen": "2026-11-21T00:15:23Z"
   },
   {
