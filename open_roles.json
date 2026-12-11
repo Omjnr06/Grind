@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-11T19:00:25Z",
+ "generated_at": "2026-12-11T19:15:17Z",
  "counts": {
   "target": 573,
-  "relevant": 2602
+  "relevant": 2600
  },
  "roles": [
   {
@@ -7100,18 +7100,6 @@
   {
    "tier": "B",
    "track": "swe",
-   "company": "Absci",
-   "title": "AI Research Intern - Antibody Design",
-   "location": "NYC",
-   "season": "Summer 2027",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://jobs.ashbyhq.com/absci/aa2f2821-3aac-473f-8a69-bc29aef8c4f7/application?embed=true",
-   "first_seen": "2026-12-09T00:15:16Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
    "company": "Abundant",
    "title": "Research Intern Fellow",
    "location": "San Francisco, CA",
@@ -13540,6 +13528,18 @@
    "source": "vanshb03",
    "url": "https://go.vansh.nyc/1jw",
    "first_seen": "2026-11-06T02:41:14Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Cintas",
+   "title": "IT OT Software Engineer Intern",
+   "location": "New York, NY / Winston-Salem, NC",
+   "season": "Summer",
+   "sponsorship": "Other",
+   "source": "vanshb03",
+   "url": "https://go.vansh.nyc/1yj",
+   "first_seen": "2026-11-13T00:15:16Z"
   },
   {
    "tier": "B",
@@ -22540,18 +22540,6 @@
    "source": "simplify",
    "url": "https://jobs.keysight.com/jobs/54848?icims=1",
    "first_seen": "2026-10-19T01:11:35Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
-   "company": "Keysight Technologies",
-   "title": "Engineering Software Developer Intern",
-   "location": "Austin, TX / Raleigh, NC",
-   "season": "Summer",
-   "sponsorship": "Other",
-   "source": "vanshb03",
-   "url": "https://go.vansh.nyc/Rg",
-   "first_seen": "2026-10-26T18:56:03Z"
   },
   {
    "tier": "B",
@@ -33568,18 +33556,6 @@
    "source": "vanshb03",
    "url": "https://go.vansh.nyc/1nJ",
    "first_seen": "2026-11-09T10:36:56Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
-   "company": "STV",
-   "title": "Data Analyst Intern",
-   "location": "SF",
-   "season": "Spring 2027",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://stvinc.wd5.myworkdayjobs.com/stv/job/Montgomery-Street-San-Francisco-California/Data-Analyst-Intern---Spring-2027_JR6607-1",
-   "first_seen": "2026-12-08T00:15:17Z"
   },
   {
    "tier": "B",
