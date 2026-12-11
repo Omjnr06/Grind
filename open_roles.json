@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-11T00:30:32Z",
+ "generated_at": "2026-12-11T00:45:19Z",
  "counts": {
   "target": 573,
-  "relevant": 2582
+  "relevant": 2595
  },
  "roles": [
   {
@@ -17408,6 +17408,18 @@
   {
    "tier": "B",
    "track": "swe",
+   "company": "Galaxy",
+   "title": "Risk Intern",
+   "location": "NYC",
+   "season": "Summer 2027",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://job-boards.greenhouse.io/galaxydigitalservices/jobs/6250062004",
+   "first_seen": "2026-12-11T00:45:19Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
    "company": "Garmin",
    "title": "IT DevOps Administrator Intern",
    "location": "Austin, TX / San Jose, CA",
@@ -17685,6 +17697,30 @@
    "tier": "B",
    "track": "swe",
    "company": "Genentech",
+   "title": "Agentic AI Intern - AI for Drug Discovery",
+   "location": "NYC",
+   "season": "Summer 2027",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://roche.wd3.myworkdayjobs.com/ROG-A2O-GENE/job/New-York/XMLNAME-2027-Summer-Intern---Agentic-AI---AI-for-Drug-Discovery_202612-131324",
+   "first_seen": "2026-12-11T00:45:19Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Genentech",
+   "title": "AI for Drug Discovery Intern",
+   "location": "NYC",
+   "season": "Summer 2027",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://roche.wd3.myworkdayjobs.com/ROG-A2O-GENE/job/New-York-City/XMLNAME-2027-Summer-Intern---AI-for-Drug-Discovery_202612-131160",
+   "first_seen": "2026-12-11T00:45:19Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Genentech",
    "title": "2027 Fall Intern - Multiple Teams",
    "location": "South SF",
    "season": "Summer 2027",
@@ -17692,6 +17728,30 @@
    "source": "simplify",
    "url": "https://roche.wd3.myworkdayjobs.com/ROG-A2O-GENE/job/South-San-Francisco/XMLNAME-2027-Fall-Intern---Pharmaceutical-Technical-Development---Analytical-Development---Digital-Sciences_202612-131225",
    "first_seen": "2026-12-09T23:45:17Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Genentech",
+   "title": "Clinical AI Intern - AI for Biology & Translation - AIBT",
+   "location": "South SF",
+   "season": "Summer 2027",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://roche.wd3.myworkdayjobs.com/ROG-A2O-GENE/job/South-San-Francisco/XMLNAME-2027-Summer-Intern---Clinical-AI---AI-for-Biology---Translation--AIBT-_202612-131156",
+   "first_seen": "2026-12-11T00:45:19Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Genentech",
+   "title": "2027 Summer Intern - Multimodal AI - Lab Automation",
+   "location": "South SF",
+   "season": "Summer 2027",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://roche.wd3.myworkdayjobs.com/ROG-A2O-GENE/job/South-San-Francisco/XMLNAME-2027-Summer-Intern---Multimodal-AI---Lab-Automation_202612-130830",
+   "first_seen": "2026-12-11T00:45:19Z"
   },
   {
    "tier": "B",
@@ -21136,6 +21196,18 @@
    "source": "vanshb03",
    "url": "https://go.vansh.nyc/1k6",
    "first_seen": "2026-11-06T17:01:11Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Intermountain Healthcare",
+   "title": "AI/ML Engineer Intern",
+   "location": "Toronto, Canada",
+   "season": "Summer",
+   "sponsorship": "Other",
+   "source": "vanshb03",
+   "url": "https://go.vansh.nyc/1xt",
+   "first_seen": "2026-11-12T20:00:24Z"
   },
   {
    "tier": "B",
@@ -28989,6 +29061,18 @@
    "tier": "B",
    "track": "swe",
    "company": "Proofpoint",
+   "title": "AI Integration Intern",
+   "location": "Toronto, ON, Canada",
+   "season": "Summer 2027",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://proofpoint.wd5.myworkdayjobs.com/proofpointcareers/job/Toronto-Canada/AI-Integration-Intern_R15131",
+   "first_seen": "2026-12-11T00:45:19Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Proofpoint",
    "title": "Software Engineer Intern",
    "location": "Toronto, ON, Canada / Pittsburgh, PA / Draper, UT",
    "season": "Summer 2027",
@@ -31101,6 +31185,18 @@
    "tier": "B",
    "track": "swe",
    "company": "Royal Bank of Canada",
+   "title": "Software Developer Co-op",
+   "location": "Montreal, QC, Canada / Toronto, ON, Canada / Calgary, AB, Canada / Vancouver, BC, Canada / Halifax Regional Municipality, NS, Canada",
+   "season": "Summer 2027",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://rbc.wd3.myworkdayjobs.com/ExternalPrivatePostingStudents/job/TORONTO-Ontario-Canada/XMLNAME-2027-Summer-Student-Opportunities-Technology---Operations---Software-Developer--8-Months_R-0000194627",
+   "first_seen": "2026-12-11T00:45:19Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Royal Bank of Canada",
    "title": "AI Engineer Co-op, Capital Markets, Global Equities",
    "location": "Toronto, Canada",
    "season": "Summer",
@@ -31137,6 +31233,42 @@
    "tier": "B",
    "track": "swe",
    "company": "Royal Bank of Canada",
+   "title": "Technology & Operations Co-op - Technical Systems Analyst",
+   "location": "Toronto, ON, Canada",
+   "season": "Summer 2027",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://rbc.wd3.myworkdayjobs.com/ExternalPrivatePostingStudents/job/TORONTO-Ontario-Canada/XMLNAME-2027-Summer-Student-Opportunities-Technology---Operations---Technical-Systems-Analyst--8-12-Months_R-0000194814",
+   "first_seen": "2026-12-11T00:45:19Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Royal Bank of Canada",
+   "title": "Software Developer Co-op",
+   "location": "Toronto, ON, Canada",
+   "season": "Summer 2027",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://rbc.wd3.myworkdayjobs.com/ExternalPrivatePostingStudents/job/TORONTO-Ontario-Canada/XMLNAME-2027-Summer-Student-Opportunities-RBC-Borealis---Software-Developer--4-8-Months_R-0000194849",
+   "first_seen": "2026-12-11T00:45:19Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Royal Bank of Canada",
+   "title": "Technology & Operations Intern",
+   "location": "Toronto, ON, Canada / Halifax Regional Municipality, NS, Canada",
+   "season": "Summer 2027",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://rbc.wd3.myworkdayjobs.com/ExternalPrivatePostingStudents/job/TORONTO-Ontario-Canada/XMLNAME-2027-Summer-Student-Opportunities-Technology---Operations---Data-Specialists--4-12-months_R-0000194764",
+   "first_seen": "2026-12-11T00:45:19Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Royal Bank of Canada",
    "title": "Wealth Management Technology/Developer Intern",
    "location": "Toronto, ON, Canada / Vancouver, BC, Canada",
    "season": "Summer 2027",
@@ -31144,6 +31276,30 @@
    "source": "simplify",
    "url": "https://rbc.wd3.myworkdayjobs.com/ExternalPrivatePostingStudents/job/TORONTO-Ontario-Canada/XMLNAME-2027-Wealth-Management--Summer-Technology-Developer--4-16-months-_R-0000194752",
    "first_seen": "2026-12-10T16:15:17Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Royal Bank of Canada",
+   "title": "Machine Learning Software Engineer Co-op",
+   "location": "Toronto, ON, Canada / Vancouver, BC, Canada",
+   "season": "Summer 2027",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://rbc.wd3.myworkdayjobs.com/ExternalPrivatePostingStudents/job/TORONTO-Ontario-Canada/XMLNAME-2027-Summer-Student-Opportunities-RBC-Borealis---Machine-Learning-Software-Engineer--4-8-Months_R-0000194837",
+   "first_seen": "2026-12-11T00:45:19Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Royal Bank of Canada",
+   "title": "Wealth Management Data Analyst Intern",
+   "location": "Toronto, ON, Canada / Vancouver, BC, Canada",
+   "season": "Summer 2027",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://rbc.wd3.myworkdayjobs.com/ExternalPrivatePostingStudents/job/TORONTO-Ontario-Canada/XMLNAME-2027-Wealth-Management-Summer-Data-Analyst--4-16-months-_R-0000194759",
+   "first_seen": "2026-12-11T00:45:19Z"
   },
   {
    "tier": "B",
