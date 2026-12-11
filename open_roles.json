@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-11T03:00:27Z",
+ "generated_at": "2026-12-11T03:15:17Z",
  "counts": {
-  "target": 573,
-  "relevant": 2595
+  "target": 572,
+  "relevant": 2596
  },
  "roles": [
   {
@@ -3111,18 +3111,6 @@
    "sponsorship": "Other",
    "source": "simplify",
    "url": "https://www.metacareers.com/jobs/2145755106044175",
-   "first_seen": "2026-12-03T23:45:25Z"
-  },
-  {
-   "tier": "A",
-   "track": "swe",
-   "company": "Meta",
-   "title": "Research Scientist Intern - Robotics Sim-to-Real Learning",
-   "location": "Redmond, WA",
-   "season": "",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://www.metacareers.com/jobs/2080894872740181",
    "first_seen": "2026-12-03T23:45:25Z"
   },
   {
@@ -11272,6 +11260,18 @@
    "source": "zshah101",
    "url": "https://job-boards.greenhouse.io/biohub/jobs/8400682",
    "first_seen": "2026-11-21T00:15:23Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "BioMarin",
+   "title": "Data Management Science Intern",
+   "location": "Remote in USA",
+   "season": "Summer 2027",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://jobs.jobvite.com/biomarin/job/oFHcBfwT?nl=1&nl=1&fr=false",
+   "first_seen": "2026-12-11T03:15:17Z"
   },
   {
    "tier": "B",
@@ -19456,6 +19456,18 @@
    "source": "simplify",
    "url": "https://hpe.wd5.myworkdayjobs.com/jobsathpe/job/Sunnyvale-California/AI-Engineering-Technical-Intern_1218702",
    "first_seen": "2026-11-28T02:15:16Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Hewlett Packard Enterprise",
+   "title": "Cloud Developer Intern",
+   "location": "Sunnyvale, CA",
+   "season": "",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://hpe.wd5.myworkdayjobs.com/jobsathpe/job/Sunnyvale-California-United-States-of-America/Cloud-Developer-Intern_1214074",
+   "first_seen": "2026-12-11T03:15:17Z"
   },
   {
    "tier": "B",
@@ -30543,18 +30555,6 @@
    "sponsorship": "Other",
    "source": "simplify",
    "url": "https://careers.rivian.com/jobs/33746?icims=1",
-   "first_seen": "2026-10-26T18:56:03Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
-   "company": "Rivian",
-   "title": "Software Engineer Intern Co-op - Applied AI",
-   "location": "Palo Alto, CA",
-   "season": "Spring 2027",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://careers.rivian.com/jobs/33984?icims=1",
    "first_seen": "2026-10-26T18:56:03Z"
   },
   {
