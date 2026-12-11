@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-11T18:30:22Z",
+ "generated_at": "2026-12-11T18:45:20Z",
  "counts": {
   "target": 573,
-  "relevant": 2605
+  "relevant": 2602
  },
  "roles": [
   {
@@ -64,18 +64,6 @@
    "source": "zshah101",
    "url": "https://www.amazon.jobs/en/jobs/10593521/software-development-engineer-intern-machine-learning-automated-reasoning-summer-2027",
    "first_seen": "2026-10-30T22:43:21Z"
-  },
-  {
-   "tier": "A",
-   "track": "swe",
-   "company": "Amazon",
-   "title": "Software Development Engineer Intern - Artificial General Intelligence (Summer 2027)",
-   "location": "Boston, MA / Seattle, WA / Bellevue, WA / Sunnyvale, CA",
-   "season": "Summer 2027",
-   "sponsorship": "unknown",
-   "source": "zshah101",
-   "url": "https://www.amazon.jobs/en/jobs/10606968/software-development-engineer-intern-artificial-general-intelligence-summer-2027",
-   "first_seen": "2026-11-23T23:45:15Z"
   },
   {
    "tier": "A",
@@ -796,6 +784,18 @@
    "source": "speedyapply",
    "url": "https://www.amazon.jobs/jobs/10606968/apply",
    "first_seen": "2026-11-24T22:15:17Z"
+  },
+  {
+   "tier": "A",
+   "track": "swe",
+   "company": "Amazon",
+   "title": "Software Development Engineer Intern - Artificial General Intelligence (Summer 2027)",
+   "location": "Sunnyvale, California, USA",
+   "season": "Summer 2027",
+   "sponsorship": "unknown",
+   "source": "zshah101",
+   "url": "https://www.amazon.jobs/en/jobs/10606968/software-development-engineer-intern-artificial-general-intelligence-summer-2027",
+   "first_seen": "2026-11-23T23:45:15Z"
   },
   {
    "tier": "A",
@@ -14284,18 +14284,6 @@
    "source": "vanshb03",
    "url": "https://go.vansh.nyc/1h2",
    "first_seen": "2026-11-04T21:37:26Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
-   "company": "Constellation Brands",
-   "title": "AI and Automation Engineering Intern",
-   "location": "Rochester, NY",
-   "season": "",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://cbrands.wd5.myworkdayjobs.com/en-US/CBI_External_Careers/job/Rochester-New-York/Intern--AI---Automation-Engineering_R-41655",
-   "first_seen": "2026-11-05T08:43:29Z"
   },
   {
    "tier": "B",
@@ -38116,30 +38104,6 @@
    "source": "simplify",
    "url": "https://jobs.lever.co/zoox/ba1f2937-abf0-4bde-86e9-e302202a6b0e/apply",
    "first_seen": "2026-10-26T18:56:03Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
-   "company": "Zynga",
-   "title": "Ad Research & Measurement Intern",
-   "location": "San Mateo, CA",
-   "season": "",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://job-boards.greenhouse.io/zyngaearlycareers/jobs/6266006004",
-   "first_seen": "2026-12-01T00:45:15Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
-   "company": "Zynga",
-   "title": "Technical Art Intern",
-   "location": "Toronto, ON, Canada",
-   "season": "",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://job-boards.greenhouse.io/zyngaearlycareers/jobs/6256039004",
-   "first_seen": "2026-12-01T00:45:15Z"
   }
  ]
 }
