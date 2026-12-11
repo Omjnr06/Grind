@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-11T20:30:21Z",
+ "generated_at": "2026-12-11T20:45:20Z",
  "counts": {
   "target": 572,
-  "relevant": 2600
+  "relevant": 2601
  },
  "roles": [
   {
@@ -15808,6 +15808,18 @@
    "source": "vanshb03",
    "url": "https://go.vansh.nyc/1eB",
    "first_seen": "2026-11-04T01:23:45Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "E2 Consulting Engineers",
+   "title": "Data Analyst Intern",
+   "location": "Remote / United States",
+   "season": "Summer",
+   "sponsorship": "Other",
+   "source": "vanshb03",
+   "url": "https://go.vansh.nyc/1yp",
+   "first_seen": "2026-11-13T01:15:17Z"
   },
   {
    "tier": "B",
