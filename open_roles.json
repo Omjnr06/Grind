@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-11T16:30:26Z",
+ "generated_at": "2026-12-11T16:45:19Z",
  "counts": {
-  "target": 571,
-  "relevant": 2608
+  "target": 573,
+  "relevant": 2609
  },
  "roles": [
   {
@@ -117,6 +117,18 @@
    "tier": "A",
    "track": "swe",
    "company": "Amazon",
+   "title": "Software Development Engineer Apprentice",
+   "location": "Cambridge, UK",
+   "season": "Fall 2027",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://amazon.jobs/en/jobs/10626784/software-development-engineer-apprentice-42-month-fixed-term-contract",
+   "first_seen": "2026-12-11T16:45:19Z"
+  },
+  {
+   "tier": "A",
+   "track": "swe",
+   "company": "Amazon",
    "title": "Software Development Engineer Intern, Annapurna Labs",
    "location": "Cupertino, CA",
    "season": "Summer",
@@ -172,6 +184,18 @@
    "source": "simplify",
    "url": "https://amazon.jobs/en/jobs/10598611/software-development-engineer-apprentice-48-month-fixed-term-contract",
    "first_seen": "2026-11-06T17:01:11Z"
+  },
+  {
+   "tier": "A",
+   "track": "swe",
+   "company": "Amazon",
+   "title": "Software Development Engineer Intern",
+   "location": "Edinburgh, UK",
+   "season": "Winter 2027, Spring 2027, Summer 2027, Fall 2027",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://amazon.jobs/en/jobs/10626930/2027-software-dev-engineer-intern-edinburgh",
+   "first_seen": "2026-12-11T16:45:19Z"
   },
   {
    "tier": "A",
@@ -26404,6 +26428,18 @@
    "source": "simplify",
    "url": "https://job-boards.greenhouse.io/nyisocoops/jobs/5236014007",
    "first_seen": "2026-10-29T02:50:53Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Newmark Group",
+   "title": "Real Estate Data Analyst Intern",
+   "location": "London, UK",
+   "season": "Spring 2027",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://hdow.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/250889",
+   "first_seen": "2026-12-11T16:45:19Z"
   },
   {
    "tier": "B",
