@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-11T12:15:19Z",
+ "generated_at": "2026-12-11T12:30:26Z",
  "counts": {
   "target": 571,
-  "relevant": 2603
+  "relevant": 2604
  },
  "roles": [
   {
@@ -10528,6 +10528,18 @@
    "source": "simplify",
    "url": "https://bmo.wd3.myworkdayjobs.com/Campus/job/New-York-NY-USA/Global-Markets-Technical-Summer-Analyst-2028-Internship---New-York_R260032926",
    "first_seen": "2026-12-01T00:15:17Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Bank of Montreal",
+   "title": "AI Developer Co-op",
+   "location": "Toronto, Canada",
+   "season": "Winter",
+   "sponsorship": "Other",
+   "source": "vanshb03",
+   "url": "https://go.vansh.nyc/1y4",
+   "first_seen": "2026-11-13T00:00:26Z"
   },
   {
    "tier": "B",
@@ -26637,18 +26649,6 @@
    "tier": "B",
    "track": "swe",
    "company": "North Atlantic Industries",
-   "title": "Embedded Software Engineer Intern",
-   "location": "Bohemia, NY",
-   "season": "Spring",
-   "sponsorship": "Other",
-   "source": "vanshb03",
-   "url": "https://go.vansh.nyc/1y5",
-   "first_seen": "2026-11-13T00:00:26Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
-   "company": "North Atlantic Industries",
    "title": "Full Stack Software Engineer Intern - Summer 2027",
    "location": "Bohemia, NY",
    "season": "Summer 2027",
@@ -26656,6 +26656,18 @@
    "source": "simplify",
    "url": "https://recruiting.paylocity.com/Recruiting/Jobs/Details/4501054",
    "first_seen": "2026-10-26T18:56:03Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "North Atlantic Industries",
+   "title": "Embedded Software Engineer Intern",
+   "location": "North Reading, MA",
+   "season": "Spring",
+   "sponsorship": "Other",
+   "source": "vanshb03",
+   "url": "https://go.vansh.nyc/1y5",
+   "first_seen": "2026-11-13T00:00:26Z"
   },
   {
    "tier": "B",
