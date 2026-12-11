@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-11T14:30:31Z",
+ "generated_at": "2026-12-11T14:45:18Z",
  "counts": {
   "target": 570,
-  "relevant": 2603
+  "relevant": 2602
  },
  "roles": [
   {
@@ -27880,18 +27880,6 @@
    "source": "simplify",
    "url": "https://jobs.smartrecruiters.com/PAConsulting/744000159817990",
    "first_seen": "2026-11-05T16:51:11Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
-   "company": "PA Consulting",
-   "title": "Digital Apprentice - Software Development",
-   "location": "London, UK",
-   "season": "Fall 2027",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://jobs.smartrecruiters.com/PAConsulting/744000166156579",
-   "first_seen": "2026-12-09T10:45:24Z"
   },
   {
    "tier": "B",
