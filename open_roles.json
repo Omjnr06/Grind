@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-11T11:30:24Z",
+ "generated_at": "2026-12-11T11:45:18Z",
  "counts": {
-  "target": 569,
-  "relevant": 2604
+  "target": 571,
+  "relevant": 2603
  },
  "roles": [
   {
@@ -5553,6 +5553,18 @@
    "tier": "A",
    "track": "swe",
    "company": "TikTok",
+   "title": "Machine Learning Scientist Intern - Recommendation",
+   "location": "San Jose, CA",
+   "season": "Summer 2027",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://lifeattiktok.com/search/7662657855099357493",
+   "first_seen": "2026-10-26T18:56:03Z"
+  },
+  {
+   "tier": "A",
+   "track": "swe",
+   "company": "TikTok",
    "title": "Machine Learning Engineer Intern",
    "location": "San Jose, CA",
    "season": "Summer 2027",
@@ -6381,6 +6393,18 @@
    "tier": "A",
    "track": "swe",
    "company": "TikTok",
+   "title": "AI Agent Research Engineer Project Intern - TikTok Generalized Arch",
+   "location": "San Jose, CA",
+   "season": "Winter 2027",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://lifeattiktok.com/search/7712474541516687621",
+   "first_seen": "2026-12-01T12:15:16Z"
+  },
+  {
+   "tier": "A",
+   "track": "swe",
+   "company": "TikTok",
    "title": "AI Agent Research Engineer Intern",
    "location": "San Jose, CA",
    "season": "Winter 2027",
@@ -6607,6 +6631,18 @@
   },
   {
    "tier": "A",
+   "track": "pm",
+   "company": "TikTok",
+   "title": "Product Operations Intern - TikTok Shop Apps and API",
+   "location": "Seattle, WA",
+   "season": "Summer 2027",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://lifeattiktok.com/search/7669705525866383621",
+   "first_seen": "2026-10-26T18:56:03Z"
+  },
+  {
+   "tier": "A",
    "track": "swe",
    "company": "TikTok",
    "title": "Software Engineer Intern - Recommendation Architecture - Feeds Infrastructure",
@@ -6621,24 +6657,24 @@
    "tier": "A",
    "track": "swe",
    "company": "TikTok",
-   "title": "Machine Learning Engineer Intern - E-Commerce Knowledge Graph",
+   "title": "Machine Learning Engineer Intern",
    "location": "Seattle, WA",
    "season": "Summer 2027",
    "sponsorship": "Other",
    "source": "simplify",
-   "url": "https://lifeattiktok.com/search/7676650607912601861",
+   "url": "https://lifeattiktok.com/search/7675847556668295429",
    "first_seen": "2026-10-26T18:56:03Z"
   },
   {
    "tier": "A",
    "track": "swe",
    "company": "TikTok",
-   "title": "Machine Learning Engineer Intern",
+   "title": "Machine Learning Engineer Intern - E-Commerce Knowledge Graph",
    "location": "Seattle, WA",
-   "season": "",
+   "season": "Summer 2027",
    "sponsorship": "Other",
    "source": "simplify",
-   "url": "https://lifeattiktok.com/search/7694045969844209973",
+   "url": "https://lifeattiktok.com/search/7676650607912601861",
    "first_seen": "2026-10-26T18:56:03Z"
   },
   {
@@ -6736,18 +6772,6 @@
    "source": "simplify",
    "url": "https://lifeattiktok.com/search/7706422460086159669",
    "first_seen": "2026-11-11T03:15:16Z"
-  },
-  {
-   "tier": "A",
-   "track": "swe",
-   "company": "TikTok",
-   "title": "Software Engineer Intern - Recommendation Architecture - Feeds Infrastructure - 2027 Fall",
-   "location": "Seattle, WA",
-   "season": "",
-   "sponsorship": "",
-   "source": "speedyapply",
-   "url": "https://lifeattiktok.com/search/7674029284224092421",
-   "first_seen": "2026-08-20T13:25:29Z"
   },
   {
    "tier": "A",
@@ -33856,18 +33880,6 @@
    "source": "vanshb03",
    "url": "https://go.vansh.nyc/1xq",
    "first_seen": "2026-11-12T20:00:24Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
-   "company": "T-Mobile",
-   "title": "Software Engineering AI & Data Intelligence Intern",
-   "location": "Bellevue, WA",
-   "season": "Summer 2027",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://tmobile.wd1.myworkdayjobs.com/External/job/Bellevue-Washington/Summer-2027-Software-Engineering--AI---Data-Intelligence-Internship_REQ384364",
-   "first_seen": "2026-12-05T00:45:20Z"
   },
   {
    "tier": "B",
