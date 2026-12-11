@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-11T22:30:22Z",
+ "generated_at": "2026-12-11T22:45:18Z",
  "counts": {
-  "target": 572,
-  "relevant": 2600
+  "target": 571,
+  "relevant": 2599
  },
  "roles": [
   {
@@ -6796,18 +6796,6 @@
    "source": "simplify",
    "url": "https://lifeattiktok.com/search/7715247750312544517",
    "first_seen": "2026-12-09T10:45:24Z"
-  },
-  {
-   "tier": "A",
-   "track": "swe",
-   "company": "Visa",
-   "title": "Software Engineer Intern",
-   "location": "Mountain View, CA",
-   "season": "Summer",
-   "sponsorship": "Does Not Offer Sponsorship",
-   "source": "vanshb03",
-   "url": "https://go.vansh.nyc/Vz",
-   "first_seen": "2026-10-27T13:09:29Z"
   },
   {
    "tier": "A",
@@ -30628,18 +30616,6 @@
    "source": "vanshb03",
    "url": "https://go.vansh.nyc/1ru",
    "first_seen": "2026-11-10T18:50:36Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
-   "company": "Rivian",
-   "title": "Software Engineer Co-op, Product Development Portal",
-   "location": "Palo Alto, CA",
-   "season": "Spring",
-   "sponsorship": "Other",
-   "source": "vanshb03",
-   "url": "https://go.vansh.nyc/Je",
-   "first_seen": "2026-10-26T18:56:03Z"
   },
   {
    "tier": "B",
