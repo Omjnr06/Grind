@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-11T11:15:19Z",
+ "generated_at": "2026-12-11T11:30:24Z",
  "counts": {
   "target": 569,
-  "relevant": 2603
+  "relevant": 2604
  },
  "roles": [
   {
@@ -10360,6 +10360,18 @@
    "source": "earlycareers_eu",
    "url": "https://www.linkedin.com/jobs/view/4471994808",
    "first_seen": "2026-10-19T13:03:50Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Austal USA",
+   "title": "Information Technology Intern",
+   "location": "Remote / Canada / Toronto, Canada",
+   "season": "Summer",
+   "sponsorship": "Other",
+   "source": "vanshb03",
+   "url": "https://go.vansh.nyc/1y0",
+   "first_seen": "2026-11-13T00:00:26Z"
   },
   {
    "tier": "B",
