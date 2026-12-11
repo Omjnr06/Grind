@@ -1,7 +1,7 @@
 {
- "generated_at": "2026-12-11T11:00:26Z",
+ "generated_at": "2026-12-11T11:15:19Z",
  "counts": {
-  "target": 571,
+  "target": 569,
   "relevant": 2603
  },
  "roles": [
@@ -5013,18 +5013,6 @@
    "tier": "A",
    "track": "swe",
    "company": "TikTok",
-   "title": "Software Engineer Intern, Intelligent Creation-Camera",
-   "location": "San Jose, CA",
-   "season": "Summer",
-   "sponsorship": "Other",
-   "source": "vanshb03",
-   "url": "https://go.vansh.nyc/62",
-   "first_seen": "2026-10-25T11:51:52Z"
-  },
-  {
-   "tier": "A",
-   "track": "swe",
-   "company": "TikTok",
    "title": "Software Engineer Intern, Transaction Platform",
    "location": "San Jose, CA",
    "season": "Summer",
@@ -5559,18 +5547,6 @@
    "sponsorship": "Other",
    "source": "simplify",
    "url": "https://lifeattiktok.com/search/7662653087863081221",
-   "first_seen": "2026-10-26T18:56:03Z"
-  },
-  {
-   "tier": "A",
-   "track": "swe",
-   "company": "TikTok",
-   "title": "Machine Learning Scientist Intern - Recommendation",
-   "location": "San Jose, CA",
-   "season": "Summer 2027",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://lifeattiktok.com/search/7662657855099357493",
    "first_seen": "2026-10-26T18:56:03Z"
   },
   {
