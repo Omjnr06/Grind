@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-11T15:30:26Z",
+ "generated_at": "2026-12-11T15:45:18Z",
  "counts": {
   "target": 570,
-  "relevant": 2600
+  "relevant": 2602
  },
  "roles": [
   {
@@ -19064,6 +19064,30 @@
   {
    "tier": "B",
    "track": "swe",
+   "company": "Haleon",
+   "title": "Supply Chain & Logistics Industrial Placement Intern",
+   "location": "Weybridge, UK",
+   "season": "Summer 2027",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://gsknch.wd3.myworkdayjobs.com/GSKCareers/job/Weybridge-St-Georges-Avenue/Supply-Chain---Logistics-Industrial-Placement_547606",
+   "first_seen": "2026-12-11T15:45:18Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Halliburton",
+   "title": "Geoscience Intern - AI - Machine Learning",
+   "location": "Abingdon, UK",
+   "season": "",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://jobs.halliburton.com/job/Abingdon-Geoscience-Internship-(AI,-Machine-Learning-)-OXF-OX14-4RW/1457910200/?ats=successfactors",
+   "first_seen": "2026-12-11T15:45:18Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
    "company": "Hammond Power Solutions",
    "title": "HRIS & Data Analytics Co-op",
    "location": "Guelph, ON, Canada",
@@ -21963,18 +21987,6 @@
    "sponsorship": "Other",
    "source": "simplify",
    "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210776860",
-   "first_seen": "2026-10-26T18:56:03Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
-   "company": "JP Morgan Chase",
-   "title": "Quantitative Research Intern - Risk and Treasury - Off-Cycle",
-   "location": "London, UK",
-   "season": "",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210776873",
    "first_seen": "2026-10-26T18:56:03Z"
   },
   {
@@ -25804,6 +25816,18 @@
    "source": "earlycareers_eu",
    "url": "https://www.linkedin.com/jobs/view/4462412131",
    "first_seen": "2026-09-18T00:58:31Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Motorola Solutions",
+   "title": "SES Support Operations Analyst Intern",
+   "location": "Rugby, UK",
+   "season": "Summer 2027",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Rugby-UK-ZUK107/SES-Support-Operations-Analyst----Intern-Placement-12-Months---Summer-27_R70829",
+   "first_seen": "2026-12-11T15:45:18Z"
   },
   {
    "tier": "B",
