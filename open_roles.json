@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-11T22:00:26Z",
+ "generated_at": "2026-12-11T22:15:17Z",
  "counts": {
   "target": 572,
-  "relevant": 2601
+  "relevant": 2600
  },
  "roles": [
   {
@@ -14419,6 +14419,18 @@
   },
   {
    "tier": "B",
+   "track": "swe",
+   "company": "CoStar Group",
+   "title": "Vision & Learning Intern",
+   "location": "Remote / United States",
+   "season": "Summer",
+   "sponsorship": "Other",
+   "source": "vanshb03",
+   "url": "https://go.vansh.nyc/1yq",
+   "first_seen": "2026-11-13T02:30:20Z"
+  },
+  {
+   "tier": "B",
    "track": "pm",
    "company": "CoStar Group",
    "title": "Associate Product Manager",
@@ -14800,18 +14812,6 @@
    "source": "vanshb03",
    "url": "https://go.vansh.nyc/1uo",
    "first_seen": "2026-11-11T06:30:21Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
-   "company": "Dandy",
-   "title": "Summer 2027 Internship - Software Engineering Intern",
-   "location": "USA - New York NY",
-   "season": "Summer 2027",
-   "sponsorship": "unknown",
-   "source": "zshah101",
-   "url": "https://jobs.ashbyhq.com/dandy/d43558e9-8e51-4980-b00d-39275063f099",
-   "first_seen": "2026-09-30T19:15:02Z"
   },
   {
    "tier": "B",
@@ -17584,30 +17584,6 @@
    "source": "vanshb03",
    "url": "https://go.vansh.nyc/1vc",
    "first_seen": "2026-11-11T21:15:21Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
-   "company": "GCM Grosvenor",
-   "title": "2027 Software Engineering Summer Intern",
-   "location": "Chicago, Illinois, United States",
-   "season": "Summer 2027",
-   "sponsorship": "unknown",
-   "source": "zshah101",
-   "url": "https://job-boards.greenhouse.io/gcmgrosvenor/jobs/8015792003",
-   "first_seen": "2026-10-09T20:05:16Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
-   "company": "GCM Grosvenor",
-   "title": "2027 Cybersecurity Summer Intern",
-   "location": "Chicago, Illinois, United States",
-   "season": "Summer 2027",
-   "sponsorship": "unknown",
-   "source": "zshah101",
-   "url": "https://job-boards.greenhouse.io/gcmgrosvenor/jobs/8035929003",
-   "first_seen": "2026-10-30T18:50:46Z"
   },
   {
    "tier": "B",
@@ -21194,7 +21170,7 @@
    "season": "Summer 2027",
    "sponsorship": "unknown",
    "source": "zshah101",
-   "url": "https://jobs.smartrecruiters.com/InfiniteQuant/744000142560129",
+   "url": "https://jobs.smartrecruiters.com/InfiniteQuant/744000144592181",
    "first_seen": "2026-08-07T03:37:21Z"
   },
   {
@@ -25965,18 +25941,6 @@
    "tier": "B",
    "track": "swe",
    "company": "Muon Space",
-   "title": "GNC Software Engineering Intern (Summer 2027)",
-   "location": "Mountain View, CA",
-   "season": "Summer 2027",
-   "sponsorship": "unknown",
-   "source": "zshah101",
-   "url": "https://job-boards.greenhouse.io/muonspace/jobs/5252680007",
-   "first_seen": "2026-09-30T07:28:58Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
-   "company": "Muon Space",
    "title": "Flight Software Engineering Intern (Summer 2027)",
    "location": "San Jose, CA",
    "season": "Summer 2027",
@@ -30405,6 +30369,18 @@
    "tier": "B",
    "track": "swe",
    "company": "Rescale",
+   "title": "Intern - Software Engineer, Agent Platform",
+   "location": "Remote (United States)",
+   "season": "Not stated",
+   "sponsorship": "unknown",
+   "source": "zshah101",
+   "url": "https://jobs.ashbyhq.com/rescale/e8cc3cce-efc0-4d25-82a1-da198842248f",
+   "first_seen": "2026-12-11T22:15:17Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Rescale",
    "title": "Agentic AI Solutions Intern",
    "location": "Remote in USA",
    "season": "Spring 2027",
@@ -33064,6 +33040,18 @@
    "source": "zshah101",
    "url": "https://job-boards.greenhouse.io/smartsheetjobads/jobs/8473930",
    "first_seen": "2026-12-10T23:45:17Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Smartsheet",
+   "title": "Software Engineering Internship - AI Experience Team",
+   "location": "Bellevue, WA, USA",
+   "season": "Summer 2027",
+   "sponsorship": "unknown",
+   "source": "zshah101",
+   "url": "https://job-boards.greenhouse.io/smartsheetjobads/jobs/8477285",
+   "first_seen": "2026-12-11T22:15:17Z"
   },
   {
    "tier": "B",
