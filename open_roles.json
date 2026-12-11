@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-11T03:30:25Z",
+ "generated_at": "2026-12-11T03:45:17Z",
  "counts": {
-  "target": 572,
-  "relevant": 2597
+  "target": 570,
+  "relevant": 2596
  },
  "roles": [
   {
@@ -3177,18 +3177,6 @@
    "tier": "A",
    "track": "swe",
    "company": "Meta",
-   "title": "Research Scientist Intern - Multiple Teams",
-   "location": "Seattle, WA / Bellevue, WA",
-   "season": "",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://www.metacareers.com/jobs/1105933535765181",
-   "first_seen": "2026-10-30T00:55:22Z"
-  },
-  {
-   "tier": "A",
-   "track": "swe",
-   "company": "Meta",
    "title": "Research Scientist Intern - AI Core Machine Learning",
    "location": "Seattle, WA / Bellevue, WA / Sunnyvale, CA",
    "season": "",
@@ -6111,18 +6099,6 @@
    "sponsorship": "Other",
    "source": "simplify",
    "url": "https://lifeattiktok.com/search/7673226686054107445",
-   "first_seen": "2026-10-26T18:56:03Z"
-  },
-  {
-   "tier": "A",
-   "track": "pm",
-   "company": "TikTok",
-   "title": "Product Manager Intern - Content and Services",
-   "location": "San Jose, CA",
-   "season": "Summer 2027",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://lifeattiktok.com/search/7673337777708550405",
    "first_seen": "2026-10-26T18:56:03Z"
   },
   {
@@ -14716,18 +14692,6 @@
    "source": "vanshb03",
    "url": "https://go.vansh.nyc/1uo",
    "first_seen": "2026-11-11T06:30:21Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
-   "company": "Dandy",
-   "title": "Software Engineering Intern",
-   "location": "NYC",
-   "season": "Summer 2027",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://jobs.ashbyhq.com/dandy/d43558e9-8e51-4980-b00d-39275063f099/application?embed=true",
-   "first_seen": "2026-10-26T18:56:03Z"
   },
   {
    "tier": "B",
