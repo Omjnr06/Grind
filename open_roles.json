@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-12T00:30:21Z",
+ "generated_at": "2026-12-12T00:45:16Z",
  "counts": {
   "target": 573,
-  "relevant": 2611
+  "relevant": 2613
  },
  "roles": [
   {
@@ -10401,18 +10401,6 @@
    "tier": "B",
    "track": "swe",
    "company": "Atoms",
-   "title": "Machine Learning/Artificial Intelligence Research Intern",
-   "location": "SF / Mountain View, CA",
-   "season": "",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://job-boards.greenhouse.io/atoms/jobs/8909102002",
-   "first_seen": "2026-10-26T18:56:03Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
-   "company": "Atoms",
    "title": "AI Research Intern",
    "location": "SF / Mountain View, CA",
    "season": "",
@@ -14347,18 +14335,6 @@
   },
   {
    "tier": "B",
-   "track": "pm",
-   "company": "Constellation Brands",
-   "title": "Marketing Technology & Digital Product Intern",
-   "location": "Rochester, NY / Chicago, IL",
-   "season": "",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://cbrands.wd5.myworkdayjobs.com/en-US/CBI_External_Careers/job/Rochester-New-York/Intern--Marketing-Technology---Digital-Product_R-41658",
-   "first_seen": "2026-11-05T08:43:29Z"
-  },
-  {
-   "tier": "B",
    "track": "swe",
    "company": "Constellation Brands",
    "title": "Data Governance Intern",
@@ -16483,18 +16459,6 @@
   },
   {
    "tier": "B",
-   "track": "pm",
-   "company": "Equitable Bank",
-   "title": "Product Management Intern - Digital Banking",
-   "location": "Toronto, ON, Canada",
-   "season": "Winter 2027",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://jobs.lever.co/eqbank/e4ed38f2-5de1-405f-a02d-c21f421bc7c1/apply",
-   "first_seen": "2026-11-05T08:43:29Z"
-  },
-  {
-   "tier": "B",
    "track": "swe",
    "company": "Ericsson",
    "title": "Cybersecurity Analyst Intern",
@@ -16660,6 +16624,18 @@
    "source": "simplify",
    "url": "https://job-boards.greenhouse.io/eulerity/jobs/4731948006",
    "first_seen": "2026-11-24T23:45:22Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Eulerity",
+   "title": "Web Development Engineer Intern",
+   "location": "NYC",
+   "season": "Winter 2027",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://job-boards.greenhouse.io/eulerity/jobs/4735861006",
+   "first_seen": "2026-12-12T00:45:16Z"
   },
   {
    "tier": "B",
@@ -19696,18 +19672,6 @@
    "source": "simplify",
    "url": "https://highmarkhealth.wd1.myworkdayjobs.com/highmark/job/PA-Working-at-Home---Pennsylvania/Summer-2027-Enterprise-Master-Data-Management-Analyst-Graduate-Intern_J289856",
    "first_seen": "2026-10-27T01:48:12Z"
-  },
-  {
-   "tier": "B",
-   "track": "pm",
-   "company": "Highmark Health",
-   "title": "Product Management and Development Intern",
-   "location": "New Mexico / Washington / Kansas / Pennsylvania / North Dakota / Oregon / Delaware / Iowa / California / Washington, DC / Vermont / Wyoming / Connecticut / Texas / Montana / Florida / New Hampshire / Nevada / South Carolina / South Dakota / Georgia / Arizona / Mississippi / Tennessee / Virginia / Arkansas / Minnesota / Colorado / Nebraska / Rhode Island / Utah / Kentucky / West Virginia / NYC / Maryland / Hawaii / Wisconsin / Maine / Massachusetts / North Carolina / Oklahoma / Missouri / Ohio / New Jersey / Indiana / Louisiana / Alaska / Michigan / Illinois / Alabama / Idaho",
-   "season": "Summer 2027",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://highmarkhealth.wd1.myworkdayjobs.com/highmark/job/PA-Working-at-Home---Pennsylvania/Summer-2027-Product-Management-and-Development-Intern_J287159",
-   "first_seen": "2026-11-28T01:45:15Z"
   },
   {
    "tier": "B",
@@ -23548,18 +23512,6 @@
    "source": "simplify",
    "url": "https://job-boards.greenhouse.io/lilasciences/jobs/4465059009",
    "first_seen": "2026-10-26T22:57:43Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
-   "company": "Lila Sciences",
-   "title": "Data Extraction Co-op",
-   "location": "Cambridge, MA / SF",
-   "season": "",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://job-boards.greenhouse.io/lilasciences/jobs/4469150009",
-   "first_seen": "2026-10-28T23:30:45Z"
   },
   {
    "tier": "B",
@@ -31387,6 +31339,18 @@
   },
   {
    "tier": "B",
+   "track": "pm",
+   "company": "Royal Bank of Canada",
+   "title": "Creditor Insurance Product Analyst Intern",
+   "location": "Mississauga, ON, Canada",
+   "season": "Summer 2027",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://rbc.wd3.myworkdayjobs.com/ExternalPrivatePostingStudents/job/MISSISSAUGA-Ontario-Canada/XMLNAME-2027-Creditor-Insurance--Summer-Product-Analyst--4-months-_R-0000194819",
+   "first_seen": "2026-12-12T00:45:16Z"
+  },
+  {
+   "tier": "B",
    "track": "swe",
    "company": "Royal Bank of Canada",
    "title": "Developer Intern",
@@ -31480,6 +31444,30 @@
    "source": "simplify",
    "url": "https://rbc.wd3.myworkdayjobs.com/ExternalPrivatePostingStudents/job/TORONTO-Ontario-Canada/XMLNAME-2027-Summer-Student-Opportunities-RBC-Borealis---Software-Developer--4-8-Months_R-0000194849",
    "first_seen": "2026-12-11T00:45:19Z"
+  },
+  {
+   "tier": "B",
+   "track": "pm",
+   "company": "Royal Bank of Canada",
+   "title": "Product Manager Intern - Product Delivery and Growth - Commercial Banking",
+   "location": "Toronto, ON, Canada",
+   "season": "Summer 2027",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://rbc.wd3.myworkdayjobs.com/ExternalPrivatePostingStudents/job/TORONTO-Ontario-Canada/Summer-2027-Student---Product-Delivery-and-Growth--Commercial-Banking_R-0000195028",
+   "first_seen": "2026-12-12T00:45:16Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Royal Bank of Canada",
+   "title": "Data Analyst Intern - Commercial Banking",
+   "location": "Toronto, ON, Canada",
+   "season": "Summer 2027",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://rbc.wd3.myworkdayjobs.com/ExternalPrivatePostingStudents/job/TORONTO-Ontario-Canada/Summer-2027-Student---Data-Analyst--Commercial-Banking_R-0000195011",
+   "first_seen": "2026-12-12T00:45:16Z"
   },
   {
    "tier": "B",
@@ -35032,6 +35020,42 @@
    "source": "vanshb03",
    "url": "https://go.vansh.nyc/1Y8",
    "first_seen": "2026-12-11T13:15:19Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "The Clearing House",
+   "title": "Data & AI Intern",
+   "location": "Winston-Salem, NC / NYC",
+   "season": "Summer 2027",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://theclearinghouse.wd108.myworkdayjobs.com/TheClearingHouse/job/New-York---Lower-Manhattan/Intern--Data---AI_JR100251",
+   "first_seen": "2026-12-12T00:45:16Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "The Clearing House",
+   "title": "Real-Time Payments Intern",
+   "location": "Winston-Salem, NC / NYC",
+   "season": "Summer 2027",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://theclearinghouse.wd108.myworkdayjobs.com/TheClearingHouse/job/North-Carolina---Winston-Salem-Office/Intern--RTP-Tech_JR100259",
+   "first_seen": "2026-12-12T00:45:16Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "The Clearing House",
+   "title": "Chips Tech Intern",
+   "location": "Winston-Salem, NC / NYC",
+   "season": "Summer 2027",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://theclearinghouse.wd108.myworkdayjobs.com/TheClearingHouse/job/New-York---Lower-Manhattan/Intern--CHIPs-Tech_JR100252",
+   "first_seen": "2026-12-12T00:45:16Z"
   },
   {
    "tier": "B",
