@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-12T08:00:26Z",
+ "generated_at": "2026-12-12T08:15:25Z",
  "counts": {
   "target": 569,
-  "relevant": 2605
+  "relevant": 2606
  },
  "roles": [
   {
@@ -35236,6 +35236,18 @@
    "source": "zshah101",
    "url": "https://thrivent.wd5.myworkdayjobs.com/privateexternal/job/Remote-Minnesota/Associate-Software-Engineer---Sophomore-Intern-Summer-2027_REQ-48457-2",
    "first_seen": "2026-10-26T22:57:43Z"
+  },
+  {
+   "tier": "B",
+   "track": "pm",
+   "company": "Tiffany & Co.",
+   "title": "Digital Product Analytics Intern",
+   "location": "NYC",
+   "season": "",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://eljs.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/64207",
+   "first_seen": "2026-12-12T08:15:25Z"
   },
   {
    "tier": "B",
