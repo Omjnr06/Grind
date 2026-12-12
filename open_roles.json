@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-12T21:15:17Z",
+ "generated_at": "2026-12-12T21:30:20Z",
  "counts": {
   "target": 568,
-  "relevant": 2602
+  "relevant": 2603
  },
  "roles": [
   {
@@ -10324,6 +10324,18 @@
    "source": "earlycareers_eu",
    "url": "https://www.linkedin.com/jobs/view/4471994808",
    "first_seen": "2026-10-19T13:03:50Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Aurora Innovation",
+   "title": "Software Engineer Intern, Vehicle Platforms",
+   "location": "Mountain View, CA",
+   "season": "Summer",
+   "sponsorship": "Other",
+   "source": "vanshb03",
+   "url": "https://go.vansh.nyc/1yu",
+   "first_seen": "2026-11-13T06:15:17Z"
   },
   {
    "tier": "B",
