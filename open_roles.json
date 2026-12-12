@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-12T01:30:21Z",
+ "generated_at": "2026-12-12T01:45:18Z",
  "counts": {
-  "target": 572,
-  "relevant": 2613
+  "target": 569,
+  "relevant": 2612
  },
  "roles": [
   {
@@ -4183,30 +4183,6 @@
   },
   {
    "tier": "A",
-   "track": "swe",
-   "company": "Tesla",
-   "title": "Data Engineer Intern - Data Engineer - Applications Engineering",
-   "location": "Fremont, CA",
-   "season": "Spring 2027",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://www.tesla.com/careers/search/job/285179",
-   "first_seen": "2026-10-26T18:56:03Z"
-  },
-  {
-   "tier": "A",
-   "track": "swe",
-   "company": "Tesla",
-   "title": "Data Engineer Intern - Data Engineering & Business Intelligence",
-   "location": "Fremont, CA",
-   "season": "Spring 2027",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://www.tesla.com/careers/search/job/285291",
-   "first_seen": "2026-10-26T18:56:03Z"
-  },
-  {
-   "tier": "A",
    "track": "pm",
    "company": "Tesla",
    "title": "Internship - Product Management - Megapack Services - Winter/Spring 2027",
@@ -4623,18 +4599,6 @@
    "sponsorship": "Other",
    "source": "simplify",
    "url": "https://www.tesla.com/careers/search/job/283156",
-   "first_seen": "2026-10-26T18:56:03Z"
-  },
-  {
-   "tier": "A",
-   "track": "swe",
-   "company": "Tesla",
-   "title": "Internship - Software Integration Engineer - Factory Firmware Team - Winter/Spring 2027",
-   "location": "Palo Alto, CA",
-   "season": "Winter 2027, Spring 2027",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://www.tesla.com/careers/search/job/283447",
    "first_seen": "2026-10-26T18:56:03Z"
   },
   {
@@ -34384,18 +34348,6 @@
    "source": "simplify",
    "url": "https://tencent.wd1.myworkdayjobs.com/Tencent_Careers/job/US-California-Palo-Alto/Hunyuan-Multimodal-Algorithm-Researcher-Intern-Omni-Modal---_R107051",
    "first_seen": "2026-10-31T13:53:54Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
-   "company": "Tencent",
-   "title": "Large Model Algorithm Researcher Intern",
-   "location": "Palo Alto, CA",
-   "season": "",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://tencent.wd1.myworkdayjobs.com/Tencent_Careers/job/US-California-Palo-Alto/Large-Model-Algorithm-Researcher-Intern_R108458-1",
-   "first_seen": "2026-12-05T02:45:18Z"
   },
   {
    "tier": "B",
