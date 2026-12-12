@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-12T23:30:21Z",
+ "generated_at": "2026-12-12T23:42:44Z",
  "counts": {
   "target": 568,
-  "relevant": 2603
+  "relevant": 2604
  },
  "roles": [
   {
@@ -34396,6 +34396,18 @@
    "source": "simplify",
    "url": "https://jobs.ashbyhq.com/terranova/b6ce03c4-07b6-45e1-94e9-24b3ec17d942/application?embed=true",
    "first_seen": "2026-11-17T10:15:22Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Terranova",
+   "title": "Controls/Robotics Intern",
+   "location": "Berkeley, CA",
+   "season": "Summer 2027",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://jobs.ashbyhq.com/terranova/f4c1bbd8-da21-43a5-918f-bd25aa841656/application?embed=true",
+   "first_seen": "2026-12-12T23:42:44Z"
   },
   {
    "tier": "B",
