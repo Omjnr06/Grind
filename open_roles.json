@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-12T10:30:20Z",
+ "generated_at": "2026-12-12T10:45:17Z",
  "counts": {
   "target": 569,
-  "relevant": 2606
+  "relevant": 2605
  },
  "roles": [
   {
@@ -16576,18 +16576,6 @@
    "source": "earlycareers_eu",
    "url": "https://www.linkedin.com/jobs/view/4475566165",
    "first_seen": "2026-10-19T13:03:50Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
-   "company": "Evercore",
-   "title": "Summer Analyst: Global Technology Intern",
-   "location": "NYC",
-   "season": "Summer 2028",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://evercore.tal.net/vx/mobile-0/appcentre-ext/brand-4/candidate/so/pm/1/pl/2/opp/3263-2028-Summer-Analyst-Program-Global-Technology-New-York/en-GB",
-   "first_seen": "2026-10-26T18:56:03Z"
   },
   {
    "tier": "B",
