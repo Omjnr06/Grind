@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-12T01:00:26Z",
+ "generated_at": "2026-12-12T01:15:18Z",
  "counts": {
-  "target": 573,
-  "relevant": 2614
+  "target": 572,
+  "relevant": 2613
  },
  "roles": [
   {
@@ -3376,18 +3376,6 @@
    "source": "simplify",
    "url": "https://apply.careers.microsoft.com/careers/job/1970393557109739",
    "first_seen": "2026-12-02T00:15:25Z"
-  },
-  {
-   "tier": "A",
-   "track": "swe",
-   "company": "Microsoft",
-   "title": "AI Security Research Intern",
-   "location": "Cambridge, UK",
-   "season": "",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://apply.careers.microsoft.com/careers/job/1970393557070382",
-   "first_seen": "2026-11-12T00:15:18Z"
   },
   {
    "tier": "A",
@@ -10418,7 +10406,7 @@
    "season": "",
    "sponsorship": "Other",
    "source": "simplify",
-   "url": "https://job-boards.greenhouse.io/atoms/jobs/8919596002",
+   "url": "https://job-boards.greenhouse.io/atoms/jobs/8980507002",
    "first_seen": "2026-10-28T01:41:27Z"
   },
   {
@@ -34406,7 +34394,7 @@
    "season": "",
    "sponsorship": "Other",
    "source": "simplify",
-   "url": "https://tencent.wd1.myworkdayjobs.com/OA_Huoshui_Platform/job/US-California-Palo-Alto/Large-Model-Algorithm-Researcher-Intern_R108458",
+   "url": "https://tencent.wd1.myworkdayjobs.com/Tencent_Careers/job/US-California-Palo-Alto/Large-Model-Algorithm-Researcher-Intern_R108458-1",
    "first_seen": "2026-12-05T02:45:18Z"
   },
   {
@@ -35260,18 +35248,6 @@
    "source": "zshah101",
    "url": "https://jobs.ashbyhq.com/voleon/57f1b666-2f4b-4bad-aac0-fa42a1c8fdf6",
    "first_seen": "2026-08-25T15:03:42Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
-   "company": "The Voleon Group",
-   "title": "Software Engineer Intern",
-   "location": "Berkeley, CA / NYC",
-   "season": "Summer 2027, Fall 2027, Winter 2027",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://jobs.ashbyhq.com/voleon/57f1b666-2f4b-4bad-aac0-fa42a1c8fdf6/application?embed=true",
-   "first_seen": "2026-10-26T18:56:03Z"
   },
   {
    "tier": "B",
