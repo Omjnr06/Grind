@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-12T11:00:24Z",
+ "generated_at": "2026-12-12T11:15:16Z",
  "counts": {
   "target": 569,
-  "relevant": 2605
+  "relevant": 2604
  },
  "roles": [
   {
@@ -14872,18 +14872,6 @@
    "source": "simplify",
    "url": "https://hdks.fa.ca2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/9345",
    "first_seen": "2026-10-26T18:56:03Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
-   "company": "DEPT",
-   "title": "AI Engineer Trainee - AI Engineer Traineeship",
-   "location": "Netherlands / United Kingdom",
-   "season": "Winter 2027",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://job-boards.greenhouse.io/dept/jobs/8414501",
-   "first_seen": "2026-11-26T15:45:23Z"
   },
   {
    "tier": "B",
