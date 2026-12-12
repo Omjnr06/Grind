@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-12T17:00:24Z",
+ "generated_at": "2026-12-12T17:15:17Z",
  "counts": {
   "target": 568,
-  "relevant": 2601
+  "relevant": 2602
  },
  "roles": [
   {
@@ -8002,7 +8002,7 @@
    "track": "swe",
    "company": "Amazon",
    "title": "Security Engineer Intern",
-   "location": "Holstein, IA",
+   "location": "Huntsville, AL",
    "season": "Fall",
    "sponsorship": "Other",
    "source": "vanshb03",
@@ -27760,6 +27760,18 @@
    "source": "vanshb03",
    "url": "https://go.vansh.nyc/3i",
    "first_seen": "2026-10-25T11:51:52Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Origin Bank",
+   "title": "Cybersecurity Intern",
+   "location": "Chicago, IL",
+   "season": "Summer",
+   "sponsorship": "Other",
+   "source": "vanshb03",
+   "url": "https://go.vansh.nyc/1yr",
+   "first_seen": "2026-11-13T02:30:20Z"
   },
   {
    "tier": "B",
