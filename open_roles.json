@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-12T00:45:16Z",
+ "generated_at": "2026-12-12T01:00:26Z",
  "counts": {
   "target": 573,
-  "relevant": 2613
+  "relevant": 2614
  },
  "roles": [
   {
@@ -7714,24 +7714,24 @@
    "track": "swe",
    "company": "Alayacare",
    "title": "Fullstack Developer Intern",
-   "location": "Montreal, Canada",
-   "season": "Summer",
-   "sponsorship": "Other",
-   "source": "vanshb03",
-   "url": "https://go.vansh.nyc/1Yd",
-   "first_seen": "2026-12-11T16:15:19Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
-   "company": "Alayacare",
-   "title": "Fullstack Developer Intern",
    "location": "Montreal, QC, Canada",
    "season": "Summer 2027",
    "sponsorship": "Other",
    "source": "simplify",
    "url": "https://alayacare.com/open-positions?gh_jid=8982651002",
    "first_seen": "2026-08-07T13:47:34Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Alayacare",
+   "title": "Fullstack Developer Intern",
+   "location": "Winston-Salem, NC / New York, NY",
+   "season": "Summer",
+   "sponsorship": "Other",
+   "source": "vanshb03",
+   "url": "https://go.vansh.nyc/1Yd",
+   "first_seen": "2026-12-11T16:15:19Z"
   },
   {
    "tier": "B",
@@ -10264,6 +10264,18 @@
    "source": "speedyapply",
    "url": "https://jobs.ashbyhq.com/Astro-Mechanica/740cedb6-3c69-49c2-8662-7997799b8c87",
    "first_seen": "2026-11-03T21:15:13Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Atalanta",
+   "title": "Software Engineer Intern",
+   "location": "Winston-Salem, NC / New York, NY",
+   "season": "Summer",
+   "sponsorship": "Other",
+   "source": "vanshb03",
+   "url": "https://go.vansh.nyc/1ye",
+   "first_seen": "2026-11-13T00:15:16Z"
   },
   {
    "tier": "B",
