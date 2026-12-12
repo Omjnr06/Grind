@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-12T00:00:28Z",
+ "generated_at": "2026-12-12T00:15:18Z",
  "counts": {
-  "target": 571,
-  "relevant": 2604
+  "target": 573,
+  "relevant": 2611
  },
  "roles": [
   {
@@ -2505,6 +2505,18 @@
    "tier": "A",
    "track": "swe",
    "company": "Meta",
+   "title": "Research Scientist Intern - Machine Perception for Input and Interaction",
+   "location": "Burlingame, CA / Redmond, WA / Menlo Park, CA",
+   "season": "",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://www.metacareers.com/jobs/1129574636745960",
+   "first_seen": "2026-12-12T00:15:18Z"
+  },
+  {
+   "tier": "A",
+   "track": "swe",
+   "company": "Meta",
    "title": "Research Scientist Intern - 3D World Modeling - Robotics and Generative AI",
    "location": "Burlingame, CA / Redmond, WA / Sunnyvale, CA",
    "season": "",
@@ -3784,6 +3796,18 @@
    "source": "simplify",
    "url": "https://apply.careers.microsoft.com/careers/job/1970393557132215",
    "first_seen": "2026-12-10T02:45:20Z"
+  },
+  {
+   "tier": "A",
+   "track": "swe",
+   "company": "Microsoft",
+   "title": "Research Intern - OneDrive - SharePoint",
+   "location": "Redmond, WA",
+   "season": "Summer 2027",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://apply.careers.microsoft.com/careers/job/1970393557136624",
+   "first_seen": "2026-12-12T00:15:18Z"
   },
   {
    "tier": "A",
@@ -7664,6 +7688,18 @@
   {
    "tier": "B",
    "track": "swe",
+   "company": "Akuna Capital University",
+   "title": "Quantitative Development & Strategy Intern",
+   "location": "Chicago, IL",
+   "season": "Summer 2027",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://www.akunacapital.com/careers/job/8021481/?gh_jid=8021481",
+   "first_seen": "2026-07-24T09:31:28Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
    "company": "Alaska Airlines",
    "title": "Software Engineer Intern",
    "location": "Bellevue, WA",
@@ -9862,10 +9898,10 @@
    "track": "swe",
    "company": "Asana",
    "title": "Software Engineer Intern",
-   "location": "Vancouver, Canada",
-   "season": "",
-   "sponsorship": "",
-   "source": "speedyapply_intl",
+   "location": "Vancouver, BC, Canada",
+   "season": "Summer 2027",
+   "sponsorship": "Other",
+   "source": "simplify",
    "url": "https://www.asana.com/jobs/apply/8443370?gh_jid=8443370",
    "first_seen": "2026-12-11T05:45:17Z"
   },
@@ -10341,6 +10377,18 @@
    "tier": "B",
    "track": "swe",
    "company": "Atoms",
+   "title": "AI Research Intern  (BS/MS)",
+   "location": "Mountain View, CA",
+   "season": "Not stated",
+   "sponsorship": "unknown",
+   "source": "zshah101",
+   "url": "https://job-boards.greenhouse.io/cssmerge/jobs/8919606002",
+   "first_seen": "2026-10-28T01:41:27Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Atoms",
    "title": "Software Engineering Intern - 2027 Summer Term",
    "location": "Seattle, WA / SF / LA / NYC / Mountain View, CA",
    "season": "Summer 2027",
@@ -10348,18 +10396,6 @@
    "source": "zshah101",
    "url": "https://job-boards.greenhouse.io/cssmerge/jobs/8963704002",
    "first_seen": "2026-11-27T02:45:15Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
-   "company": "Atoms",
-   "title": "AI Research Intern  (BS/MS)",
-   "location": "SF / Mountain View, CA",
-   "season": "Not stated",
-   "sponsorship": "unknown",
-   "source": "zshah101",
-   "url": "https://job-boards.greenhouse.io/cssmerge/jobs/8919606002",
-   "first_seen": "2026-10-28T01:41:27Z"
   },
   {
    "tier": "B",
@@ -14344,18 +14380,6 @@
    "source": "simplify",
    "url": "https://cbrands.wd5.myworkdayjobs.com/en-US/CBI_External_Careers/job/Rochester-New-York/Intern--Sales-Enablement-Product-Management_R-41858",
    "first_seen": "2026-12-10T00:45:19Z"
-  },
-  {
-   "tier": "B",
-   "track": "pm",
-   "company": "Constellation Brands",
-   "title": "Digital Manufacturing Technology Intern",
-   "location": "Rochester, NY / San Antonio, TX",
-   "season": "",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://cbrands.wd5.myworkdayjobs.com/en-US/CBI_External_Careers/job/San-Antonio-Texas/Intern--Digital-Manufacturing-Technology_R-41681",
-   "first_seen": "2026-11-11T00:15:19Z"
   },
   {
    "tier": "B",
@@ -25952,6 +25976,18 @@
   {
    "tier": "B",
    "track": "swe",
+   "company": "Motorola Solutions",
+   "title": "Software Engineer Cybersecurity Services Intern",
+   "location": "Salt Lake City, UT / Remote in USA / Chicago, IL / Ashburn, VA / Schaumburg, IL / Plantation, FL",
+   "season": "Summer 2027",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Missouri-US-Offsite/Software-Engineer-Cybersecurity-Services---2027-Summer-Internship_R70364-1",
+   "first_seen": "2026-12-12T00:15:18Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
    "company": "Mubit",
    "title": "Research Intern",
    "location": "SF",
@@ -28424,6 +28460,18 @@
   {
    "tier": "B",
    "track": "swe",
+   "company": "Parsons",
+   "title": "Computer Engineering Intern",
+   "location": "Remote in USA",
+   "season": "Spring 2027",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://parsons.wd5.myworkdayjobs.com/en-US/search/job/US---Remote-Any-Location/Computer-Engineering---Intern--Spring-2027-_R189303",
+   "first_seen": "2026-12-05T00:15:17Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
    "company": "Parspec",
    "title": "Applied AI Engineer Intern",
    "location": "Hybrid - San Mateo, California",
@@ -29140,6 +29188,18 @@
    "source": "vanshb03",
    "url": "https://go.vansh.nyc/9l",
    "first_seen": "2026-10-25T11:51:52Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Port Authority NY NJ",
+   "title": "Summer Intern - Data Analysis & Performance Reporting",
+   "location": "Jersey City, NJ",
+   "season": "Summer 2027",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://jobs.jobvite.com/panynj/job/oNWdBfwh?nl=1&nl=1&fr=false",
+   "first_seen": "2026-12-12T00:15:18Z"
   },
   {
    "tier": "B",
@@ -30460,6 +30520,18 @@
    "source": "simplify",
    "url": "https://jobs.ashbyhq.com/rescale/bd05ed91-5452-4e83-8698-f1445aa50912/application?embed=true",
    "first_seen": "2026-12-05T00:15:17Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Rescale",
+   "title": "Software Engineer Intern - Agent Platform",
+   "location": "Remote in USA",
+   "season": "",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://jobs.ashbyhq.com/rescale/e8cc3cce-efc0-4d25-82a1-da198842248f/application?embed=true",
+   "first_seen": "2026-12-12T00:15:18Z"
   },
   {
    "tier": "B",
@@ -33488,6 +33560,18 @@
   {
    "tier": "B",
    "track": "swe",
+   "company": "State Street",
+   "title": "Cyber Security Operations Center Analyst Intern",
+   "location": "San Francisco, CA",
+   "season": "Winter",
+   "sponsorship": "Other",
+   "source": "vanshb03",
+   "url": "https://go.vansh.nyc/1yy",
+   "first_seen": "2026-11-13T08:30:19Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
    "company": "Stealth Startup | Enterprise AI",
    "title": "Software Engineering Intern",
    "location": "Remote / United States / Canada",
@@ -35216,6 +35300,18 @@
   {
    "tier": "B",
    "track": "swe",
+   "company": "Thornton Tomasetti",
+   "title": "AI & Computer Vision Intern",
+   "location": "NYC",
+   "season": "Summer 2027",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://tt.wd503.myworkdayjobs.com/thorntontomasetti/job/New-York-NY-USA/AI---Computer-Vision-Intern_R7675",
+   "first_seen": "2026-11-30T23:45:25Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
    "company": "Thrivent",
    "title": "Associate Software Engineer - Junior Intern Summer 2027",
    "location": "Remote - Minnesota, USA",
@@ -36448,6 +36544,18 @@
    "source": "vanshb03",
    "url": "https://go.vansh.nyc/11t",
    "first_seen": "2026-10-31T01:49:57Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "University of Ottawa",
+   "title": "Assistant Intern - Au d\u00e9veloppement d'outils p\u00e9dagogiques interactifs et d'IA",
+   "location": "Ottawa, ON, Canada",
+   "season": "",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://uottawa.wd3.myworkdayjobs.com/uOttawa_External_Career_Site/job/Ottawa-ON/Assistant-e--au-dveloppement-d-outils-pdagogiques-interactifs-et-d-IA_JR41657",
+   "first_seen": "2026-12-12T00:15:18Z"
   },
   {
    "tier": "B",
