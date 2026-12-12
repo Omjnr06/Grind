@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-12T06:00:24Z",
+ "generated_at": "2026-12-12T06:15:23Z",
  "counts": {
   "target": 569,
   "relevant": 2605
@@ -18764,6 +18764,18 @@
   {
    "tier": "B",
    "track": "swe",
+   "company": "Goldman Sachs",
+   "title": "Summer Analyst Intern - Americas - Investment Banking Quantitative Strats",
+   "location": "NYC",
+   "season": "Summer 2027",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://higher.gs.com/roles/171547?type=students",
+   "first_seen": "2026-10-26T18:56:03Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
    "company": "Google",
    "title": "Forward Deployed Engineering Intern",
    "location": "Middletown, RI",
@@ -31096,18 +31108,6 @@
    "source": "vanshb03",
    "url": "https://go.vansh.nyc/1qi",
    "first_seen": "2026-11-10T11:44:35Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
-   "company": "Rochester Regional Health",
-   "title": "Web Applications Co-op",
-   "location": "Rochester, NY / Remote in USA",
-   "season": "",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://rrhs.wd5.myworkdayjobs.com/RRH/job/Riedman---Remote/RIT-Co-op--Web-Applications_REQ_233333",
-   "first_seen": "2026-11-30T15:45:24Z"
   },
   {
    "tier": "B",
