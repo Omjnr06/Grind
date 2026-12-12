@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-12T08:30:20Z",
+ "generated_at": "2026-12-12T08:45:17Z",
  "counts": {
   "target": 569,
-  "relevant": 2606
+  "relevant": 2607
  },
  "roles": [
   {
@@ -35248,6 +35248,18 @@
    "source": "simplify",
    "url": "https://eljs.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/64207",
    "first_seen": "2026-12-12T08:15:25Z"
+  },
+  {
+   "tier": "B",
+   "track": "pm",
+   "company": "Tiffany & Co.",
+   "title": "Product Marketing Intern",
+   "location": "NYC",
+   "season": "",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://eljs.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/64168",
+   "first_seen": "2026-12-12T08:45:17Z"
   },
   {
    "tier": "B",
