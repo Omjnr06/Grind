@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-13T04:30:21Z",
+ "generated_at": "2026-12-13T04:45:21Z",
  "counts": {
   "target": 568,
-  "relevant": 2599
+  "relevant": 2595
  },
  "roles": [
   {
@@ -21369,30 +21369,6 @@
    "tier": "B",
    "track": "swe",
    "company": "Intuitive Surgical",
-   "title": "AI Research Intern",
-   "location": "Sunnyvale, CA, United States",
-   "season": "Winter 2027",
-   "sponsorship": "unknown",
-   "source": "zshah101",
-   "url": "https://jobs.smartrecruiters.com/Intuitive/744000151714759",
-   "first_seen": "2026-09-25T04:51:58Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
-   "company": "Intuitive Surgical",
-   "title": "Manufacturing Software Engineering Intern",
-   "location": "Sunnyvale, CA, United States",
-   "season": "Not stated",
-   "sponsorship": "unknown",
-   "source": "zshah101",
-   "url": "https://jobs.smartrecruiters.com/Intuitive/744000158313919",
-   "first_seen": "2026-10-28T19:32:41Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
-   "company": "Intuitive Surgical",
    "title": "AI/ML Engineer Intern",
    "location": "Sunnyvale, CA, United States",
    "season": "Summer 2027",
@@ -27921,18 +27897,6 @@
    "tier": "B",
    "track": "swe",
    "company": "Palantir",
-   "title": "Forward Deployed Software Engineer, Internship - Commercial",
-   "location": "New York, NY (multiple US)",
-   "season": "Not stated",
-   "sponsorship": "unknown",
-   "source": "zshah101",
-   "url": "https://jobs.lever.co/palantir/d5486403-c050-4920-b2e0-91b69b61ebb2",
-   "first_seen": "2026-07-17T02:04:04Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
-   "company": "Palantir",
    "title": "Software Engineer Intern (Summer 2027, grad 2028)",
    "location": "New York, NY (multiple US)",
    "season": "",
@@ -27963,6 +27927,18 @@
    "sponsorship": "",
    "source": "sndsh404",
    "url": "https://jobs.lever.co/palantir/373367a9-3160-49d8-b7af-2efec062fad1",
+   "first_seen": "2026-07-17T02:04:04Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Palantir",
+   "title": "Forward Deployed Software Engineer Intern, Commercial (Summer 2027, grad Dec 2027 / Spring 2028)",
+   "location": "New York, NY (multiple US)",
+   "season": "",
+   "sponsorship": "",
+   "source": "sndsh404",
+   "url": "https://jobs.lever.co/palantir/d5486403-c050-4920-b2e0-91b69b61ebb2",
    "first_seen": "2026-07-17T02:04:04Z"
   },
   {
@@ -31689,18 +31665,6 @@
    "tier": "B",
    "track": "swe",
    "company": "Samsung",
-   "title": "Intern, Systems Software Engineering",
-   "location": "San Jose, California, United States",
-   "season": "Not stated",
-   "sponsorship": "unknown",
-   "source": "zshah101",
-   "url": "https://job-boards.greenhouse.io/samsungsemiconductor/jobs/8046887003",
-   "first_seen": "2026-10-30T00:55:22Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
-   "company": "Samsung",
    "title": "Intern, AI System Architecture Research Scientist",
    "location": "San Jose, California, United States",
    "season": "Not stated",
@@ -35008,18 +34972,6 @@
    "source": "zshah101",
    "url": "https://job-boards.greenhouse.io/thetradedesk/jobs/5187605007",
    "first_seen": "2026-07-17T02:04:04Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
-   "company": "The Voleon Group",
-   "title": "Software Engineer Intern - (Summer 2027)",
-   "location": "Berkeley, CA",
-   "season": "Summer 2027",
-   "sponsorship": "unknown",
-   "source": "zshah101",
-   "url": "https://jobs.ashbyhq.com/voleon/57f1b666-2f4b-4bad-aac0-fa42a1c8fdf6",
-   "first_seen": "2026-08-25T15:03:42Z"
   },
   {
    "tier": "B",
