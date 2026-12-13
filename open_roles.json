@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-13T01:00:25Z",
+ "generated_at": "2026-12-13T01:15:19Z",
  "counts": {
   "target": 568,
-  "relevant": 2604
+  "relevant": 2605
  },
  "roles": [
   {
@@ -16876,6 +16876,18 @@
    "source": "speedyapply_intl",
    "url": "https://jobs.ashbyhq.com/fanvue.com/9ba53c5b-dcc7-4e6c-8ecc-0647a62761ce",
    "first_seen": "2026-09-15T16:54:43Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Federal Home Loan Bank of Dallas",
+   "title": "Digital Transformation Intern",
+   "location": "San Francisco, CA",
+   "season": "Spring",
+   "sponsorship": "Other",
+   "source": "vanshb03",
+   "url": "https://go.vansh.nyc/1yx",
+   "first_seen": "2026-11-13T07:45:15Z"
   },
   {
    "tier": "B",
