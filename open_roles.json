@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-13T05:15:23Z",
+ "generated_at": "2026-12-13T05:30:21Z",
  "counts": {
   "target": 568,
-  "relevant": 2595
+  "relevant": 2596
  },
  "roles": [
   {
@@ -9844,6 +9844,18 @@
    "source": "vanshb03",
    "url": "https://go.vansh.nyc/1pk",
    "first_seen": "2026-11-10T03:30:10Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "ASML",
+   "title": "EUV Data Science and Analytics Intern",
+   "location": "Jersey City, NJ",
+   "season": "Summer",
+   "sponsorship": "Other",
+   "source": "vanshb03",
+   "url": "https://go.vansh.nyc/1yZ",
+   "first_seen": "2026-11-13T22:30:22Z"
   },
   {
    "tier": "B",
