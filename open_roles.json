@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-13T17:00:24Z",
+ "generated_at": "2026-12-13T17:15:17Z",
  "counts": {
   "target": 568,
-  "relevant": 2597
+  "relevant": 2598
  },
  "roles": [
   {
@@ -10348,6 +10348,18 @@
    "source": "earlycareers_eu",
    "url": "https://www.linkedin.com/jobs/view/4471994808",
    "first_seen": "2026-10-19T13:03:50Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Aurora Innovation",
+   "title": "Embedded Software Engineer Intern, Lidar",
+   "location": "Bellevue, WA",
+   "season": "Summer",
+   "sponsorship": "Other",
+   "source": "vanshb03",
+   "url": "https://go.vansh.nyc/1zg",
+   "first_seen": "2026-11-13T22:30:22Z"
   },
   {
    "tier": "B",
