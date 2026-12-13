@@ -1,7 +1,7 @@
 {
- "generated_at": "2026-12-13T07:00:24Z",
+ "generated_at": "2026-12-13T07:15:17Z",
  "counts": {
-  "target": 567,
+  "target": 568,
   "relevant": 2596
  },
  "roles": [
@@ -6736,6 +6736,18 @@
    "source": "simplify",
    "url": "https://lifeattiktok.com/search/7706422460086159669",
    "first_seen": "2026-11-11T03:15:16Z"
+  },
+  {
+   "tier": "A",
+   "track": "swe",
+   "company": "TikTok",
+   "title": "Research Scientist Intern-E-commerce Recommendation - LLM Applications",
+   "location": "Seattle, WA",
+   "season": "Summer 2027",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://lifeattiktok.com/search/7629188397976586501",
+   "first_seen": "2026-12-13T07:15:17Z"
   },
   {
    "tier": "A",
