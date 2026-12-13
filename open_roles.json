@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-13T16:00:25Z",
+ "generated_at": "2026-12-13T16:15:26Z",
  "counts": {
   "target": 568,
-  "relevant": 2596
+  "relevant": 2597
  },
  "roles": [
   {
@@ -17956,6 +17956,18 @@
    "source": "speedyapply",
    "url": "https://generalmotors.wd5.myworkdayjobs.com/en-US/careers_gm/job/Sunnyvale-California-United-States-of-America/XMLNAME-2027-Summer-Intern---Machine-Learning-Intern--Autonomous-Vehicles--Software-Validation--Master-s-_JR-202621655",
    "first_seen": "2026-10-06T20:38:56Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "General Motors",
+   "title": "Software Engineer Intern - AV/AI Platform",
+   "location": "Sunnyvale, CA / Warren, MI",
+   "season": "Summer 2027",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://generalmotors.wd5.myworkdayjobs.com/en-CA/Careers_GM/job/GM-Automation---Sunnyvale---GM-Automation---Sunnyvale/XMLNAME-2027-Summer-Intern---Software-Engineer--AV-AI-Platform_JR-202621696",
+   "first_seen": "2026-10-26T18:56:03Z"
   },
   {
    "tier": "B",
