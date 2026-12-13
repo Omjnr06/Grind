@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-13T19:45:16Z",
+ "generated_at": "2026-12-13T20:00:28Z",
  "counts": {
   "target": 568,
-  "relevant": 2598
+  "relevant": 2597
  },
  "roles": [
   {
@@ -28804,18 +28804,6 @@
    "source": "simplify",
    "url": "https://jobs.lever.co/pivotal/092eb283-16ac-4f68-a6e9-b6a0a9564067/apply",
    "first_seen": "2026-11-20T00:15:18Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
-   "company": "Planet",
-   "title": "Intern, Software Engineer - Enterprise AI",
-   "location": "San Francisco, CA",
-   "season": "Summer 2027",
-   "sponsorship": "unknown",
-   "source": "zshah101",
-   "url": "https://job-boards.greenhouse.io/planetlabs/jobs/8448489",
-   "first_seen": "2026-12-11T02:45:20Z"
   },
   {
    "tier": "B",
