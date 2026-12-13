@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-13T13:00:23Z",
+ "generated_at": "2026-12-13T13:15:22Z",
  "counts": {
   "target": 568,
-  "relevant": 2595
+  "relevant": 2596
  },
  "roles": [
   {
@@ -32152,6 +32152,18 @@
    "source": "vanshb03",
    "url": "https://go.vansh.nyc/1mw",
    "first_seen": "2026-11-08T01:49:38Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Seaspan",
+   "title": "Data Engineering Intern",
+   "location": "North Vancouver, Canada",
+   "season": "Winter",
+   "sponsorship": "Other",
+   "source": "vanshb03",
+   "url": "https://go.vansh.nyc/1zc",
+   "first_seen": "2026-11-13T21:45:18Z"
   },
   {
    "tier": "B",
