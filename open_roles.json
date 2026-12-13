@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-13T07:30:20Z",
+ "generated_at": "2026-12-13T07:45:17Z",
  "counts": {
   "target": 568,
-  "relevant": 2596
+  "relevant": 2595
  },
  "roles": [
   {
@@ -34996,18 +34996,6 @@
    "source": "simplify",
    "url": "https://jobs.ashbyhq.com/voleon/e182a100-56cb-4949-9f33-3c26786b41d9/application?embed=true",
    "first_seen": "2026-11-03T01:14:25Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
-   "company": "Thomson Reuters",
-   "title": "Research Intern - Multiple Teams",
-   "location": "London, UK",
-   "season": "",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://thomsonreuters.wd5.myworkdayjobs.com/en-US/External_Career_Site/job/United-Kingdom-London/Research-Intern---Agentic-AI---NLP---ML_JREQ205375",
-   "first_seen": "2026-11-21T16:15:23Z"
   },
   {
    "tier": "B",
