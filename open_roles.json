@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-13T09:30:21Z",
+ "generated_at": "2026-12-13T09:45:21Z",
  "counts": {
   "target": 568,
-  "relevant": 2595
+  "relevant": 2594
  },
  "roles": [
   {
@@ -10732,18 +10732,6 @@
    "source": "simplify",
    "url": "https://jobs.ashbyhq.com/basecamp-research/2edcd7c2-c7ec-498c-8124-9516977a13b2/application?embed=true",
    "first_seen": "2026-12-11T00:15:17Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
-   "company": "Baseten",
-   "title": "Fellow",
-   "location": "SF",
-   "season": "",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://jobs.ashbyhq.com/baseten/58d7d8e6-86ee-43a1-baec-3dddcb661d51/application?embed=true",
-   "first_seen": "2026-11-21T09:45:15Z"
   },
   {
    "tier": "B",
