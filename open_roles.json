@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-13T23:30:22Z",
+ "generated_at": "2026-12-13T23:45:18Z",
  "counts": {
   "target": 568,
-  "relevant": 2596
+  "relevant": 2597
  },
  "roles": [
   {
@@ -18772,6 +18772,18 @@
    "source": "simplify",
    "url": "https://higher.gs.com/roles/171547?type=students",
    "first_seen": "2026-10-26T18:56:03Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Goldman Sachs",
+   "title": "Summer Analyst Intern - Multiple Teams",
+   "location": "NYC",
+   "season": "Summer 2028",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://higher.gs.com/roles/189893?type=students",
+   "first_seen": "2026-12-13T23:45:18Z"
   },
   {
    "tier": "B",
