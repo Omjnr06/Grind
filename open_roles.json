@@ -1,7 +1,7 @@
 {
- "generated_at": "2026-12-13T06:30:20Z",
+ "generated_at": "2026-12-13T06:45:23Z",
  "counts": {
-  "target": 568,
+  "target": 567,
   "relevant": 2596
  },
  "roles": [
@@ -5464,18 +5464,6 @@
    "source": "vanshb03",
    "url": "https://go.vansh.nyc/1k2",
    "first_seen": "2026-11-06T17:01:11Z"
-  },
-  {
-   "tier": "A",
-   "track": "swe",
-   "company": "TikTok",
-   "title": "Research Scientist Intern - TikTok Search / Generative AI - LLM",
-   "location": "San Jose, CA",
-   "season": "Summer 2027",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://lifeattiktok.com/search/7629250876813642037",
-   "first_seen": "2026-10-26T18:56:03Z"
   },
   {
    "tier": "A",
