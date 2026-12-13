@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-13T07:45:17Z",
+ "generated_at": "2026-12-13T08:00:31Z",
  "counts": {
   "target": 568,
   "relevant": 2595
@@ -26300,6 +26300,18 @@
   {
    "tier": "B",
    "track": "swe",
+   "company": "NexusOne",
+   "title": "Data Engineering Intern",
+   "location": "Jersey City, NJ",
+   "season": "Summer",
+   "sponsorship": "Other",
+   "source": "vanshb03",
+   "url": "https://go.vansh.nyc/1z2",
+   "first_seen": "2026-11-13T19:45:18Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
    "company": "Ninjaholdings",
    "title": "Software Engineer Intern",
    "location": "Chicago, IL",
@@ -31888,18 +31900,6 @@
    "source": "vanshb03",
    "url": "https://go.vansh.nyc/1V8",
    "first_seen": "2026-12-08T20:15:20Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
-   "company": "Samsung Semiconductor",
-   "title": "SSD Firmware Development Intern",
-   "location": "San Jose, CA",
-   "season": "Summer",
-   "sponsorship": "Other",
-   "source": "vanshb03",
-   "url": "https://go.vansh.nyc/1z0",
-   "first_seen": "2026-11-13T19:45:18Z"
   },
   {
    "tier": "B",
