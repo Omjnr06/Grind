@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-14T19:30:24Z",
+ "generated_at": "2026-12-14T19:45:20Z",
  "counts": {
   "target": 566,
-  "relevant": 2619
+  "relevant": 2617
  },
  "roles": [
   {
@@ -7636,6 +7636,18 @@
    "source": "vanshb03",
    "url": "https://go.vansh.nyc/1Yd",
    "first_seen": "2026-12-11T16:15:19Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Alexander Group",
+   "title": "Associate Commercial Data Scientist Intern",
+   "location": "NYC",
+   "season": "",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://recruiting.paylocity.com/Recruiting/Jobs/Details/2165194",
+   "first_seen": "2026-12-14T19:45:20Z"
   },
   {
    "tier": "B",
@@ -19473,18 +19485,6 @@
    "tier": "B",
    "track": "swe",
    "company": "Hewlett Packard Enterprise",
-   "title": "AI Engineering Technical Intern",
-   "location": "Sunnyvale, CA",
-   "season": "",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://hpe.wd5.myworkdayjobs.com/jobsathpe/job/Sunnyvale-California/AI-Engineering-Technical-Intern_1218702",
-   "first_seen": "2026-11-28T02:15:16Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
-   "company": "Hewlett Packard Enterprise",
    "title": "Cloud Developer Intern",
    "location": "Sunnyvale, CA",
    "season": "",
@@ -21976,18 +21976,6 @@
    "source": "simplify",
    "url": "https://job-boards.greenhouse.io/jomboymedia/jobs/4477954009",
    "first_seen": "2026-11-04T01:23:45Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
-   "company": "Jonas Software",
-   "title": "Software Engineer Intern",
-   "location": "Remote in USA",
-   "season": "",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://talentmanagementsolution.wd3.myworkdayjobs.com/JonasSoftwareUSA/job/Remote---USA/Software-Engineer---Intern_R55584",
-   "first_seen": "2026-12-01T00:15:17Z"
   },
   {
    "tier": "B",
@@ -25864,18 +25852,6 @@
    "source": "sndsh404",
    "url": "https://www.workatastartup.com/jobs/94647",
    "first_seen": "2026-07-17T02:04:04Z"
-  },
-  {
-   "tier": "B",
-   "track": "pm",
-   "company": "Nasdaq",
-   "title": "Product Strategy Intern",
-   "location": "London, UK",
-   "season": "Summer 2027",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://job-boards.greenhouse.io/nasdaq/jobs/4537613009",
-   "first_seen": "2026-12-09T00:15:16Z"
   },
   {
    "tier": "B",
