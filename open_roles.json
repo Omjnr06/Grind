@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-14T05:00:24Z",
+ "generated_at": "2026-12-14T05:15:17Z",
  "counts": {
   "target": 568,
-  "relevant": 2599
+  "relevant": 2600
  },
  "roles": [
   {
@@ -32188,6 +32188,18 @@
    "source": "vanshb03",
    "url": "https://go.vansh.nyc/1mw",
    "first_seen": "2026-11-08T01:49:38Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Seagate Technology",
+   "title": "Embedded Firmware Intern, Research Group",
+   "location": "Middletown, PA / Remote / United States",
+   "season": "Fall",
+   "sponsorship": "Other",
+   "source": "vanshb03",
+   "url": "https://go.vansh.nyc/1zt",
+   "first_seen": "2026-11-14T01:15:17Z"
   },
   {
    "tier": "B",
