@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-14T15:30:23Z",
+ "generated_at": "2026-12-14T15:45:27Z",
  "counts": {
   "target": 566,
-  "relevant": 2605
+  "relevant": 2608
  },
  "roles": [
   {
@@ -7795,18 +7795,6 @@
   },
   {
    "tier": "B",
-   "track": "swe",
-   "company": "Altera",
-   "title": "Quartus User Interface Intern",
-   "location": "Toronto, ON, Canada",
-   "season": "Summer",
-   "sponsorship": "Other",
-   "source": "vanshb03",
-   "url": "https://go.vansh.nyc/d2",
-   "first_seen": "2026-10-21T20:46:05Z"
-  },
-  {
-   "tier": "B",
    "track": "pm",
    "company": "Altice USA",
    "title": "Product Management Customer Management App Intern",
@@ -10312,18 +10300,6 @@
    "source": "earlycareers_eu",
    "url": "https://www.linkedin.com/jobs/view/4471994808",
    "first_seen": "2026-10-19T13:03:50Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
-   "company": "Aurora Innovation",
-   "title": "Embedded Software Engineer Intern, Lidar",
-   "location": "Bellevue, WA",
-   "season": "Summer",
-   "sponsorship": "Other",
-   "source": "vanshb03",
-   "url": "https://go.vansh.nyc/1zg",
-   "first_seen": "2026-11-13T22:30:22Z"
   },
   {
    "tier": "B",
@@ -25111,18 +25087,6 @@
   },
   {
    "tier": "B",
-   "track": "swe",
-   "company": "Method",
-   "title": "Engineering Resident Intern",
-   "location": "Remote in USA / Santa Clara, CA / Charlotte, NC / NYC / Remote in Canada",
-   "season": "",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://job-boards.greenhouse.io/method/jobs/8208724003",
-   "first_seen": "2026-11-21T00:15:23Z"
-  },
-  {
-   "tier": "B",
    "track": "pm",
    "company": "Method",
    "title": "Product Management Intern",
@@ -28857,6 +28821,18 @@
    "tier": "B",
    "track": "swe",
    "company": "Point72",
+   "title": "Macro Data Analyst Intern",
+   "location": "London, UK",
+   "season": "Summer 2027",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://boards.greenhouse.io/point72/jobs/8985097002",
+   "first_seen": "2026-12-14T15:45:27Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Point72",
    "title": "Summer 2027 Quantitative Research Internship",
    "location": "New York",
    "season": "Summer 2027",
@@ -31288,6 +31264,66 @@
    "source": "simplify",
    "url": "https://rbc.wd3.myworkdayjobs.com/RBCEARLYTALENT1/job/TORONTO-Ontario-Canada/XMLNAME-2027-Summer-Student-Opportunities-RBC-Borealis---Software-Developer--4-8-Months_R-0000194849-2",
    "first_seen": "2026-12-14T08:15:19Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Royal Bank of Canada",
+   "title": "Data Analyst Co-op Intern",
+   "location": "Toronto, ON, Canada",
+   "season": "Summer 2027",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://rbc.wd3.myworkdayjobs.com/RBCEARLYTALENT1/job/TORONTO-Ontario-Canada/XMLNAME-2027-Summer---ECCO--Data-Intern--4-Months-_R-0000194150-1",
+   "first_seen": "2026-12-14T15:45:27Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Royal Bank of Canada",
+   "title": "Data Scientist Intern",
+   "location": "Toronto, ON, Canada",
+   "season": "Summer 2027",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://rbc.wd3.myworkdayjobs.com/RBCEARLYTALENT1/job/TORONTO-Ontario-Canada/XMLNAME-2027-Summer---ECCO--Data-Scientist-Intern--4-Months-_R-0000194133",
+   "first_seen": "2026-12-14T15:45:27Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Royal Bank of Canada",
+   "title": "Data Analyst Intern - Personal Banking",
+   "location": "Toronto, ON, Canada",
+   "season": "Summer 2027",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://rbc.wd3.myworkdayjobs.com/RBCEARLYTALENT1/job/TORONTO-Ontario-Canada/Summer-2027-Student---Data-Analyst--Personal-Banking_R-0000194713-1",
+   "first_seen": "2026-12-14T15:45:27Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Royal Bank of Canada",
+   "title": "Business Intelligence Developer/Engineer Intern - Cdo",
+   "location": "Toronto, ON, Canada",
+   "season": "Summer 2027",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://rbc.wd3.myworkdayjobs.com/RBCEARLYTALENT1/job/TORONTO-Ontario-Canada/XMLNAME-2027-Summer---CDO--Business-Intelligence-Developer-Engineer-Intern--4-Months-_R-0000194089-1",
+   "first_seen": "2026-12-14T15:45:27Z"
+  },
+  {
+   "tier": "B",
+   "track": "pm",
+   "company": "Royal Bank of Canada",
+   "title": "Product Management Analyst Intern - CDO",
+   "location": "Toronto, ON, Canada",
+   "season": "Summer 2027",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://rbc.wd3.myworkdayjobs.com/RBCEARLYTALENT1/job/TORONTO-Ontario-Canada/XMLNAME-2027-Summer---CDO--Product-Management-Analyst-Intern--4-Months-_R-0000194773-1",
+   "first_seen": "2026-12-14T15:45:27Z"
   },
   {
    "tier": "B",
