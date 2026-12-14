@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-14T23:30:24Z",
+ "generated_at": "2026-12-14T23:45:21Z",
  "counts": {
-  "target": 561,
-  "relevant": 2618
+  "target": 562,
+  "relevant": 2634
  },
  "roles": [
   {
@@ -4684,6 +4684,18 @@
    "source": "simplify",
    "url": "https://www.tesla.com/careers/search/job/292388",
    "first_seen": "2026-12-09T00:15:16Z"
+  },
+  {
+   "tier": "A",
+   "track": "swe",
+   "company": "Tesla",
+   "title": "Content Integration Engineer Intern - Vehicle Firmware",
+   "location": "Palo Alto, CA",
+   "season": "Summer 2027",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://www.tesla.com/careers/search/job/292993",
+   "first_seen": "2026-12-14T23:45:21Z"
   },
   {
    "tier": "A",
@@ -12788,6 +12800,78 @@
   {
    "tier": "B",
    "track": "swe",
+   "company": "Capital One",
+   "title": "Full Stack Software Engineer Intern - Team Integrated Storefront",
+   "location": "Toronto, ON, Canada",
+   "season": "Summer 2027",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/Toronto-ON/Intern--Full-Stack-Software-Engineer---Team-Integrated-Storefront---Summer-2027_R1007266",
+   "first_seen": "2026-12-14T23:45:21Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Capital One",
+   "title": "Backend Software Engineer Intern - Customer Acquisitions App Experience",
+   "location": "Toronto, ON, Canada",
+   "season": "Summer 2027",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/Toronto-ON/Intern--Backend-Software-Engineer---Team-Customer-Acquisitions-App-Experience---Summer-2027_R1007201",
+   "first_seen": "2026-12-14T23:45:21Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Capital One",
+   "title": "Full Stack Software Engineer Intern - Team Sprout",
+   "location": "Toronto, ON, Canada",
+   "season": "Summer 2027",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/Toronto-ON/Intern--Full-Stack-Software-Engineer---Team-Sprout---Summer-2027_R1007268",
+   "first_seen": "2026-12-14T23:45:21Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Capital One",
+   "title": "Full Stack Software Engineer Intern - Team Pickle",
+   "location": "Toronto, ON, Canada",
+   "season": "Summer 2027",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/Toronto-ON/Intern--Full-Stack-Software-Engineer---Team-Pickle---Summer-2027_R1007269",
+   "first_seen": "2026-12-14T23:45:21Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Capital One",
+   "title": "Full Stack Software Engineer Intern",
+   "location": "Toronto, ON, Canada",
+   "season": "Summer 2027",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/Toronto-ON/Intern--Full-Stack-Software-Engineer---Team-Tachyon-One---Summer-2027_R1007273",
+   "first_seen": "2026-12-14T23:45:21Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Capital One",
+   "title": "Backend Software Engineer Intern - Team BackToTheCRedit",
+   "location": "Toronto, ON, Canada",
+   "season": "Summer 2027",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/Toronto-ON/Intern--Backend-Software-Engineer---Team-BackToTheCRedit---Summer-2027_R1007271",
+   "first_seen": "2026-12-14T23:45:21Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
    "company": "Capula",
    "title": "Trading and Research Intern",
    "location": "London, UK",
@@ -14500,6 +14584,18 @@
    "source": "vanshb03",
    "url": "https://go.vansh.nyc/Lq",
    "first_seen": "2026-10-26T18:56:03Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "CVS Health",
+   "title": "Data Engineer Intern",
+   "location": "Hartford, CT / NYC / Woonsocket, RI / Wellesley, MA",
+   "season": "",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://cvshealth.wd1.myworkdayjobs.com/Private_Postings_Intern_Conversion_ONLY/job/NY---New-York/Data-Engineer---UG-Intern-Conversion_R1055224",
+   "first_seen": "2026-12-14T23:45:21Z"
   },
   {
    "tier": "B",
@@ -17120,6 +17216,42 @@
   {
    "tier": "B",
    "track": "swe",
+   "company": "Foot Locker",
+   "title": "Technology Intern - iOS Mobile Engineering",
+   "location": "NYC",
+   "season": "Summer 2027",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://careers.footlocker.com/jobs/75798?icims=1&lang=en-us",
+   "first_seen": "2026-12-14T23:45:21Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Foot Locker",
+   "title": "Technology Intern - Merchandising",
+   "location": "NYC",
+   "season": "Summer 2027",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://careers.footlocker.com/jobs/75800?icims=1&lang=en-us",
+   "first_seen": "2026-12-14T23:45:21Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Foot Locker",
+   "title": "GenAI & Automation Intern",
+   "location": "NYC",
+   "season": "Summer 2027",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://careers.footlocker.com/jobs/76327?icims=1&lang=en-us",
+   "first_seen": "2026-12-14T23:45:21Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
    "company": "Forterra",
    "title": "2027 Intern - Software",
    "location": "Winter Park, FL / Durham, NC / East Palo Alto, CA / Clarksburg, MD / Arlington County, Arlington, VA",
@@ -17685,6 +17817,18 @@
    "tier": "B",
    "track": "swe",
    "company": "Genentech",
+   "title": "2027 Summer Intern - Agentic AI for Drug Discovery",
+   "location": "SF",
+   "season": "Summer 2027",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://roche.wd3.myworkdayjobs.com/ROG-A2O-GENE/job/South-San-Francisco/XMLNAME-2027-Summer-Intern---AIBT-CsCoE--Agentic-AI-for-Drug-Discovery-_202612-131832",
+   "first_seen": "2026-12-14T23:45:21Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Genentech",
    "title": "2027 Fall Intern - Multiple Teams",
    "location": "South SF",
    "season": "Summer 2027",
@@ -17776,6 +17920,30 @@
    "source": "simplify",
    "url": "https://roche.wd3.myworkdayjobs.com/ROG-A2O-GENE/job/South-San-Francisco/XMLNAME-2027-Summer-Intern---Genentech-gRED-Computational-Sciences---Center-of-Excellence_202612-131742",
    "first_seen": "2026-12-14T16:15:29Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Genentech",
+   "title": "Translational Pharmacokinetics & Pharmacodynamics Intern - Translational Pharmacokinetics & Pharmacodynamics - Development Sciences",
+   "location": "South SF",
+   "season": "Summer 2027",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://roche.wd3.myworkdayjobs.com/ROG-A2O-GENE/job/South-San-Francisco/XMLNAME-2027-Summer-Intern---Translational-Pharmacokinetics---Pharmacodynamics--tPKPD----Development-Sciences_202612-131359",
+   "first_seen": "2026-12-14T23:45:21Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Genentech",
+   "title": "Machine Learning Scientist Intern - AI for Drug Discovery - AIDD",
+   "location": "South SF",
+   "season": "Summer 2027",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://roche.wd3.myworkdayjobs.com/ROG-A2O-GENE/job/South-San-Francisco/XMLNAME-2027-Summer-Machine-Learning-Scientist-Intern---AI-for-Drug-Discovery--AIDD-_202612-130852",
+   "first_seen": "2026-12-14T23:45:21Z"
   },
   {
    "tier": "B",
@@ -18160,18 +18328,6 @@
    "source": "speedyapply",
    "url": "https://job-boards.greenhouse.io/genevatrading/jobs/5242063007",
    "first_seen": "2026-09-23T18:36:47Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
-   "company": "Genius AI",
-   "title": "Engineering Intern",
-   "location": "NYC",
-   "season": "Summer 2027",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://jobs.ashbyhq.com/geniusai/06198681-5c9d-40fa-aa68-ac92b65227c4/application?embed=true",
-   "first_seen": "2026-10-30T00:55:22Z"
   },
   {
    "tier": "B",
@@ -19192,6 +19348,18 @@
    "source": "vanshb03",
    "url": "https://go.vansh.nyc/12v",
    "first_seen": "2026-10-31T21:28:45Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "HERE Technologies",
+   "title": "Physical-AI Research Intern",
+   "location": "Chicago, IL",
+   "season": "",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://careers-here.icims.com/jobs/85991/job?mobile=true&needsRedirect=false",
+   "first_seen": "2026-12-14T23:45:21Z"
   },
   {
    "tier": "B",
@@ -25316,6 +25484,18 @@
   {
    "tier": "B",
    "track": "swe",
+   "company": "Mistral AI",
+   "title": "Applied Scientist Intern",
+   "location": "Palo Alto, CA / SF / NYC",
+   "season": "",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://jobs.ashbyhq.com/mistral.ai/5aad1970-d552-4de6-a677-4ecee946508e/application?embed=true",
+   "first_seen": "2026-12-14T23:45:21Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
    "company": "MITRE",
    "title": "Trustworthy AI Intern",
    "location": "San Francisco, CA",
@@ -29071,6 +29251,18 @@
   },
   {
    "tier": "B",
+   "track": "pm",
+   "company": "ProCogia",
+   "title": "Product Management Intern",
+   "location": "Vancouver, BC, Canada",
+   "season": "Winter 2027",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://procogia.com/about-us/careers/?gh_jid=5510009008",
+   "first_seen": "2026-10-10T20:11:20Z"
+  },
+  {
+   "tier": "B",
    "track": "swe",
    "company": "ProCogia",
    "title": "LLM Research Intern",
@@ -29536,18 +29728,6 @@
    "source": "simplify",
    "url": "https://qualcomm.eightfold.ai/careers/job/446721615591",
    "first_seen": "2026-10-19T01:11:35Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
-   "company": "Qualcomm",
-   "title": "AI and DSP Applications Engineer Intern",
-   "location": "Markham, ON, Canada",
-   "season": "Summer 2027",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://qualcomm.eightfold.ai/careers/job/446721686396",
-   "first_seen": "2026-10-23T18:32:26Z"
   },
   {
    "tier": "B",
@@ -30921,18 +31101,6 @@
    "tier": "B",
    "track": "swe",
    "company": "Roche",
-   "title": "RDS Sequencing Network Intern - Sequencing Software Chapter",
-   "location": "Santa Clara, CA",
-   "season": "Summer 2027",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://roche.wd3.myworkdayjobs.com/roche-ext/job/Santa-Clara/XMLNAME-2027-Summer-Intern---RDS-Sequencing-Network---Sequencing-Software-Chapter_202611-129253",
-   "first_seen": "2026-12-09T23:45:17Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
-   "company": "Roche",
    "title": "2027 Summer Intern - RDS Sequencing Network - Sequencing Software Chapter",
    "location": "Santa Clara, CA",
    "season": "",
@@ -31641,6 +31809,18 @@
    "tier": "B",
    "track": "swe",
    "company": "Salesforce",
+   "title": "AI Builder Intern",
+   "location": "NYC",
+   "season": "Summer 2027",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/New-York---New-York/Summer-2027-Intern---AI-Builder_JR372300-1",
+   "first_seen": "2026-12-14T23:45:21Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Salesforce",
    "title": "AI Research Intern",
    "location": "Palo Alto, CA",
    "season": "Summer 2027",
@@ -32248,6 +32428,18 @@
    "source": "simplify",
    "url": "https://jobs.scotiabank.com/job/Toronto-Global-Banking-and-Markets-Global-Analytic-Financial-Engineering-(GAFE)-InternCo-op-Summer-2027-ON/608771917/?ats=successfactors",
    "first_seen": "2026-12-14T19:15:23Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Scotiabank",
+   "title": "Canadian Banking \u2013 Technology & Analysis Co-op Intern",
+   "location": "Toronto, ON, Canada",
+   "season": "Summer 2027",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://jobs.scotiabank.com/job/Toronto-Canadian-Banking-Technology-&-Analysis-InternshipCo-op-Summer-2027-ON/608957617/?ats=successfactors",
+   "first_seen": "2026-12-14T23:45:21Z"
   },
   {
    "tier": "B",
@@ -35188,6 +35380,18 @@
    "source": "vanshb03",
    "url": "https://go.vansh.nyc/1lg",
    "first_seen": "2026-11-06T22:04:04Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "The State Bar of California",
+   "title": "Office of Research & Statistics Intern",
+   "location": "SF",
+   "season": "Summer 2027",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://egsd.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/21159",
+   "first_seen": "2026-12-14T23:45:21Z"
   },
   {
    "tier": "B",
