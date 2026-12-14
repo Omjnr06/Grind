@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-14T16:00:29Z",
+ "generated_at": "2026-12-14T16:15:29Z",
  "counts": {
   "target": 566,
-  "relevant": 2608
+  "relevant": 2613
  },
  "roles": [
   {
@@ -7388,6 +7388,18 @@
   {
    "tier": "B",
    "track": "swe",
+   "company": "Aevius Labs",
+   "title": "Research Intern - Applied Clinical Intelligence",
+   "location": "Boston, MA / SF / NYC",
+   "season": "",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://jobs.ashbyhq.com/aevius/717a22c0-0e2b-4427-8928-0c580ab85968/application?embed=true",
+   "first_seen": "2026-12-14T16:15:29Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
    "company": "Affirm",
    "title": "Software Engineer Intern - Machine Learning (Summer 2027), Early Career",
    "location": "San Francisco, California, United States",
@@ -11264,6 +11276,18 @@
   {
    "tier": "B",
    "track": "swe",
+   "company": "BioMarin",
+   "title": "AI Data Scientist Intern",
+   "location": "Remote in USA",
+   "season": "Summer 2027",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://jobs.jobvite.com/biomarin/job/oPHcBfw3?nl=1&nl=1&fr=false",
+   "first_seen": "2026-12-14T16:15:29Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
    "company": "Birdseye Security Solutions",
    "title": "Software Developer Intern",
    "location": "Mississauga, ON, Canada",
@@ -13708,6 +13732,18 @@
    "source": "vanshb03",
    "url": "https://go.vansh.nyc/hs",
    "first_seen": "2026-10-25T11:51:52Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "City of Woodstock",
+   "title": "GIS Co-op",
+   "location": "Woodstock, ON, Canada",
+   "season": "Summer 2027",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://cityofwoodstock.applytojob.com/apply/CXjqL8YrxD/GIS-Coop-Student-up-To-2-Vacancies",
+   "first_seen": "2026-12-14T16:15:29Z"
   },
   {
    "tier": "B",
@@ -17768,6 +17804,18 @@
   {
    "tier": "B",
    "track": "swe",
+   "company": "Genentech",
+   "title": "Computational Sciences Intern - Center of Excellence",
+   "location": "South SF",
+   "season": "Summer 2027",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://roche.wd3.myworkdayjobs.com/ROG-A2O-GENE/job/South-San-Francisco/XMLNAME-2027-Summer-Intern---Genentech-gRED-Computational-Sciences---Center-of-Excellence_202612-131742",
+   "first_seen": "2026-12-14T16:15:29Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
    "company": "General Dynamics Information Technology",
    "title": "Systems Engineer Intern",
    "location": "Redmond, WA",
@@ -18591,18 +18639,6 @@
    "sponsorship": "Other",
    "source": "simplify",
    "url": "https://higher.gs.com/roles/175427?type=students",
-   "first_seen": "2026-10-26T18:56:03Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
-   "company": "Goldman Sachs",
-   "title": "Quantitative Strategist Intern - Asset and Wealth Management - Quantitative Strats",
-   "location": "London, UK",
-   "season": "Summer 2027",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://higher.gs.com/roles/175421?type=students",
    "first_seen": "2026-10-26T18:56:03Z"
   },
   {
@@ -23313,18 +23349,6 @@
    "tier": "B",
    "track": "swe",
    "company": "Lila Sciences",
-   "title": "Finance Co-op",
-   "location": "Cambridge, MA",
-   "season": "",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://job-boards.greenhouse.io/lilasciences/jobs/4469146009",
-   "first_seen": "2026-10-28T23:30:45Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
-   "company": "Lila Sciences",
    "title": "Agentic Simulations for Materials Science Co-op",
    "location": "Cambridge, MA / San Francisco, CA",
    "season": "Winter",
@@ -25072,18 +25096,6 @@
    "source": "vanshb03",
    "url": "https://go.vansh.nyc/1r8",
    "first_seen": "2026-11-10T18:50:36Z"
-  },
-  {
-   "tier": "B",
-   "track": "pm",
-   "company": "Method",
-   "title": "Product Management Resident Intern",
-   "location": "London, UK",
-   "season": "Summer 2027",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://job-boards.greenhouse.io/method/jobs/8207611003",
-   "first_seen": "2026-11-21T00:15:23Z"
   },
   {
    "tier": "B",
@@ -31329,6 +31341,42 @@
    "tier": "B",
    "track": "swe",
    "company": "Royal Bank of Canada",
+   "title": "Data Intern",
+   "location": "Toronto, ON, Canada",
+   "season": "Summer 2027",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://rbc.wd3.myworkdayjobs.com/rbcglobal1/job/TORONTO-Ontario-Canada/XMLNAME-2027-Summer---ECCO--Data-Intern--4-Months-_R-0000194150",
+   "first_seen": "2026-12-14T16:15:29Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Royal Bank of Canada",
+   "title": "AI Engineer Intern",
+   "location": "Toronto, ON, Canada",
+   "season": "Summer 2027",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://rbc.wd3.myworkdayjobs.com/rbcglobal1/job/TORONTO-Ontario-Canada/XMLNAME-2027-Summer---HR--AI-Engineer-Intern--4-Months-_R-0000194607",
+   "first_seen": "2026-12-14T16:15:29Z"
+  },
+  {
+   "tier": "B",
+   "track": "pm",
+   "company": "Royal Bank of Canada",
+   "title": "Product Management Analyst Intern - Chief Data Office",
+   "location": "Toronto, ON, Canada",
+   "season": "Summer 2027",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://rbc.wd3.myworkdayjobs.com/rbcglobal1/job/TORONTO-Ontario-Canada/XMLNAME-2027-Summer---CDO--Product-Management-Analyst-Intern--4-Months-_R-0000194773",
+   "first_seen": "2026-12-14T16:15:29Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Royal Bank of Canada",
    "title": "Wealth Management Technology/Developer Intern",
    "location": "Toronto, ON, Canada / Vancouver, BC, Canada",
    "season": "Summer 2027",
@@ -35596,6 +35644,18 @@
    "source": "vanshb03",
    "url": "https://go.vansh.nyc/11O",
    "first_seen": "2026-10-31T07:44:18Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Touro University",
+   "title": "GST Graduate Assistant Intern - Media",
+   "location": "NYC",
+   "season": "",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://tcuscareers-touro.icims.com/jobs/14159/job?mobile=true&needsRedirect=false",
+   "first_seen": "2026-12-14T16:15:29Z"
   },
   {
    "tier": "B",
