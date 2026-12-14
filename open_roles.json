@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-14T19:00:30Z",
+ "generated_at": "2026-12-14T19:15:23Z",
  "counts": {
   "target": 566,
-  "relevant": 2616
+  "relevant": 2619
  },
  "roles": [
   {
@@ -26264,6 +26264,18 @@
   {
    "tier": "B",
    "track": "swe",
+   "company": "NextEra Energy",
+   "title": "Software Engineering Intern, Technical",
+   "location": "Toronto, Canada",
+   "season": "Summer",
+   "sponsorship": "Other",
+   "source": "vanshb03",
+   "url": "https://go.vansh.nyc/1zq",
+   "first_seen": "2026-11-14T00:15:16Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
    "company": "NextToken",
    "title": "Applied Research Intern",
    "location": "SF / Mountain View, CA",
@@ -32252,6 +32264,42 @@
   {
    "tier": "B",
    "track": "swe",
+   "company": "Scotiabank",
+   "title": "Wealth Management Data Analytics Internship/Co-op",
+   "location": "Toronto, ON, Canada",
+   "season": "Summer 2027",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://jobs.scotiabank.com/job/Toronto-Wealth-Management-Data-Analytics-InternshipCo-op-Summer-2027-ON/608855217/?ats=successfactors",
+   "first_seen": "2026-12-14T19:15:23Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Scotiabank",
+   "title": "Analyst Intern Co-op - GWO",
+   "location": "Toronto, ON, Canada",
+   "season": "Fall 2027",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://jobs.scotiabank.com/job/Toronto-Velocity-GWO-Analyst-InternshipCo-op-(12-Month)-Fall-2027-ON/608919017/?ats=successfactors",
+   "first_seen": "2026-12-14T19:15:23Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Scotiabank",
+   "title": "Global Banking and Markets Intern Co-op - Global Analytic Financial Engineering - GAFE",
+   "location": "Toronto, ON, Canada",
+   "season": "Summer 2027",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://jobs.scotiabank.com/job/Toronto-Global-Banking-and-Markets-Global-Analytic-Financial-Engineering-(GAFE)-InternCo-op-Summer-2027-ON/608771917/?ats=successfactors",
+   "first_seen": "2026-12-14T19:15:23Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
    "company": "Scout AI",
    "title": "AI Engineer Intern - Fury Team (Summer 2027)",
    "location": "Sunnyvale, CA",
@@ -32302,7 +32350,7 @@
    "track": "swe",
    "company": "Seagate Technology",
    "title": "Embedded Firmware Intern, Research Group",
-   "location": "Middletown, PA / Remote / United States",
+   "location": "San Francisco, CA / Palo Alto, CA / New York, NY",
    "season": "Fall",
    "sponsorship": "Other",
    "source": "vanshb03",
@@ -35632,18 +35680,6 @@
    "source": "speedyapply",
    "url": "https://job-boards.greenhouse.io/togetherai/jobs/5271149007",
    "first_seen": "2026-10-27T18:40:07Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
-   "company": "Together AI",
-   "title": "Research Intern - Frontier Agents",
-   "location": "SF",
-   "season": "Summer 2027",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://job-boards.greenhouse.io/togetherai/jobs/5238468007",
-   "first_seen": "2026-10-26T18:56:03Z"
   },
   {
    "tier": "B",
