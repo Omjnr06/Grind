@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-14T13:30:24Z",
+ "generated_at": "2026-12-14T13:45:20Z",
  "counts": {
   "target": 566,
-  "relevant": 2611
+  "relevant": 2607
  },
  "roles": [
   {
@@ -7508,18 +7508,6 @@
   {
    "tier": "B",
    "track": "swe",
-   "company": "AI Security Institute",
-   "title": "Red Team Researcher Resident - Red Team",
-   "location": "London, UK / Edinburgh, UK / Cardiff, UK / Bristol, UK / Darlington, UK / Birmingham, UK / Salford, UK",
-   "season": "",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://job-boards.eu.greenhouse.io/aisi/jobs/5043106101",
-   "first_seen": "2026-11-20T11:15:17Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
    "company": "AiDASH",
    "title": "Software Engineering Intern, Backend",
    "location": "North Reading, MA / Westborough, MA",
@@ -13701,18 +13689,6 @@
    "tier": "B",
    "track": "swe",
    "company": "Citi",
-   "title": "Summer Analyst Intern - Application Development",
-   "location": "London, UK",
-   "season": "Summer 2027",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://citi.wd5.myworkdayjobs.com/2/job/London--United-Kingdom/Technology---Application-Development--Summer-Analyst--United-Kingdom---London--2027_261007037",
-   "first_seen": "2026-11-09T21:03:13Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
-   "company": "Citi",
    "title": "Markets Analyst Intern - Quantitative Analysis",
    "location": "NYC",
    "season": "Summer 2027",
@@ -18748,18 +18724,6 @@
    "source": "simplify",
    "url": "https://higher.gs.com/roles/171547?type=students",
    "first_seen": "2026-10-26T18:56:03Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
-   "company": "Goldman Sachs",
-   "title": "Summer Analyst Intern - Multiple Teams",
-   "location": "NYC",
-   "season": "Summer 2028",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://higher.gs.com/roles/189893?type=students",
-   "first_seen": "2026-12-13T23:45:18Z"
   },
   {
    "tier": "B",
@@ -30964,18 +30928,6 @@
    "source": "simplify",
    "url": "https://job-boards.greenhouse.io/roboforce/jobs/5459229008",
    "first_seen": "2026-11-24T09:45:17Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
-   "company": "Roche",
-   "title": "Computational Science Intern",
-   "location": "Santa Clara, CA",
-   "season": "Summer 2027",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://roche.wd3.myworkdayjobs.com/roche-ext/job/Santa-Clara/XMLNAME-2027-Summer-Intern---Computational-Science_202611-130266",
-   "first_seen": "2026-12-01T03:15:16Z"
   },
   {
    "tier": "B",
