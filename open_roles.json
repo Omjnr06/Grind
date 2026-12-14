@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-14T07:00:26Z",
+ "generated_at": "2026-12-14T07:15:19Z",
  "counts": {
-  "target": 566,
-  "relevant": 2597
+  "target": 567,
+  "relevant": 2595
  },
  "roles": [
   {
@@ -1876,6 +1876,18 @@
    "source": "simplify",
    "url": "https://jobs.bytedance.com/en/position/7714139341548554501/detail",
    "first_seen": "2026-12-08T03:15:18Z"
+  },
+  {
+   "tier": "A",
+   "track": "swe",
+   "company": "ByteDance",
+   "title": "Applied Scientist Intern - LLM Training System as a Service",
+   "location": "San Jose, CA",
+   "season": "",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://jobs.bytedance.com/en/position/7629488401364060469/detail",
+   "first_seen": "2026-10-26T18:56:03Z"
   },
   {
    "tier": "A",
@@ -31209,18 +31221,6 @@
    "tier": "B",
    "track": "swe",
    "company": "Royal Bank of Canada",
-   "title": "Data Analyst Intern - Personal Banking",
-   "location": "Toronto, ON, Canada",
-   "season": "Summer 2027",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://rbc.wd3.myworkdayjobs.com/ExternalPrivatePostingStudents/job/TORONTO-Ontario-Canada/Summer-2027-Student---Data-Analyst--Personal-Banking_R-0000194713",
-   "first_seen": "2026-12-10T00:15:17Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
-   "company": "Royal Bank of Canada",
    "title": "Software Developer Co-op",
    "location": "Toronto, ON, Canada",
    "season": "Summer 2027",
@@ -31264,18 +31264,6 @@
    "source": "simplify",
    "url": "https://rbc.wd3.myworkdayjobs.com/ExternalPrivatePostingStudents/job/TORONTO-Ontario-Canada/XMLNAME-2027-Wealth-Management--Summer-Technology-Developer--4-16-months-_R-0000194752",
    "first_seen": "2026-12-10T16:15:17Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
-   "company": "Royal Bank of Canada",
-   "title": "Machine Learning Software Engineer Co-op",
-   "location": "Toronto, ON, Canada / Vancouver, BC, Canada",
-   "season": "Summer 2027",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://rbc.wd3.myworkdayjobs.com/ExternalPrivatePostingStudents/job/TORONTO-Ontario-Canada/XMLNAME-2027-Summer-Student-Opportunities-RBC-Borealis---Machine-Learning-Software-Engineer--4-8-Months_R-0000194837",
-   "first_seen": "2026-12-11T00:45:19Z"
   },
   {
    "tier": "B",
