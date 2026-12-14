@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-14T09:00:32Z",
+ "generated_at": "2026-12-14T09:15:19Z",
  "counts": {
   "target": 567,
-  "relevant": 2610
+  "relevant": 2609
  },
  "roles": [
   {
@@ -11207,11 +11207,23 @@
    "company": "Beli",
    "title": "Software Engineer Intern - Summer 2027",
    "location": "New York City, NY",
-   "season": "",
-   "sponsorship": "",
-   "source": "speedyapply",
+   "season": "Summer 2027",
+   "sponsorship": "unknown",
+   "source": "zshah101",
    "url": "https://beli.breezy.hr/p/2fc40eefdc15-software-engineer-intern-summer-2027",
    "first_seen": "2026-12-13T04:15:17Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Beli",
+   "title": "Data Science Intern - Summer 2027",
+   "location": "New York, NY",
+   "season": "Summer 2027",
+   "sponsorship": "unknown",
+   "source": "zshah101",
+   "url": "https://beli.breezy.hr/p/7faefc00059e-data-science-intern-summer-2027",
+   "first_seen": "2026-12-14T09:15:19Z"
   },
   {
    "tier": "B",
@@ -18453,18 +18465,6 @@
    "tier": "B",
    "track": "swe",
    "company": "GlobalFoundries",
-   "title": "Digital Design Backend Engineering Intern, 3D and AI Flows",
-   "location": "USA - California - Santa Clara",
-   "season": "Not stated",
-   "sponsorship": "unknown",
-   "source": "zshah101",
-   "url": "https://globalfoundries.wd1.myworkdayjobs.com/External/job/USA---California---Santa-Clara/Digital-Design-Backend-Engineering-Intern--3D-and-AI-Flows_JR-2604355",
-   "first_seen": "2026-10-30T00:55:22Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
-   "company": "GlobalFoundries",
    "title": "Software Engineering Intern, Cloud Platform (Summer 2027)",
    "location": "USA - California - Santa Clara",
    "season": "Summer 2027",
@@ -19132,18 +19132,6 @@
    "source": "vanshb03",
    "url": "https://go.vansh.nyc/T7",
    "first_seen": "2026-10-26T22:57:43Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
-   "company": "HCSC",
-   "title": "Early Careers - Cybersecurity Operations Intern",
-   "location": "IL - Chicago",
-   "season": "Not stated",
-   "sponsorship": "no-sponsorship",
-   "source": "zshah101",
-   "url": "https://hcsc.wd1.myworkdayjobs.com/HCSC_External/job/IL---Chicago/Early-Careers---Cybersecurity-Operations-Intern_R0059508",
-   "first_seen": "2026-10-30T00:55:22Z"
   },
   {
    "tier": "B",
