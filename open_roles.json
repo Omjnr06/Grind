@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-14T18:00:27Z",
+ "generated_at": "2026-12-14T18:15:20Z",
  "counts": {
   "target": 566,
-  "relevant": 2617
+  "relevant": 2614
  },
  "roles": [
   {
@@ -12159,18 +12159,6 @@
    "sponsorship": "Other",
    "source": "simplify",
    "url": "https://bristolmyerssquibb.wd5.myworkdayjobs.com/bms/job/Cambridge-Crossing---MA---US/Spatial-Omics-Data-Platform---AI-Agents-Intern_R1609335",
-   "first_seen": "2026-12-08T02:45:23Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
-   "company": "Bristol Myers Squibb",
-   "title": "Agentic AI & Enterprise Workflow Automation Intern",
-   "location": "Remote in USA / Princeton, NJ",
-   "season": "",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://bristolmyerssquibb.wd5.myworkdayjobs.com/bms/job/Princeton---NJ---US/Agentic-AI---Enterprise-Workflow-Automation-Intern_R1609336",
    "first_seen": "2026-12-08T02:45:23Z"
   },
   {
@@ -25123,18 +25111,6 @@
   },
   {
    "tier": "B",
-   "track": "pm",
-   "company": "Method",
-   "title": "Product Management Intern",
-   "location": "Remote in USA / Santa Clara, CA / Charlotte, NC / NYC / Remote in Canada",
-   "season": "Summer 2027",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://job-boards.greenhouse.io/method/jobs/8207585003",
-   "first_seen": "2026-11-21T00:15:23Z"
-  },
-  {
-   "tier": "B",
    "track": "swe",
    "company": "Microchip Technology",
    "title": "ASIC Verification Engineer Intern",
@@ -35643,18 +35619,6 @@
    "sponsorship": "Other",
    "source": "simplify",
    "url": "https://job-boards.greenhouse.io/togetherai/jobs/5238468007",
-   "first_seen": "2026-10-26T18:56:03Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
-   "company": "Together AI",
-   "title": "Research Intern - Model Shaping",
-   "location": "SF",
-   "season": "Summer 2027",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://job-boards.greenhouse.io/togetherai/jobs/5238466007",
    "first_seen": "2026-10-26T18:56:03Z"
   },
   {
