@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-14T17:30:28Z",
+ "generated_at": "2026-12-14T17:45:20Z",
  "counts": {
   "target": 566,
   "relevant": 2617
@@ -19124,6 +19124,18 @@
   {
    "tier": "B",
    "track": "swe",
+   "company": "Health Care Service",
+   "title": "Early Careers - Product Engineering Developer Intern",
+   "location": "Chicago, IL +1",
+   "season": "",
+   "sponsorship": "",
+   "source": "speedyapply",
+   "url": "https://hcsc.wd1.myworkdayjobs.com/en-US/hcsc_external/job/IL---Chicago/Early-Careers---Product-Engineering-Developer-Intern_R0059492",
+   "first_seen": "2026-10-26T22:57:43Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
    "company": "Healthpeak Properties",
    "title": "Forward Deployed Software Engineer Intern",
    "location": "New York City, NY",
@@ -35655,18 +35667,6 @@
    "sponsorship": "Other",
    "source": "simplify",
    "url": "https://job-boards.greenhouse.io/togetherai/jobs/5238460007",
-   "first_seen": "2026-10-26T18:56:03Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
-   "company": "Together AI",
-   "title": "Research Intern - Inference",
-   "location": "SF",
-   "season": "Summer 2027",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://job-boards.greenhouse.io/togetherai/jobs/5238462007",
    "first_seen": "2026-10-26T18:56:03Z"
   },
   {
