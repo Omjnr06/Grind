@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-14T02:30:22Z",
+ "generated_at": "2026-12-14T02:45:17Z",
  "counts": {
   "target": 568,
-  "relevant": 2598
+  "relevant": 2599
  },
  "roles": [
   {
@@ -28636,6 +28636,18 @@
    "source": "simplify",
    "url": "https://pfizer.wd1.myworkdayjobs.com/en-US/PfizerCareers/job/United-Kingdom---Walton-Oaks/AI-Application-Developer-Undergraduate_4968972",
    "first_seen": "2026-12-03T16:15:20Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Pfizer",
+   "title": "Optimization Undergraduate Intern - Analytics & Recruitment Solutions - Data Analytics",
+   "location": "United Kingdom",
+   "season": "Fall 2027",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://pfizer.wd1.myworkdayjobs.com/en-US/PfizerCareers/job/United-Kingdom---Walton-Oaks/Optimization--Analytics---Recruitment-Solutions-Undergraduate---Data-Analytics_4969192",
+   "first_seen": "2026-12-14T02:45:17Z"
   },
   {
    "tier": "B",
