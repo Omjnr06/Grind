@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-14T22:30:22Z",
+ "generated_at": "2026-12-14T22:45:17Z",
  "counts": {
   "target": 561,
-  "relevant": 2623
+  "relevant": 2619
  },
  "roles": [
   {
@@ -11049,18 +11049,6 @@
    "tier": "B",
    "track": "swe",
    "company": "Bedrock Robotics",
-   "title": "Onboard Infrastructure Engineer Intern - ML Inference",
-   "location": "SF",
-   "season": "Summer 2027",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://jobs.ashbyhq.com/bedrock-robotics/0331551e-c18e-428a-8e91-e6cb25c9c2e8/application?embed=true",
-   "first_seen": "2026-10-26T18:56:03Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
-   "company": "Bedrock Robotics",
    "title": "Behavior Machine Learning Engineer Intern - World Models",
    "location": "SF",
    "season": "Summer 2027",
@@ -13864,18 +13852,6 @@
    "source": "simplify",
    "url": "https://cmegroup.wd1.myworkdayjobs.com/en-US/cme_careers/job/Chicago---20-S-Wacker/Applied-AI-Research-Internship---Year-Round_35121",
    "first_seen": "2026-12-11T23:45:18Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
-   "company": "CME Group",
-   "title": "Quantitative Data & AI Analytics Intern",
-   "location": "NYC",
-   "season": "",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://cmegroup.wd1.myworkdayjobs.com/en-US/cme_careers/job/New-York---300-Vesey-Street/Quantitative-Data---AI-Analytics-Intern---Year-Round_35061",
-   "first_seen": "2026-11-23T02:45:17Z"
   },
   {
    "tier": "B",
@@ -18196,18 +18172,6 @@
    "source": "speedyapply",
    "url": "https://job-boards.greenhouse.io/genevatrading/jobs/5242063007",
    "first_seen": "2026-09-23T18:36:47Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
-   "company": "Genius AI",
-   "title": "Engineering Intern",
-   "location": "New York, NY",
-   "season": "Summer",
-   "sponsorship": "Other",
-   "source": "vanshb03",
-   "url": "https://go.vansh.nyc/107",
-   "first_seen": "2026-10-30T00:55:22Z"
   },
   {
    "tier": "B",
@@ -24460,6 +24424,18 @@
    "source": "simplify",
    "url": "https://mastercard.wd1.myworkdayjobs.com/Campus/job/Vancouver-Canada/Software-Engineer-Intern--Summer-2027---Vancouver--Canada_R-287620",
    "first_seen": "2026-12-14T17:15:20Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Mastercard",
+   "title": "Software Engineer Intern",
+   "location": "Vancouver, Canada",
+   "season": "Summer",
+   "sponsorship": "Other",
+   "source": "vanshb03",
+   "url": "https://go.vansh.nyc/20d",
+   "first_seen": "2026-12-14T22:45:17Z"
   },
   {
    "tier": "B",
@@ -31219,18 +31195,6 @@
   },
   {
    "tier": "B",
-   "track": "pm",
-   "company": "Royal Bank of Canada",
-   "title": "Product Manager Intern - Product Delivery and Growth - Commercial Banking",
-   "location": "Toronto, ON, Canada",
-   "season": "Summer 2027",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://rbc.wd3.myworkdayjobs.com/ExternalPrivatePostingStudents/job/TORONTO-Ontario-Canada/Summer-2027-Student---Product-Delivery-and-Growth--Commercial-Banking_R-0000195028",
-   "first_seen": "2026-12-12T00:45:16Z"
-  },
-  {
-   "tier": "B",
    "track": "swe",
    "company": "Royal Bank of Canada",
    "title": "Data Analyst Intern - Commercial Banking",
@@ -33995,22 +33959,22 @@
    "company": "T-Mobile",
    "title": "AI Engineer Intern",
    "location": "Bellevue, WA",
-   "season": "Summer 2027",
+   "season": "Summer",
    "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://tmobile.wd1.myworkdayjobs.com/External/job/Bellevue-Washington/Summer-2027-AI-Engineering-Internship_REQ384737",
+   "source": "vanshb03",
+   "url": "https://go.vansh.nyc/20b",
    "first_seen": "2026-12-14T17:15:20Z"
   },
   {
    "tier": "B",
    "track": "swe",
    "company": "T-Mobile",
-   "title": "AI Engineering Intern - IntentCX AI Agents Team",
+   "title": "AI Engineering Intern, IntentCX AI Agents Team",
    "location": "Bellevue, WA",
-   "season": "Summer 2027",
+   "season": "Summer",
    "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://tmobile.wd1.myworkdayjobs.com/External/job/Bellevue-Washington/Summer-2027-AI-Engineering-Internship_REQ384639",
+   "source": "vanshb03",
+   "url": "https://go.vansh.nyc/20c",
    "first_seen": "2026-12-14T17:15:20Z"
   },
   {
@@ -35680,18 +35644,6 @@
    "source": "speedyapply",
    "url": "https://job-boards.greenhouse.io/togetherai/jobs/5271149007",
    "first_seen": "2026-10-27T18:40:07Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
-   "company": "Together AI",
-   "title": "Systems Research Engineer Intern - GPU Programming",
-   "location": "SF",
-   "season": "Summer 2027",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://job-boards.greenhouse.io/togetherai/jobs/5238460007",
-   "first_seen": "2026-10-26T18:56:03Z"
   },
   {
    "tier": "B",
