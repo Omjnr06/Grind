@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-14T14:00:30Z",
+ "generated_at": "2026-12-14T14:15:19Z",
  "counts": {
   "target": 566,
-  "relevant": 2607
+  "relevant": 2608
  },
  "roles": [
   {
@@ -17188,6 +17188,18 @@
    "source": "zshah101",
    "url": "https://job-boards.greenhouse.io/foundenergy/jobs/4719227006",
    "first_seen": "2026-10-06T02:16:30Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Frazer-Nash Consultancy",
+   "title": "Data Science & Software Engineer Intern",
+   "location": "Leatherhead, UK",
+   "season": "Summer 2027",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://apply.workable.com/frazer-nash-15/j/BD645E702D/apply",
+   "first_seen": "2026-12-14T14:15:19Z"
   },
   {
    "tier": "B",
