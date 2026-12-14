@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-14T06:30:22Z",
+ "generated_at": "2026-12-14T06:45:19Z",
  "counts": {
-  "target": 567,
-  "relevant": 2598
+  "target": 566,
+  "relevant": 2597
  },
  "roles": [
   {
@@ -1516,18 +1516,6 @@
    "source": "sndsh404",
    "url": "https://joinbytedance.com/search/7623544831999346997",
    "first_seen": "2026-07-17T02:04:04Z"
-  },
-  {
-   "tier": "A",
-   "track": "swe",
-   "company": "ByteDance",
-   "title": "Applied Scientist Intern",
-   "location": "San Jose, CA",
-   "season": "",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://jobs.bytedance.com/en/position/7629488401364060469/detail",
-   "first_seen": "2026-10-26T18:56:03Z"
   },
   {
    "tier": "A",
@@ -31228,18 +31216,6 @@
    "source": "simplify",
    "url": "https://rbc.wd3.myworkdayjobs.com/ExternalPrivatePostingStudents/job/TORONTO-Ontario-Canada/Summer-2027-Student---Data-Analyst--Personal-Banking_R-0000194713",
    "first_seen": "2026-12-10T00:15:17Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
-   "company": "Royal Bank of Canada",
-   "title": "Technology & Operations Co-op - Technical Systems Analyst",
-   "location": "Toronto, ON, Canada",
-   "season": "Summer 2027",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://rbc.wd3.myworkdayjobs.com/ExternalPrivatePostingStudents/job/TORONTO-Ontario-Canada/XMLNAME-2027-Summer-Student-Opportunities-Technology---Operations---Technical-Systems-Analyst--8-12-Months_R-0000194814",
-   "first_seen": "2026-12-11T00:45:19Z"
   },
   {
    "tier": "B",
