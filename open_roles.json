@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-14T01:00:25Z",
+ "generated_at": "2026-12-14T01:15:22Z",
  "counts": {
   "target": 568,
-  "relevant": 2597
+  "relevant": 2598
  },
  "roles": [
   {
@@ -15844,6 +15844,18 @@
    "source": "vanshb03",
    "url": "https://go.vansh.nyc/12u",
    "first_seen": "2026-10-31T21:28:45Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Eight Sleep",
+   "title": "Firmware Intern",
+   "location": "San Francisco, CA / New York, NY / Washington, DC / Austin, TX",
+   "season": "Summer",
+   "sponsorship": "Other",
+   "source": "vanshb03",
+   "url": "https://go.vansh.nyc/1zP",
+   "first_seen": "2026-11-15T05:30:21Z"
   },
   {
    "tier": "B",
