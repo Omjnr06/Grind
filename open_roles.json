@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-14T12:00:30Z",
+ "generated_at": "2026-12-14T12:15:19Z",
  "counts": {
   "target": 566,
-  "relevant": 2612
+  "relevant": 2611
  },
  "roles": [
   {
@@ -18412,18 +18412,6 @@
    "source": "simplify",
    "url": "https://globalfoundries.wd1.myworkdayjobs.com/External/job/USA---Texas---Austin/Tapeout-Engineering-Business-Products---Engineering-Intern--Summer-2027-_JR-2604926",
    "first_seen": "2026-11-28T02:15:16Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
-   "company": "GlobalFoundries",
-   "title": "Commercial Data & Insights Intern",
-   "location": "Austin, TX / Santa Clara, CA",
-   "season": "Summer 2027",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://globalfoundries.wd1.myworkdayjobs.com/External/job/USA---Texas---Austin/Commercial-Data---Insights-Intern--Summer-2027-_JR-2604230",
-   "first_seen": "2026-12-04T00:15:17Z"
   },
   {
    "tier": "B",
