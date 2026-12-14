@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-14T17:00:29Z",
+ "generated_at": "2026-12-14T17:15:20Z",
  "counts": {
   "target": 566,
-  "relevant": 2613
+  "relevant": 2617
  },
  "roles": [
   {
@@ -24428,6 +24428,18 @@
   {
    "tier": "B",
    "track": "swe",
+   "company": "Mastercard",
+   "title": "Software Engineer Intern",
+   "location": "Vancouver, BC, Canada",
+   "season": "Summer 2027",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://mastercard.wd1.myworkdayjobs.com/Campus/job/Vancouver-Canada/Software-Engineer-Intern--Summer-2027---Vancouver--Canada_R-287620",
+   "first_seen": "2026-12-14T17:15:20Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
    "company": "Match Group",
    "title": "iOS Engineer Intern",
    "location": "Los Angeles, CA / Palo Alto, CA",
@@ -33919,6 +33931,30 @@
   },
   {
    "tier": "B",
+   "track": "swe",
+   "company": "T-Mobile",
+   "title": "AI Engineer Intern",
+   "location": "Bellevue, WA",
+   "season": "Summer 2027",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://tmobile.wd1.myworkdayjobs.com/External/job/Bellevue-Washington/Summer-2027-AI-Engineering-Internship_REQ384737",
+   "first_seen": "2026-12-14T17:15:20Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "T-Mobile",
+   "title": "AI Engineering Intern - IntentCX AI Agents Team",
+   "location": "Bellevue, WA",
+   "season": "Summer 2027",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://tmobile.wd1.myworkdayjobs.com/External/job/Bellevue-Washington/Summer-2027-AI-Engineering-Internship_REQ384639",
+   "first_seen": "2026-12-14T17:15:20Z"
+  },
+  {
+   "tier": "B",
    "track": "pm",
    "company": "T-Mobile",
    "title": "Product Owner Intern",
@@ -35284,6 +35320,18 @@
    "source": "simplify",
    "url": "https://eljs.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/64174",
    "first_seen": "2026-12-14T07:45:17Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Tiffany & Co.",
+   "title": "Retail Performance Intern - Retail Excellence - North America",
+   "location": "NYC",
+   "season": "",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://eljs.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/64115",
+   "first_seen": "2026-12-14T17:15:20Z"
   },
   {
    "tier": "B",
