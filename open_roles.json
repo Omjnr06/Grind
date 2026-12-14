@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-14T23:00:26Z",
+ "generated_at": "2026-12-14T23:15:19Z",
  "counts": {
   "target": 561,
-  "relevant": 2619
+  "relevant": 2618
  },
  "roles": [
   {
@@ -10221,6 +10221,18 @@
    "tier": "B",
    "track": "swe",
    "company": "Atoms",
+   "title": "AI Research Intern  (BS/MS)",
+   "location": "Mountain View, CA",
+   "season": "Not stated",
+   "sponsorship": "unknown",
+   "source": "zshah101",
+   "url": "https://job-boards.greenhouse.io/cssmerge/jobs/8919606002",
+   "first_seen": "2026-10-28T01:41:27Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Atoms",
    "title": "Software Engineering Intern - 2027 Summer Term",
    "location": "Seattle, WA / SF / LA / NYC / Mountain View, CA",
    "season": "Summer 2027",
@@ -10228,18 +10240,6 @@
    "source": "zshah101",
    "url": "https://job-boards.greenhouse.io/cssmerge/jobs/8963704002",
    "first_seen": "2026-11-27T02:45:15Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
-   "company": "Atoms",
-   "title": "AI Research Intern  (BS/MS)",
-   "location": "SF / Mountain View, CA",
-   "season": "Not stated",
-   "sponsorship": "unknown",
-   "source": "zshah101",
-   "url": "https://job-boards.greenhouse.io/cssmerge/jobs/8982023002",
-   "first_seen": "2026-10-28T01:41:27Z"
   },
   {
    "tier": "B",
@@ -10360,18 +10360,6 @@
    "source": "vanshb03",
    "url": "https://go.vansh.nyc/Ip",
    "first_seen": "2026-10-26T18:56:03Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
-   "company": "AXA",
-   "title": "Underwriting Data & Analytics Intern",
-   "location": "NYC",
-   "season": "Summer 2027",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://careers.axa.com/jobs/25498?icims=1",
-   "first_seen": "2026-10-31T13:53:54Z"
   },
   {
    "tier": "B",
