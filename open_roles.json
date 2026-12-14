@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-14T21:00:29Z",
+ "generated_at": "2026-12-14T21:15:19Z",
  "counts": {
   "target": 566,
-  "relevant": 2617
+  "relevant": 2622
  },
  "roles": [
   {
@@ -12784,6 +12784,66 @@
    "source": "vanshb03",
    "url": "https://go.vansh.nyc/I",
    "first_seen": "2026-10-25T11:51:52Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Capital One",
+   "title": "Backend Software Engineer Intern, Customer Acquisitions App Experience",
+   "location": "Toronto, Canada",
+   "season": "Summer",
+   "sponsorship": "Other",
+   "source": "vanshb03",
+   "url": "https://go.vansh.nyc/201",
+   "first_seen": "2026-12-14T21:15:19Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Capital One",
+   "title": "Full Stack Software Engineer Intern, Integrated Storefront",
+   "location": "Toronto, Canada",
+   "season": "Summer",
+   "sponsorship": "Other",
+   "source": "vanshb03",
+   "url": "https://go.vansh.nyc/202",
+   "first_seen": "2026-12-14T21:15:19Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Capital One",
+   "title": "Full Stack Software Engineer Intern, Pickle",
+   "location": "Toronto, Canada",
+   "season": "Summer",
+   "sponsorship": "Other",
+   "source": "vanshb03",
+   "url": "https://go.vansh.nyc/203",
+   "first_seen": "2026-12-14T21:15:19Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Capital One",
+   "title": "Backend Software Engineer Intern, BackToTheCRedit",
+   "location": "Toronto, Canada",
+   "season": "Summer",
+   "sponsorship": "Other",
+   "source": "vanshb03",
+   "url": "https://go.vansh.nyc/204",
+   "first_seen": "2026-12-14T21:15:19Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Capital One",
+   "title": "Full Stack Software Engineer Intern, Tachyon One",
+   "location": "Toronto, Canada",
+   "season": "Summer",
+   "sponsorship": "Other",
+   "source": "vanshb03",
+   "url": "https://go.vansh.nyc/205",
+   "first_seen": "2026-12-14T21:15:19Z"
   },
   {
    "tier": "B",
