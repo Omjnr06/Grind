@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-14T14:30:27Z",
+ "generated_at": "2026-12-14T14:45:19Z",
  "counts": {
   "target": 566,
-  "relevant": 2608
+  "relevant": 2606
  },
  "roles": [
   {
@@ -22316,18 +22316,6 @@
   {
    "tier": "B",
    "track": "swe",
-   "company": "Kensho",
-   "title": "Machine Learning Engineer Intern",
-   "location": "Cambridge, MA / NYC",
-   "season": "Summer 2027",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://spgi.wd5.myworkdayjobs.com/Kensho_Careers/job/Cambridge-MA/Machine-Learning-Engineer---Summer-Intern-2027_331714",
-   "first_seen": "2026-12-07T23:45:23Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
    "company": "Kensington",
    "title": "Software Engineering Intern",
    "location": "Toronto, ON",
@@ -25119,18 +25107,6 @@
    "sponsorship": "Other",
    "source": "simplify",
    "url": "https://job-boards.greenhouse.io/method/jobs/8207611003",
-   "first_seen": "2026-11-21T00:15:23Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
-   "company": "Method",
-   "title": "Data Design Resident Intern - Data Design",
-   "location": "London, UK",
-   "season": "",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://job-boards.greenhouse.io/method/jobs/8207621003",
    "first_seen": "2026-11-21T00:15:23Z"
   },
   {
