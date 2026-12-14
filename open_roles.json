@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-14T07:30:23Z",
+ "generated_at": "2026-12-14T07:45:17Z",
  "counts": {
   "target": 567,
   "relevant": 2595
@@ -31219,18 +31219,6 @@
   },
   {
    "tier": "B",
-   "track": "swe",
-   "company": "Royal Bank of Canada",
-   "title": "Software Developer Co-op",
-   "location": "Toronto, ON, Canada",
-   "season": "Summer 2027",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://rbc.wd3.myworkdayjobs.com/ExternalPrivatePostingStudents/job/TORONTO-Ontario-Canada/XMLNAME-2027-Summer-Student-Opportunities-RBC-Borealis---Software-Developer--4-8-Months_R-0000194849",
-   "first_seen": "2026-12-11T00:45:19Z"
-  },
-  {
-   "tier": "B",
    "track": "pm",
    "company": "Royal Bank of Canada",
    "title": "Product Manager Intern - Product Delivery and Growth - Commercial Banking",
@@ -33657,18 +33645,6 @@
    "tier": "B",
    "track": "swe",
    "company": "Synopsys",
-   "title": "Technical-Engineering Intern",
-   "location": "Sunnyvale, CA",
-   "season": "Summer 2027",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://synopsys.avature.net/careers/JobDetail/19905",
-   "first_seen": "2026-10-31T01:49:57Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
-   "company": "Synopsys",
    "title": "Computational Mechanics & Meshing Intern",
    "location": "Sunnyvale, CA",
    "season": "Summer 2027",
@@ -33700,6 +33676,18 @@
    "source": "simplify",
    "url": "https://synopsys.avature.net/careers/JobDetail/20005",
    "first_seen": "2026-12-08T00:45:17Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Synopsys",
+   "title": "Technical Engineering Intern",
+   "location": "Sunnyvale, CA",
+   "season": "Summer 2027",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://synopsys.avature.net/careers/JobDetail/20003",
+   "first_seen": "2026-10-31T01:49:57Z"
   },
   {
    "tier": "B",
@@ -35092,6 +35080,18 @@
    "source": "simplify",
    "url": "https://eljs.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/64168",
    "first_seen": "2026-12-12T08:45:17Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Tiffany & Co.",
+   "title": "Global Retail Client Experience Intern",
+   "location": "NYC",
+   "season": "Summer 2027",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://eljs.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/64174",
+   "first_seen": "2026-12-14T07:45:17Z"
   },
   {
    "tier": "B",
