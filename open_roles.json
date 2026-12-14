@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-14T11:30:22Z",
+ "generated_at": "2026-12-14T11:45:17Z",
  "counts": {
   "target": 566,
-  "relevant": 2611
+  "relevant": 2612
  },
  "roles": [
   {
@@ -32092,6 +32092,18 @@
    "source": "simplify",
    "url": "https://jobs.ashbyhq.com/saronic/6118e5ce-36b0-4f9a-a0c4-34dceb46b9c1/application?embed=true",
    "first_seen": "2026-11-04T15:45:13Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "SAS",
+   "title": "AI and Data Science Intern",
+   "location": "Marlow, UK",
+   "season": "",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://global-sas.icims.com/jobs/43372/job?mobile=true&needsRedirect=false",
+   "first_seen": "2026-12-14T11:45:17Z"
   },
   {
    "tier": "B",
