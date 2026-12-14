@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-14T15:00:33Z",
+ "generated_at": "2026-12-14T15:15:23Z",
  "counts": {
   "target": 566,
-  "relevant": 2606
+  "relevant": 2605
  },
  "roles": [
   {
@@ -15225,6 +15225,18 @@
    "tier": "B",
    "track": "swe",
    "company": "DraftKings",
+   "title": "Data Science Intern",
+   "location": "London, UK",
+   "season": "Summer 2027",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://draftkings.wd1.myworkdayjobs.com/Campus_Career_Portal/job/London-UK/Data-Science-Intern--Summer-2027-_JR15149",
+   "first_seen": "2026-11-13T15:45:17Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "DraftKings",
    "title": "Analytics Intern",
    "location": "Remote / United States",
    "season": "Summer",
@@ -18352,18 +18364,6 @@
    "source": "vanshb03",
    "url": "https://go.vansh.nyc/1wh",
    "first_seen": "2026-11-12T09:30:21Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
-   "company": "Glencore",
-   "title": "Industrial Placement Intern - Quantitative Research - Analytics",
-   "location": "London, UK",
-   "season": "Summer 2027",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://job-boards.eu.greenhouse.io/glencoreuk/jobs/5013289101",
-   "first_seen": "2026-10-28T01:41:27Z"
   },
   {
    "tier": "B",
@@ -31480,18 +31480,6 @@
    "source": "simplify",
    "url": "https://ryan.wd1.myworkdayjobs.com/RyanCareers/job/Summer-2027-Intern--Software-Engineering_R0020806-1",
    "first_seen": "2026-11-06T17:01:11Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
-   "company": "S&P Global",
-   "title": "Machine Learning Engineer Intern",
-   "location": "Cambridge, MA / NYC",
-   "season": "Summer 2027",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://spgi.wd5.myworkdayjobs.com/en-US/SPGI_Careers/job/Cambridge-MA/Machine-Learning-Engineer---Summer-Intern-2027_331714-1",
-   "first_seen": "2026-12-08T00:15:17Z"
   },
   {
    "tier": "B",
