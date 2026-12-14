@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-14T06:00:33Z",
+ "generated_at": "2026-12-14T06:15:17Z",
  "counts": {
-  "target": 568,
-  "relevant": 2599
+  "target": 567,
+  "relevant": 2598
  },
  "roles": [
   {
@@ -4804,18 +4804,6 @@
    "source": "vanshb03",
    "url": "https://go.vansh.nyc/18p",
    "first_seen": "2026-11-01T13:46:06Z"
-  },
-  {
-   "tier": "A",
-   "track": "swe",
-   "company": "TikTok",
-   "title": "Frontend Software Engineer Intern, Ads Measurement Signal and Privacy",
-   "location": "Cambridge, MA",
-   "season": "Summer",
-   "sponsorship": "Other",
-   "source": "vanshb03",
-   "url": "https://go.vansh.nyc/6t",
-   "first_seen": "2026-10-25T11:51:52Z"
   },
   {
    "tier": "A",
@@ -31204,18 +31192,6 @@
    "source": "vanshb03",
    "url": "https://go.vansh.nyc/1jt",
    "first_seen": "2026-11-06T02:41:14Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
-   "company": "Royal Bank of Canada",
-   "title": "Software Developer Co-op",
-   "location": "Montreal, QC, Canada / Toronto, ON, Canada / Calgary, AB, Canada / Vancouver, BC, Canada / Halifax Regional Municipality, NS, Canada",
-   "season": "Summer 2027",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://rbc.wd3.myworkdayjobs.com/ExternalPrivatePostingStudents/job/TORONTO-Ontario-Canada/XMLNAME-2027-Summer-Student-Opportunities-Technology---Operations---Software-Developer--8-Months_R-0000194627",
-   "first_seen": "2026-12-11T00:45:19Z"
   },
   {
    "tier": "B",
