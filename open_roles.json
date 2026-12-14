@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-14T21:30:24Z",
+ "generated_at": "2026-12-14T21:45:19Z",
  "counts": {
-  "target": 566,
-  "relevant": 2622
+  "target": 561,
+  "relevant": 2623
  },
  "roles": [
   {
@@ -4041,18 +4041,6 @@
    "tier": "A",
    "track": "swe",
    "company": "Tesla",
-   "title": "Software Engineer Intern - Information Security - Spring 2027",
-   "location": "Bellevue, WA",
-   "season": "Winter 2027, Fall 2027",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://www.tesla.com/careers/search/job/281473",
-   "first_seen": "2026-10-26T18:56:03Z"
-  },
-  {
-   "tier": "A",
-   "track": "swe",
-   "company": "Tesla",
    "title": "Software Engineering Intern, People Products",
    "location": "Berkeley Heights, NJ",
    "season": "Summer",
@@ -4101,48 +4089,12 @@
    "tier": "A",
    "track": "swe",
    "company": "Tesla",
-   "title": "Backend Engineer Intern - Infrastructure Engineering",
-   "location": "Fremont, CA",
-   "season": "Winter 2027, Spring 2027",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://www.tesla.com/careers/search/job/281467",
-   "first_seen": "2026-10-26T18:56:03Z"
-  },
-  {
-   "tier": "A",
-   "track": "swe",
-   "company": "Tesla",
-   "title": "Software Engineer Intern - Fullstack Engineer - Infrastructure Engineering",
-   "location": "Fremont, CA",
-   "season": "Winter 2027, Spring 2027",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://www.tesla.com/careers/search/job/281462",
-   "first_seen": "2026-10-26T18:56:03Z"
-  },
-  {
-   "tier": "A",
-   "track": "swe",
-   "company": "Tesla",
    "title": "Software Engineer Intern - IT Apps",
    "location": "Fremont, CA",
    "season": "Spring 2027",
    "sponsorship": "Other",
    "source": "simplify",
    "url": "https://www.tesla.com/careers/search/job/282774",
-   "first_seen": "2026-10-26T18:56:03Z"
-  },
-  {
-   "tier": "A",
-   "track": "swe",
-   "company": "Tesla",
-   "title": "Machine Learning Engineer Intern - Factory Software",
-   "location": "Fremont, CA",
-   "season": "Spring 2027",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://www.tesla.com/careers/search/job/282916",
    "first_seen": "2026-10-26T18:56:03Z"
   },
   {
@@ -4539,18 +4491,6 @@
    "sponsorship": "Other",
    "source": "simplify",
    "url": "https://www.tesla.com/careers/search/job/282825",
-   "first_seen": "2026-10-26T18:56:03Z"
-  },
-  {
-   "tier": "A",
-   "track": "swe",
-   "company": "Tesla",
-   "title": "Software Engineer Intern - Data Platforms",
-   "location": "Palo Alto, CA",
-   "season": "Spring 2027",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://www.tesla.com/careers/search/job/283117",
    "first_seen": "2026-10-26T18:56:03Z"
   },
   {
@@ -22432,6 +22372,18 @@
    "source": "simplify",
    "url": "https://keybank.wd5.myworkdayjobs.com/External_Career_Site/job/Brooklyn-OH/XMLNAME-2027-Summer-Marketing-Analytics-Internship---Cleveland_R-42822",
    "first_seen": "2026-10-26T18:56:03Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Keyfactor",
+   "title": "Software Development Intern, Analytics & AI",
+   "location": "Remote / United States",
+   "season": "Summer",
+   "sponsorship": "Other",
+   "source": "vanshb03",
+   "url": "https://go.vansh.nyc/207",
+   "first_seen": "2026-12-14T21:45:19Z"
   },
   {
    "tier": "B",
