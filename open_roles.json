@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-14T18:30:23Z",
+ "generated_at": "2026-12-14T18:45:20Z",
  "counts": {
   "target": 566,
-  "relevant": 2614
+  "relevant": 2616
  },
  "roles": [
   {
@@ -12800,18 +12800,6 @@
   {
    "tier": "B",
    "track": "swe",
-   "company": "Capstone Investment Advisors",
-   "title": "Tech Execution Intern",
-   "location": "NYC",
-   "season": "Summer 2027",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://job-boards.greenhouse.io/capstoneinvestmentadvisors/jobs/8882130002",
-   "first_seen": "2026-10-26T18:56:03Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
    "company": "Capula",
    "title": "Trading and Research Intern",
    "location": "London, UK",
@@ -15778,12 +15766,24 @@
    "track": "swe",
    "company": "Eclipse Automation",
    "title": "Software Developer Co-op",
-   "location": "Cambridge, Canada",
+   "location": "Cambridge, ON, Canada",
    "season": "",
-   "sponsorship": "",
-   "source": "speedyapply_intl",
-   "url": "https://jobs.dayforcehcm.com/en-US/eclipse/candidateportal/jobs/4184",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://jobs.dayforcehcm.com/en-US/eclipse/CANDIDATEPORTAL/jobs/4184",
    "first_seen": "2026-10-20T16:57:30Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Eclipse Automation",
+   "title": "Automation Service Solutions Co-op",
+   "location": "Cambridge, ON, Canada",
+   "season": "",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://jobs.dayforcehcm.com/en-US/eclipse/Studentportal/jobs/4220",
+   "first_seen": "2026-12-14T18:45:20Z"
   },
   {
    "tier": "B",
@@ -18380,6 +18380,18 @@
   {
    "tier": "B",
    "track": "swe",
+   "company": "Give and Go",
+   "title": "Data Analyst Intern",
+   "location": "Etobicoke, ON, Canada",
+   "season": "",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://jobs.dayforcehcm.com/en-US/gnghcm/CANDIDATEPORTAL/jobs/6745",
+   "first_seen": "2026-12-14T18:45:20Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
    "company": "Glencore",
    "title": "Industrial Placement Programme Intern - Commercial Engineering",
    "location": "London, UK",
@@ -18627,18 +18639,6 @@
    "sponsorship": "Other",
    "source": "simplify",
    "url": "https://higher.gs.com/roles/175427?type=students",
-   "first_seen": "2026-10-26T18:56:03Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
-   "company": "Goldman Sachs",
-   "title": "Summer Analyst Intern - The Core Quantitative Strats",
-   "location": "London, UK",
-   "season": "Summer 2027",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://higher.gs.com/roles/175426?type=students",
    "first_seen": "2026-10-26T18:56:03Z"
   },
   {
@@ -19600,6 +19600,30 @@
    "source": "vanshb03",
    "url": "https://go.vansh.nyc/1qu",
    "first_seen": "2026-11-10T18:50:36Z"
+  },
+  {
+   "tier": "B",
+   "track": "pm",
+   "company": "HighTower Advisors",
+   "title": "Advisor Products and Enablement Intern",
+   "location": "Chicago, IL",
+   "season": "Summer 2027",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://jobs.dayforcehcm.com/en-US/hightower/CANDIDATEPORTAL/jobs/9294",
+   "first_seen": "2026-12-14T18:45:20Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "HighTower Advisors",
+   "title": "Enterprise Data Governance and Operations Intern",
+   "location": "Chicago, IL",
+   "season": "Summer 2027",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://jobs.dayforcehcm.com/en-US/hightower/CANDIDATEPORTAL/jobs/9329",
+   "first_seen": "2026-12-14T18:45:20Z"
   },
   {
    "tier": "B",
