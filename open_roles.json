@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-14T22:00:24Z",
+ "generated_at": "2026-12-14T22:15:20Z",
  "counts": {
   "target": 561,
   "relevant": 2623
@@ -31677,6 +31677,18 @@
    "tier": "B",
    "track": "swe",
    "company": "Salesforce",
+   "title": "AI Builder Intern",
+   "location": "New York, NY",
+   "season": "Summer",
+   "sponsorship": "Other",
+   "source": "vanshb03",
+   "url": "https://go.vansh.nyc/209",
+   "first_seen": "2026-12-14T22:15:20Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Salesforce",
    "title": "AI Research Intern",
    "location": "Palo Alto, CA",
    "season": "Summer 2027",
@@ -38019,18 +38031,6 @@
    "sponsorship": "Other",
    "source": "simplify",
    "url": "https://www.zipline.com/open-roles/7990632003?gh_jid=7990632003",
-   "first_seen": "2026-10-26T18:56:03Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
-   "company": "Zipline",
-   "title": "Autonomy Intern",
-   "location": "South SF",
-   "season": "Summer 2027",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://www.zipline.com/open-roles/8002829003?gh_jid=8002829003",
    "first_seen": "2026-10-26T18:56:03Z"
   },
   {
