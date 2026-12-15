@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-15T05:00:38Z",
+ "generated_at": "2026-12-15T05:15:21Z",
  "counts": {
   "target": 563,
-  "relevant": 2665
+  "relevant": 2667
  },
  "roles": [
   {
@@ -21452,6 +21452,18 @@
   {
    "tier": "B",
    "track": "swe",
+   "company": "Infleqtion",
+   "title": "Embedded Systems Intern, Time-Sensitive Networks",
+   "location": "Madison, WI / Chicago, IL / Louisville, CO",
+   "season": "Summer",
+   "sponsorship": "Other",
+   "source": "vanshb03",
+   "url": "https://go.vansh.nyc/214",
+   "first_seen": "2026-12-15T05:15:21Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
    "company": "ING",
    "title": "Summer 2027 Internship - Tech (Information Security)",
    "location": "New York",
@@ -34552,6 +34564,18 @@
    "source": "vanshb03",
    "url": "https://go.vansh.nyc/1qz",
    "first_seen": "2026-11-10T18:50:36Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Tahoe Therapeutics",
+   "title": "Machine Learning Research Intern",
+   "location": "San Francisco, CA",
+   "season": "Summer",
+   "sponsorship": "Other",
+   "source": "vanshb03",
+   "url": "https://go.vansh.nyc/215",
+   "first_seen": "2026-12-15T05:15:21Z"
   },
   {
    "tier": "B",
