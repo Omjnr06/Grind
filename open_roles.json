@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-15T18:00:30Z",
+ "generated_at": "2026-12-15T18:15:20Z",
  "counts": {
   "target": 564,
-  "relevant": 2660
+  "relevant": 2658
  },
  "roles": [
   {
@@ -8356,18 +8356,6 @@
    "source": "simplify",
    "url": "https://amgen.wd1.myworkdayjobs.com/careers/job/United-States---Remote/Grad-Intern---R-D-TSRS-Data-Sciences-Operations---Analytic--Summer-2027-_R-260585",
    "first_seen": "2026-11-05T08:43:29Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
-   "company": "Amgen",
-   "title": "R&D Business Insights & Performance Intern",
-   "location": "Remote in USA",
-   "season": "Summer 2027",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://amgen.wd1.myworkdayjobs.com/careers/job/United-States---Remote/Undergrad-Intern---R-D-Business-Insights---Performance--Summer-2027-_R-263375",
-   "first_seen": "2026-12-09T00:15:16Z"
   },
   {
    "tier": "B",
@@ -30208,18 +30196,6 @@
    "source": "simplify",
    "url": "https://job-boards.greenhouse.io/quberesearchandtechnologies/jobs/8926633002",
    "first_seen": "2026-11-02T18:36:52Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
-   "company": "Qube Research & Technologies",
-   "title": "Data Engineering Intern",
-   "location": "London, UK / Paris, France",
-   "season": "",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://job-boards.greenhouse.io/quberesearchandtechnologies/jobs/8623972002",
-   "first_seen": "2026-10-29T16:03:48Z"
   },
   {
    "tier": "B",
