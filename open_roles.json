@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-15T14:00:26Z",
+ "generated_at": "2026-12-15T14:15:20Z",
  "counts": {
   "target": 564,
-  "relevant": 2658
+  "relevant": 2657
  },
  "roles": [
   {
@@ -16281,11 +16281,11 @@
    "tier": "B",
    "track": "swe",
    "company": "Engelhart",
-   "title": "AI & Agentic Platform Intern",
+   "title": "AI & Agentic Platform Intern - AI & software engineering sandwich placement year",
    "location": "London, United Kingdom",
-   "season": "Summer 2027",
-   "sponsorship": "Other",
-   "source": "simplify",
+   "season": "",
+   "sponsorship": "",
+   "source": "speedyapply_intl",
    "url": "https://job-boards.greenhouse.io/engelhart/jobs/8429849",
    "first_seen": "2026-12-02T00:15:25Z"
   },
@@ -23499,18 +23499,6 @@
    "sponsorship": "Other",
    "source": "simplify",
    "url": "https://leonardocompany.wd3.myworkdayjobs.com/LeonardoCareerSite/job/GB---Edinburgh/Industrial-Placement-Test-Software-Engineer_R0034205",
-   "first_seen": "2026-10-26T18:56:03Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
-   "company": "Leonardo",
-   "title": "Software Engineer Intern",
-   "location": "Edinburgh, UK",
-   "season": "Summer 2027",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://leonardocompany.wd3.myworkdayjobs.com/LeonardoCareerSite/job/GB---Edinburgh/Summer-Placement-Software-Engineer_R0033869-1",
    "first_seen": "2026-10-26T18:56:03Z"
   },
   {
