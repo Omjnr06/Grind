@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-15T01:00:26Z",
+ "generated_at": "2026-12-15T01:15:19Z",
  "counts": {
   "target": 562,
   "relevant": 2662
@@ -21453,6 +21453,18 @@
    "tier": "B",
    "track": "swe",
    "company": "Intel",
+   "title": "Firmware Development Undergraduate Engineer Intern",
+   "location": "Santa Clara, CA / Hillsboro, OR / Folsom, CA",
+   "season": "Summer",
+   "sponsorship": "Other",
+   "source": "vanshb03",
+   "url": "https://go.vansh.nyc/20J",
+   "first_seen": "2026-12-15T01:15:19Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Intel",
    "title": "Information Security Engineer Intern",
    "location": "Santa Clara, CA / Westlake Village, CA",
    "season": "Winter",
@@ -23632,18 +23644,6 @@
    "source": "vanshb03",
    "url": "https://go.vansh.nyc/T3",
    "first_seen": "2026-10-26T22:57:43Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
-   "company": "Lila Sciences",
-   "title": "Agentic and Generative Protein Design Co-op",
-   "location": "Cambridge, MA / San Francisco, CA",
-   "season": "Winter",
-   "sponsorship": "Other",
-   "source": "vanshb03",
-   "url": "https://go.vansh.nyc/19d",
-   "first_seen": "2026-11-02T18:36:52Z"
   },
   {
    "tier": "B",
