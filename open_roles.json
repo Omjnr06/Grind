@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-15T09:30:30Z",
+ "generated_at": "2026-12-15T09:45:22Z",
  "counts": {
   "target": 563,
-  "relevant": 2662
+  "relevant": 2661
  },
  "roles": [
   {
@@ -22131,18 +22131,6 @@
    "sponsorship": "Other",
    "source": "simplify",
    "url": "https://job-boards.greenhouse.io/janestreet/jobs/8611307002",
-   "first_seen": "2026-10-26T18:56:03Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
-   "company": "Jane Street",
-   "title": "Quantitative Trader",
-   "location": "NYC",
-   "season": "",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://job-boards.greenhouse.io/janestreet/jobs/8617344002",
    "first_seen": "2026-10-26T18:56:03Z"
   },
   {
