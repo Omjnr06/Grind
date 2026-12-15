@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-14T23:45:21Z",
+ "generated_at": "2026-12-15T00:00:28Z",
  "counts": {
   "target": 562,
-  "relevant": 2634
+  "relevant": 2639
  },
  "roles": [
   {
@@ -17212,6 +17212,42 @@
    "source": "zshah101",
    "url": "https://job-boards.greenhouse.io/flowtraders/jobs/8047166",
    "first_seen": "2026-07-17T02:04:04Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Foot Locker",
+   "title": "GenAI & Automation Intern",
+   "location": "New York, NY",
+   "season": "Summer",
+   "sponsorship": "Other",
+   "source": "vanshb03",
+   "url": "https://go.vansh.nyc/20n",
+   "first_seen": "2026-12-15T00:00:28Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Foot Locker",
+   "title": "Technology Intern, Merchandising",
+   "location": "New York, NY",
+   "season": "Summer",
+   "sponsorship": "Other",
+   "source": "vanshb03",
+   "url": "https://go.vansh.nyc/20o",
+   "first_seen": "2026-12-15T00:00:28Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Foot Locker",
+   "title": "Technology Intern, iOS Mobile Engineering",
+   "location": "New York, NY",
+   "season": "Summer",
+   "sponsorship": "Other",
+   "source": "vanshb03",
+   "url": "https://go.vansh.nyc/20p",
+   "first_seen": "2026-12-15T00:00:28Z"
   },
   {
    "tier": "B",
@@ -35386,6 +35422,18 @@
    "track": "swe",
    "company": "The State Bar of California",
    "title": "Office of Research & Statistics Intern",
+   "location": "San Francisco, CA",
+   "season": "Summer",
+   "sponsorship": "Other",
+   "source": "vanshb03",
+   "url": "https://go.vansh.nyc/20r",
+   "first_seen": "2026-12-15T00:00:28Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "The State Bar of California",
+   "title": "Office of Research & Statistics Intern",
    "location": "SF",
    "season": "Summer 2027",
    "sponsorship": "Other",
@@ -38056,6 +38104,18 @@
    "source": "vanshb03",
    "url": "https://go.vansh.nyc/1Ul",
    "first_seen": "2026-12-07T23:45:23Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Xscape Photonics",
+   "title": "Firmware Development Intern",
+   "location": "Santa Clara, CA",
+   "season": "Summer",
+   "sponsorship": "Other",
+   "source": "vanshb03",
+   "url": "https://go.vansh.nyc/20m",
+   "first_seen": "2026-12-15T00:00:28Z"
   },
   {
    "tier": "B",
