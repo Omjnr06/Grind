@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-15T03:30:20Z",
+ "generated_at": "2026-12-15T03:45:18Z",
  "counts": {
   "target": 563,
-  "relevant": 2666
+  "relevant": 2665
  },
  "roles": [
   {
@@ -33844,18 +33844,6 @@
    "source": "simplify",
    "url": "https://jobs.jobvite.com/src-inc/job/oC3GAfwF?nl=1&nl=1&fr=false",
    "first_seen": "2026-10-26T18:56:03Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
-   "company": "SSI",
-   "title": "Software Developer Co-op",
-   "location": "Victoria, BC, Canada",
-   "season": "",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://ssicorporate.bamboohr.com/careers/101/",
-   "first_seen": "2026-11-18T07:45:18Z"
   },
   {
    "tier": "B",
