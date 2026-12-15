@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-15T06:45:16Z",
+ "generated_at": "2026-12-15T07:00:25Z",
  "counts": {
   "target": 563,
-  "relevant": 2669
+  "relevant": 2665
  },
  "roles": [
   {
@@ -9945,18 +9945,6 @@
    "tier": "B",
    "track": "swe",
    "company": "Astera Labs",
-   "title": "SG&A AI Implementation Intern",
-   "location": "San Jose, CA",
-   "season": "Not stated",
-   "sponsorship": "unknown",
-   "source": "zshah101",
-   "url": "https://job-boards.greenhouse.io/asteraearlycareer2027/jobs/4749403005",
-   "first_seen": "2026-10-30T18:50:46Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
-   "company": "Astera Labs",
    "title": "Packaging Automation & Data Engineering Intern",
    "location": "San Jose, CA",
    "season": "Spring 2027",
@@ -11080,18 +11068,6 @@
    "source": "simplify",
    "url": "https://jobs.ashbyhq.com/bedrock-robotics/8927dd7e-a48d-49a2-92eb-09ec059432f4/application?embed=true",
    "first_seen": "2026-10-26T18:56:03Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
-   "company": "Bedrock Robotics",
-   "title": "2027 Internship Onboard Infrastructure Engineer, ML Inference",
-   "location": "San Francisco, CA",
-   "season": "Summer 2027",
-   "sponsorship": "unknown",
-   "source": "zshah101",
-   "url": "https://jobs.ashbyhq.com/bedrock-robotics/0331551e-c18e-428a-8e91-e6cb25c9c2e8",
-   "first_seen": "2026-09-11T00:06:57Z"
   },
   {
    "tier": "B",
@@ -17133,11 +17109,11 @@
    "tier": "B",
    "track": "swe",
    "company": "Farm Credit Bank of Texas",
-   "title": "Data Engineer Intern - Cloud Data Platform - ML & AI",
+   "title": "Data Engineer Intern - Cloud Data Platform, ML & AI",
    "location": "Austin, TX",
-   "season": "",
-   "sponsorship": "Other",
-   "source": "simplify",
+   "season": "Not stated",
+   "sponsorship": "unknown",
+   "source": "zshah101",
    "url": "https://job-boards.greenhouse.io/farmcreditbankoftexas/jobs/4551802009",
    "first_seen": "2026-12-15T00:15:18Z"
   },
@@ -19816,18 +19792,6 @@
    "source": "speedyapply",
    "url": "https://hpe.wd5.myworkdayjobs.com/en-US/jobsathpe/job/Sunnyvale-California-United-States-of-America/Firmware-Engineering-Intern_1214254",
    "first_seen": "2026-10-13T20:44:34Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
-   "company": "Hewlett Packard Enterprise",
-   "title": "Software Engineering Intern",
-   "location": "Sunnyvale, California, United States of America",
-   "season": "Not stated",
-   "sponsorship": "unknown",
-   "source": "zshah101",
-   "url": "https://hpe.wd5.myworkdayjobs.com/Jobsathpe/job/Sunnyvale-California-United-States-of-America/Software-Engineering-Intern_1214146",
-   "first_seen": "2026-10-31T01:49:57Z"
   },
   {
    "tier": "B",
@@ -22612,6 +22576,18 @@
    "source": "zshah101",
    "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/210773978",
    "first_seen": "2026-08-07T03:37:21Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Judi Health",
+   "title": "AI Solutions Intern",
+   "location": "New York, New York, United States",
+   "season": "Not stated",
+   "sponsorship": "unknown",
+   "source": "zshah101",
+   "url": "https://job-boards.greenhouse.io/judihealth/jobs/5477146008",
+   "first_seen": "2026-11-11T01:00:25Z"
   },
   {
    "tier": "B",
@@ -32637,30 +32613,6 @@
    "tier": "B",
    "track": "swe",
    "company": "Schonfeld",
-   "title": "2027 Cybersecurity Operations Intern",
-   "location": "New York, New York, United States",
-   "season": "Summer 2027",
-   "sponsorship": "unknown",
-   "source": "zshah101",
-   "url": "https://job-boards.greenhouse.io/schonfeld/jobs/8171696",
-   "first_seen": "2026-09-04T19:01:45Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
-   "company": "Schonfeld",
-   "title": "2027 Platform Engineering Intern",
-   "location": "New York, New York, United States",
-   "season": "Summer 2027",
-   "sponsorship": "unknown",
-   "source": "zshah101",
-   "url": "https://job-boards.greenhouse.io/schonfeld/jobs/8171699",
-   "first_seen": "2026-09-10T19:54:56Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
-   "company": "Schonfeld",
    "title": "Business Analytics Intern",
    "location": "NYC",
    "season": "Summer 2027",
@@ -33364,6 +33316,18 @@
    "source": "speedyapply",
    "url": "https://jobs.ashbyhq.com/skydio/d79ccbaa-2901-4303-bd90-675db7802366",
    "first_seen": "2026-10-25T18:29:33Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Skydio",
+   "title": "Wireless Software Engineer Intern - Summer 2027",
+   "location": "San Mateo, California, United States",
+   "season": "Summer 2027",
+   "sponsorship": "unknown",
+   "source": "zshah101",
+   "url": "https://jobs.ashbyhq.com/skydio/2282be30-b1b5-41d5-b0b3-d72215338639",
+   "first_seen": "2026-12-15T07:00:25Z"
   },
   {
    "tier": "B",
@@ -36328,18 +36292,6 @@
    "source": "sndsh404",
    "url": "https://job-boards.greenhouse.io/towerresearchcapital/jobs/8044334",
    "first_seen": "2026-07-21T14:55:28Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
-   "company": "Toyota Research Institute",
-   "title": "Accelerated Science Intern, Machine Learning/Agentic AI",
-   "location": "Cambridge, MA",
-   "season": "Not stated",
-   "sponsorship": "unknown",
-   "source": "zshah101",
-   "url": "https://jobs.lever.co/tri/f8c9ed26-4574-4ad2-954b-b7f5ec365495",
-   "first_seen": "2026-10-30T22:43:21Z"
   },
   {
    "tier": "B",
