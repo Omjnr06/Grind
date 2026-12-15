@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-15T19:00:25Z",
+ "generated_at": "2026-12-15T19:15:17Z",
  "counts": {
   "target": 564,
-  "relevant": 2655
+  "relevant": 2654
  },
  "roles": [
   {
@@ -8560,18 +8560,6 @@
    "source": "vanshb03",
    "url": "https://go.vansh.nyc/c6",
    "first_seen": "2026-10-25T11:51:52Z"
-  },
-  {
-   "tier": "B",
-   "track": "pm",
-   "company": "Amplify",
-   "title": "Product Management Intern",
-   "location": "Remote in USA",
-   "season": "Summer 2027",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://jobs.ashbyhq.com/amplify/c95f690f-28af-42b1-8847-5dcf14c1155e/application?embed=true",
-   "first_seen": "2026-10-20T23:14:58Z"
   },
   {
    "tier": "B",
@@ -33683,10 +33671,10 @@
    "company": "SOTI",
    "title": "Associate Product Manager Intern",
    "location": "Mississauga, ON, Canada",
-   "season": "Spring 2027",
+   "season": "Summer 2027",
    "sponsorship": "Other",
    "source": "simplify",
-   "url": "https://soti.wd3.myworkdayjobs.com/SOTI-Next-Gen/job/Mississauga-Canada--Meadowvale-Office-HQ/Associate-Product-Manager-Intern--May-2027---12-Months-_R10638",
+   "url": "https://soti.wd3.myworkdayjobs.com/SOTI-Next-Gen/job/Mississauga-Canada--Meadowvale-Office-HQ/Associate-Product-Manager-Intern--SOTI-Connect---May-2027---12-Months-_R10615",
    "first_seen": "2026-10-24T08:23:46Z"
   },
   {
