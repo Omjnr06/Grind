@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-15T11:00:27Z",
+ "generated_at": "2026-12-15T11:30:24Z",
  "counts": {
   "target": 564,
-  "relevant": 2660
+  "relevant": 2659
  },
  "roles": [
   {
@@ -16612,6 +16612,18 @@
    "source": "simplify",
    "url": "https://jobs.lever.co/eqbank/c924506b-22ad-4906-aea5-61d9b79163f3/apply",
    "first_seen": "2026-10-26T18:56:03Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Ericsson",
+   "title": "Verification Intern",
+   "location": "Austin, TX",
+   "season": "Summer",
+   "sponsorship": "Does Not Offer Sponsorship",
+   "source": "vanshb03",
+   "url": "https://go.vansh.nyc/21e",
+   "first_seen": "2026-12-15T11:30:24Z"
   },
   {
    "tier": "B",
@@ -34411,18 +34423,6 @@
   },
   {
    "tier": "B",
-   "track": "pm",
-   "company": "T-Mobile",
-   "title": "Product Owner Intern",
-   "location": "Bellevue, WA / Overland Park, KS",
-   "season": "Summer 2027",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://tmobile.wd1.myworkdayjobs.com/External/job/Bellevue-Washington/Summer-2027-Product-Owner-Internship_REQ383605",
-   "first_seen": "2026-12-09T00:15:16Z"
-  },
-  {
-   "tier": "B",
    "track": "swe",
    "company": "T-Mobile",
    "title": "Summer 2027 AI Engineering Internship",
@@ -36328,18 +36328,6 @@
    "source": "simplify",
    "url": "https://jobs.lever.co/tri/7f676d3c-6a86-4b00-a9fd-c1009035fe49/apply",
    "first_seen": "2026-11-18T00:15:18Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
-   "company": "Toyota Research Institute",
-   "title": "Robotics Intern - Prototyping and Robotics Operations",
-   "location": "Cambridge, MA",
-   "season": "",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://jobs.lever.co/tri/b2bed6be-16bd-48ee-ba71-215307fa2ab8/apply",
-   "first_seen": "2026-11-18T16:15:32Z"
   },
   {
    "tier": "B",
