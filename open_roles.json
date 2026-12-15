@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-15T00:00:28Z",
+ "generated_at": "2026-12-15T00:15:18Z",
  "counts": {
   "target": 562,
-  "relevant": 2639
+  "relevant": 2657
  },
  "roles": [
   {
@@ -8601,6 +8601,18 @@
    "tier": "B",
    "track": "swe",
    "company": "Analog Devices",
+   "title": "AI/ML Research Intern",
+   "location": "Boston, MA / San Jose, CA",
+   "season": "",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://analogdevices.wd1.myworkdayjobs.com/External/job/US-MA-Boston/AI-ML-Research-Intern--Physical-Intelligence--PhD-_R269545",
+   "first_seen": "2026-12-15T00:15:18Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Analog Devices",
    "title": "Software Tools Engineering Intern",
    "location": "Edinburgh, United Kingdom",
    "season": "",
@@ -10425,6 +10437,18 @@
    "tier": "B",
    "track": "swe",
    "company": "Bank of Montreal",
+   "title": "MFE Summer Associate Intern - Global Markets",
+   "location": "NYC",
+   "season": "Summer 2027",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://bmo.wd3.myworkdayjobs.com/Privileged/job/New-York-NY-USA/MFE-Summer-Associate--Global-Markets_R260026728-1",
+   "first_seen": "2026-12-15T00:15:18Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Bank of Montreal",
    "title": "AI Developer Co-op",
    "location": "Toronto, Canada",
    "season": "Winter",
@@ -11373,6 +11397,18 @@
    "tier": "B",
    "track": "swe",
    "company": "Bloom Energy",
+   "title": "Procurement Data Analyst Intern",
+   "location": "San Jose, CA",
+   "season": "Spring 2027, Summer 2027, Fall 2027, Winter 2028, Spring 2028, Summer 2028",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://bloomenergy.wd1.myworkdayjobs.com/bloomenergycareers/job/San-Jose-California/Procurement-Data-Analyst-Intern_JR-26063-1",
+   "first_seen": "2026-12-15T00:15:18Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Bloom Energy",
    "title": "AI Solutions Engineer Intern",
    "location": "San Jose, California",
    "season": "Not stated",
@@ -11524,6 +11560,18 @@
    "source": "speedyapply",
    "url": "https://blueorigin.wd5.myworkdayjobs.com/en-US/blueorigin/job/Greater-Seattle-Area/Summer-2027-Software-Developer-Internship---Graduate_R71434",
    "first_seen": "2026-09-02T17:08:21Z"
+  },
+  {
+   "tier": "B",
+   "track": "pm",
+   "company": "Blueprint AI (Mental Health)",
+   "title": "Product Engineering Intern",
+   "location": "Remote / United States",
+   "season": "Summer",
+   "sponsorship": "Other",
+   "source": "vanshb03",
+   "url": "https://go.vansh.nyc/20y",
+   "first_seen": "2026-12-15T00:15:18Z"
   },
   {
    "tier": "B",
@@ -16960,6 +17008,18 @@
    "source": "speedyapply_intl",
    "url": "https://jobs.ashbyhq.com/fanvue.com/9ba53c5b-dcc7-4e6c-8ecc-0647a62761ce",
    "first_seen": "2026-09-15T16:54:43Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Farm Credit Bank of Texas",
+   "title": "Data Engineer Intern - Cloud Data Platform - ML & AI",
+   "location": "Austin, TX",
+   "season": "",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://job-boards.greenhouse.io/farmcreditbankoftexas/jobs/4551802009",
+   "first_seen": "2026-12-15T00:15:18Z"
   },
   {
    "tier": "B",
@@ -23116,6 +23176,18 @@
    "source": "simplify",
    "url": "https://job-boards.greenhouse.io/krollbondratingagency/jobs/8974231002",
    "first_seen": "2026-12-08T16:15:19Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Kyowa Kirin",
+   "title": "Data & AI Intern",
+   "location": "Marlow, UK",
+   "season": "Summer 2027",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://careers-kyowa-kirin.icims.com/jobs/3801/job?mobile=true&needsRedirect=false",
+   "first_seen": "2026-12-15T00:15:18Z"
   },
   {
    "tier": "B",
@@ -30140,6 +30212,18 @@
   {
    "tier": "B",
    "track": "swe",
+   "company": "Rambus",
+   "title": "System Validation Engineering Intern",
+   "location": "San Jose, CA",
+   "season": "Summer",
+   "sponsorship": "Other",
+   "source": "vanshb03",
+   "url": "https://go.vansh.nyc/20z",
+   "first_seen": "2026-12-15T00:15:18Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
    "company": "Range",
    "title": "Software Engineering Intern",
    "location": "Toronto, Canada",
@@ -31160,6 +31244,18 @@
   {
    "tier": "B",
    "track": "swe",
+   "company": "Rochester Regional Health",
+   "title": "Web Applications Co-op",
+   "location": "Rochester, NY / Remote in USA",
+   "season": "",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://rrhs.wd5.myworkdayjobs.com/RRH/job/Riedman---Remote/RIT-Co-op--Web-Applications_REQ_233333",
+   "first_seen": "2026-11-30T15:45:24Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
    "company": "Rockefeller Capital Management",
    "title": "Analyst Intern, Information Security",
    "location": "Remote / United States",
@@ -31557,6 +31653,90 @@
    "tier": "B",
    "track": "swe",
    "company": "Royal Bank of Canada",
+   "title": "Data Analyst Intern - CLAO - 8 Months",
+   "location": "Toronto, ON, Canada",
+   "season": "Summer 2027",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://rbc.wd3.myworkdayjobs.com/rbcglobal1/job/TORONTO-Ontario-Canada/XMLNAME-2027-Summer---CLAO--Data-Analyst-Intern--8-Months-_R-0000195050",
+   "first_seen": "2026-12-15T00:15:18Z"
+  },
+  {
+   "tier": "B",
+   "track": "pm",
+   "company": "Royal Bank of Canada",
+   "title": "Student Intern - Product Delivery and Growth - Commercial Banking",
+   "location": "Toronto, ON, Canada",
+   "season": "Summer 2027",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://rbc.wd3.myworkdayjobs.com/RBCEARLYTALENT1/job/TORONTO-Ontario-Canada/Summer-2027-Student---Product-Delivery-and-Growth--Commercial-Banking_R-0000195028-1",
+   "first_seen": "2026-12-15T00:15:18Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Royal Bank of Canada",
+   "title": "Data Analyst Intern - CLAO",
+   "location": "Toronto, ON, Canada",
+   "season": "Summer 2027",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://rbc.wd3.myworkdayjobs.com/RBCEARLYTALENT1/job/TORONTO-Ontario-Canada/XMLNAME-2027-Summer---CLAO--Data-Analyst-Intern--8-Months-_R-0000195050-1",
+   "first_seen": "2026-12-15T00:15:18Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Royal Bank of Canada",
+   "title": "Data Analyst Student Intern - Commercial Banking",
+   "location": "Toronto, ON, Canada",
+   "season": "Summer 2027",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://rbc.wd3.myworkdayjobs.com/RBCEARLYTALENT1/job/TORONTO-Ontario-Canada/Summer-2027-Student---Data-Analyst--Commercial-Banking_R-0000195011-1",
+   "first_seen": "2026-12-15T00:15:18Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Royal Bank of Canada",
+   "title": "AI Engineer Intern - HR",
+   "location": "Toronto, ON, Canada",
+   "season": "Summer 2027",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://rbc.wd3.myworkdayjobs.com/RBCEARLYTALENT1/job/TORONTO-Ontario-Canada/XMLNAME-2027-Summer---HR--AI-Engineer-Intern--4-Months-_R-0000194607-1",
+   "first_seen": "2026-12-15T00:15:18Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Royal Bank of Canada",
+   "title": "Data Specialist Intern",
+   "location": "Toronto, ON, Canada / Halifax Regional Municipality, NS, Canada",
+   "season": "Summer 2027",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://rbc.wd3.myworkdayjobs.com/rbcglobal1/job/TORONTO-Ontario-Canada/XMLNAME-2027-Summer-Student-Opportunities-Technology---Operations---Data-Specialists--4-12-months_R-0000194764-2",
+   "first_seen": "2026-12-15T00:15:18Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Royal Bank of Canada",
+   "title": "Technology & Operations Intern - Data Specialists",
+   "location": "Toronto, ON, Canada / Halifax Regional Municipality, NS, Canada",
+   "season": "Summer 2027",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://rbc.wd3.myworkdayjobs.com/RBCEARLYTALENT1/job/TORONTO-Ontario-Canada/XMLNAME-2027-Summer-Student-Opportunities-Technology---Operations---Data-Specialists--4-12-months_R-0000194764-3",
+   "first_seen": "2026-12-15T00:15:18Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Royal Bank of Canada",
    "title": "Wealth Management Technology/Developer Intern",
    "location": "Toronto, ON, Canada / Vancouver, BC, Canada",
    "season": "Summer 2027",
@@ -31742,7 +31922,7 @@
    "season": "Summer 2027",
    "sponsorship": "Other",
    "source": "simplify",
-   "url": "https://ryan.wd1.myworkdayjobs.com/RyanCareers/job/Summer-2027-Intern--Software-Engineering_R0020806-1",
+   "url": "https://ryan.wd1.myworkdayjobs.com/RyanCareers/job/North-York/Summer-2027-Intern--Software-Engineering_R0020807-1",
    "first_seen": "2026-11-06T17:01:11Z"
   },
   {
@@ -33081,6 +33261,18 @@
    "tier": "B",
    "track": "swe",
    "company": "Skydio",
+   "title": "Wireless Software Engineer Intern",
+   "location": "San Mateo, CA",
+   "season": "Summer 2027",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://jobs.ashbyhq.com/skydio/2282be30-b1b5-41d5-b0b3-d72215338639/application?embed=true",
+   "first_seen": "2026-12-15T00:15:18Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Skydio",
    "title": "Hardware In Loop - HIL Software Engineer Intern - Winter 2027",
    "location": "San Mateo, CA",
    "season": "",
@@ -34060,6 +34252,18 @@
    "source": "simplify",
    "url": "https://synopsys.avature.net/careers/JobDetail/19805",
    "first_seen": "2026-12-04T07:45:16Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Synopsys",
+   "title": "AI Engineer Intern",
+   "location": "Sunnyvale, CA",
+   "season": "Summer",
+   "sponsorship": "Other",
+   "source": "vanshb03",
+   "url": "https://go.vansh.nyc/20v",
+   "first_seen": "2026-12-15T00:15:18Z"
   },
   {
    "tier": "B",
@@ -37504,6 +37708,18 @@
    "source": "simplify",
    "url": "https://jobs.ashbyhq.com/warp-sciences/addb09af-18ab-4aa1-a7b5-861f8485e9a9/application?embed=true",
    "first_seen": "2026-11-18T00:15:18Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Warp Sciences",
+   "title": "Post-Training Intern",
+   "location": "South SF",
+   "season": "",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://jobs.ashbyhq.com/warp-sciences/a84447d0-7c08-4000-a019-d6703ffbb2e9/application?embed=true",
+   "first_seen": "2026-12-15T00:15:18Z"
   },
   {
    "tier": "B",
