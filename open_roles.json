@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-15T00:30:25Z",
+ "generated_at": "2026-12-15T00:45:25Z",
  "counts": {
   "target": 562,
-  "relevant": 2657
+  "relevant": 2662
  },
  "roles": [
   {
@@ -7472,6 +7472,18 @@
   {
    "tier": "B",
    "track": "swe",
+   "company": "AI Security Institute",
+   "title": "Red Team Researcher Resident - Red Team",
+   "location": "London, UK / Edinburgh, UK / Cardiff, UK / Bristol, UK / Darlington, UK / Birmingham, UK / Salford, UK",
+   "season": "",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://job-boards.eu.greenhouse.io/aisi/jobs/5043106101",
+   "first_seen": "2026-11-20T11:15:17Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
    "company": "AiDASH",
    "title": "Software Engineering Intern, Backend",
    "location": "North Reading, MA / Westborough, MA",
@@ -10408,6 +10420,18 @@
    "source": "zshah101",
    "url": "https://job-boards.greenhouse.io/axq/jobs/6181069004",
    "first_seen": "2026-09-03T19:49:32Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Baker Hughes",
+   "title": "Software Developer Intern",
+   "location": "Cramlington, UK",
+   "season": "Summer 2027",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://bakerhughes.wd5.myworkdayjobs.com/BakerHughes/job/GB-NU-CRAMLINGTON-ATLEY-WAY-NORTH-NELSON-INDUSTRIAL-ESTATE/Intern---Software-Developer---2027_R173441",
+   "first_seen": "2026-11-28T01:45:15Z"
   },
   {
    "tier": "B",
@@ -31160,6 +31184,18 @@
   {
    "tier": "B",
    "track": "swe",
+   "company": "Robinhood",
+   "title": "Software Engineering Intern, Android (Summer 2027)",
+   "location": "Menlo Park, CA; New York, NY",
+   "season": "Summer 2027",
+   "sponsorship": "unknown",
+   "source": "zshah101",
+   "url": "https://boards.greenhouse.io/robinhood/jobs/8142961?t=gh_src=&gh_jid=8142961",
+   "first_seen": "2026-09-14T20:34:43Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
    "company": "Roblox",
    "title": "Software Engineer Intern - Engine",
    "location": "Vancouver, BC, Canada",
@@ -35564,6 +35600,18 @@
   {
    "tier": "B",
    "track": "swe",
+   "company": "The Home Depot",
+   "title": "AI Machine Learning Developer Intern",
+   "location": "Toronto, ON, Canada",
+   "season": "Winter 2027",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://homedepot.wd5.myworkdayjobs.com/CareerDepotCanada/job/CANADA-STORE-SUPPORT-CENTER---7000/Intern--AI-Machine-Learning-Developer_Req195010",
+   "first_seen": "2026-12-04T23:45:16Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
    "company": "The Marzetti Company",
    "title": "AI Solutions Intern, Human Resources",
    "location": "San Jose, CA / Palo Alto, CA",
@@ -36088,6 +36136,18 @@
    "source": "speedyapply",
    "url": "https://job-boards.greenhouse.io/togetherai/jobs/5271149007",
    "first_seen": "2026-10-27T18:40:07Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Toll Brothers",
+   "title": "Applied AI Engineering Intern",
+   "location": "Remote / United States",
+   "season": "Summer",
+   "sponsorship": "Other",
+   "source": "vanshb03",
+   "url": "https://go.vansh.nyc/20g",
+   "first_seen": "2026-12-14T22:45:17Z"
   },
   {
    "tier": "B",
