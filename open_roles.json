@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-15T17:30:21Z",
+ "generated_at": "2026-12-15T17:45:17Z",
  "counts": {
-  "target": 565,
-  "relevant": 2662
+  "target": 564,
+  "relevant": 2660
  },
  "roles": [
   {
@@ -4648,18 +4648,6 @@
    "source": "simplify",
    "url": "https://www.tesla.com/careers/search/job/289240",
    "first_seen": "2026-11-07T01:52:47Z"
-  },
-  {
-   "tier": "A",
-   "track": "swe",
-   "company": "Tesla",
-   "title": "Mobile Application Developer Intern",
-   "location": "Palo Alto, CA",
-   "season": "Winter 2027, Spring 2027",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://www.tesla.com/careers/search/job/289480",
-   "first_seen": "2026-11-10T11:44:35Z"
   },
   {
    "tier": "A",
@@ -15801,18 +15789,6 @@
    "tier": "B",
    "track": "swe",
    "company": "DV Trading",
-   "title": "Quantitative Risk Intern",
-   "location": "Chicago, IL",
-   "season": "Summer 2027",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://job-boards.greenhouse.io/dvtrading/jobs/4719118005",
-   "first_seen": "2026-08-06T15:37:52Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
-   "company": "DV Trading",
    "title": "AI Engineer Intern",
    "location": "Chicago, IL",
    "season": "Summer 2027",
@@ -19888,18 +19864,6 @@
    "source": "simplify",
    "url": "https://highmarkhealth.wd1.myworkdayjobs.com/highmark/job/PA-Working-at-Home---Pennsylvania/Summer-2027-Enterprise-Master-Data-Management-Analyst-Graduate-Intern_J289856",
    "first_seen": "2026-10-27T01:48:12Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
-   "company": "Highmark Health",
-   "title": "Software Engineer Graduate Intern",
-   "location": "New Mexico / Washington / Kansas / Pennsylvania / North Dakota / Oregon / Delaware / Iowa / California / Washington, DC / Vermont / Wyoming / Connecticut / Texas / Montana / Florida / New Hampshire / Nevada / South Carolina / South Dakota / Georgia / Arizona / Mississippi / Tennessee / Virginia / Arkansas / Minnesota / Colorado / Nebraska / Rhode Island / Utah / Kentucky / West Virginia / NYC / Maryland / Hawaii / Wisconsin / Maine / Massachusetts / North Carolina / Oklahoma / Ohio / New Jersey / Indiana / Louisiana / Alaska / Michigan / Illinois / Alabama / Idaho",
-   "season": "Summer 2027",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://highmarkhealth.wd1.myworkdayjobs.com/highmark/job/PA-Working-at-Home---Pennsylvania/Summer-2027-Software-Engineer-enGen-Graduate-Intern_J289845",
-   "first_seen": "2026-10-26T22:57:43Z"
   },
   {
    "tier": "B",
@@ -24580,18 +24544,6 @@
    "source": "simplify",
    "url": "https://job-boards.greenhouse.io/mwinternshipprogram/jobs/8598324002",
    "first_seen": "2026-10-26T18:56:03Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
-   "company": "Marshall Wace",
-   "title": "AI Placement - Imperial 6 month placement",
-   "location": "London, UK",
-   "season": "",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://job-boards.greenhouse.io/mwinternshipprogram/jobs/8620541002",
-   "first_seen": "2026-10-27T01:48:12Z"
   },
   {
    "tier": "B",
@@ -38296,6 +38248,18 @@
    "source": "speedyapply_intl",
    "url": "https://jobs.lever.co/woven-by-toyota/3d09d6b6-e9b8-44ae-a59e-d3aba1b8e587",
    "first_seen": "2026-12-08T23:30:20Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Woven by Toyota",
+   "title": "Machine Learning Platform Engineer Intern",
+   "location": "Palo Alto, CA",
+   "season": "Summer",
+   "sponsorship": "Other",
+   "source": "vanshb03",
+   "url": "https://go.vansh.nyc/21t",
+   "first_seen": "2026-12-15T17:45:17Z"
   },
   {
    "tier": "B",
