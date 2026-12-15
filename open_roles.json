@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-15T07:00:25Z",
+ "generated_at": "2026-12-15T07:15:24Z",
  "counts": {
   "target": 563,
-  "relevant": 2665
+  "relevant": 2663
  },
  "roles": [
   {
@@ -8517,11 +8517,11 @@
    "tier": "B",
    "track": "swe",
    "company": "Amperity",
-   "title": "Software Development Engineer Intern",
+   "title": "Intern - Software Development Engineer",
    "location": "Seattle, WA",
-   "season": "Summer 2027",
-   "sponsorship": "Other",
-   "source": "simplify",
+   "season": "",
+   "sponsorship": "",
+   "source": "speedyapply",
    "url": "https://amperity.com/careers?gh_jid=8393990#openpositions",
    "first_seen": "2026-11-20T00:15:18Z"
   },
@@ -14728,18 +14728,6 @@
    "source": "vanshb03",
    "url": "https://go.vansh.nyc/Lq",
    "first_seen": "2026-10-26T18:56:03Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
-   "company": "CVS Health",
-   "title": "Data Engineer Intern",
-   "location": "Hartford, CT / NYC / Woonsocket, RI / Wellesley, MA",
-   "season": "",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://cvshealth.wd1.myworkdayjobs.com/Private_Postings_Intern_Conversion_ONLY/job/NY---New-York/Data-Engineer---UG-Intern-Conversion_R1055224",
-   "first_seen": "2026-12-14T23:45:21Z"
   },
   {
    "tier": "B",
@@ -22672,18 +22660,6 @@
    "source": "zshah101",
    "url": "https://keybank.wd5.myworkdayjobs.com/External_Career_Site/job/Brooklyn-OH/XMLNAME-2027-Summer-Key-Technology---Services--Cyber-Information-Security-Track-Internship--Cleveland_R-41384",
    "first_seen": "2026-08-17T17:17:04Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
-   "company": "KeyBank",
-   "title": "Marketing Analytics Intern",
-   "location": "Brooklyn, OH",
-   "season": "Summer 2027",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://keybank.wd5.myworkdayjobs.com/External_Career_Site/job/Brooklyn-OH/XMLNAME-2027-Summer-Marketing-Analytics-Internship---Cleveland_R-42822",
-   "first_seen": "2026-10-26T18:56:03Z"
   },
   {
    "tier": "B",
