@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-15T03:00:28Z",
+ "generated_at": "2026-12-15T03:15:17Z",
  "counts": {
   "target": 563,
-  "relevant": 2659
+  "relevant": 2666
  },
  "roles": [
   {
@@ -8324,6 +8324,18 @@
   {
    "tier": "B",
    "track": "swe",
+   "company": "AMETEK",
+   "title": "Software Engineer Intern",
+   "location": "Leicester, UK",
+   "season": "",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://jobs.ametek.com/job/Leicester-Student-Placement-Software-Engineer-LEC-LE49JD/1457508400/?ats=successfactors",
+   "first_seen": "2026-12-15T03:15:17Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
    "company": "Amgen",
    "title": "Graduate Intern",
    "location": "Remote in USA",
@@ -13180,6 +13192,66 @@
    "source": "simplify",
    "url": "https://lthc.wd1.myworkdayjobs.com/CDPHPCareers/job/Rochester/College-Intern---Spring-2027---AI-Engineering--Multiple-Openings-Available-_JR104463",
    "first_seen": "2026-12-11T00:15:17Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Celestica",
+   "title": "Student Intern - Software & Hardware Engineer",
+   "location": "Austin, TX",
+   "season": "Summer 2027",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://careers.celestica.com/job/Austin-Student-Intern,-Software-&-Hardware-Engineer-TX-73301/1450863433/?ats=successfactors",
+   "first_seen": "2026-12-15T03:15:17Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Celestica",
+   "title": "Engineering AI Development Intern",
+   "location": "Toronto, ON, Canada",
+   "season": "Spring 2027",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://careers.celestica.com/job/Toronto-Student-Intern,-Engineering-AI-Development-ON/1460691233/?ats=successfactors",
+   "first_seen": "2026-12-15T03:15:17Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Celestica",
+   "title": "Supply Chain Management Data Analyst Intern",
+   "location": "Toronto, ON, Canada",
+   "season": "Summer 2027",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://careers.celestica.com/job/Toronto-Student-Intern,-SCM-Data-Analyst-ON/1449998233/?ats=successfactors",
+   "first_seen": "2026-12-15T03:15:17Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Celestica",
+   "title": "Engineering Data Analytics Intern",
+   "location": "Toronto, ON, Canada",
+   "season": "Summer 2027",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://careers.celestica.com/job/Toronto-Student-Intern,-Engineering-Data-Analytics-ON/1460684533/?ats=successfactors",
+   "first_seen": "2026-12-15T03:15:17Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Celestica",
+   "title": "Student Intern - Analytics Centre of Excellence",
+   "location": "Toronto, ON, Canada",
+   "season": "Summer 2027",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://careers.celestica.com/job/Toronto-Student-Intern,-Analytics-Centre-of-Excellence-ON/1456506333/?ats=successfactors",
+   "first_seen": "2026-12-15T03:15:17Z"
   },
   {
    "tier": "B",
@@ -24116,18 +24188,6 @@
   {
    "tier": "B",
    "track": "swe",
-   "company": "Lyft",
-   "title": "Data Engineer Intern",
-   "location": "Toronto, ON, Canada",
-   "season": "Summer 2027",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://app.careerpuck.com/job-board/lyft/job/8797376002?gh_jid=8797376002",
-   "first_seen": "2026-10-26T18:56:03Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
    "company": "Lynco Products",
    "title": "Full Stack Software Development Intern",
    "location": "Toronto, Canada",
@@ -24844,18 +24904,6 @@
    "source": "simplify",
    "url": "https://mbda.wd3.myworkdayjobs.com/MBDA-UK/job/Bristol/Weapon-Systems-Algorithms-Engineer---Undergraduate-Placement-2027_R37726",
    "first_seen": "2026-11-12T11:45:16Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
-   "company": "MBDA",
-   "title": "Software Engineer - Undergraduate Placement",
-   "location": "Stevenage, UK",
-   "season": "",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://mbda.wd3.myworkdayjobs.com/MBDA-UK/job/Stevenage/Software-Engineer---Undergraduate-Placement-2027_R37757",
-   "first_seen": "2026-10-26T18:56:03Z"
   },
   {
    "tier": "B",
@@ -28904,18 +28952,6 @@
   {
    "tier": "B",
    "track": "swe",
-   "company": "Pika",
-   "title": "Applied AI Engineer Intern - Creative Experiences",
-   "location": "Palo Alto, CA",
-   "season": "",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://jobs.ashbyhq.com/pika/b075e6fb-df01-4eac-9437-1c1db97ea881/application?embed=true",
-   "first_seen": "2026-11-10T03:30:10Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
    "company": "PIMCO",
    "title": "2027 Summer Intern - Technology Analyst - Software Engineering",
    "location": "Austin, TX",
@@ -31881,6 +31917,18 @@
    "tier": "B",
    "track": "swe",
    "company": "RTX",
+   "title": "Software Engineer Co-op",
+   "location": "Remote in USA / Richardson, TX",
+   "season": "",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-CO-AURORA-S77--16470-E-Hughes-Dr--BLDG-S77/Part-Time-Software-Engineer-Co-op-Remote-_01883451",
+   "first_seen": "2026-10-22T21:30:42Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "RTX",
    "title": "Software Engineer Intern",
    "location": "San Francisco, CA / Bellevue, WA",
    "season": "Summer",
@@ -34064,6 +34112,18 @@
   {
    "tier": "B",
    "track": "swe",
+   "company": "Sun Life",
+   "title": "Associate Software Engineer",
+   "location": "Waterloo, ON, Canada",
+   "season": "",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://sunlife.wd3.myworkdayjobs.com/en-US/Campus/job/Waterloo-Ontario/Student--Associate-Software-Engineer--Winter-2027-_JR00127614",
+   "first_seen": "2026-12-15T03:15:17Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
    "company": "Survalent",
    "title": "SmartVu Developer Co-op, Quality and Infrastructure",
    "location": "Mississauga, Canada",
@@ -34504,6 +34564,18 @@
    "source": "vanshb03",
    "url": "https://go.vansh.nyc/1qz",
    "first_seen": "2026-11-10T18:50:36Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Tahoe Therapeutics",
+   "title": "Machine Learning Research Intern",
+   "location": "South SF",
+   "season": "Summer 2027",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://jobs.lever.co/tahoebio-ai/8c201ed5-7ee1-4fdf-aa6b-fa8efb43c336/apply",
+   "first_seen": "2026-12-15T03:15:17Z"
   },
   {
    "tier": "B",
@@ -38248,6 +38320,18 @@
    "source": "speedyapply_intl",
    "url": "https://jobs.lever.co/woven-by-toyota/3d09d6b6-e9b8-44ae-a59e-d3aba1b8e587",
    "first_seen": "2026-12-08T23:30:20Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "WSP",
+   "title": "Advanced Energy Intern",
+   "location": "Clifton Park, NY",
+   "season": "",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://emit.fa.ca3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/TRCR_2026-29952",
+   "first_seen": "2026-12-15T03:15:17Z"
   },
   {
    "tier": "B",
