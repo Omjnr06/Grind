@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-15T14:30:22Z",
+ "generated_at": "2026-12-15T14:45:19Z",
  "counts": {
   "target": 564,
-  "relevant": 2657
+  "relevant": 2656
  },
  "roles": [
   {
@@ -13048,18 +13048,6 @@
    "source": "simplify",
    "url": "https://eicl.fa.em5.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CORP/job/14624",
    "first_seen": "2026-12-15T02:45:18Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
-   "company": "Carpenter Technology",
-   "title": "Business Continuity Data Analyst & Reporting Intern",
-   "location": "Reading, PA",
-   "season": "Summer 2027",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://cartech.wd5.myworkdayjobs.com/CTCExternal/job/Reading-PA/Business-Continuity-Data-Analyst---Reporting-Intern_27047",
-   "first_seen": "2026-11-28T02:45:23Z"
   },
   {
    "tier": "B",
