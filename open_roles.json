@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-15T23:00:26Z",
+ "generated_at": "2026-12-15T23:15:16Z",
  "counts": {
-  "target": 569,
-  "relevant": 2660
+  "target": 568,
+  "relevant": 2658
  },
  "roles": [
   {
@@ -3016,18 +3016,6 @@
    "source": "simplify",
    "url": "https://www.metacareers.com/jobs/1872420890835857",
    "first_seen": "2026-11-03T01:14:25Z"
-  },
-  {
-   "tier": "A",
-   "track": "swe",
-   "company": "Meta",
-   "title": "Research Scientist Intern - Generative AI & Computational Photography",
-   "location": "Redmond, WA",
-   "season": "",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://www.metacareers.com/jobs/2862704290847533",
-   "first_seen": "2026-11-05T08:43:29Z"
   },
   {
    "tier": "A",
@@ -13905,18 +13893,6 @@
    "tier": "B",
    "track": "swe",
    "company": "Citi",
-   "title": "Markets Analyst Intern - Quantitative Analysis",
-   "location": "NYC",
-   "season": "Summer 2027",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://citi.wd5.myworkdayjobs.com/2/job/New-York-New-York-United-States/Markets---Quantitative-Analysis--Summer-Analyst---New-York-City---US--2027_25928747",
-   "first_seen": "2026-11-28T01:45:15Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
-   "company": "Citi",
    "title": "Technology Analyst Intern, Application Development",
    "location": "Redmond, WA",
    "season": "Summer",
@@ -19960,18 +19936,6 @@
    "source": "speedyapply_intl",
    "url": "https://hitachi.wd1.myworkdayjobs.com/en-US/hitachi/job/Toronto-Ontario-Canada/Software-Analyst-Intern--Winter-2027--8months-_R0153861",
    "first_seen": "2026-12-11T05:45:17Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
-   "company": "Hitachi",
-   "title": "AI Intern Supply Chain",
-   "location": "Toronto, ON, Canada",
-   "season": "Winter 2027",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://hitachi.wd1.myworkdayjobs.com/hitachi/job/Toronto-Ontario-Canada/AI-Intern--Supply-Chain--Winter-2027--12months-_R0145043",
-   "first_seen": "2026-10-21T20:46:05Z"
   },
   {
    "tier": "B",
