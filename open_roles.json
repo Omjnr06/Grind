@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-15T15:30:25Z",
+ "generated_at": "2026-12-15T15:45:20Z",
  "counts": {
   "target": 564,
-  "relevant": 2656
+  "relevant": 2660
  },
  "roles": [
   {
@@ -10569,6 +10569,18 @@
    "tier": "B",
    "track": "swe",
    "company": "Barclays",
+   "title": "Customer and Digital Data Science Intern",
+   "location": "London, UK",
+   "season": "Summer 2027",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://barclays.wd3.myworkdayjobs.com/External_Career_Site_Barclays/job/Canary-Wharf-1-Churchill-Place/XMLNAME-2027-Customer-and-Digital---Data-Science-Summer-Internship-Programme-London_JR-0000129301",
+   "first_seen": "2026-12-15T15:45:20Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Barclays",
    "title": "Technology Developer Intern - Programme",
    "location": "Northampton, UK",
    "season": "Summer 2027",
@@ -12316,6 +12328,18 @@
    "source": "vanshb03",
    "url": "https://go.vansh.nyc/1oq",
    "first_seen": "2026-11-09T21:03:13Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "CACI",
+   "title": "Software Development/Engineer Intern",
+   "location": "Remote in USA",
+   "season": "Summer 2027",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://caci.wd1.myworkdayjobs.com/external/job/Remote-Any-State/Software-Development-Engineer-Intern---Summer-2027_334752",
+   "first_seen": "2026-12-15T15:45:20Z"
   },
   {
    "tier": "B",
@@ -24153,6 +24177,18 @@
    "tier": "B",
    "track": "swe",
    "company": "M&T Bank",
+   "title": "Corporate Summer Internship Program - Mortgage Servicing Analytics Intern",
+   "location": "Amherst, NY",
+   "season": "Summer 2027",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://mtb.wd5.myworkdayjobs.com/Campus/job/Amherst-NY/XMLNAME-2027-Corporate-Summer-Internship-Program--Mortgage-Servicing-Analytics_R92326",
+   "first_seen": "2026-12-15T15:45:20Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "M&T Bank",
    "title": "Technology Intern",
    "location": "Buffalo, NY",
    "season": "Summer 2027",
@@ -32788,6 +32824,18 @@
    "source": "vanshb03",
    "url": "https://go.vansh.nyc/Jr",
    "first_seen": "2026-10-26T18:56:03Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "sephora.com",
+   "title": "eCommerce Engineering Intern",
+   "location": "San Francisco, CA",
+   "season": "Summer",
+   "sponsorship": "Other",
+   "source": "vanshb03",
+   "url": "https://go.vansh.nyc/21k",
+   "first_seen": "2026-12-15T15:45:20Z"
   },
   {
    "tier": "B",
