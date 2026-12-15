@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-15T23:30:22Z",
+ "generated_at": "2026-12-15T23:45:18Z",
  "counts": {
   "target": 568,
-  "relevant": 2658
+  "relevant": 2659
  },
  "roles": [
   {
@@ -34341,6 +34341,18 @@
    "tier": "B",
    "track": "swe",
    "company": "Synopsys",
+   "title": "Technical Engineering Intern",
+   "location": "Sunnyvale, CA",
+   "season": "Summer 2027",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://synopsys.avature.net/careers/JobDetail/19536",
+   "first_seen": "2026-10-31T01:49:57Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Synopsys",
    "title": "Computational Mechanics & Meshing Intern",
    "location": "Sunnyvale, CA",
    "season": "Summer 2027",
@@ -34372,18 +34384,6 @@
    "source": "simplify",
    "url": "https://synopsys.avature.net/careers/JobDetail/20005",
    "first_seen": "2026-12-08T00:45:17Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
-   "company": "Synopsys",
-   "title": "Technical Engineering Intern",
-   "location": "Sunnyvale, CA",
-   "season": "Summer 2027",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://synopsys.avature.net/careers/JobDetail/20003",
-   "first_seen": "2026-10-31T01:49:57Z"
   },
   {
    "tier": "B",
@@ -38092,6 +38092,18 @@
    "source": "simplify",
    "url": "https://jobs.ashbyhq.com/whatnot/928ffdca-b316-40ce-b82b-94b570919bcd/application?embed=true",
    "first_seen": "2026-10-26T18:56:03Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Whisker",
+   "title": "Machine Learning Engineer Intern",
+   "location": "Remote / United States",
+   "season": "Summer",
+   "sponsorship": "Other",
+   "source": "vanshb03",
+   "url": "https://go.vansh.nyc/21j",
+   "first_seen": "2026-12-15T15:45:20Z"
   },
   {
    "tier": "B",
