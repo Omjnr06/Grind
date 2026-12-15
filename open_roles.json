@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-15T20:30:23Z",
+ "generated_at": "2026-12-15T20:45:17Z",
  "counts": {
-  "target": 566,
-  "relevant": 2664
+  "target": 570,
+  "relevant": 2667
  },
  "roles": [
   {
@@ -3441,6 +3441,18 @@
    "tier": "A",
    "track": "swe",
    "company": "Microsoft",
+   "title": "Applied Scientist Intern - Conversational Agents",
+   "location": "Cambridge, UK",
+   "season": "Spring 2027",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://apply.careers.microsoft.com/careers/job/1970393557138158",
+   "first_seen": "2026-12-15T20:45:17Z"
+  },
+  {
+   "tier": "A",
+   "track": "swe",
+   "company": "Microsoft",
    "title": "Research Intern - Model Foundations for Knowledge & Reasoning",
    "location": "Canada / Vancouver, BC, Canada",
    "season": "",
@@ -3837,6 +3849,18 @@
    "tier": "A",
    "track": "swe",
    "company": "Microsoft",
+   "title": "Research Intern - AI GPU Optimization for Inference",
+   "location": "Redmond, WA",
+   "season": "",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://apply.careers.microsoft.com/careers/job/1970393557138831",
+   "first_seen": "2026-12-15T20:45:17Z"
+  },
+  {
+   "tier": "A",
+   "track": "swe",
+   "company": "Microsoft",
    "title": "Research Intern - Research in Software Engineering - ML Systems - Agents",
    "location": "Redmond, WA",
    "season": "",
@@ -4096,6 +4120,18 @@
    "source": "vanshb03",
    "url": "https://go.vansh.nyc/14",
    "first_seen": "2026-10-25T11:51:52Z"
+  },
+  {
+   "tier": "A",
+   "track": "swe",
+   "company": "Tesla",
+   "title": "Software Engineer Intern - Information Security - Spring 2027",
+   "location": "Bellevue, WA",
+   "season": "Winter 2027, Fall 2027",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://www.tesla.com/careers/search/job/281473",
+   "first_seen": "2026-10-26T18:56:03Z"
   },
   {
    "tier": "A",
@@ -4756,6 +4792,18 @@
    "source": "simplify",
    "url": "https://www.tesla.com/careers/search/job/292993",
    "first_seen": "2026-12-14T23:45:21Z"
+  },
+  {
+   "tier": "A",
+   "track": "swe",
+   "company": "Tesla",
+   "title": "Software Engineer Intern - SI Infrastructure",
+   "location": "Palo Alto, CA",
+   "season": "Summer 2027",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://www.tesla.com/careers/search/job/293013",
+   "first_seen": "2026-12-15T20:45:17Z"
   },
   {
    "tier": "A",
@@ -6981,6 +7029,18 @@
    "tier": "B",
    "track": "swe",
    "company": "AbbVie",
+   "title": "Global Patient Safety Advanced Capabilities & AI Acceleration Intern",
+   "location": "North Chicago, IL",
+   "season": "Summer 2027",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://jobs.smartrecruiters.com/AbbVie/3743990017463056",
+   "first_seen": "2026-12-15T20:45:17Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "AbbVie",
    "title": "2027 Biologics Analytical R&D Intern - Data Science (AI/ML) Applications",
    "location": "North Chicago, IL, United States (Hybrid)",
    "season": "Summer 2027",
@@ -7576,6 +7636,18 @@
    "source": "simplify",
    "url": "https://jobs.smartrecruiters.com/AJBell1/744000165075561",
    "first_seen": "2026-12-03T16:15:20Z"
+  },
+  {
+   "tier": "B",
+   "track": "pm",
+   "company": "Akamai Technologies",
+   "title": "Product Management Intern",
+   "location": "Remote in USA",
+   "season": "Summer 2027",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://fa-extu-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/4888",
+   "first_seen": "2026-12-15T20:45:17Z"
   },
   {
    "tier": "B",
@@ -25864,6 +25936,18 @@
    "source": "zshah101",
    "url": "https://moog.wd5.myworkdayjobs.com/moog_external_career_site/job/Buffalo-NY/Intern--IT-Computer-Science_R-26-19378",
    "first_seen": "2026-08-19T18:19:01Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Moog",
+   "title": "Computer Science Intern - Data Analytics",
+   "location": "Buffalo, NY",
+   "season": "Spring 2027",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://moog.wd5.myworkdayjobs.com/moog_external_career_site/job/Buffalo-NY/Intern--IT-Computer-Science---Data-Analytics_R-26-21766",
+   "first_seen": "2026-12-02T23:45:17Z"
   },
   {
    "tier": "B",
