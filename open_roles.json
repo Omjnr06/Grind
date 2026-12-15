@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-15T18:30:32Z",
+ "generated_at": "2026-12-15T18:45:18Z",
  "counts": {
   "target": 564,
-  "relevant": 2658
+  "relevant": 2655
  },
  "roles": [
   {
@@ -10161,18 +10161,6 @@
    "tier": "B",
    "track": "swe",
    "company": "Atlassian",
-   "title": "Software Engineer Intern",
-   "location": "Burnaby, BC, Canada / Vancouver, BC, Canada / Richmond, BC, Canada",
-   "season": "Summer 2027, Fall 2027",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://campus-globalcareers-atlassian.icims.com/jobs/26275/software-engineer-intern%2c-2027-canada/job",
-   "first_seen": "2026-11-05T08:43:29Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
-   "company": "Atlassian",
    "title": "Data Scientist Intern",
    "location": "Seattle, WA",
    "season": "Summer 2027",
@@ -15501,18 +15489,6 @@
    "tier": "B",
    "track": "swe",
    "company": "Draper",
-   "title": "Operational Analysis Intern - Summer 2027",
-   "location": "Cambridge, MA",
-   "season": "Summer 2027",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://draper.wd5.myworkdayjobs.com/Draper_Careers/job/Cambridge-MA/Operational-Analysis-Intern--Summer-2027-_JR003182",
-   "first_seen": "2026-11-22T23:45:22Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
-   "company": "Draper",
    "title": "Simulation Engineer Intern",
    "location": "Cambridge, MA",
    "season": "Summer 2027",
@@ -16959,18 +16935,6 @@
    "sponsorship": "Other",
    "source": "simplify",
    "url": "https://expedia.wd108.myworkdayjobs.com/private/job/Austin-Domain-11---HomeAway/Mobile-Engineering-Intern---2027---Austin--San-Jose--Seattle_R-110306",
-   "first_seen": "2026-10-26T18:56:03Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
-   "company": "ExxonMobil",
-   "title": "Global Trading Intern - Quantitative Analyst",
-   "location": "London, UK",
-   "season": "Spring 2027",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://jobs.exxonmobil.com/job/London-Placement-Global-Trading-Quantitative-Analyst-London-2027-LND/1439091600/?ats=successfactors",
    "first_seen": "2026-10-26T18:56:03Z"
   },
   {
