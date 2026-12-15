@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-15T20:00:27Z",
+ "generated_at": "2026-12-15T20:15:18Z",
  "counts": {
   "target": 566,
-  "relevant": 2655
+  "relevant": 2664
  },
  "roles": [
   {
@@ -12163,6 +12163,18 @@
   },
   {
    "tier": "B",
+   "track": "swe",
+   "company": "Businessolver",
+   "title": "Software Engineer Intern",
+   "location": "Remote / United States",
+   "season": "Summer",
+   "sponsorship": "Other",
+   "source": "vanshb03",
+   "url": "https://go.vansh.nyc/21z",
+   "first_seen": "2026-12-15T20:15:18Z"
+  },
+  {
+   "tier": "B",
    "track": "pm",
    "company": "Businessolver",
    "title": "Product Manager Intern - Accounting Majors",
@@ -13048,6 +13060,18 @@
    "source": "vanshb03",
    "url": "https://go.vansh.nyc/1wa",
    "first_seen": "2026-11-12T07:45:18Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "CarMax",
+   "title": "Software Engineering Intern, HR Platform",
+   "location": "Toronto, Canada",
+   "season": "Summer",
+   "sponsorship": "Other",
+   "source": "vanshb03",
+   "url": "https://go.vansh.nyc/21b",
+   "first_seen": "2026-12-15T09:15:18Z"
   },
   {
    "tier": "B",
@@ -14492,6 +14516,18 @@
   {
    "tier": "B",
    "track": "swe",
+   "company": "Corcept Therapeutics",
+   "title": "Data Science & Engineering Intern - Market Planning & Operations",
+   "location": "Redwood City, CA",
+   "season": "Summer 2027",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://www.corcept.com/careers/current-opportunities/?gh_jid=6290310004",
+   "first_seen": "2026-12-15T20:15:18Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
    "company": "Corpay",
    "title": "Software Developer Co-op",
    "location": "Vancouver, BC, Canada",
@@ -14596,6 +14632,18 @@
    "source": "simplify",
    "url": "https://crowdstrike.wd5.myworkdayjobs.com/crowdstrikecareers/job/USA---Sunnyvale-CA/IT-Launch-Intern--Summer-2027-_R31046",
    "first_seen": "2026-12-11T00:15:17Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "CrowdStrike",
+   "title": "Rev Ops Launch Intern - Summer 2027",
+   "location": "Sunnyvale, CA",
+   "season": "Summer 2027",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://crowdstrike.wd5.myworkdayjobs.com/crowdstrikecareers/job/USA---Sunnyvale-CA/Rev-Ops-Launch-Intern--Summer-2027-_R30625",
+   "first_seen": "2026-12-15T20:15:18Z"
   },
   {
    "tier": "B",
@@ -17834,7 +17882,7 @@
    "season": "Summer 2027",
    "sponsorship": "Other",
    "source": "simplify",
-   "url": "https://gevernova.wd5.myworkdayjobs.com/vernova_externalsite/job/Schenectady/Product-Management-Leadership-Program---Summer-Internship_R5061936-3",
+   "url": "https://gevernova.wd5.myworkdayjobs.com/only_confidential_executive_recruiting/job/Schenectady/Product-Management-Leadership-Program---Summer-Internship_R5061936-2",
    "first_seen": "2026-12-15T19:45:20Z"
   },
   {
@@ -21376,6 +21424,18 @@
    "source": "vanshb03",
    "url": "https://go.vansh.nyc/214",
    "first_seen": "2026-12-15T05:15:21Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Infleqtion",
+   "title": "Software Engineering Intern",
+   "location": "Redwood City, CA",
+   "season": "Summer",
+   "sponsorship": "Other",
+   "source": "vanshb03",
+   "url": "https://go.vansh.nyc/21a",
+   "first_seen": "2026-12-15T07:15:24Z"
   },
   {
    "tier": "B",
@@ -25372,6 +25432,18 @@
    "source": "vanshb03",
    "url": "https://go.vansh.nyc/1r8",
    "first_seen": "2026-11-10T18:50:36Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Metropolitan Transportation Authority",
+   "title": "Open Data Engineer Intern",
+   "location": "NYC",
+   "season": "Summer 2027",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://jobs.jobvite.com/metropolitantransportationauthority/job/otDdBfwE?nl=1&nl=1&fr=false",
+   "first_seen": "2026-12-15T20:15:18Z"
   },
   {
    "tier": "B",
@@ -31701,6 +31773,18 @@
    "tier": "B",
    "track": "swe",
    "company": "Royal Bank of Canada",
+   "title": "Procurement Analyst Intern",
+   "location": "Toronto, ON, Canada",
+   "season": "Summer 2027",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://rbc.wd3.myworkdayjobs.com/rbcglobal1/job/TORONTO-Ontario-Canada/XMLNAME-2027-Summer_R-0000194533-1",
+   "first_seen": "2026-12-15T20:15:18Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Royal Bank of Canada",
    "title": "Data Specialist Intern",
    "location": "Toronto, ON, Canada / Halifax Regional Municipality, NS, Canada",
    "season": "Summer 2027",
@@ -32925,6 +33009,18 @@
    "tier": "B",
    "track": "swe",
    "company": "Shield AI",
+   "title": "Software Engineer Co-op - Hardware Test",
+   "location": "Seattle, WA",
+   "season": "Summer 2027",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://jobs.ashbyhq.com/shield/489116f1-7611-4c12-949e-b03bfc36b333/application?embed=true",
+   "first_seen": "2026-12-15T20:15:18Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Shield AI",
    "title": "2027 Summer Intern - Hardware Test, Software Engineering #6342",
    "location": "Seattle, WA, US",
    "season": "Summer 2027",
@@ -33076,6 +33172,18 @@
    "source": "simplify",
    "url": "https://jobs.ashbyhq.com/Sierra/34b31b67-268c-4270-b48f-72e59064c96e/application?embed=true",
    "first_seen": "2026-10-26T18:56:03Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Silna Health",
+   "title": "Applied AI Engineer Intern",
+   "location": "New York, NY",
+   "season": "Summer",
+   "sponsorship": "Other",
+   "source": "vanshb03",
+   "url": "https://go.vansh.nyc/21x",
+   "first_seen": "2026-12-15T20:15:18Z"
   },
   {
    "tier": "B",
