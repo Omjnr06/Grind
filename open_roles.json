@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-15T06:00:27Z",
+ "generated_at": "2026-12-15T06:15:25Z",
  "counts": {
   "target": 563,
-  "relevant": 2667
+  "relevant": 2669
  },
  "roles": [
   {
@@ -24465,6 +24465,18 @@
    "tier": "B",
    "track": "swe",
    "company": "Marmon Holdings",
+   "title": "Data Science and Business Analytics Intern",
+   "location": "Manchester, NH",
+   "season": "",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://marmon.wd501.myworkdayjobs.com/Marmon_Internships/job/Manchester-NH/Data-Science-and-Business-Analytics-Intern_JR0000047415",
+   "first_seen": "2026-12-15T06:15:25Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Marmon Holdings",
    "title": "AI Technology Solutions Intern",
    "location": "North York, Canada",
    "season": "Summer",
@@ -28724,6 +28736,18 @@
   {
    "tier": "B",
    "track": "swe",
+   "company": "PEAK6",
+   "title": "Trading Intern",
+   "location": "Chicago, IL",
+   "season": "Summer 2027",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://peak6group.wd1.myworkdayjobs.com/PEAK6/job/Chicago-IL/Trading-Internship-for-Women--Summer-2027_JR105061",
+   "first_seen": "2026-12-15T06:15:25Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
    "company": "Pebl",
    "title": "ENGINTS1 - DevSecOps Intern",
    "location": "Palo Alto, CA",
@@ -31304,18 +31328,6 @@
   {
    "tier": "B",
    "track": "swe",
-   "company": "Rochester Regional Health",
-   "title": "Web Applications Co-op",
-   "location": "Rochester, NY / Remote in USA",
-   "season": "",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://rrhs.wd5.myworkdayjobs.com/RRH/job/Riedman---Remote/RIT-Co-op--Web-Applications_REQ_233333",
-   "first_seen": "2026-11-30T15:45:24Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
    "company": "Rockefeller Capital Management",
    "title": "Analyst Intern, Information Security",
    "location": "Remote / United States",
@@ -31540,18 +31552,6 @@
    "source": "vanshb03",
    "url": "https://go.vansh.nyc/Md",
    "first_seen": "2026-10-26T18:56:03Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
-   "company": "Royal Bank of Canada",
-   "title": "Data Analyst Intern - Commercial Banking",
-   "location": "Toronto, ON, Canada",
-   "season": "Summer 2027",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://rbc.wd3.myworkdayjobs.com/ExternalPrivatePostingStudents/job/TORONTO-Ontario-Canada/Summer-2027-Student---Data-Analyst--Commercial-Banking_R-0000195011",
-   "first_seen": "2026-12-12T00:45:16Z"
   },
   {
    "tier": "B",
@@ -33590,8 +33590,32 @@
    "season": "Summer 2027",
    "sponsorship": "Other",
    "source": "simplify",
-   "url": "https://wd1.myworkdaysite.com/recruiting/snapchat/snap/job/Bellevue-Washington/Research-Intern---UMAP-2027_R0047689",
+   "url": "https://snapchat.wd1.myworkdayjobs.com/sourced/job/Bellevue-Washington/Research-Intern---UMAP-2027_H127RI",
    "first_seen": "2026-12-05T02:45:18Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Snap",
+   "title": "Machine Learning Engineer Intern",
+   "location": "LA / Bellevue, WA / Sunnyvale, CA",
+   "season": "Summer 2027",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://snapchat.wd1.myworkdayjobs.com/sourced/job/Los-Angeles-California/Machine-Learning-Engineer-Intern--Summer-2027_H127SWEMLEI",
+   "first_seen": "2026-12-15T06:15:25Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Snap",
+   "title": "Software Engineer Intern - Summer 2027",
+   "location": "LA / NYC / Bellevue, WA / Sunnyvale, CA",
+   "season": "Summer 2027",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://snapchat.wd1.myworkdayjobs.com/sourced/job/Los-Angeles-California/Software-Engineer-Intern--Summer-2027_H127SWEI",
+   "first_seen": "2026-12-15T06:15:25Z"
   },
   {
    "tier": "B",
@@ -36440,6 +36464,18 @@
   {
    "tier": "B",
    "track": "swe",
+   "company": "TP-ICAP",
+   "title": "Business Management & Analytics Intern",
+   "location": "NYC",
+   "season": "Summer 2027",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://tp.wd107.myworkdayjobs.com/TP-ICAP/job/New-York/Liquidnet-Business-Management---Analytics-Summer-Internship_R6050",
+   "first_seen": "2026-12-15T06:15:25Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
    "company": "Trace",
    "title": "Robotics Engineering Intern \u2014 Hardware & Software",
    "location": "New York City, NY",
@@ -38488,18 +38524,6 @@
    "source": "zshah101",
    "url": "https://zebra.wd501.myworkdayjobs.com/Zebra_careers/job/Holtsville-New-York/XMLNAME-2027-Summer-Internship--US----Software-Engineer_JR103625",
    "first_seen": "2026-10-19T22:57:32Z"
-  },
-  {
-   "tier": "B",
-   "track": "pm",
-   "company": "Zebra Technologies",
-   "title": "Product Management Intern - Advanced Data Capture",
-   "location": "Holtsville, NY",
-   "season": "Summer 2027",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://zebra.wd501.myworkdayjobs.com/Zebra_careers/job/Holtsville-New-York/XMLNAME-2027-Summer-Internship--US----Product-Management--Advanced-Data-Capture_JR103648",
-   "first_seen": "2026-12-11T00:15:17Z"
   },
   {
    "tier": "B",
