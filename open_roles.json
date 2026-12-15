@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-15T16:00:27Z",
+ "generated_at": "2026-12-15T16:15:19Z",
  "counts": {
-  "target": 564,
-  "relevant": 2660
+  "target": 563,
+  "relevant": 2661
  },
  "roles": [
   {
@@ -508,18 +508,6 @@
    "source": "simplify",
    "url": "https://amazon.jobs/en/jobs/10491935/2027-amazon-leadership-accelerator-ala-product-manager-internship",
    "first_seen": "2026-10-26T18:56:03Z"
-  },
-  {
-   "tier": "A",
-   "track": "swe",
-   "company": "Amazon",
-   "title": "Applied Scientist Intern",
-   "location": "Seattle, WA",
-   "season": "Summer 2027",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://amazon.jobs/en/jobs/10597127/2027-applied-scientist-intern-phd-student-science-recruiting",
-   "first_seen": "2026-12-11T00:15:17Z"
   },
   {
    "tier": "A",
@@ -1132,6 +1120,18 @@
    "source": "zshah101",
    "url": "https://applebank.wd5.myworkdayjobs.com/applebankcareers/job/New-York-NY/XMLNAME-2027-Summer-Intern--Information-Security_2026-1416",
    "first_seen": "2026-10-08T21:45:53Z"
+  },
+  {
+   "tier": "A",
+   "track": "swe",
+   "company": "Bloomberg",
+   "title": "Digital Technology Solutions Level 6 Apprentice - Software Engineering",
+   "location": "London, UK",
+   "season": "Fall 2027",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://bloomberg.avature.net/careers/JobDetail/46587",
+   "first_seen": "2026-12-15T16:15:19Z"
   },
   {
    "tier": "A",
@@ -5013,18 +5013,6 @@
    "tier": "A",
    "track": "swe",
    "company": "TikTok",
-   "title": "Backend Software Engineer Intern, PGC-Digital Content Center",
-   "location": "San Jose, CA",
-   "season": "Summer",
-   "sponsorship": "Does Not Offer Sponsorship",
-   "source": "vanshb03",
-   "url": "https://go.vansh.nyc/6f",
-   "first_seen": "2026-10-25T11:51:52Z"
-  },
-  {
-   "tier": "A",
-   "track": "swe",
-   "company": "TikTok",
    "title": "Backend Software Engineer Intern, Social Friending",
    "location": "San Jose, CA",
    "season": "Summer",
@@ -7060,6 +7048,18 @@
    "source": "simplify",
    "url": "https://recruiting2.ultipro.com/her1001acfin/JobBoard/ab33798a-3521-417b-8db8-a8e435c475fa/OpportunityDetail?opportunityId=57946ef1-ca27-4ef4-b48d-829da2dfd217",
    "first_seen": "2026-11-21T00:45:20Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Acumatica",
+   "title": "Developer Intern",
+   "location": "Montreal, QC, Canada",
+   "season": "Winter 2027",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://jobs.smartrecruiters.com/Acumatica/744000167242234",
+   "first_seen": "2026-12-15T16:15:19Z"
   },
   {
    "tier": "B",
@@ -13215,18 +13215,6 @@
    "sponsorship": "Other",
    "source": "simplify",
    "url": "https://careers.celestica.com/job/Toronto-Student-Intern,-Engineering-AI-Development-ON/1460691233/?ats=successfactors",
-   "first_seen": "2026-12-15T03:15:17Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
-   "company": "Celestica",
-   "title": "Supply Chain Management Data Analyst Intern",
-   "location": "Toronto, ON, Canada",
-   "season": "Summer 2027",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://careers.celestica.com/job/Toronto-Student-Intern,-SCM-Data-Analyst-ON/1449998233/?ats=successfactors",
    "first_seen": "2026-12-15T03:15:17Z"
   },
   {
@@ -24220,6 +24208,18 @@
    "source": "zshah101",
    "url": "https://job-boards.greenhouse.io/machindustries/jobs/4420626009",
    "first_seen": "2026-10-06T20:38:56Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Mackenzie Investments",
+   "title": "Investment Management Intern - AI Fixed Income",
+   "location": "Montreal, QC, Canada",
+   "season": "Summer 2027",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://careersen-mackenzieinvestments.icims.com/jobs/6844/job?mobile=true&needsRedirect=false",
+   "first_seen": "2026-12-15T16:15:19Z"
   },
   {
    "tier": "B",
