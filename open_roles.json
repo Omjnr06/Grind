@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-15T07:30:21Z",
+ "generated_at": "2026-12-15T07:45:19Z",
  "counts": {
   "target": 563,
-  "relevant": 2663
+  "relevant": 2662
  },
  "roles": [
   {
@@ -34072,18 +34072,6 @@
    "source": "vanshb03",
    "url": "https://go.vansh.nyc/1l4",
    "first_seen": "2026-11-06T22:04:04Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
-   "company": "Sun Life",
-   "title": "Associate Software Engineer",
-   "location": "Waterloo, ON, Canada",
-   "season": "",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://sunlife.wd3.myworkdayjobs.com/en-US/Campus/job/Waterloo-Ontario/Student--Associate-Software-Engineer--Winter-2027-_JR00127614",
-   "first_seen": "2026-12-15T03:15:17Z"
   },
   {
    "tier": "B",
