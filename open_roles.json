@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-15T02:30:22Z",
+ "generated_at": "2026-12-15T02:45:18Z",
  "counts": {
-  "target": 562,
-  "relevant": 2660
+  "target": 563,
+  "relevant": 2659
  },
  "roles": [
   {
@@ -4083,6 +4083,18 @@
    "sponsorship": "Other",
    "source": "simplify",
    "url": "https://www.tesla.com/careers/search/job/280820",
+   "first_seen": "2026-10-26T18:56:03Z"
+  },
+  {
+   "tier": "A",
+   "track": "swe",
+   "company": "Tesla",
+   "title": "Backend Engineer Intern - Infrastructure Engineering",
+   "location": "Fremont, CA",
+   "season": "Winter 2027, Spring 2027",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://www.tesla.com/careers/search/job/281467",
    "first_seen": "2026-10-26T18:56:03Z"
   },
   {
@@ -13024,6 +13036,18 @@
    "source": "vanshb03",
    "url": "https://go.vansh.nyc/1wa",
    "first_seen": "2026-11-12T07:45:18Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Carnival Corporation",
+   "title": "Casino Marketing Analytics & AI Automation Intern",
+   "location": "Seattle, WA / Miami, FL / Doral, FL / Fort Lauderdale, FL",
+   "season": "Summer 2027",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://eicl.fa.em5.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CORP/job/14624",
+   "first_seen": "2026-12-15T02:45:18Z"
   },
   {
    "tier": "B",
@@ -23743,18 +23767,6 @@
   },
   {
    "tier": "B",
-   "track": "swe",
-   "company": "Live Nation Entertainment",
-   "title": "Venue Analytics Intern",
-   "location": "Chicago, IL",
-   "season": "",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://livenation.wd503.myworkdayjobs.com/LNExternalSite/job/Chicago-IL-USA/Venue-Analytics-Intern_JR-93773-2",
-   "first_seen": "2026-10-26T18:56:03Z"
-  },
-  {
-   "tier": "B",
    "track": "pm",
    "company": "Live Nation Entertainment",
    "title": "Product Management Intern - Festiverse - College Associate",
@@ -24832,18 +24844,6 @@
    "source": "simplify",
    "url": "https://mbda.wd3.myworkdayjobs.com/MBDA-UK/job/Bristol/Weapon-Systems-Algorithms-Engineer---Undergraduate-Placement-2027_R37726",
    "first_seen": "2026-11-12T11:45:16Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
-   "company": "MBDA",
-   "title": "Weapon System Simulation & Experimentation Engineer - Undergraduate Placement",
-   "location": "Bristol, UK / Stevenage, UK",
-   "season": "",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://mbda.wd3.myworkdayjobs.com/MBDA-UK/job/Stevenage/Weapon-System-Simulation---Experimentation-Engineer---Undergraduate-Placement-2027_R37568",
-   "first_seen": "2026-10-26T18:56:03Z"
   },
   {
    "tier": "B",
@@ -26008,18 +26008,6 @@
    "source": "simplify",
    "url": "https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Rugby-UK-ZUK107/SES-Support-Operations-Analyst----Intern-Placement-12-Months---Summer-27_R70829",
    "first_seen": "2026-12-11T15:45:18Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
-   "company": "Motorola Solutions",
-   "title": "Software Engineer Cybersecurity Services Intern",
-   "location": "Salt Lake City, UT / Remote in USA / Chicago, IL / Ashburn, VA / Schaumburg, IL / Plantation, FL",
-   "season": "Summer 2027",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Missouri-US-Offsite/Software-Engineer-Cybersecurity-Services---2027-Summer-Internship_R70364-1",
-   "first_seen": "2026-12-12T00:15:18Z"
   },
   {
    "tier": "B",
@@ -29020,6 +29008,18 @@
    "source": "simplify",
    "url": "https://jobs.lever.co/pivotal/092eb283-16ac-4f68-a6e9-b6a0a9564067/apply",
    "first_seen": "2026-11-20T00:15:18Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Planet",
+   "title": "Intern, Software Engineer - Enterprise AI",
+   "location": "San Francisco, CA",
+   "season": "Summer 2027",
+   "sponsorship": "unknown",
+   "source": "zshah101",
+   "url": "https://job-boards.greenhouse.io/planetlabs/jobs/8448489",
+   "first_seen": "2026-12-11T02:45:20Z"
   },
   {
    "tier": "B",
