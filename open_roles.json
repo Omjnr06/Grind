@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-15T12:00:27Z",
+ "generated_at": "2026-12-15T12:15:19Z",
  "counts": {
   "target": 564,
-  "relevant": 2659
+  "relevant": 2658
  },
  "roles": [
   {
@@ -10432,18 +10432,6 @@
    "source": "simplify",
    "url": "https://bmo.wd3.myworkdayjobs.com/Campus/job/New-York-NY-USA/Global-Markets-Technical-Summer-Analyst-2028-Internship---New-York_R260032926",
    "first_seen": "2026-12-01T00:15:17Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
-   "company": "Bank of Montreal",
-   "title": "MFE Summer Associate Intern - Global Markets",
-   "location": "NYC",
-   "season": "Summer 2027",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://bmo.wd3.myworkdayjobs.com/Privileged/job/New-York-NY-USA/MFE-Summer-Associate--Global-Markets_R260026728-1",
-   "first_seen": "2026-12-15T00:15:18Z"
   },
   {
    "tier": "B",
