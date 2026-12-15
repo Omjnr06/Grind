@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-15T21:00:26Z",
+ "generated_at": "2026-12-15T21:15:18Z",
  "counts": {
   "target": 570,
-  "relevant": 2667
+  "relevant": 2666
  },
  "roles": [
   {
@@ -16684,18 +16684,6 @@
    "source": "simplify",
    "url": "https://jobs.lever.co/eqbank/c924506b-22ad-4906-aea5-61d9b79163f3/apply",
    "first_seen": "2026-10-26T18:56:03Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
-   "company": "Ericsson",
-   "title": "Verification Intern",
-   "location": "Austin, TX",
-   "season": "Summer",
-   "sponsorship": "Does Not Offer Sponsorship",
-   "source": "vanshb03",
-   "url": "https://go.vansh.nyc/21e",
-   "first_seen": "2026-12-15T11:30:24Z"
   },
   {
    "tier": "B",
