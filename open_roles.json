@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-15T22:15:19Z",
+ "generated_at": "2026-12-15T22:30:22Z",
  "counts": {
   "target": 569,
-  "relevant": 2660
+  "relevant": 2661
  },
  "roles": [
   {
@@ -14128,6 +14128,18 @@
    "source": "vanshb03",
    "url": "https://go.vansh.nyc/1c9",
    "first_seen": "2026-11-03T07:55:26Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "CoBot",
+   "title": "SWE Intern, Platform",
+   "location": "Santa Clara, CA",
+   "season": "Summer",
+   "sponsorship": "Other",
+   "source": "vanshb03",
+   "url": "https://go.vansh.nyc/21H",
+   "first_seen": "2026-12-15T22:30:22Z"
   },
   {
    "tier": "B",
