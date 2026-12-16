@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-16T00:30:21Z",
+ "generated_at": "2026-12-16T00:45:18Z",
  "counts": {
-  "target": 569,
-  "relevant": 2659
+  "target": 571,
+  "relevant": 2665
  },
  "roles": [
   {
@@ -376,6 +376,18 @@
    "source": "zshah101",
    "url": "https://www.amazon.jobs/en/jobs/10571374/software-development-engineer-embedded-systems-intern-amazon-leo-summer-2027-usa",
    "first_seen": "2026-10-07T05:52:03Z"
+  },
+  {
+   "tier": "A",
+   "track": "swe",
+   "company": "Amazon",
+   "title": "Software Engineer Intern",
+   "location": "San Francisco, CA",
+   "season": "Summer",
+   "sponsorship": "Other",
+   "source": "vanshb03",
+   "url": "https://go.vansh.nyc/225",
+   "first_seen": "2026-12-16T00:45:18Z"
   },
   {
    "tier": "A",
@@ -772,6 +784,18 @@
    "source": "zshah101",
    "url": "https://www.amazon.jobs/en/jobs/10623992/applied-scientist-intern-prime-air-flight-sciences-vehicle-design-modeling-test-vehicle-design-test-prime-air-dev",
    "first_seen": "2026-12-09T08:15:18Z"
+  },
+  {
+   "tier": "A",
+   "track": "swe",
+   "company": "Amazon",
+   "title": "Software Engineer Intern",
+   "location": "SF",
+   "season": "Winter 2027",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://amazon.jobs/en/jobs/10622146/software-engineering-intern",
+   "first_seen": "2026-12-16T00:45:18Z"
   },
   {
    "tier": "A",
@@ -12357,6 +12381,18 @@
    "tier": "B",
    "track": "swe",
    "company": "CACI",
+   "title": "Software Development Engineer Intern",
+   "location": "Remote / United States",
+   "season": "Summer",
+   "sponsorship": "Other",
+   "source": "vanshb03",
+   "url": "https://go.vansh.nyc/21W",
+   "first_seen": "2026-12-16T00:45:18Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "CACI",
    "title": "Software Development/Engineer Intern",
    "location": "Remote in USA",
    "season": "Summer 2027",
@@ -16268,6 +16304,30 @@
   {
    "tier": "B",
    "track": "swe",
+   "company": "Empire State Realty Trust",
+   "title": "AI Intern",
+   "location": "New York, NY",
+   "season": "Summer",
+   "sponsorship": "Other",
+   "source": "vanshb03",
+   "url": "https://go.vansh.nyc/224",
+   "first_seen": "2026-12-16T00:45:18Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Empire State Realty Trust",
+   "title": "AI Intern",
+   "location": "NYC",
+   "season": "Summer 2027",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://jobs.lever.co/esrtreit/86ac6ccc-33d8-4130-8cf2-969a9a78c18d/apply",
+   "first_seen": "2026-12-16T00:45:18Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
    "company": "empirical",
    "title": "Software Engineering Intern",
    "location": "San Francisco, CA",
@@ -17956,6 +18016,18 @@
    "source": "simplify",
    "url": "https://jobs.ashbyhq.com/gecko-robotics/01138338-ff3c-4982-8ba3-5401386bf082/application?embed=true",
    "first_seen": "2026-10-26T18:56:03Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "GEICO",
+   "title": "Software and AI Intern",
+   "location": "Palo Alto, CA / New York, NY / Bethesda, MD",
+   "season": "Summer",
+   "sponsorship": "Other",
+   "source": "vanshb03",
+   "url": "https://go.vansh.nyc/222",
+   "first_seen": "2026-12-16T00:45:18Z"
   },
   {
    "tier": "B",
@@ -27189,6 +27261,18 @@
    "tier": "B",
    "track": "swe",
    "company": "NVIDIA",
+   "title": "Applied Physics ML Research Intern - Summer 2027",
+   "location": "Canada / Santa Clara, CA / United States",
+   "season": "Summer 2027",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Applied-Physics-ML-Research-Intern---Summer-2027_JR2031239",
+   "first_seen": "2026-12-16T00:45:18Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "NVIDIA",
    "title": "Software Engineering Intern, AI Agents & Backend Infrastructure",
    "location": "New York, NY",
    "season": "Summer",
@@ -30308,6 +30392,18 @@
   {
    "tier": "B",
    "track": "swe",
+   "company": "RAVE Aerospace",
+   "title": "Manufacturing Software Engineering Intern",
+   "location": "Amherst, NY",
+   "season": "Summer",
+   "sponsorship": "Other",
+   "source": "vanshb03",
+   "url": "https://go.vansh.nyc/21v",
+   "first_seen": "2026-12-15T19:00:25Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
    "company": "Realm",
    "title": "Software Engineer Intern",
    "location": "Remote / United States",
@@ -33136,18 +33232,6 @@
    "source": "simplify",
    "url": "https://jobs.ashbyhq.com/Sierra/34b31b67-268c-4270-b48f-72e59064c96e/application?embed=true",
    "first_seen": "2026-10-26T18:56:03Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
-   "company": "Silna Health",
-   "title": "Applied AI Engineer Intern",
-   "location": "New York, NY",
-   "season": "Summer",
-   "sponsorship": "Other",
-   "source": "vanshb03",
-   "url": "https://go.vansh.nyc/21x",
-   "first_seen": "2026-12-15T20:15:18Z"
   },
   {
    "tier": "B",
@@ -36700,6 +36784,18 @@
    "source": "vanshb03",
    "url": "https://go.vansh.nyc/1wF",
    "first_seen": "2026-11-12T16:45:17Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Trinzic",
+   "title": "Planetary Sampling Automation Development Intern",
+   "location": "Mountain View, CA",
+   "season": "",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://trinzic.wd115.myworkdayjobs.com/Trinzic_Careers/job/Moffett-Field-California/Planetary-Sampling-Automation-Development-Internship_R3002285-1",
+   "first_seen": "2026-12-16T00:45:18Z"
   },
   {
    "tier": "B",
