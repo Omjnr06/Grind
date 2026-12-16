@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-16T22:30:21Z",
+ "generated_at": "2026-12-16T22:45:18Z",
  "counts": {
   "target": 573,
-  "relevant": 2662
+  "relevant": 2657
  },
  "roles": [
   {
@@ -7996,6 +7996,18 @@
    "source": "speedyapply_intl",
    "url": "https://www.amazon.jobs/jobs/10554701/apply",
    "first_seen": "2026-10-07T19:00:10Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Amazon",
+   "title": "NLP Engineer Intern - Summer 2027, Artificial General Intelligence",
+   "location": "Boston, Massachusetts, USA",
+   "season": "Summer 2027",
+   "sponsorship": "unknown",
+   "source": "zshah101",
+   "url": "https://www.amazon.jobs/en/jobs/10631376/nlp-engineer-intern-summer-2027-artificial-general-intelligence",
+   "first_seen": "2026-12-16T22:45:18Z"
   },
   {
    "tier": "B",
@@ -17768,18 +17780,6 @@
   {
    "tier": "B",
    "track": "swe",
-   "company": "G2",
-   "title": "AI Engineering Intern",
-   "location": "Chicago, IL",
-   "season": "Winter 2027",
-   "sponsorship": "unknown",
-   "source": "zshah101",
-   "url": "https://jobs.ashbyhq.com/G2/95a9509c-ef18-4386-af96-f9ba88eb8537",
-   "first_seen": "2026-12-08T00:45:17Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
    "company": "Galaxy",
    "title": "2027 Digital Infrastructure Intern - NYC",
    "location": "New York",
@@ -19324,18 +19324,6 @@
    "source": "vanshb03",
    "url": "https://go.vansh.nyc/1ms",
    "first_seen": "2026-11-08T01:49:38Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
-   "company": "GRVTY",
-   "title": "AI Scientist Intern",
-   "location": "Cambridge, Massachusetts, United States",
-   "season": "Not stated",
-   "sponsorship": "unknown",
-   "source": "zshah101",
-   "url": "https://job-boards.greenhouse.io/grvty/jobs/4538647009",
-   "first_seen": "2026-12-07T21:45:18Z"
   },
   {
    "tier": "B",
@@ -22533,18 +22521,6 @@
    "tier": "B",
    "track": "swe",
    "company": "JPMorganChase",
-   "title": "2027 AI Research Associate Program - Internship",
-   "location": "New York, NY, United States",
-   "season": "Summer 2027",
-   "sponsorship": "unknown",
-   "source": "zshah101",
-   "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/210800354",
-   "first_seen": "2026-10-14T18:13:19Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
-   "company": "JPMorganChase",
    "title": "2027 Quantitative Research - Risk and Treasury - Summer Internship - Associate - United States",
    "location": "New York, NY, United States; Plano, TX, United States; Chicago, IL, United States",
    "season": "Summer 2027",
@@ -22665,11 +22641,11 @@
    "tier": "B",
    "track": "swe",
    "company": "Keyfactor",
-   "title": "Software Development Intern - Analytics & AI",
-   "location": "Remote in USA",
-   "season": "",
-   "sponsorship": "Other",
-   "source": "simplify",
+   "title": "Software Development Intern, Analytics & AI",
+   "location": "United States (Remote)",
+   "season": "Not stated",
+   "sponsorship": "unknown",
+   "source": "zshah101",
    "url": "https://job-boards.greenhouse.io/keyfactorinccampusrecruiting/jobs/6290647004",
    "first_seen": "2026-12-16T11:45:20Z"
   },
@@ -22744,18 +22720,6 @@
    "source": "speedyapply_intl",
    "url": "https://jobs.ashbyhq.com/Keyrock/99a38fdd-4250-42b9-a92b-5c0f48d563fd",
    "first_seen": "2026-11-17T20:45:15Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
-   "company": "Keysight Technologies",
-   "title": "R&D Software Engineer Intern",
-   "location": "Austin, TX",
-   "season": "",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://jobs.keysight.com/jobs/54848?icims=1",
-   "first_seen": "2026-10-19T01:11:35Z"
   },
   {
    "tier": "B",
@@ -29096,18 +29060,6 @@
   {
    "tier": "B",
    "track": "swe",
-   "company": "Podium Automation",
-   "title": "Software Engineer Intern - Summer 2027",
-   "location": "NYC",
-   "season": "Summer 2027",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://jobs.ashbyhq.com/podium-automation/6dc6b245-29ff-4ba5-97b9-c7c535426aa8/application?embed=true",
-   "first_seen": "2026-12-03T16:45:19Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
    "company": "Point72",
    "title": "Macro Data Analyst Intern",
    "location": "London, UK",
@@ -33734,7 +33686,7 @@
    "season": "Not stated",
    "sponsorship": "unknown",
    "source": "zshah101",
-   "url": "https://job-boards.greenhouse.io/snorkelai/jobs/6275141004",
+   "url": "https://job-boards.greenhouse.io/snorkelai/jobs/6275141004?gh_jid=6275141004",
    "first_seen": "2026-12-01T03:45:20Z"
   },
   {
@@ -35205,30 +35157,6 @@
    "tier": "B",
    "track": "swe",
    "company": "TerraPower",
-   "title": "AI Developer Intern - HR Technology & Workforce Intelligence",
-   "location": "Bellevue, WA",
-   "season": "Not stated",
-   "sponsorship": "unknown",
-   "source": "zshah101",
-   "url": "https://job-boards.greenhouse.io/terrapowerllc/jobs/4535157009",
-   "first_seen": "2026-12-05T00:45:20Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
-   "company": "TerraPower",
-   "title": "AI Developer Intern - Finance",
-   "location": "Bellevue, WA",
-   "season": "Not stated",
-   "sponsorship": "unknown",
-   "source": "zshah101",
-   "url": "https://job-boards.greenhouse.io/terrapowerllc/jobs/4535287009",
-   "first_seen": "2026-12-05T00:45:20Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
-   "company": "TerraPower",
    "title": "Digital Twin Developer Intern",
    "location": "Bellevue, WA",
    "season": "Not stated",
@@ -35236,6 +35164,18 @@
    "source": "zshah101",
    "url": "https://job-boards.greenhouse.io/terrapowerllc/jobs/4535321009",
    "first_seen": "2026-12-05T00:45:20Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "TerraPower",
+   "title": "AI Developer Intern",
+   "location": "Bellevue, WA",
+   "season": "Not stated",
+   "sponsorship": "unknown",
+   "source": "zshah101",
+   "url": "https://job-boards.greenhouse.io/terrapowerllc/jobs/4557005009",
+   "first_seen": "2026-12-16T22:45:18Z"
   },
   {
    "tier": "B",
