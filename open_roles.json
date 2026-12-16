@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-16T23:33:36Z",
+ "generated_at": "2026-12-16T23:45:29Z",
  "counts": {
   "target": 573,
-  "relevant": 2654
+  "relevant": 2657
  },
  "roles": [
   {
@@ -17336,6 +17336,18 @@
   {
    "tier": "B",
    "track": "swe",
+   "company": "Figure AI",
+   "title": "Developer Productivity Intern",
+   "location": "San Jose, CA",
+   "season": "Summer",
+   "sponsorship": "Other",
+   "source": "vanshb03",
+   "url": "https://go.vansh.nyc/235",
+   "first_seen": "2026-12-16T23:45:29Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
    "company": "Firework",
    "title": "Data Engineer Intern",
    "location": "San Mateo, CA",
@@ -18088,18 +18100,6 @@
    "source": "simplify",
    "url": "https://roche.wd3.myworkdayjobs.com/ROG-A2O-GENE/job/South-San-Francisco/XMLNAME-2027-Fall-Intern---Pharmaceutical-Technical-Development---Analytical-Development---Digital-Sciences_202612-131225",
    "first_seen": "2026-12-09T23:45:17Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
-   "company": "Genentech",
-   "title": "Clinical AI Intern - AI for Biology & Translation - AIBT",
-   "location": "South SF",
-   "season": "Summer 2027",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://roche.wd3.myworkdayjobs.com/ROG-A2O-GENE/job/South-San-Francisco/XMLNAME-2027-Summer-Intern---Clinical-AI---AI-for-Biology---Translation--AIBT-_202612-131156",
-   "first_seen": "2026-12-11T00:45:19Z"
   },
   {
    "tier": "B",
@@ -19708,6 +19708,18 @@
    "source": "simplify",
    "url": "https://hpe.wd5.myworkdayjobs.com/jobsathpe/job/Milpitas-California-United-States-of-America/HPE-Labs-Research-Associate-Intern_1219930",
    "first_seen": "2026-12-04T02:45:17Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Hewlett Packard Enterprise",
+   "title": "Quantum Computing Research Associate Intern",
+   "location": "Milpitas, CA",
+   "season": "Summer 2027",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://hpe.wd5.myworkdayjobs.com/jobsathpe/job/Milpitas-California-United-States-of-America/HPE-Labs---Quantum-Computing-Research-Associate-Intern_1218730",
+   "first_seen": "2026-12-16T23:45:29Z"
   },
   {
    "tier": "B",
@@ -28964,6 +28976,18 @@
   {
    "tier": "B",
    "track": "swe",
+   "company": "Planet Labs",
+   "title": "Machine Learning & AI Intern",
+   "location": "SF",
+   "season": "Summer 2027",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://job-boards.greenhouse.io/planetlabs/jobs/8458657",
+   "first_seen": "2026-12-16T23:45:29Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
    "company": "PlayStation Waterloo Co-Op",
    "title": "Software Developer Co-op",
    "location": "East Syracuse, NY",
@@ -29164,6 +29188,18 @@
    "source": "simplify",
    "url": "https://jobs.jobvite.com/panynj/job/oNWdBfwh?nl=1&nl=1&fr=false",
    "first_seen": "2026-12-12T00:15:18Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Port Authority NY NJ",
+   "title": "Data Analytics and Business Intelligence Intern",
+   "location": "New York, NY",
+   "season": "Summer",
+   "sponsorship": "Other",
+   "source": "vanshb03",
+   "url": "https://go.vansh.nyc/236",
+   "first_seen": "2026-12-16T23:45:29Z"
   },
   {
    "tier": "B",
@@ -34017,6 +34053,18 @@
    "tier": "B",
    "track": "swe",
    "company": "State Street",
+   "title": "AI Engineer Intern",
+   "location": "Cambridge, MA",
+   "season": "Winter 2027, Summer 2027",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://statestreet.wd1.myworkdayjobs.com/Global/job/Cambridge-Massachusetts/AI-Engineering-Intern---Full-time-Internship--Jan---June-2027-_R-801273",
+   "first_seen": "2026-11-28T01:15:17Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "State Street",
    "title": "Cyber Security Operations Center Analyst Intern",
    "location": "San Francisco, CA",
    "season": "Winter",
@@ -34324,18 +34372,6 @@
    "source": "simplify",
    "url": "https://careers-sig.icims.com/jobs/10824/job?mobile=true&needsRedirect=false",
    "first_seen": "2026-11-05T08:43:29Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
-   "company": "Symbotic",
-   "title": "Software Engineer Intern - Front-End",
-   "location": "Austin, TX",
-   "season": "Summer 2027",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://symbotic.wd504.myworkdayjobs.com/Symbotic/job/USA-Austin-TX/Intern--Software-Engineer--Front-End_R8567-1",
-   "first_seen": "2026-11-20T15:45:18Z"
   },
   {
    "tier": "B",
