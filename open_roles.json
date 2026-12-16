@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-16T23:00:31Z",
+ "generated_at": "2026-12-16T23:15:18Z",
  "counts": {
   "target": 573,
-  "relevant": 2657
+  "relevant": 2654
  },
  "roles": [
   {
@@ -6904,18 +6904,6 @@
    "source": "simplify",
    "url": "https://jobs.ashbyhq.com/42dot/da2487a2-afa1-464e-9f08-bf448e2b2f3b/application?embed=true",
    "first_seen": "2026-10-28T01:41:27Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
-   "company": "4AG Robotics",
-   "title": "Multidisciplinary Data Analyst Co-op",
-   "location": "British Columbia, Canada / Salmon Arm, BC, Canada",
-   "season": "Winter 2027",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://ats.rippling.com/4ag/jobs/c2c0e361-db18-452c-a7b2-d41f4ec0aacc",
-   "first_seen": "2026-12-03T23:45:25Z"
   },
   {
    "tier": "B",
@@ -24237,18 +24225,6 @@
    "tier": "B",
    "track": "swe",
    "company": "Magnet Forensics",
-   "title": "Software Developer Co-op",
-   "location": "Ontario, Canada / Waterloo, ON, Canada / Ottawa, ON, Canada",
-   "season": "Winter 2027",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://jobs.lever.co/magnetforensics/6eba87dc-f110-47b2-8015-31311ca60f52/apply",
-   "first_seen": "2026-10-26T18:56:03Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
-   "company": "Magnet Forensics",
    "title": "Information Security Analyst Co-op",
    "location": "San Jose, CA / Austin, TX / Research Triangle Park, NC",
    "season": "Winter",
@@ -25702,7 +25678,7 @@
    "track": "swe",
    "company": "MongoDB",
    "title": "2027 - Software Engineering Intern, AMER",
-   "location": "Palo Alto, CA / Seattle, WA / SF / Austin, TX / NYC",
+   "location": "Austin; New York City; San Francisco",
    "season": "Summer 2027",
    "sponsorship": "unknown",
    "source": "zshah101",
@@ -37144,18 +37120,6 @@
    "source": "simplify",
    "url": "https://uottawa.wd3.myworkdayjobs.com/uOttawa_External_Career_Site/job/Ottawa-ON/Assistant-e--au-dveloppement-d-outils-pdagogiques-interactifs-et-d-IA_JR41657",
    "first_seen": "2026-12-12T00:15:18Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
-   "company": "University of Phoenix",
-   "title": "Application Engineer Intern",
-   "location": "Remote in USA",
-   "season": "Summer 2027",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://uop.avature.net/careers/JobDetail/26100",
-   "first_seen": "2026-12-08T00:15:17Z"
   },
   {
    "tier": "B",
