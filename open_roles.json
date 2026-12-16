@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-16T01:00:28Z",
+ "generated_at": "2026-12-16T01:15:19Z",
  "counts": {
   "target": 571,
-  "relevant": 2665
+  "relevant": 2667
  },
  "roles": [
   {
@@ -14164,6 +14164,30 @@
    "source": "vanshb03",
    "url": "https://go.vansh.nyc/21H",
    "first_seen": "2026-12-15T22:30:22Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "CoBot",
+   "title": "SWE Intern, Autonomy",
+   "location": "Santa Clara, CA",
+   "season": "Summer",
+   "sponsorship": "Other",
+   "source": "vanshb03",
+   "url": "https://go.vansh.nyc/228",
+   "first_seen": "2026-12-16T01:15:19Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "CoBot",
+   "title": "AI Research Engineer Intern",
+   "location": "Santa Clara, CA",
+   "season": "Summer",
+   "sponsorship": "Other",
+   "source": "vanshb03",
+   "url": "https://go.vansh.nyc/229",
+   "first_seen": "2026-12-16T01:15:19Z"
   },
   {
    "tier": "B",
