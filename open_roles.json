@@ -1,7 +1,7 @@
 {
- "generated_at": "2026-12-16T16:45:19Z",
+ "generated_at": "2026-12-16T17:00:31Z",
  "counts": {
-  "target": 568,
+  "target": 569,
   "relevant": 2662
  },
  "roles": [
@@ -5476,6 +5476,18 @@
    "source": "vanshb03",
    "url": "https://go.vansh.nyc/1k2",
    "first_seen": "2026-11-06T17:01:11Z"
+  },
+  {
+   "tier": "A",
+   "track": "swe",
+   "company": "TikTok",
+   "title": "Software Engineer Intern, Video-on-Demand Algorithm",
+   "location": "San Jose, CA",
+   "season": "Summer",
+   "sponsorship": "Other",
+   "source": "vanshb03",
+   "url": "https://go.vansh.nyc/22F",
+   "first_seen": "2026-12-16T17:00:31Z"
   },
   {
    "tier": "A",
