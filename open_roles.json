@@ -1,7 +1,7 @@
 {
- "generated_at": "2026-12-16T10:00:24Z",
+ "generated_at": "2026-12-16T10:15:21Z",
  "counts": {
-  "target": 567,
+  "target": 568,
   "relevant": 2655
  },
  "roles": [
@@ -124,6 +124,18 @@
    "source": "simplify",
    "url": "https://amazon.jobs/en/jobs/10626784/software-development-engineer-apprentice-42-month-fixed-term-contract",
    "first_seen": "2026-12-11T16:45:19Z"
+  },
+  {
+   "tier": "A",
+   "track": "swe",
+   "company": "Amazon",
+   "title": "Systems Development Engineer Intern",
+   "location": "Cambridge, UK",
+   "season": "",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://amazon.jobs/en/jobs/10535149/system-dev-engineer-internship-2027",
+   "first_seen": "2026-12-16T10:15:21Z"
   },
   {
    "tier": "A",
