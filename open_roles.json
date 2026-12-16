@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-16T06:00:28Z",
+ "generated_at": "2026-12-16T06:15:18Z",
  "counts": {
   "target": 567,
-  "relevant": 2659
+  "relevant": 2661
  },
  "roles": [
   {
@@ -17216,18 +17216,6 @@
   {
    "tier": "B",
    "track": "swe",
-   "company": "Fenwick & West",
-   "title": "Forward Deployed Operations Intern",
-   "location": "Boston, MA / Seattle, WA / Santa Monica, CA / Washington, DC / SF / Silicon Valley, CA / NYC",
-   "season": "Fall 2026, Winter 2027",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://fenwick.wd1.myworkdayjobs.com/Fenwick_External_Careers/job/Silicon-Valley/Forward-Deployed-Operations-Intern_R2964",
-   "first_seen": "2026-10-26T18:56:03Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
    "company": "FHLBank Chicago",
    "title": "Application Development Intern",
    "location": "Chicago, IL",
@@ -17440,6 +17428,30 @@
    "source": "vanshb03",
    "url": "https://go.vansh.nyc/20o",
    "first_seen": "2026-12-15T00:00:28Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Foot Locker",
+   "title": "iOS Mobile Engineering Intern, Technology",
+   "location": "New York, NY",
+   "season": "Summer",
+   "sponsorship": "Other",
+   "source": "vanshb03",
+   "url": "https://go.vansh.nyc/22l",
+   "first_seen": "2026-12-16T06:15:18Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Foot Locker",
+   "title": "GenAI & Automation Intern, Technology",
+   "location": "New York, NY",
+   "season": "Summer",
+   "sponsorship": "Other",
+   "source": "vanshb03",
+   "url": "https://go.vansh.nyc/22m",
+   "first_seen": "2026-12-16T06:15:18Z"
   },
   {
    "tier": "B",
@@ -23128,6 +23140,18 @@
    "source": "vanshb03",
    "url": "https://go.vansh.nyc/1mK",
    "first_seen": "2026-11-08T08:17:49Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Klick",
+   "title": "Associate Analyst Intern",
+   "location": "Toronto, Canada",
+   "season": "Summer",
+   "sponsorship": "Other",
+   "source": "vanshb03",
+   "url": "https://go.vansh.nyc/22j",
+   "first_seen": "2026-12-16T06:15:18Z"
   },
   {
    "tier": "B",
