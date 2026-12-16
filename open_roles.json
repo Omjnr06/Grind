@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-16T15:30:24Z",
+ "generated_at": "2026-12-16T15:45:17Z",
  "counts": {
   "target": 568,
-  "relevant": 2652
+  "relevant": 2658
  },
  "roles": [
   {
@@ -11404,6 +11404,18 @@
    "source": "simplify",
    "url": "https://bloomberg.wd1.myworkdayjobs.com/Bloombergindustrygroup_External_Career_Site/job/Arlington-VA---1801-S-Bell-INDG/Engineering-Intern---News-Automation_146017",
    "first_seen": "2026-12-04T16:10:11Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Bloomberg Industry Group",
+   "title": "Data Analyst Intern",
+   "location": "Arlington County, Arlington, VA",
+   "season": "",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://bloomberg.wd1.myworkdayjobs.com/Bloombergindustrygroup_External_Career_Site/job/Arlington-VA---1801-S-Bell-INDG/Data-Analyst-Intern_145487",
+   "first_seen": "2026-12-16T15:45:17Z"
   },
   {
    "tier": "B",
@@ -31292,6 +31304,54 @@
   {
    "tier": "B",
    "track": "swe",
+   "company": "Roku",
+   "title": "AI Engineering Intern",
+   "location": "Cambridge, UK",
+   "season": "Summer 2027",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://www.weareroku.com/jobs/8345947?gh_jid=8345947",
+   "first_seen": "2026-11-04T15:45:13Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Roku",
+   "title": "Software Engineer Intern",
+   "location": "Cambridge, UK",
+   "season": "Summer 2027",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://www.weareroku.com/jobs/8345963?gh_jid=8345963",
+   "first_seen": "2026-11-04T15:45:13Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Roku",
+   "title": "AI Engineering Intern",
+   "location": "Manchester, UK",
+   "season": "Summer 2027",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://www.weareroku.com/jobs/8345954?gh_jid=8345954",
+   "first_seen": "2026-11-04T15:45:13Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Roku",
+   "title": "Software Engineer Intern",
+   "location": "Manchester, UK",
+   "season": "Summer 2027",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://www.weareroku.com/jobs/8345967?gh_jid=8345967",
+   "first_seen": "2026-11-04T15:45:13Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
    "company": "RosaicLabs",
    "title": "CPU Design Verification Engineer Intern",
    "location": "Austin, TX / Santa Clara, CA",
@@ -38080,6 +38140,18 @@
    "source": "zshah101",
    "url": "https://jobs.ashbyhq.com/winklevosscapital/993a02c3-0169-40e9-90d9-89ab73a4ec28",
    "first_seen": "2026-12-11T05:15:17Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Winklevoss Capital",
+   "title": "Software Engineering Intern",
+   "location": "New York, NY",
+   "season": "Winter",
+   "sponsorship": "Other",
+   "source": "vanshb03",
+   "url": "https://go.vansh.nyc/22z",
+   "first_seen": "2026-12-16T15:45:17Z"
   },
   {
    "tier": "B",
