@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-16T08:30:23Z",
+ "generated_at": "2026-12-16T08:45:18Z",
  "counts": {
   "target": 567,
-  "relevant": 2656
+  "relevant": 2654
  },
  "roles": [
   {
@@ -17404,30 +17404,6 @@
    "source": "vanshb03",
    "url": "https://go.vansh.nyc/20o",
    "first_seen": "2026-12-15T00:00:28Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
-   "company": "Foot Locker",
-   "title": "iOS Mobile Engineering Intern, Technology",
-   "location": "New York, NY",
-   "season": "Summer",
-   "sponsorship": "Other",
-   "source": "vanshb03",
-   "url": "https://go.vansh.nyc/22l",
-   "first_seen": "2026-12-16T06:15:18Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
-   "company": "Foot Locker",
-   "title": "GenAI & Automation Intern, Technology",
-   "location": "New York, NY",
-   "season": "Summer",
-   "sponsorship": "Other",
-   "source": "vanshb03",
-   "url": "https://go.vansh.nyc/22m",
-   "first_seen": "2026-12-16T06:15:18Z"
   },
   {
    "tier": "B",
