@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-16T07:30:21Z",
+ "generated_at": "2026-12-16T07:45:18Z",
  "counts": {
   "target": 567,
-  "relevant": 2658
+  "relevant": 2655
  },
  "roles": [
   {
@@ -9939,18 +9939,6 @@
    "sponsorship": "Other",
    "source": "simplify",
    "url": "https://job-boards.greenhouse.io/asteraearlycareer2027/jobs/4727602005",
-   "first_seen": "2026-10-26T18:56:03Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
-   "company": "Astera Labs",
-   "title": "Applied AI Intern - Non-Silicon",
-   "location": "San Jose, CA",
-   "season": "",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://job-boards.greenhouse.io/asteraearlycareer2027/jobs/4728357005",
    "first_seen": "2026-10-26T18:56:03Z"
   },
   {
@@ -21724,30 +21712,6 @@
    "source": "zshah101",
    "url": "https://jobs.smartrecruiters.com/Intuitive/744000165830379",
    "first_seen": "2026-12-07T23:45:23Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
-   "company": "Invenergy",
-   "title": "Data Engineer Intern - Operations Engineering",
-   "location": "Chicago, IL",
-   "season": "Summer 2027",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://invenergyllc.wd1.myworkdayjobs.com/en-US/invenergycareers/job/Chicago-IL/Intern--Data-Engineering--Operations-Engineering-_R11546-1",
-   "first_seen": "2026-12-14T08:15:19Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
-   "company": "Invenergy",
-   "title": "Applied AI Intern - Enterprise Analytics & AI",
-   "location": "Chicago, IL",
-   "season": "Summer 2027",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://invenergyllc.wd1.myworkdayjobs.com/en-US/invenergycareers/job/Chicago-IL/Intern--Applied-AI--Enterprise-Analytics---AI-_R11904-1",
-   "first_seen": "2026-12-14T08:15:19Z"
   },
   {
    "tier": "B",
