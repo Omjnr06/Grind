@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-16T14:30:26Z",
+ "generated_at": "2026-12-16T14:45:22Z",
  "counts": {
   "target": 568,
-  "relevant": 2655
+  "relevant": 2652
  },
  "roles": [
   {
@@ -7652,18 +7652,6 @@
   {
    "tier": "B",
    "track": "swe",
-   "company": "Akuna Capital",
-   "title": "Quantitative Research Intern, Summer 2027",
-   "location": "Chicago, IL",
-   "season": "Summer 2027",
-   "sponsorship": "unknown",
-   "source": "zshah101",
-   "url": "https://www.akunacapital.com/careers/job/8036614/?gh_jid=8036614",
-   "first_seen": "2026-07-24T09:31:28Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
    "company": "Akuna Capital University",
    "title": "Quantitative Development & Strategy Intern",
    "location": "Chicago, IL",
@@ -8608,30 +8596,6 @@
    "source": "vanshb03",
    "url": "https://go.vansh.nyc/c5",
    "first_seen": "2026-10-25T11:51:52Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
-   "company": "Amplify",
-   "title": "Summer 2027: Software Engineering Intern",
-   "location": "Remote - United States",
-   "season": "Summer 2027",
-   "sponsorship": "unknown",
-   "source": "zshah101",
-   "url": "https://jobs.ashbyhq.com/amplify/855d22a3-f15e-49f6-854c-29e505653efa",
-   "first_seen": "2026-10-19T22:57:32Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
-   "company": "Amplify",
-   "title": "Summer 2027: AI Scientist Intern",
-   "location": "Remote - United States",
-   "season": "Summer 2027",
-   "sponsorship": "unknown",
-   "source": "zshah101",
-   "url": "https://jobs.ashbyhq.com/amplify/bb45b7f6-dd7e-40e5-84e6-52e21650a7b8",
-   "first_seen": "2026-10-19T22:57:32Z"
   },
   {
    "tier": "B",
@@ -25112,18 +25076,6 @@
   {
    "tier": "B",
    "track": "swe",
-   "company": "Mercury",
-   "title": "Software Engineering Intern - Summer 2027",
-   "location": "New York, NY or San Francisco, CA",
-   "season": "Summer 2027",
-   "sponsorship": "unknown",
-   "source": "zshah101",
-   "url": "https://job-boards.greenhouse.io/mercury/jobs/6284031004",
-   "first_seen": "2026-12-09T00:00:33Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
    "company": "Meridian Partners",
    "title": "Front End Software Engineer Graduate Co-op",
    "location": "Cambridge, MA",
@@ -31551,6 +31503,18 @@
    "sponsorship": "Other",
    "source": "simplify",
    "url": "https://rbc.wd3.myworkdayjobs.com/RBCEARLYTALENT1/job/TORONTO-Ontario-Canada/XMLNAME-2027-Summer---ECCO--Data-Scientist-Intern--4-Months-_R-0000194133",
+   "first_seen": "2026-12-14T15:45:27Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Royal Bank of Canada",
+   "title": "Data Analyst Intern - Personal Banking",
+   "location": "Toronto, ON, Canada",
+   "season": "Summer 2027",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://rbc.wd3.myworkdayjobs.com/RBCEARLYTALENT1/job/TORONTO-Ontario-Canada/Summer-2027-Student---Data-Analyst--Personal-Banking_R-0000194713-1",
    "first_seen": "2026-12-14T15:45:27Z"
   },
   {
