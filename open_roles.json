@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-16T22:00:46Z",
+ "generated_at": "2026-12-16T22:15:21Z",
  "counts": {
   "target": 573,
-  "relevant": 2664
+  "relevant": 2662
  },
  "roles": [
   {
@@ -13132,18 +13132,6 @@
    "source": "vanshb03",
    "url": "https://go.vansh.nyc/5v",
    "first_seen": "2026-10-25T11:51:52Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
-   "company": "Category Labs",
-   "title": "Research Intern",
-   "location": "NYC",
-   "season": "Summer 2027",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://jobs.ashbyhq.com/category-labs/248a6400-c18e-4627-9c8c-1b1054869075/application?embed=true",
-   "first_seen": "2026-11-07T14:43:47Z"
   },
   {
    "tier": "B",
@@ -26691,18 +26679,6 @@
    "sponsorship": "Other",
    "source": "simplify",
    "url": "https://alliance.wd3.myworkdayjobs.com/en-US/nissanjobs/job/Santa-Clara-California---United-States-of-America/Machine-Learning-Research-Perception-Intern---Spring-2027---Santa-Clara--CA_R00214260",
-   "first_seen": "2026-10-26T18:56:03Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
-   "company": "Nissan Global",
-   "title": "Machine Learning Research Prediction and Planning Intern",
-   "location": "Santa Clara, CA",
-   "season": "Spring 2027",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://alliance.wd3.myworkdayjobs.com/en-US/nissanjobs/job/Santa-Clara-California---United-States-of-America/Machine-Learning-Research-Prediction-and-Planning-Intern---Spring-2027---Santa-Clara--CA_R00214262",
    "first_seen": "2026-10-26T18:56:03Z"
   },
   {
