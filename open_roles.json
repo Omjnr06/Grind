@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-16T08:00:26Z",
+ "generated_at": "2026-12-16T08:15:20Z",
  "counts": {
   "target": 567,
-  "relevant": 2655
+  "relevant": 2654
  },
  "roles": [
   {
@@ -9482,7 +9482,7 @@
    "season": "",
    "sponsorship": "Other",
    "source": "simplify",
-   "url": "https://aptiv.wd5.myworkdayjobs.com/aptiv_careers/job/CAN-Kanata-2-ON---WR/Cloud-Engineer-Intern_J000704376",
+   "url": "https://aptiv.wd5.myworkdayjobs.com/aptiv_careers/job/CAN-Kanata-2-ON---WR/Cloud-Engineer-Intern_J000704380",
    "first_seen": "2026-10-26T18:56:03Z"
   },
   {
@@ -18004,18 +18004,6 @@
    "source": "zshah101",
    "url": "https://jobs.lever.co/genbio/7d0b5764-48ce-4d06-93d2-431742d35604",
    "first_seen": "2026-10-08T21:45:53Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
-   "company": "Genentech",
-   "title": "Summer Intern - AI for Drug Discovery",
-   "location": "NYC",
-   "season": "Summer 2027",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://roche.wd3.myworkdayjobs.com/ROG-A2O-GENE/job/New-York-City/XMLNAME-2027-Summer-Intern---AI-for-Drug-Discovery--AIDD-_202611-130703-1",
-   "first_seen": "2026-12-03T08:15:19Z"
   },
   {
    "tier": "B",
