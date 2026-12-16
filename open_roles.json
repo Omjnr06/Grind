@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-16T10:30:23Z",
+ "generated_at": "2026-12-16T10:45:26Z",
  "counts": {
-  "target": 568,
-  "relevant": 2655
+  "target": 569,
+  "relevant": 2656
  },
  "roles": [
   {
@@ -232,6 +232,18 @@
    "source": "simplify",
    "url": "https://amazon.jobs/en/jobs/10602219/data-engineer-internship",
    "first_seen": "2026-11-11T15:45:17Z"
+  },
+  {
+   "tier": "A",
+   "track": "swe",
+   "company": "Amazon",
+   "title": "Associate Delivery Consultant Intern - Professional Services A2C Delivery",
+   "location": "London, UK",
+   "season": "Summer 2027",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://amazon.jobs/en/jobs/10572959/associate-delivery-consultant-intern-professional-services-a2c-delivery-2027",
+   "first_seen": "2026-12-16T10:45:26Z"
   },
   {
    "tier": "A",
@@ -26732,6 +26744,18 @@
   {
    "tier": "B",
    "track": "swe",
+   "company": "Nokia",
+   "title": "Summer Research Intern",
+   "location": "United Kingdom",
+   "season": "Summer 2027",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/42875",
+   "first_seen": "2026-12-16T10:45:26Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
    "company": "Nooks",
    "title": "Software Engineer - Intern",
    "location": "San Francisco, CA",
@@ -32083,6 +32107,18 @@
   },
   {
    "tier": "B",
+   "track": "swe",
+   "company": "Samsara",
+   "title": "Software Engineering Intern",
+   "location": "London, UK",
+   "season": "Summer 2028",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://www.samsara.com/company/careers/roles/8082093?gh_jid=8082093",
+   "first_seen": "2026-10-28T23:30:45Z"
+  },
+  {
+   "tier": "B",
    "track": "pm",
    "company": "Samsung",
    "title": "Technical Product Management Intern - D2C Shopping Experiences - Mobile & Consumer Electronics",
@@ -35932,18 +35968,6 @@
    "source": "simplify",
    "url": "https://lifeattiktok.com/search/7699387964317600053",
    "first_seen": "2026-10-26T18:56:03Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
-   "company": "TikTok",
-   "title": "Data Operations Intern",
-   "location": "LA",
-   "season": "Summer 2027",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://lifeattiktok.com/search/7704912455690504453",
-   "first_seen": "2026-11-07T07:59:16Z"
   },
   {
    "tier": "B",
