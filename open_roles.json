@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-16T02:00:27Z",
+ "generated_at": "2026-12-16T02:15:19Z",
  "counts": {
   "target": 569,
-  "relevant": 2667
+  "relevant": 2665
  },
  "roles": [
   {
@@ -11872,18 +11872,6 @@
    "source": "simplify",
    "url": "https://jobs.smartrecruiters.com/BoschGroup/744000154911489",
    "first_seen": "2026-10-17T18:26:47Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
-   "company": "Bosch Home Comfort",
-   "title": "Driving Foundations Research Intern",
-   "location": "Sunnyvale, CA",
-   "season": "",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://jobs.smartrecruiters.com/BoschGroup/744000156648989",
-   "first_seen": "2026-10-26T18:56:03Z"
   },
   {
    "tier": "B",
@@ -23956,18 +23944,6 @@
    "source": "simplify",
    "url": "https://lbg.wd3.myworkdayjobs.com/LBG_Careers/job/Edinburgh/Software-Development-Graduate-Apprenticeship---Edinburgh_164882",
    "first_seen": "2026-11-04T01:23:45Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
-   "company": "Lloyds Bank",
-   "title": "Digital & Technology Solutions Degree Apprenticeship",
-   "location": "Manchester, UK",
-   "season": "Fall 2027",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://lbg.wd3.myworkdayjobs.com/LBG_Careers/job/Manchester/Digital---Technology-Solutions-Degree-Apprenticeship---Manchester_164903",
-   "first_seen": "2026-11-03T15:38:15Z"
   },
   {
    "tier": "B",
