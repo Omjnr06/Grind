@@ -1,7 +1,7 @@
 {
- "generated_at": "2026-12-16T11:00:28Z",
+ "generated_at": "2026-12-16T11:15:18Z",
  "counts": {
-  "target": 569,
+  "target": 568,
   "relevant": 2656
  },
  "roles": [
@@ -184,18 +184,6 @@
    "source": "zshah101",
    "url": "https://www.amazon.jobs/en/jobs/10517567/software-development-engineer-intern-annapurna-labs-2027",
    "first_seen": "2026-08-28T01:28:26Z"
-  },
-  {
-   "tier": "A",
-   "track": "swe",
-   "company": "Amazon",
-   "title": "Software Development Engineer Apprentice",
-   "location": "Edinburgh, UK",
-   "season": "Fall 2027",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://amazon.jobs/en/jobs/10598611/software-development-engineer-apprentice-48-month-fixed-term-contract",
-   "first_seen": "2026-11-06T17:01:11Z"
   },
   {
    "tier": "A",
@@ -7216,18 +7204,6 @@
    "source": "zshah101",
    "url": "https://job-boards.greenhouse.io/addepar1/jobs/8927543002",
    "first_seen": "2026-11-10T21:39:27Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
-   "company": "Addepar",
-   "title": "Data Engineer Intern",
-   "location": "NYC",
-   "season": "Summer 2027",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://job-boards.greenhouse.io/addepar1/jobs/8910327002",
-   "first_seen": "2026-11-10T23:45:16Z"
   },
   {
    "tier": "B",
@@ -19528,6 +19504,18 @@
    "source": "simplify",
    "url": "https://jobs.ashbyhq.com/heliux/c71c0650-b6f7-491f-b291-6b280f58ee9c/application?embed=true",
    "first_seen": "2026-10-26T18:56:03Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Helsing",
+   "title": "AI Research Intern - 3D Computer Vision - Spatial Intelligence Team",
+   "location": "London, UK / Barcelona, Spain / Paris, France / Berlin, Germany / Munich, Germany",
+   "season": "",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://jobs.ashbyhq.com/282fac21-5bf2-4821-b2e2-c3b80daa375d/6fc5dcac-5449-493b-af25-2dfd90646c60/application?embed=true",
+   "first_seen": "2026-12-16T11:15:18Z"
   },
   {
    "tier": "B",
@@ -35971,6 +35959,18 @@
   },
   {
    "tier": "B",
+   "track": "swe",
+   "company": "TikTok",
+   "title": "Data Operations Intern",
+   "location": "LA",
+   "season": "Summer 2027",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://lifeattiktok.com/search/7704912455690504453",
+   "first_seen": "2026-11-07T07:59:16Z"
+  },
+  {
+   "tier": "B",
    "track": "pm",
    "company": "TikTok",
    "title": "Product Operations Intern",
@@ -37804,18 +37804,6 @@
    "source": "simplify",
    "url": "https://jobs.ashbyhq.com/wayve/a3a5deb2-b7d1-42d4-a5d6-adb3907cfe2a/application?embed=true",
    "first_seen": "2026-12-08T11:45:18Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
-   "company": "Wayve",
-   "title": "Research Scientist Intern - Reward Models & Reinforcement Learning",
-   "location": "London, UK",
-   "season": "",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://jobs.ashbyhq.com/wayve/05c6e89d-7e3f-4674-a0ba-ba3e151441fc/application?embed=true",
-   "first_seen": "2026-12-08T15:45:17Z"
   },
   {
    "tier": "B",
