@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-16T11:30:20Z",
+ "generated_at": "2026-12-16T11:45:20Z",
  "counts": {
   "target": 568,
-  "relevant": 2656
+  "relevant": 2657
  },
  "roles": [
   {
@@ -7204,6 +7204,18 @@
    "source": "zshah101",
    "url": "https://job-boards.greenhouse.io/addepar1/jobs/8927543002",
    "first_seen": "2026-11-10T21:39:27Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Addepar",
+   "title": "Data Engineer Intern",
+   "location": "NYC",
+   "season": "Summer 2027",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://job-boards.greenhouse.io/addepar1/jobs/8910327002",
+   "first_seen": "2026-11-10T23:45:16Z"
   },
   {
    "tier": "B",
@@ -20684,6 +20696,18 @@
   {
    "tier": "B",
    "track": "swe",
+   "company": "HUD",
+   "title": "Research Engineer Intern",
+   "location": "SF / Singapore",
+   "season": "Summer 2027",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://jobs.ashbyhq.com/hud/5e86e5e2-6b0a-41fd-b186-631b267a9cb6/application?embed=true",
+   "first_seen": "2026-12-16T11:45:20Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
    "company": "Hudson River Trading",
    "title": "Algorithm Development (Quant Research & Trading) Internship \u2013 Summer 2027",
    "location": "Austin, TX, United States; Chicago, Illinois, United States; London, United Kingdom; New York, NY, United States; Singapore",
@@ -22588,6 +22612,18 @@
    "source": "vanshb03",
    "url": "https://go.vansh.nyc/207",
    "first_seen": "2026-12-14T21:45:19Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Keyfactor",
+   "title": "Software Development Intern - Analytics & AI",
+   "location": "Remote in USA",
+   "season": "",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://job-boards.greenhouse.io/keyfactorinccampusrecruiting/jobs/6290647004",
+   "first_seen": "2026-12-16T11:45:20Z"
   },
   {
    "tier": "B",
@@ -31183,18 +31219,6 @@
   },
   {
    "tier": "B",
-   "track": "pm",
-   "company": "Roche",
-   "title": "Product Definition Intern - Multiple Teams",
-   "location": "Santa Clara, CA",
-   "season": "Summer 2027",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://roche.wd3.myworkdayjobs.com/roche-ext/job/Santa-Clara/XMLNAME-2027-Summer-Intern---Product-Definition----Roche-Diagnostic-Solution--RDS---Computational-Science-and-Informatics--CSI----Pathology-Lab-Solution_202611-130687",
-   "first_seen": "2026-12-03T03:15:17Z"
-  },
-  {
-   "tier": "B",
    "track": "swe",
    "company": "Roche",
    "title": "Computational Science and Informatics Intern - Computational Science and Informatics - Pathology Lab Solution",
@@ -37792,18 +37816,6 @@
    "source": "vanshb03",
    "url": "https://go.vansh.nyc/1t2",
    "first_seen": "2026-10-29T16:03:48Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
-   "company": "Wayve",
-   "title": "Research Scientist Intern - GAIA World Models",
-   "location": "London, UK",
-   "season": "",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://jobs.ashbyhq.com/wayve/a3a5deb2-b7d1-42d4-a5d6-adb3907cfe2a/application?embed=true",
-   "first_seen": "2026-12-08T11:45:18Z"
   },
   {
    "tier": "B",
