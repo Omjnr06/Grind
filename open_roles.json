@@ -1,7 +1,7 @@
 {
- "generated_at": "2026-12-16T00:00:24Z",
+ "generated_at": "2026-12-16T00:15:28Z",
  "counts": {
-  "target": 568,
+  "target": 569,
   "relevant": 2659
  },
  "roles": [
@@ -3316,6 +3316,18 @@
    "source": "simplify",
    "url": "https://www.metacareers.com/jobs/1851348099357899",
    "first_seen": "2026-10-26T18:56:03Z"
+  },
+  {
+   "tier": "A",
+   "track": "swe",
+   "company": "Meta",
+   "title": "Research Intern - Machine Perception for Input and Interaction",
+   "location": "Sunnyvale, CA",
+   "season": "",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://www.metacareers.com/jobs/2621256928341063",
+   "first_seen": "2026-12-16T00:15:28Z"
   },
   {
    "tier": "A",
@@ -8800,6 +8812,18 @@
    "source": "simplify",
    "url": "https://angelhost.bamboohr.com/careers/123/",
    "first_seen": "2026-11-17T07:45:18Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Angi",
+   "title": "AI Data Engineering Intern",
+   "location": "Remote in USA",
+   "season": "Winter 2027",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://jobs.ashbyhq.com/angi/e8e186ed-5d32-4783-9c6a-7d5ad706a531/application?embed=true",
+   "first_seen": "2026-12-16T00:15:28Z"
   },
   {
    "tier": "B",
@@ -31924,18 +31948,6 @@
    "source": "vanshb03",
    "url": "https://go.vansh.nyc/eq",
    "first_seen": "2026-10-25T11:51:52Z"
-  },
-  {
-   "tier": "B",
-   "track": "pm",
-   "company": "Rubrik",
-   "title": "Product Management Intern - Managed Service Provider",
-   "location": "Palo Alto, CA",
-   "season": "Winter 2027",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://www.rubrik.com/company/careers/departments/job.8412766?gh_jid=8412766",
-   "first_seen": "2026-11-24T23:45:22Z"
   },
   {
    "tier": "B",
