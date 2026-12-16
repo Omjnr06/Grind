@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-16T18:00:36Z",
+ "generated_at": "2026-12-16T18:15:20Z",
  "counts": {
   "target": 569,
-  "relevant": 2662
+  "relevant": 2660
  },
  "roles": [
   {
@@ -22341,18 +22341,6 @@
    "tier": "B",
    "track": "swe",
    "company": "JP Morgan Chase",
-   "title": "Machine Learning Center of Excellence Summer Associate Intern - Time Series and Reinforcement Learning - Tsrl",
-   "location": "NYC",
-   "season": "Summer 2027",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210803983",
-   "first_seen": "2026-10-28T01:41:27Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
-   "company": "JP Morgan Chase",
    "title": "Applied AI Intern - HR CDAO",
    "location": "NYC",
    "season": "Summer 2027",
@@ -32476,18 +32464,6 @@
    "source": "zshah101",
    "url": "https://jobs.ashbyhq.com/saronic/6118e5ce-36b0-4f9a-a0c4-34dceb46b9c1",
    "first_seen": "2026-11-04T01:23:45Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
-   "company": "Saronic",
-   "title": "Forward Deployed Engineer Intern - Summer 2027",
-   "location": "Austin, TX",
-   "season": "Summer 2027",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://jobs.ashbyhq.com/saronic/cffe4bc2-5f34-45bf-904d-e9a6c8a8e5ce/application?embed=true",
-   "first_seen": "2026-10-26T18:56:03Z"
   },
   {
    "tier": "B",
