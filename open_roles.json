@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-16T20:00:28Z",
+ "generated_at": "2026-12-16T20:15:21Z",
  "counts": {
-  "target": 570,
-  "relevant": 2667
+  "target": 573,
+  "relevant": 2674
  },
  "roles": [
   {
@@ -3489,6 +3489,30 @@
    "tier": "A",
    "track": "swe",
    "company": "Microsoft",
+   "title": "Research Intern - Multiple Teams",
+   "location": "Cambridge, UK",
+   "season": "Summer 2027",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://apply.careers.microsoft.com/careers/job/1970393557138809",
+   "first_seen": "2026-12-16T20:15:21Z"
+  },
+  {
+   "tier": "A",
+   "track": "swe",
+   "company": "Microsoft",
+   "title": "Applied Scientist Intern - AI Agent Safety",
+   "location": "Cambridge, UK",
+   "season": "",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://apply.careers.microsoft.com/careers/job/1970393557138802",
+   "first_seen": "2026-12-16T20:15:21Z"
+  },
+  {
+   "tier": "A",
+   "track": "swe",
+   "company": "Microsoft",
    "title": "Research Intern - Model Foundations for Knowledge & Reasoning",
    "location": "Canada / Vancouver, BC, Canada",
    "season": "",
@@ -3892,6 +3916,18 @@
    "source": "simplify",
    "url": "https://apply.careers.microsoft.com/careers/job/1970393557138831",
    "first_seen": "2026-12-15T20:45:17Z"
+  },
+  {
+   "tier": "A",
+   "track": "swe",
+   "company": "Microsoft",
+   "title": "Research Intern - Efficient AI",
+   "location": "Redmond, WA",
+   "season": "",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://apply.careers.microsoft.com/careers/job/1970393557139312",
+   "first_seen": "2026-12-16T20:15:21Z"
   },
   {
    "tier": "A",
@@ -14745,6 +14781,18 @@
    "tier": "B",
    "track": "swe",
    "company": "CrowdStrike",
+   "title": "Marketing and Analytics Launch Intern",
+   "location": "Redmond, WA / Sunnyvale, CA",
+   "season": "Summer 2027",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://crowdstrike.wd5.myworkdayjobs.com/crowdstrikecareers/job/USA---Sunnyvale-CA/Marketing-and-Analytics-Launch-Intern_R30600",
+   "first_seen": "2026-12-16T20:15:21Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "CrowdStrike",
    "title": "Rev Ops Launch Intern - Summer 2027",
    "location": "Sunnyvale, CA",
    "season": "Summer 2027",
@@ -17176,18 +17224,6 @@
    "source": "simplify",
    "url": "https://job-boards.greenhouse.io/fanaticscollectibles/jobs/4507819009",
    "first_seen": "2026-11-15T16:15:22Z"
-  },
-  {
-   "tier": "B",
-   "track": "pm",
-   "company": "FanDuel",
-   "title": "Product Co-op",
-   "location": "San Francisco, CA / New York, NY",
-   "season": "Spring",
-   "sponsorship": "Other",
-   "source": "vanshb03",
-   "url": "https://go.vansh.nyc/bf",
-   "first_seen": "2026-10-25T11:51:52Z"
   },
   {
    "tier": "B",
@@ -29312,6 +29348,18 @@
   {
    "tier": "B",
    "track": "swe",
+   "company": "Port Authority NY NJ",
+   "title": "Summer Intern - Data Analytics & Digital Products",
+   "location": "NYC",
+   "season": "Summer 2027",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://jobs.jobvite.com/panynj/job/ok3dBfwV?nl=1&nl=1&fr=false",
+   "first_seen": "2026-12-16T20:15:21Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
    "company": "Postman",
    "title": "AI Engineer Intern",
    "location": "Berkeley, CA",
@@ -31281,6 +31329,18 @@
    "tier": "B",
    "track": "swe",
    "company": "Roche",
+   "title": "Digital Pathology Intern",
+   "location": "Santa Clara, CA",
+   "season": "Summer 2027",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://roche.wd3.myworkdayjobs.com/roche-ext/job/Santa-Clara/XMLNAME-2027-Summer-Intern--Digital-Pathology_202611-130718",
+   "first_seen": "2026-12-16T20:15:21Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Roche",
    "title": "Assay Bioinformatics Intern, CSI",
    "location": "Toronto, Canada",
    "season": "Summer",
@@ -31804,6 +31864,66 @@
    "source": "simplify",
    "url": "https://rbc.wd3.myworkdayjobs.com/rbcglobal1/job/TORONTO-Ontario-Canada/XMLNAME-2027-Summer_R-0000194533-1",
    "first_seen": "2026-12-15T20:15:18Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Royal Bank of Canada",
+   "title": "Data Analyst Intern",
+   "location": "Toronto, ON, Canada",
+   "season": "Summer 2027",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://rbc.wd3.myworkdayjobs.com/ExternalPrivatePostingStudents/job/TORONTO-Ontario-Canada/XMLNAME-2027--PH-N--Summer-Data-Analyst--8-months-_R-0000195115",
+   "first_seen": "2026-12-16T20:15:21Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Royal Bank of Canada",
+   "title": "Technical Systems Analyst Co-op",
+   "location": "Toronto, ON, Canada",
+   "season": "Summer 2027",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://rbc.wd3.myworkdayjobs.com/RBCEARLYTALENT1/job/TORONTO-Ontario-Canada/XMLNAME-2027-Summer-Student-Opportunities-Technology---Operations---Technical-Systems-Analyst--8-12-Months_R-0000194814-1",
+   "first_seen": "2026-12-16T20:15:21Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Royal Bank of Canada",
+   "title": "2027 Capital Markets Intern - COO Group - Data Analyst",
+   "location": "Toronto, ON, Canada",
+   "season": "",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://rbc.wd3.myworkdayjobs.com/rbcglobal1/job/TORONTO-Ontario-Canada/XMLNAME-2027-Capital-Markets--COO-Group--Data-Analyst--8-months-_R-0000195403",
+   "first_seen": "2026-12-16T20:15:21Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Royal Bank of Canada",
+   "title": "Capital Markets Data Analyst Co-op - COO Group",
+   "location": "Toronto, ON, Canada",
+   "season": "",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://rbc.wd3.myworkdayjobs.com/RBCEARLYTALENT1/job/TORONTO-Ontario-Canada/XMLNAME-2027-Capital-Markets--COO-Group--Data-Analyst--8-months-_R-0000195403-1",
+   "first_seen": "2026-12-16T20:15:21Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Royal Bank of Canada",
+   "title": "Technical Systems Analyst Co-op - Technology & Operations",
+   "location": "Toronto, ON, Canada",
+   "season": "Summer 2027",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://rbc.wd3.myworkdayjobs.com/rbcglobal1/job/TORONTO-Ontario-Canada/XMLNAME-2027-Summer-Student-Opportunities-Technology---Operations---Technical-Systems-Analyst--8-12-Months_R-0000194814-3",
+   "first_seen": "2026-12-16T20:15:21Z"
   },
   {
    "tier": "B",
