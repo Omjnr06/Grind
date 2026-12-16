@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-16T14:00:29Z",
+ "generated_at": "2026-12-16T14:15:18Z",
  "counts": {
   "target": 568,
-  "relevant": 2658
+  "relevant": 2655
  },
  "roles": [
   {
@@ -17083,18 +17083,6 @@
   },
   {
    "tier": "B",
-   "track": "pm",
-   "company": "Fanatics",
-   "title": "Product Intern",
-   "location": "London, UK",
-   "season": "Summer 2027",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://job-boards.greenhouse.io/fanaticscollectibles/jobs/4510585009",
-   "first_seen": "2026-11-18T11:45:24Z"
-  },
-  {
-   "tier": "B",
    "track": "swe",
    "company": "Fanatics",
    "title": "People Intelligence Intern",
@@ -26036,18 +26024,6 @@
   {
    "tier": "B",
    "track": "swe",
-   "company": "Multimatic",
-   "title": "Application Engineering Co-op",
-   "location": "East Gwillimbury, ON, Canada",
-   "season": "",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://multimatic.wd10.myworkdayjobs.com/MMEC/job/East-Gwillimbury-Ontario/Application-Engineering-Co-op_JR103259",
-   "first_seen": "2026-11-12T16:15:19Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
    "company": "Multiply Labs",
    "title": "Software Intern",
    "location": "SF",
@@ -31575,18 +31551,6 @@
    "sponsorship": "Other",
    "source": "simplify",
    "url": "https://rbc.wd3.myworkdayjobs.com/RBCEARLYTALENT1/job/TORONTO-Ontario-Canada/XMLNAME-2027-Summer---ECCO--Data-Scientist-Intern--4-Months-_R-0000194133",
-   "first_seen": "2026-12-14T15:45:27Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
-   "company": "Royal Bank of Canada",
-   "title": "Data Analyst Intern - Personal Banking",
-   "location": "Toronto, ON, Canada",
-   "season": "Summer 2027",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://rbc.wd3.myworkdayjobs.com/RBCEARLYTALENT1/job/TORONTO-Ontario-Canada/Summer-2027-Student---Data-Analyst--Personal-Banking_R-0000194713-1",
    "first_seen": "2026-12-14T15:45:27Z"
   },
   {
