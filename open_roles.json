@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-16T02:30:19Z",
+ "generated_at": "2026-12-16T02:45:16Z",
  "counts": {
   "target": 569,
-  "relevant": 2665
+  "relevant": 2669
  },
  "roles": [
   {
@@ -9777,6 +9777,18 @@
    "tier": "B",
    "track": "swe",
    "company": "ASML",
+   "title": "Diagnostics and Data Intelligence Intern - Diagnostics and Data Intelligence",
+   "location": "Austin, TX",
+   "season": "Summer 2027",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://asml.wd3.myworkdayjobs.com/asmlext1/job/Austin-TX-USA/Internship---Diagnostics-and-Data-Intelligence_J-00361195",
+   "first_seen": "2026-12-16T02:45:16Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "ASML",
    "title": "Internship - EUV Data Science and Analytics",
    "location": "Austin, TX, USA",
    "season": "Not stated",
@@ -14344,6 +14356,42 @@
    "source": "simplify",
    "url": "https://jobs.colgate.com/job/Surrey-Key-Account-Intern-(fmd)-ENG/1455945700/?ats=successfactors",
    "first_seen": "2026-12-06T09:45:15Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Collaborative Robotics",
+   "title": "Software Engineer Intern - Agentic Robotics",
+   "location": "Santa Clara, CA",
+   "season": "Summer 2027",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://jobs.ashbyhq.com/cobot/dccda7eb-ecb0-4b68-ad18-cc974c6904a5/application?embed=true",
+   "first_seen": "2026-12-16T02:45:16Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Collaborative Robotics",
+   "title": "Software Engineer Intern - Autonomy",
+   "location": "Santa Clara, CA",
+   "season": "Summer 2027",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://jobs.ashbyhq.com/cobot/bd9e3402-4d7f-48ad-8ce8-febb81364b56/application?embed=true",
+   "first_seen": "2026-12-16T02:45:16Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Collaborative Robotics",
+   "title": "AI Research Engineer Intern",
+   "location": "Seattle, WA",
+   "season": "Summer 2027",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://jobs.ashbyhq.com/cobot/4ebb8088-8efe-4944-b8fd-08747ef7db27/application?embed=true",
+   "first_seen": "2026-12-16T02:45:16Z"
   },
   {
    "tier": "B",
@@ -21765,6 +21813,18 @@
    "tier": "B",
    "track": "swe",
    "company": "Intuitive Surgical",
+   "title": "Manufacturing Software Engineer Intern",
+   "location": "Sunnyvale, CA",
+   "season": "Summer 2027",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://jobs.smartrecruiters.com/Intuitive/744000167342199",
+   "first_seen": "2026-12-16T02:45:16Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Intuitive Surgical",
    "title": "AI/ML Engineer Intern",
    "location": "Sunnyvale, CA, United States",
    "season": "Summer 2027",
@@ -27189,18 +27249,6 @@
    "tier": "B",
    "track": "swe",
    "company": "NVIDIA",
-   "title": "Finance AI Engineer Intern",
-   "location": "Canada / Santa Clara, CA / United States",
-   "season": "Summer 2027",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Finance-AI-Engineering-Intern---Summer-2027_JR2029131",
-   "first_seen": "2026-11-28T01:15:17Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
-   "company": "NVIDIA",
    "title": "AI and Quant Devtech Engineering Intern",
    "location": "Canada / Santa Clara, CA / United States",
    "season": "Summer 2027",
@@ -27244,6 +27292,18 @@
    "source": "simplify",
    "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Applied-Physics-ML-Research-Intern---Summer-2027_JR2031239",
    "first_seen": "2026-12-16T00:45:18Z"
+  },
+  {
+   "tier": "B",
+   "track": "pm",
+   "company": "NVIDIA",
+   "title": "Industrial Automation and Simulation Intern - Omniverse Product Management",
+   "location": "Canada / Santa Clara, CA / United States",
+   "season": "Summer 2027",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Industrial-Automation-and-Simulation-Intern--Omniverse-Product-Management---Summer-2027_JR2030977",
+   "first_seen": "2026-12-16T02:45:16Z"
   },
   {
    "tier": "B",
@@ -38800,18 +38860,6 @@
    "source": "simplify",
    "url": "https://jobs.lever.co/zoox/0f42ac76-3821-4805-8b59-446477d1e1db/apply",
    "first_seen": "2026-11-13T02:45:17Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
-   "company": "Zoox",
-   "title": "Student Worker Automation & Behavioral Science Engineer",
-   "location": "San Mateo, CA",
-   "season": "",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://jobs.lever.co/zoox/ba1f2937-abf0-4bde-86e9-e302202a6b0e/apply",
-   "first_seen": "2026-10-26T18:56:03Z"
   }
  ]
 }
