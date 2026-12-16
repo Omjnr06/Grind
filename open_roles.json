@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-16T03:00:25Z",
+ "generated_at": "2026-12-16T03:15:18Z",
  "counts": {
   "target": 568,
-  "relevant": 2663
+  "relevant": 2664
  },
  "roles": [
   {
@@ -27079,6 +27079,18 @@
   },
   {
    "tier": "B",
+   "track": "pm",
+   "company": "NVIDIA",
+   "title": "Industrial Automation and Simulation Intern, Omniverse Product Management",
+   "location": "Canada / Santa Clara, CA / United States",
+   "season": "Summer",
+   "sponsorship": "Other",
+   "source": "vanshb03",
+   "url": "https://go.vansh.nyc/22b",
+   "first_seen": "2026-12-16T02:45:16Z"
+  },
+  {
+   "tier": "B",
    "track": "swe",
    "company": "NVIDIA",
    "title": "Deep Learning Scientist Intern, LLM, Multimodal and Agentic AI - Summer 2027",
@@ -27172,18 +27184,6 @@
    "source": "simplify",
    "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Applied-Physics-ML-Research-Intern---Summer-2027_JR2031239",
    "first_seen": "2026-12-16T00:45:18Z"
-  },
-  {
-   "tier": "B",
-   "track": "pm",
-   "company": "NVIDIA",
-   "title": "Industrial Automation and Simulation Intern - Omniverse Product Management",
-   "location": "Canada / Santa Clara, CA / United States",
-   "season": "Summer 2027",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Industrial-Automation-and-Simulation-Intern--Omniverse-Product-Management---Summer-2027_JR2030977",
-   "first_seen": "2026-12-16T02:45:16Z"
   },
   {
    "tier": "B",
@@ -35812,6 +35812,18 @@
    "source": "simplify",
    "url": "https://thomsonreuters.wd5.myworkdayjobs.com/en-US/External_Career_Site/job/Switzerland-Zug-Zug/Applied-Research-Intern_JREQ205758",
    "first_seen": "2026-12-01T16:15:18Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Thomson Reuters",
+   "title": "Research Engineer Intern",
+   "location": "London, UK / Zug, Switzerland",
+   "season": "Spring 2027",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://thomsonreuters.wd5.myworkdayjobs.com/en-US/External_Career_Site/job/United-Kingdom-London/Research-Engineering-Intern_JREQ206472",
+   "first_seen": "2026-12-16T03:15:18Z"
   },
   {
    "tier": "B",
