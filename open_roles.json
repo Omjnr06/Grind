@@ -1,7 +1,7 @@
 {
- "generated_at": "2026-12-16T01:30:22Z",
+ "generated_at": "2026-12-16T01:45:18Z",
  "counts": {
-  "target": 571,
+  "target": 569,
   "relevant": 2667
  },
  "roles": [
@@ -4203,30 +4203,6 @@
    "sponsorship": "Other",
    "source": "simplify",
    "url": "https://www.tesla.com/careers/search/job/280820",
-   "first_seen": "2026-10-26T18:56:03Z"
-  },
-  {
-   "tier": "A",
-   "track": "swe",
-   "company": "Tesla",
-   "title": "Backend Engineer Intern - Infrastructure Engineering",
-   "location": "Fremont, CA",
-   "season": "Winter 2027, Spring 2027",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://www.tesla.com/careers/search/job/281467",
-   "first_seen": "2026-10-26T18:56:03Z"
-  },
-  {
-   "tier": "A",
-   "track": "swe",
-   "company": "Tesla",
-   "title": "Software Engineer Intern - IT Apps",
-   "location": "Fremont, CA",
-   "season": "Spring 2027",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://www.tesla.com/careers/search/job/282774",
    "first_seen": "2026-10-26T18:56:03Z"
   },
   {
