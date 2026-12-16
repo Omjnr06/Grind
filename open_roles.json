@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-16T09:15:18Z",
+ "generated_at": "2026-12-16T09:30:23Z",
  "counts": {
   "target": 567,
-  "relevant": 2654
+  "relevant": 2655
  },
  "roles": [
   {
@@ -33508,6 +33508,18 @@
    "source": "vanshb03",
    "url": "https://go.vansh.nyc/1V5",
    "first_seen": "2026-12-08T19:45:19Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Smartsheet Job Ads",
+   "title": "Revenue Operations Analytics Intern",
+   "location": "Bellevue, WA",
+   "season": "Summer",
+   "sponsorship": "Other",
+   "source": "vanshb03",
+   "url": "https://go.vansh.nyc/22w",
+   "first_seen": "2026-12-16T09:30:23Z"
   },
   {
    "tier": "B",
