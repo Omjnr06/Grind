@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-16T06:30:21Z",
+ "generated_at": "2026-12-16T06:41:43Z",
  "counts": {
   "target": 567,
-  "relevant": 2661
+  "relevant": 2658
  },
  "roles": [
   {
@@ -9508,30 +9508,6 @@
    "source": "simplify",
    "url": "https://aptiv.wd5.myworkdayjobs.com/aptiv_careers/job/CAN-Kanata-2-ON---WR/Cloud-Software-Engineer-Intern_J000704375",
    "first_seen": "2026-10-25T06:24:29Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
-   "company": "Aptiv",
-   "title": "Linux Engineer Intern",
-   "location": "Kanata, Ottawa, ON, Canada",
-   "season": "",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://aptiv.wd5.myworkdayjobs.com/aptiv_careers/job/CAN-Kanata-2-ON---WR/Linux-Engineering-Intern_J000704371",
-   "first_seen": "2026-10-26T18:56:03Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
-   "company": "Aptiv",
-   "title": "Linux Intern",
-   "location": "Kanata, Ottawa, ON, Canada",
-   "season": "",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://aptiv.wd5.myworkdayjobs.com/aptiv_careers/job/CAN-Kanata-2-ON---WR/Linux-Intern_J000704370",
-   "first_seen": "2026-10-26T18:56:03Z"
   },
   {
    "tier": "B",
@@ -34371,18 +34347,6 @@
    "sponsorship": "Other",
    "source": "simplify",
    "url": "https://synopsys.avature.net/careers/JobDetail/19909",
-   "first_seen": "2026-12-02T23:45:17Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
-   "company": "Synopsys",
-   "title": "R&D Intern - Hav",
-   "location": "Sunnyvale, CA",
-   "season": "Summer 2027",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://synopsys.avature.net/careers/JobDetail/19943",
    "first_seen": "2026-12-02T23:45:17Z"
   },
   {
