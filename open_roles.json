@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-16T21:30:30Z",
+ "generated_at": "2026-12-16T21:45:17Z",
  "counts": {
   "target": 573,
-  "relevant": 2665
+  "relevant": 2664
  },
  "roles": [
   {
@@ -3585,6 +3585,18 @@
    "tier": "A",
    "track": "swe",
    "company": "Microsoft",
+   "title": "Security Research Intern, SPEAR Team",
+   "location": "Redmond, WA",
+   "season": "Summer",
+   "sponsorship": "Other",
+   "source": "vanshb03",
+   "url": "https://go.vansh.nyc/232",
+   "first_seen": "2026-12-16T21:45:17Z"
+  },
+  {
+   "tier": "A",
+   "track": "swe",
+   "company": "Microsoft",
    "title": "Research Intern - Data Systems",
    "location": "Redmond, WA",
    "season": "",
@@ -4257,18 +4269,6 @@
    "tier": "A",
    "track": "pm",
    "company": "Tesla",
-   "title": "Product Engineer Intern - Applications Engineering",
-   "location": "Fremont, CA",
-   "season": "Winter 2027, Spring 2027",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://www.tesla.com/careers/search/job/283298",
-   "first_seen": "2026-11-10T18:50:36Z"
-  },
-  {
-   "tier": "A",
-   "track": "pm",
-   "company": "Tesla",
    "title": "Internship - Product Management - Megapack Services - Winter/Spring 2027",
    "location": "Fremont, CA",
    "season": "Winter 2027, Spring 2027",
@@ -4276,6 +4276,18 @@
    "source": "simplify",
    "url": "https://www.tesla.com/careers/search/job/287443",
    "first_seen": "2026-10-26T18:56:03Z"
+  },
+  {
+   "tier": "A",
+   "track": "pm",
+   "company": "Tesla",
+   "title": "Product Engineer Intern - Applications Engineering",
+   "location": "Fremont, CA",
+   "season": "Summer 2027",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://www.tesla.com/careers/search/job/292724",
+   "first_seen": "2026-11-10T18:50:36Z"
   },
   {
    "tier": "A",
@@ -4695,18 +4707,6 @@
    "sponsorship": "Other",
    "source": "simplify",
    "url": "https://www.tesla.com/careers/search/job/284436",
-   "first_seen": "2026-10-26T18:56:03Z"
-  },
-  {
-   "tier": "A",
-   "track": "swe",
-   "company": "Tesla",
-   "title": "Mobile Application Software Engineer Intern - Energy Engineering",
-   "location": "Palo Alto, CA",
-   "season": "Winter 2027, Spring 2027",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://www.tesla.com/careers/search/job/284776",
    "first_seen": "2026-10-26T18:56:03Z"
   },
   {
@@ -38296,18 +38296,6 @@
    "source": "zshah101",
    "url": "https://jobs.ashbyhq.com/winklevosscapital/993a02c3-0169-40e9-90d9-89ab73a4ec28",
    "first_seen": "2026-12-11T05:15:17Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
-   "company": "Winklevoss Capital",
-   "title": "Software Engineering Intern",
-   "location": "New York, NY",
-   "season": "Winter",
-   "sponsorship": "Other",
-   "source": "vanshb03",
-   "url": "https://go.vansh.nyc/22z",
-   "first_seen": "2026-12-16T15:45:17Z"
   },
   {
    "tier": "B",
