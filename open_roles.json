@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-16T08:15:20Z",
+ "generated_at": "2026-12-16T08:30:23Z",
  "counts": {
   "target": 567,
-  "relevant": 2654
+  "relevant": 2656
  },
  "roles": [
   {
@@ -14560,6 +14560,18 @@
    "source": "vanshb03",
    "url": "https://go.vansh.nyc/1n1",
    "first_seen": "2026-08-07T18:28:06Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Corcept Therapeutics",
+   "title": "Biostatistics Intern",
+   "location": "Redwood City, CA",
+   "season": "Summer",
+   "sponsorship": "Other",
+   "source": "vanshb03",
+   "url": "https://go.vansh.nyc/22v",
+   "first_seen": "2026-12-16T08:30:23Z"
   },
   {
    "tier": "B",
@@ -32776,6 +32788,18 @@
    "source": "vanshb03",
    "url": "https://go.vansh.nyc/21k",
    "first_seen": "2026-12-15T15:45:20Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Sephora",
+   "title": "AI Analyst Intern, Merchandising",
+   "location": "San Francisco, CA",
+   "season": "Summer",
+   "sponsorship": "Other",
+   "source": "vanshb03",
+   "url": "https://go.vansh.nyc/22u",
+   "first_seen": "2026-12-16T08:30:23Z"
   },
   {
    "tier": "B",
