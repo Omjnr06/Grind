@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-16T12:00:25Z",
+ "generated_at": "2026-12-16T12:15:18Z",
  "counts": {
   "target": 568,
-  "relevant": 2657
+  "relevant": 2658
  },
  "roles": [
   {
@@ -20692,6 +20692,18 @@
    "source": "zshah101",
    "url": "https://hubinternational.wd1.myworkdayjobs.com/hubinternational/job/Chicago-IL/AI-Engineering-Intern_R0039470",
    "first_seen": "2026-11-11T22:45:18Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "HUD",
+   "title": "Research Engineer Intern",
+   "location": "San Francisco, CA",
+   "season": "Summer",
+   "sponsorship": "Other",
+   "source": "vanshb03",
+   "url": "https://go.vansh.nyc/22y",
+   "first_seen": "2026-12-16T12:15:18Z"
   },
   {
    "tier": "B",
