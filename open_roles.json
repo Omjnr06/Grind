@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-17T12:30:27Z",
+ "generated_at": "2026-12-17T12:45:17Z",
  "counts": {
   "target": 579,
-  "relevant": 2696
+  "relevant": 2695
  },
  "roles": [
   {
@@ -10456,18 +10456,6 @@
    "source": "zshah101",
    "url": "https://job-boards.greenhouse.io/axq/jobs/6181069004",
    "first_seen": "2026-09-03T19:49:32Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
-   "company": "Baker Hughes",
-   "title": "Software Developer Intern",
-   "location": "Cramlington, UK",
-   "season": "Summer 2027",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://bakerhughes.wd5.myworkdayjobs.com/BakerHughes/job/GB-NU-CRAMLINGTON-ATLEY-WAY-NORTH-NELSON-INDUSTRIAL-ESTATE/Intern---Software-Developer---2027_R173441",
-   "first_seen": "2026-11-28T01:45:15Z"
   },
   {
    "tier": "B",
@@ -24645,24 +24633,24 @@
    "tier": "B",
    "track": "swe",
    "company": "Marmon Holdings",
-   "title": "AI Development Intern - Data Services",
+   "title": "ERP Data Reporting Intern",
    "location": "Chicago, IL",
    "season": "Summer 2027",
    "sponsorship": "Other",
    "source": "simplify",
-   "url": "https://marmon.wd501.myworkdayjobs.com/Marmon_Careers/job/Chicago-IL/AI-Development-Intern--Data-Services-Intern_JR0000047460-1",
+   "url": "https://marmon.wd501.myworkdayjobs.com/Marmon_Careers/job/Chicago-IL/ERP-Data-Reporting-Intern_JR0000047462-1",
    "first_seen": "2026-12-08T16:45:18Z"
   },
   {
    "tier": "B",
    "track": "swe",
    "company": "Marmon Holdings",
-   "title": "ERP Data Reporting Intern",
+   "title": "AI Development Intern - Data Services",
    "location": "Chicago, IL",
    "season": "Summer 2027",
    "sponsorship": "Other",
    "source": "simplify",
-   "url": "https://marmon.wd501.myworkdayjobs.com/Marmon_Internships/job/Chicago-IL/ERP-Data-Reporting-Intern_JR0000047462",
+   "url": "https://marmon.wd501.myworkdayjobs.com/Marmon_Careers/job/Chicago-IL/AI-Development-Intern--Data-Services-Intern_JR0000047460-1",
    "first_seen": "2026-12-08T16:45:18Z"
   },
   {
@@ -31754,7 +31742,7 @@
    "season": "Summer 2027",
    "sponsorship": "Other",
    "source": "simplify",
-   "url": "https://rockwellautomation.wd1.myworkdayjobs.com/External_Rockwell_Automation/job/Waterloo-Ontario-Canada/Co-op--Robotics-Research---Computer-Vision--Summer-2027-_R26-9111-1",
+   "url": "https://rockwellautomation.wd1.myworkdayjobs.com/External-Rockwell-Automation-Early-Careers/job/Waterloo-Ontario-Canada/Co-op--Robotics-Research---Computer-Vision--Summer-2027-_R26-9111",
    "first_seen": "2026-12-11T00:15:17Z"
   },
   {
