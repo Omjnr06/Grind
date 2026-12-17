@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-17T10:30:59Z",
+ "generated_at": "2026-12-17T10:45:27Z",
  "counts": {
   "target": 580,
-  "relevant": 2696
+  "relevant": 2695
  },
  "roles": [
   {
@@ -6988,18 +6988,6 @@
    "source": "simplify",
    "url": "https://jobs.ashbyhq.com/42dot/da2487a2-afa1-464e-9f08-bf448e2b2f3b/application?embed=true",
    "first_seen": "2026-10-28T01:41:27Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
-   "company": "4AG Robotics",
-   "title": "Robotics Software Co-op",
-   "location": "Salmon Arm, BC, Canada",
-   "season": "Winter 2027",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://ats.rippling.com/4ag/jobs/216e770d-264b-49bf-a67f-e87130de2077",
-   "first_seen": "2026-12-03T23:45:25Z"
   },
   {
    "tier": "B",
@@ -15777,18 +15765,6 @@
    "tier": "B",
    "track": "swe",
    "company": "DraftKings",
-   "title": "Data Science Intern",
-   "location": "London, UK",
-   "season": "Summer 2027",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://draftkings.wd1.myworkdayjobs.com/Campus_Career_Portal/job/London-UK/Data-Science-Intern--Summer-2027-_JR15149",
-   "first_seen": "2026-11-13T15:45:17Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
-   "company": "DraftKings",
    "title": "Analytics Intern",
    "location": "Remote / United States",
    "season": "Summer",
@@ -16756,6 +16732,18 @@
    "source": "simplify",
    "url": "https://jobs.lever.co/epwealth/b9b8ce36-70e5-495e-8ec2-f06456b5851b/apply",
    "first_seen": "2026-11-21T00:15:23Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Epic Games",
+   "title": "Machine Learning Intern",
+   "location": "Canada / United Kingdom / United States",
+   "season": "Summer 2026, Summer 2027",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://epicgames.com/careers/jobs/6138134004?gh_jid=6138134004",
+   "first_seen": "2026-12-17T10:45:27Z"
   },
   {
    "tier": "B",
