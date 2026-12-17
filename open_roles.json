@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-17T00:00:30Z",
+ "generated_at": "2026-12-17T00:15:17Z",
  "counts": {
   "target": 573,
-  "relevant": 2657
+  "relevant": 2670
  },
  "roles": [
   {
@@ -9837,6 +9837,18 @@
    "tier": "B",
    "track": "swe",
    "company": "ASML",
+   "title": "E-Beam Inspection Algorithm Intern",
+   "location": "San Jose, CA",
+   "season": "",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://asml.wd3.myworkdayjobs.com/asmlext1/job/San-Jose-CA-USA/Internship---E-Beam-Inspection-Algorithm_J-00360937",
+   "first_seen": "2026-12-17T00:15:17Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "ASML",
    "title": "Internship-Firmware Engineer",
    "location": "San Jose, CA",
    "season": "",
@@ -14913,6 +14925,18 @@
    "tier": "B",
    "track": "swe",
    "company": "CVS Health",
+   "title": "Data Engineer Intern",
+   "location": "Hartford, CT / NYC / Woonsocket, RI / Wellesley, MA",
+   "season": "",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://cvshealth.wd1.myworkdayjobs.com/Private_Postings_Intern_Conversion_ONLY/job/NY---New-York/Data-Engineer---UG-Intern-Conversion_R1055224",
+   "first_seen": "2026-12-14T23:45:21Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "CVS Health",
    "title": "Innovation & Technology Internship - Software Engineering: Data & Intelligence Summer 2027 Undergrad",
    "location": "New York City, NY",
    "season": "",
@@ -17336,6 +17360,18 @@
   {
    "tier": "B",
    "track": "swe",
+   "company": "Figure",
+   "title": "Middleware Intern",
+   "location": "San Jose, CA",
+   "season": "Summer 2027",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://job-boards.greenhouse.io/figureai/jobs/4736967006",
+   "first_seen": "2026-12-17T00:15:17Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
    "company": "Figure AI",
    "title": "Developer Productivity Intern",
    "location": "San Jose, CA",
@@ -17344,6 +17380,42 @@
    "source": "vanshb03",
    "url": "https://go.vansh.nyc/235",
    "first_seen": "2026-12-16T23:45:29Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Figure AI",
+   "title": "Embedded Software Engineering Intern",
+   "location": "San Jose, CA",
+   "season": "Summer",
+   "sponsorship": "Other",
+   "source": "vanshb03",
+   "url": "https://go.vansh.nyc/23e",
+   "first_seen": "2026-12-17T00:15:17Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Figure AI",
+   "title": "Test Automation Intern",
+   "location": "San Jose, CA",
+   "season": "Summer",
+   "sponsorship": "Other",
+   "source": "vanshb03",
+   "url": "https://go.vansh.nyc/23f",
+   "first_seen": "2026-12-17T00:15:17Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Figure AI",
+   "title": "Middleware Intern",
+   "location": "San Jose, CA",
+   "season": "Summer",
+   "sponsorship": "Other",
+   "source": "vanshb03",
+   "url": "https://go.vansh.nyc/23g",
+   "first_seen": "2026-12-17T00:15:17Z"
   },
   {
    "tier": "B",
@@ -18208,6 +18280,30 @@
    "source": "simplify",
    "url": "https://roche.wd3.myworkdayjobs.com/ROG-A2O-GENE/job/South-San-Francisco/XMLNAME-2027-Summer-Intern---AI-Biology---Translation--AIBT-_202612-130999",
    "first_seen": "2026-12-16T19:45:18Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Genentech",
+   "title": "Computational Sciences Center of Excellence Intern - Analytics and Workflows",
+   "location": "South SF",
+   "season": "Summer 2027",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://roche.wd3.myworkdayjobs.com/ROG-A2O-GENE/job/South-San-Francisco/XMLNAME-2027-Summer-Intern---Computational-Sciences-Center-of-Excellence--CsCOE----Analytics-and-Workflows--A-W-_202612-132040",
+   "first_seen": "2026-12-17T00:15:17Z"
+  },
+  {
+   "tier": "B",
+   "track": "pm",
+   "company": "Genentech",
+   "title": "Data and Digital Catalysts Intern",
+   "location": "South SF",
+   "season": "Summer 2027",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://roche.wd3.myworkdayjobs.com/ROG-A2O-GENE/job/South-San-Francisco/XMLNAME-2027-Summer-Intern---Data-and-Digital-Catalysts_202612-132043",
+   "first_seen": "2026-12-17T00:15:17Z"
   },
   {
    "tier": "B",
@@ -29228,6 +29324,30 @@
   {
    "tier": "B",
    "track": "swe",
+   "company": "Port Authority NY NJ",
+   "title": "Summer Intern - Data Analytics & Business Intelligence",
+   "location": "NYC",
+   "season": "Summer 2027",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://jobs.jobvite.com/panynj/job/o8gdBfwW?nl=1&nl=1&fr=false",
+   "first_seen": "2026-12-17T00:15:17Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Port Authority NY NJ",
+   "title": "Summer Intern - Strategic Analysis & Forecasting",
+   "location": "NYC",
+   "season": "Summer 2027",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://jobs.jobvite.com/panynj/job/o5gdBfwT?nl=1&nl=1&fr=false",
+   "first_seen": "2026-12-17T00:15:17Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
    "company": "Postman",
    "title": "AI Engineer Intern",
    "location": "Berkeley, CA",
@@ -31797,6 +31917,18 @@
    "tier": "B",
    "track": "swe",
    "company": "Royal Bank of Canada",
+   "title": "Summer Markets Data Analyst Intern",
+   "location": "Toronto, ON, Canada",
+   "season": "Summer 2027",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://rbc.wd3.myworkdayjobs.com/RBCEARLYTALENT1/job/TORONTO-Ontario-Canada/XMLNAME-2027-CFO--Summer-Markets-Data-Analyst--4-months-_R-0000195326",
+   "first_seen": "2026-12-17T00:15:17Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Royal Bank of Canada",
    "title": "Data Specialist Intern",
    "location": "Toronto, ON, Canada / Halifax Regional Municipality, NS, Canada",
    "season": "Summer 2027",
@@ -32416,6 +32548,18 @@
    "source": "simplify",
    "url": "https://job-boards.greenhouse.io/samsungresearchamericainternship/jobs/8973021002",
    "first_seen": "2026-12-08T00:15:17Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Samsung Research America",
+   "title": "Summer Intern - Speech Research - Voice Isolation",
+   "location": "Mountain View, CA",
+   "season": "Summer 2027",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://job-boards.greenhouse.io/samsungresearchamericainternship/jobs/8983715002",
+   "first_seen": "2026-12-17T00:15:17Z"
   },
   {
    "tier": "B",
@@ -36476,6 +36620,18 @@
   {
    "tier": "B",
    "track": "swe",
+   "company": "Toyota Research Institute",
+   "title": "Robotics Intern - Interactive Robot Policy Learning",
+   "location": "Cambridge, MA",
+   "season": "",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://jobs.lever.co/tri/4a6abfed-56c9-49ea-9e06-27b0bdddd0ab/apply",
+   "first_seen": "2026-12-17T00:15:17Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
    "company": "TP-ICAP",
    "title": "Business Management & Analytics Intern",
    "location": "NYC",
@@ -38231,10 +38387,10 @@
    "company": "Woolpert",
    "title": "Aviation Modeling & Simulation Intern",
    "location": "San Rafael, CA / Berkeley, CA",
-   "season": "Summer 2027",
+   "season": "Summer",
    "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://job-boards.greenhouse.io/woolpert/jobs/4430700009",
+   "source": "vanshb03",
+   "url": "https://go.vansh.nyc/239",
    "first_seen": "2026-11-11T23:45:17Z"
   },
   {
