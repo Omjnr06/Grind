@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-17T09:30:19Z",
+ "generated_at": "2026-12-17T09:45:17Z",
  "counts": {
   "target": 580,
-  "relevant": 2696
+  "relevant": 2694
  },
  "roles": [
   {
@@ -9850,10 +9850,10 @@
    "track": "swe",
    "company": "Asana",
    "title": "Software Engineer Intern",
-   "location": "Vancouver, BC, Canada",
-   "season": "Summer 2027",
-   "sponsorship": "Other",
-   "source": "simplify",
+   "location": "Vancouver, Canada",
+   "season": "",
+   "sponsorship": "",
+   "source": "speedyapply_intl",
    "url": "https://www.asana.com/jobs/apply/8443370?gh_jid=8443370",
    "first_seen": "2026-12-11T05:45:17Z"
   },
@@ -14601,18 +14601,6 @@
    "tier": "B",
    "track": "swe",
    "company": "CommonAI C.I.C.",
-   "title": "Software Engineer Intern",
-   "location": "Cambridge, UK",
-   "season": "Summer 2027",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://apply.workable.com/commonai/j/021D3FCF3E/apply",
-   "first_seen": "2026-10-26T18:56:03Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
-   "company": "CommonAI C.I.C.",
    "title": "Software Engineer - Summer 2027 Internship",
    "location": "Cambridge, United Kingdom",
    "season": "",
@@ -16804,18 +16792,6 @@
    "source": "vanshb03",
    "url": "https://go.vansh.nyc/7w",
    "first_seen": "2026-10-25T11:51:52Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
-   "company": "Epic Games",
-   "title": "Machine Learning Intern - Special Projects - Epic Research Group",
-   "location": "Montreal, QC, Canada",
-   "season": "Summer 2026, Winter 2027, Spring 2027, Summer 2027, Fall 2027",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://epicgames.com/careers/jobs/6138140004?gh_jid=6138140004",
-   "first_seen": "2026-10-26T18:56:03Z"
   },
   {
    "tier": "B",
