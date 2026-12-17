@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-17T17:30:22Z",
+ "generated_at": "2026-12-17T17:45:18Z",
  "counts": {
-  "target": 579,
-  "relevant": 2698
+  "target": 580,
+  "relevant": 2702
  },
  "roles": [
   {
@@ -3592,6 +3592,18 @@
    "source": "simplify",
    "url": "https://apply.careers.microsoft.com/careers/job/1970393557138802",
    "first_seen": "2026-12-16T20:15:21Z"
+  },
+  {
+   "tier": "A",
+   "track": "swe",
+   "company": "Microsoft",
+   "title": "Research Intern - Systems for efficient LLM inference",
+   "location": "Cambridge, UK",
+   "season": "",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://apply.careers.microsoft.com/careers/job/1970393557139610",
+   "first_seen": "2026-12-17T17:45:18Z"
   },
   {
    "tier": "A",
@@ -12765,6 +12777,18 @@
    "tier": "B",
    "track": "swe",
    "company": "Camping World",
+   "title": "Junior AI Engineer Intern",
+   "location": "Chicago, IL",
+   "season": "Summer 2027",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://campingworld.wd5.myworkdayjobs.com/en-US/Jobs/job/Chicago-IL/Junior-AI-Engineering-Intern_26_09290",
+   "first_seen": "2026-12-17T17:45:18Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Camping World",
    "title": "Data Engineering Intern",
    "location": "Chicago, IL / Lincolnshire, IL",
    "season": "Summer 2027",
@@ -18364,6 +18388,18 @@
    "source": "simplify",
    "url": "https://roche.wd3.myworkdayjobs.com/ROG-A2O-GENE/job/South-San-Francisco/XMLNAME-2027-Fall-Intern---Pharmaceutical-Technical-Development---Analytical-Development---Digital-Sciences_202612-131225",
    "first_seen": "2026-12-09T23:45:17Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Genentech",
+   "title": "Clinical AI Intern - AI for Biology & Translation - AIBT",
+   "location": "South SF",
+   "season": "Summer 2027",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://roche.wd3.myworkdayjobs.com/ROG-A2O-GENE/job/South-San-Francisco/XMLNAME-2027-Summer-Intern---Clinical-AI---AI-for-Biology---Translation--AIBT-_202612-131156",
+   "first_seen": "2026-12-11T00:45:19Z"
   },
   {
    "tier": "B",
@@ -25965,6 +26001,18 @@
    "tier": "B",
    "track": "swe",
    "company": "Moderna",
+   "title": "mRNA Design Co-op - mRNA Design Engineering",
+   "location": "Cambridge, MA",
+   "season": "Winter 2027",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://modernatx.wd1.myworkdayjobs.com/en-US/M_tx/job/Cambridge-Massachusetts/XMLNAME-2027-Co-Op--mRNA-Design-Engineering_R20129",
+   "first_seen": "2026-11-28T01:45:15Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Moderna",
    "title": "mRNA Design Engineer Co-op",
    "location": "South San Francisco, CA",
    "season": "Winter",
@@ -29020,6 +29068,18 @@
    "source": "simplify",
    "url": "https://peak6group.wd1.myworkdayjobs.com/PEAK6/job/Chicago-IL/Trading-Internship-for-Women--Summer-2027_JR105061",
    "first_seen": "2026-12-15T06:15:25Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Pearson",
+   "title": "Associate AI Scientist Intern - Corporate Functions",
+   "location": "London, UK",
+   "season": "",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://hccz.fa.em3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/27043",
+   "first_seen": "2026-12-17T17:45:18Z"
   },
   {
    "tier": "B",
