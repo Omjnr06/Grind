@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-17T21:00:33Z",
+ "generated_at": "2026-12-17T21:15:20Z",
  "counts": {
   "target": 579,
-  "relevant": 2700
+  "relevant": 2701
  },
  "roles": [
   {
@@ -22053,18 +22053,6 @@
    "tier": "B",
    "track": "swe",
    "company": "Intuitive Surgical",
-   "title": "Software Engineer Intern",
-   "location": "Sunnyvale, CA",
-   "season": "Summer 2027",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://jobs.smartrecruiters.com/Intuitive/744000167742699",
-   "first_seen": "2026-12-17T20:15:24Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
-   "company": "Intuitive Surgical",
    "title": "Manufacturing Software Engineering Intern",
    "location": "Sunnyvale, CA, United States",
    "season": "Not stated",
@@ -22072,6 +22060,18 @@
    "source": "zshah101",
    "url": "https://jobs.smartrecruiters.com/Intuitive/744000158313919",
    "first_seen": "2026-10-28T19:32:41Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Intuitive Surgical",
+   "title": "Software Engineering Intern",
+   "location": "Sunnyvale, CA, United States",
+   "season": "Not stated",
+   "sponsorship": "unknown",
+   "source": "zshah101",
+   "url": "https://jobs.smartrecruiters.com/Intuitive/744000164668929",
+   "first_seen": "2026-12-02T02:45:15Z"
   },
   {
    "tier": "B",
@@ -29361,6 +29361,18 @@
    "tier": "B",
    "track": "swe",
    "company": "Planet",
+   "title": "Intern, Geometric Software Engineer",
+   "location": "San Francisco, CA",
+   "season": "Summer 2027",
+   "sponsorship": "unknown",
+   "source": "zshah101",
+   "url": "https://job-boards.greenhouse.io/planetlabs/jobs/8458485",
+   "first_seen": "2026-12-17T21:15:20Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Planet",
    "title": "Intern, Machine Learning & AI",
    "location": "San Francisco, CA",
    "season": "Summer 2027",
@@ -29372,12 +29384,24 @@
   {
    "tier": "B",
    "track": "swe",
-   "company": "Planet Labs",
-   "title": "Radiometry Software Engineering Intern - Calibration & Validation",
-   "location": "SF",
+   "company": "Planet",
+   "title": "Intern, Edge AI",
+   "location": "San Francisco, CA",
    "season": "Summer 2027",
-   "sponsorship": "Other",
-   "source": "simplify",
+   "sponsorship": "unknown",
+   "source": "zshah101",
+   "url": "https://job-boards.greenhouse.io/planetlabs/jobs/8458821",
+   "first_seen": "2026-12-17T21:15:20Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Planet",
+   "title": "Intern, Radiometry Software Engineering - Calibration & Validation",
+   "location": "San Francisco, CA",
+   "season": "Summer 2027",
+   "sponsorship": "unknown",
+   "source": "zshah101",
    "url": "https://job-boards.greenhouse.io/planetlabs/jobs/8496900",
    "first_seen": "2026-12-17T20:15:24Z"
   },
@@ -33160,18 +33184,6 @@
    "source": "zshah101",
    "url": "https://job-boards.greenhouse.io/schonfeld/jobs/8171696",
    "first_seen": "2026-09-04T19:01:45Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
-   "company": "Schonfeld",
-   "title": "2027 Platform Engineering Intern",
-   "location": "New York, New York, United States",
-   "season": "Summer 2027",
-   "sponsorship": "unknown",
-   "source": "zshah101",
-   "url": "https://job-boards.greenhouse.io/schonfeld/jobs/8171699",
-   "first_seen": "2026-09-10T19:54:56Z"
   },
   {
    "tier": "B",
