@@ -1,7 +1,7 @@
 {
- "generated_at": "2026-12-17T01:30:28Z",
+ "generated_at": "2026-12-17T01:45:19Z",
  "counts": {
-  "target": 573,
+  "target": 570,
   "relevant": 2673
  },
  "roles": [
@@ -1552,18 +1552,6 @@
    "source": "sndsh404",
    "url": "https://joinbytedance.com/search/7623544831999346997",
    "first_seen": "2026-07-17T02:04:04Z"
-  },
-  {
-   "tier": "A",
-   "track": "swe",
-   "company": "ByteDance",
-   "title": "Research Scientist Intern - Multiple Teams",
-   "location": "San Jose, CA",
-   "season": "",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://jobs.bytedance.com/en/position/7629483617265289525/detail",
-   "first_seen": "2026-10-26T18:56:03Z"
   },
   {
    "tier": "A",
@@ -4209,18 +4197,6 @@
    "tier": "A",
    "track": "swe",
    "company": "Tesla",
-   "title": "Software Engineer Intern - Information Security - Spring 2027",
-   "location": "Bellevue, WA",
-   "season": "Winter 2027, Fall 2027",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://www.tesla.com/careers/search/job/281473",
-   "first_seen": "2026-10-26T18:56:03Z"
-  },
-  {
-   "tier": "A",
-   "track": "swe",
-   "company": "Tesla",
    "title": "Software Engineering Intern, People Products",
    "location": "Berkeley Heights, NJ",
    "season": "Summer",
@@ -4792,18 +4768,6 @@
    "source": "simplify",
    "url": "https://www.tesla.com/careers/search/job/292179",
    "first_seen": "2026-12-04T23:45:16Z"
-  },
-  {
-   "tier": "A",
-   "track": "swe",
-   "company": "Tesla",
-   "title": "Automated Diagnostics Intern",
-   "location": "Palo Alto, CA",
-   "season": "Summer 2027",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://www.tesla.com/careers/search/job/292511",
-   "first_seen": "2026-12-09T00:15:16Z"
   },
   {
    "tier": "A",
