@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-17T20:00:48Z",
+ "generated_at": "2026-12-17T20:15:24Z",
  "counts": {
   "target": 579,
-  "relevant": 2697
+  "relevant": 2700
  },
  "roles": [
   {
@@ -22053,6 +22053,18 @@
    "tier": "B",
    "track": "swe",
    "company": "Intuitive Surgical",
+   "title": "Software Engineer Intern",
+   "location": "Sunnyvale, CA",
+   "season": "Summer 2027",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://jobs.smartrecruiters.com/Intuitive/744000167742699",
+   "first_seen": "2026-12-17T20:15:24Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Intuitive Surgical",
    "title": "Manufacturing Software Engineering Intern",
    "location": "Sunnyvale, CA, United States",
    "season": "Not stated",
@@ -24572,6 +24584,18 @@
   {
    "tier": "B",
    "track": "swe",
+   "company": "Man Group",
+   "title": "Systematic Quant Researcher Intern",
+   "location": "London, UK",
+   "season": "Winter 2027",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://job-boards.eu.greenhouse.io/mangroup/jobs/5082551101",
+   "first_seen": "2026-12-17T20:15:24Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
    "company": "Manitowoc",
    "title": "Cybersecurity Intern",
    "location": "Remote / United States",
@@ -25336,18 +25360,6 @@
    "source": "vanshb03",
    "url": "https://go.vansh.nyc/WT",
    "first_seen": "2026-10-28T01:41:27Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
-   "company": "Mercor",
-   "title": "Research Scientist Intern",
-   "location": "SF",
-   "season": "",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://jobs.ashbyhq.com/mercor/e6502490-37c6-471a-9ffb-cf397764c518/application?embed=true",
-   "first_seen": "2026-10-26T18:56:03Z"
   },
   {
    "tier": "B",
@@ -29344,6 +29356,18 @@
    "source": "zshah101",
    "url": "https://job-boards.greenhouse.io/planetlabs/jobs/8458657",
    "first_seen": "2026-12-16T23:45:29Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Planet Labs",
+   "title": "Radiometry Software Engineering Intern - Calibration & Validation",
+   "location": "SF",
+   "season": "Summer 2027",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://job-boards.greenhouse.io/planetlabs/jobs/8496900",
+   "first_seen": "2026-12-17T20:15:24Z"
   },
   {
    "tier": "B",
@@ -35692,6 +35716,18 @@
    "source": "speedyapply",
    "url": "https://jobs.ashbyhq.com/Terranova/8fdce1f7-a1df-4e64-8f10-c78771a399da",
    "first_seen": "2026-07-22T15:15:34Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "TerraPower",
+   "title": "AI Developer Intern - Finance",
+   "location": "Bellevue, WA",
+   "season": "Not stated",
+   "sponsorship": "unknown",
+   "source": "zshah101",
+   "url": "https://job-boards.greenhouse.io/terrapowerllc/jobs/4535287009",
+   "first_seen": "2026-12-05T00:45:20Z"
   },
   {
    "tier": "B",
