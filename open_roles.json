@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-17T19:15:18Z",
+ "generated_at": "2026-12-17T19:45:38Z",
  "counts": {
   "target": 579,
-  "relevant": 2693
+  "relevant": 2697
  },
  "roles": [
   {
@@ -24442,11 +24442,11 @@
    "track": "swe",
    "company": "Mackenzie Investments",
    "title": "AI Program Intern",
-   "location": "Toronto, Canada",
-   "season": "Winter",
+   "location": "San Francisco, CA",
+   "season": "Summer",
    "sponsorship": "Other",
    "source": "vanshb03",
-   "url": "https://go.vansh.nyc/1F8",
+   "url": "https://go.vansh.nyc/23o",
    "first_seen": "2026-11-21T00:00:24Z"
   },
   {
@@ -29193,6 +29193,18 @@
    "tier": "B",
    "track": "swe",
    "company": "PhysicsX",
+   "title": "Research Scientist Intern",
+   "location": "London, UK",
+   "season": "Summer 2027",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://job-boards.eu.greenhouse.io/earlycareers-px/jobs/5082903101",
+   "first_seen": "2026-12-17T19:45:38Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "PhysicsX",
    "title": "Data Science Intern",
    "location": "NYC",
    "season": "Summer 2027",
@@ -29200,6 +29212,18 @@
    "source": "simplify",
    "url": "https://job-boards.eu.greenhouse.io/earlycareers-px/jobs/5034033101",
    "first_seen": "2026-12-01T11:45:16Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "PhysicsX",
+   "title": "Research Scientist Intern",
+   "location": "NYC",
+   "season": "Summer 2027",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://job-boards.eu.greenhouse.io/earlycareers-px/jobs/5083341101",
+   "first_seen": "2026-12-17T19:45:38Z"
   },
   {
    "tier": "B",
@@ -32373,6 +32397,18 @@
    "tier": "B",
    "track": "swe",
    "company": "RTX",
+   "title": "Networking and Machine Learning Research Intern",
+   "location": "Cambridge, MA",
+   "season": "Summer 2027",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-MA-CAMBRIDGE-BBN06--10--50-Moulton-St--MOULTON-B6/Networking-and-Machine-Learning-Research-Intern--Onsite-_01892566",
+   "first_seen": "2026-12-17T19:45:38Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "RTX",
    "title": "Software Engineer Intern",
    "location": "Mississauga, Canada",
    "season": "Summer",
@@ -35344,6 +35380,18 @@
    "source": "vanshb03",
    "url": "https://go.vansh.nyc/1ie",
    "first_seen": "2026-11-05T16:51:11Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "TechInsights",
+   "title": "Junior Data Analyst Co-op",
+   "location": "Ottawa, ON, Canada",
+   "season": "Winter 2027",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://techinsights.applytojob.com/apply/bhcd7JN3Lw/Junior-Data-Analyst-Coop-Winter-2027",
+   "first_seen": "2026-12-17T19:45:38Z"
   },
   {
    "tier": "B",
