@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-17T15:00:27Z",
+ "generated_at": "2026-12-17T15:15:18Z",
  "counts": {
   "target": 579,
-  "relevant": 2694
+  "relevant": 2695
  },
  "roles": [
   {
@@ -36292,6 +36292,18 @@
    "source": "vanshb03",
    "url": "https://go.vansh.nyc/1pm",
    "first_seen": "2026-11-10T03:30:10Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "The New York Times",
+   "title": "Cybersecurity Intern",
+   "location": "New York, NY",
+   "season": "Summer",
+   "sponsorship": "Other",
+   "source": "vanshb03",
+   "url": "https://go.vansh.nyc/23y",
+   "first_seen": "2026-12-17T15:15:18Z"
   },
   {
    "tier": "B",
