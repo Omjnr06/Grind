@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-17T10:00:25Z",
+ "generated_at": "2026-12-17T10:15:18Z",
  "counts": {
   "target": 580,
-  "relevant": 2694
+  "relevant": 2696
  },
  "roles": [
   {
@@ -16797,6 +16797,18 @@
    "tier": "B",
    "track": "swe",
    "company": "Epic Games",
+   "title": "Machine Learning Intern - Special Projects - Epic Research Group",
+   "location": "Montreal, QC, Canada",
+   "season": "Summer 2026, Winter 2027, Spring 2027, Summer 2027, Fall 2027",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://epicgames.com/careers/jobs/6138140004?gh_jid=6138140004",
+   "first_seen": "2026-10-26T18:56:03Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Epic Games",
    "title": "AI Programmer Intern",
    "location": "Toronto, Canada",
    "season": "Summer",
@@ -17248,6 +17260,18 @@
    "source": "simplify",
    "url": "https://expedia.wd108.myworkdayjobs.com/private/job/Austin-Domain-11---HomeAway/Mobile-Engineering-Intern---2027---Austin--San-Jose--Seattle_R-110306",
    "first_seen": "2026-10-26T18:56:03Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Exponential Security Labs",
+   "title": "Research Intern - AI Security",
+   "location": "London, UK / T\u00fcbingen, Germany / Z\u00fcrich, Switzerland",
+   "season": "",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://jobs.ashbyhq.com/exponential/8e3653a1-c168-4926-ac21-9f2c6e2d7074/application?embed=true",
+   "first_seen": "2026-12-17T10:15:18Z"
   },
   {
    "tier": "B",
