@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-17T17:15:18Z",
+ "generated_at": "2026-12-17T17:30:22Z",
  "counts": {
   "target": 579,
   "relevant": 2698
@@ -11092,6 +11092,18 @@
    "source": "zshah101",
    "url": "https://apply.workable.com/bask-health-1/j/71AEBBCADE/",
    "first_seen": "2026-11-12T20:15:18Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Baxter International",
+   "title": "Digital Applications Software Systems Intern",
+   "location": "New York, NY",
+   "season": "Summer",
+   "sponsorship": "Other",
+   "source": "vanshb03",
+   "url": "https://go.vansh.nyc/23c",
+   "first_seen": "2026-12-17T00:15:17Z"
   },
   {
    "tier": "B",
@@ -27256,18 +27268,6 @@
    "source": "vanshb03",
    "url": "https://go.vansh.nyc/cm",
    "first_seen": "2026-10-20T23:14:58Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
-   "company": "Nura",
-   "title": "Software Engineer Intern",
-   "location": "Remote / United States / Canada",
-   "season": "Summer",
-   "sponsorship": "Other",
-   "source": "vanshb03",
-   "url": "https://go.vansh.nyc/1re",
-   "first_seen": "2026-11-10T18:50:36Z"
   },
   {
    "tier": "B",
