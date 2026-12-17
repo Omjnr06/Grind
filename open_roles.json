@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-17T03:00:24Z",
+ "generated_at": "2026-12-17T03:15:24Z",
  "counts": {
-  "target": 573,
-  "relevant": 2675
+  "target": 580,
+  "relevant": 2679
  },
  "roles": [
   {
@@ -537,6 +537,18 @@
    "tier": "A",
    "track": "swe",
    "company": "Amazon",
+   "title": "Data Scientist Intern",
+   "location": "Seattle, WA",
+   "season": "",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://amazon.jobs/en/jobs/10631567/data-scientist",
+   "first_seen": "2026-12-17T03:15:24Z"
+  },
+  {
+   "tier": "A",
+   "track": "swe",
+   "company": "Amazon",
    "title": "Front-End Engineer Internship - 2027 - US",
    "location": "Seattle, WA",
    "season": "",
@@ -945,6 +957,18 @@
    "tier": "A",
    "track": "swe",
    "company": "Apple",
+   "title": "AIML Resident - Audio Algorithms",
+   "location": "Cambridge, MA",
+   "season": "Summer 2027",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://jobs.apple.com/en-us/details/200700404",
+   "first_seen": "2026-12-17T03:15:24Z"
+  },
+  {
+   "tier": "A",
+   "track": "swe",
+   "company": "Apple",
    "title": "Machine Learning Engineer Intern - Personal Agentic Search",
    "location": "Cambridge, UK",
    "season": "",
@@ -1024,6 +1048,54 @@
    "source": "speedyapply_intl",
    "url": "https://jobs.apple.com/en-us/details/200694477-1251",
    "first_seen": "2026-11-13T19:30:21Z"
+  },
+  {
+   "tier": "A",
+   "track": "swe",
+   "company": "Apple",
+   "title": "AIML Resident - Applied Sensing & Health",
+   "location": "Cupertino, CA",
+   "season": "Summer 2027",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://jobs.apple.com/en-us/details/200700419",
+   "first_seen": "2026-12-17T03:15:24Z"
+  },
+  {
+   "tier": "A",
+   "track": "swe",
+   "company": "Apple",
+   "title": "AIML Resident - Proactive AI",
+   "location": "Cupertino, CA",
+   "season": "Summer 2027",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://jobs.apple.com/en-us/details/200700423",
+   "first_seen": "2026-12-17T03:15:24Z"
+  },
+  {
+   "tier": "A",
+   "track": "swe",
+   "company": "Apple",
+   "title": "AI/ML Resident - Machine Intelligence Neural Design",
+   "location": "Cupertino, CA",
+   "season": "Summer 2027",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://jobs.apple.com/en-us/details/200700015",
+   "first_seen": "2026-12-17T03:15:24Z"
+  },
+  {
+   "tier": "A",
+   "track": "swe",
+   "company": "Apple",
+   "title": "AI/ML Resident - Multimodal Intelligence",
+   "location": "Cupertino, CA",
+   "season": "Summer 2027",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://jobs.apple.com/en-us/details/200700448",
+   "first_seen": "2026-12-17T03:15:24Z"
   },
   {
    "tier": "A",
@@ -1120,6 +1192,18 @@
    "source": "speedyapply_intl",
    "url": "https://jobs.apple.com/en-us/details/200694316-2114",
    "first_seen": "2026-11-11T19:30:23Z"
+  },
+  {
+   "tier": "A",
+   "track": "swe",
+   "company": "Apple",
+   "title": "AIML Resident - Cellular Software AIML",
+   "location": "Sunnyvale, CA",
+   "season": "Summer 2027",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://jobs.apple.com/en-us/details/200700440",
+   "first_seen": "2026-12-17T03:15:24Z"
   },
   {
    "tier": "A",
@@ -9129,6 +9213,18 @@
    "tier": "B",
    "track": "swe",
    "company": "Apple",
+   "title": "AI/ML Resident - Human Centered Machine Learning",
+   "location": "Pittsburgh, PA",
+   "season": "Summer 2027",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://jobs.apple.com/en-us/details/200700397",
+   "first_seen": "2026-12-17T03:15:24Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Apple",
    "title": "Internship - Software Development Intern - Core OS",
    "location": "Prague, Czechia",
    "season": "",
@@ -9393,6 +9489,18 @@
    "tier": "B",
    "track": "swe",
    "company": "Applied Materials",
+   "title": "AI/Machine Learning Engineering Intern",
+   "location": "Santa Clara, CA",
+   "season": "Summer 2027",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://amat.wd1.myworkdayjobs.com/External/job/Santa-ClaraCA/Summer-2027-AI-Machine-Learning-Engineering-Intern--Master-s-PhD--Santa-Clara--CA-_R2635961",
+   "first_seen": "2026-12-17T03:15:24Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Applied Materials",
    "title": "Summer 2027 Data Science Intern- Bachelor's/Master's (Santa Clara, CA)",
    "location": "Santa Clara,CA",
    "season": "Summer 2027",
@@ -9489,18 +9597,6 @@
    "tier": "B",
    "track": "swe",
    "company": "Aptiv",
-   "title": "HVP/Cert Engineer Intern",
-   "location": "Kanata, Ottawa, ON, Canada",
-   "season": "",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://aptiv.wd5.myworkdayjobs.com/aptiv_careers/job/CAN-Kanata-2-ON---WR/HVP-Cert---Engineering-Intern_J000704374",
-   "first_seen": "2026-10-26T18:56:03Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
-   "company": "Aptiv",
    "title": "Cloud Engineer Intern",
    "location": "Kanata, Ottawa, ON, Canada",
    "season": "",
@@ -9513,18 +9609,6 @@
    "tier": "B",
    "track": "swe",
    "company": "Aptiv",
-   "title": "HVP Certification Engineer Intern",
-   "location": "Kanata, Ottawa, ON, Canada",
-   "season": "",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://aptiv.wd5.myworkdayjobs.com/aptiv_careers/job/CAN-Kanata-2-ON---WR/HVP-Cert--Engineer-Intern_J000704378",
-   "first_seen": "2026-10-23T18:32:26Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
-   "company": "Aptiv",
    "title": "Cloud Software Engineer Intern",
    "location": "Kanata, Ottawa, ON, Canada",
    "season": "",
@@ -9532,6 +9616,18 @@
    "source": "simplify",
    "url": "https://aptiv.wd5.myworkdayjobs.com/aptiv_careers/job/CAN-Kanata-2-ON---WR/Cloud-Software-Engineer-Intern_J000704375",
    "first_seen": "2026-10-25T06:24:29Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Aptiv",
+   "title": "HVP Certification Engineer Intern",
+   "location": "Kanata, Ottawa, ON, Canada",
+   "season": "",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://aptiv.wd5.myworkdayjobs.com/aptiv_careers/job/CAN-Kanata-2-ON---WR/HVP-Cert--Engineer-Intern_J000704378",
+   "first_seen": "2026-10-23T18:32:26Z"
   },
   {
    "tier": "B",
@@ -17349,6 +17445,30 @@
    "tier": "B",
    "track": "swe",
    "company": "Figure",
+   "title": "Developer Productivity Intern [Summer 2027]",
+   "location": "San Jose, CA",
+   "season": "Summer 2027",
+   "sponsorship": "unknown",
+   "source": "zshah101",
+   "url": "https://job-boards.greenhouse.io/figureai/jobs/4736955006",
+   "first_seen": "2026-12-17T03:15:24Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Figure",
+   "title": "Embedded Software Engineering Intern [Summer 2027]",
+   "location": "San Jose, CA",
+   "season": "Summer 2027",
+   "sponsorship": "unknown",
+   "source": "zshah101",
+   "url": "https://job-boards.greenhouse.io/figureai/jobs/4736969006",
+   "first_seen": "2026-12-17T03:15:24Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Figure",
    "title": "Middleware Software Intern",
    "location": "San Jose, CA",
    "season": "Winter 2027",
@@ -19492,6 +19612,18 @@
    "source": "vanshb03",
    "url": "https://go.vansh.nyc/23r",
    "first_seen": "2026-12-17T02:15:19Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Handshake",
+   "title": "Software Engineer Intern",
+   "location": "SF",
+   "season": "Summer 2027",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://jobs.ashbyhq.com/handshake/6741d7db-47e5-4ccf-835c-0abb2d03d774/application?embed=true",
+   "first_seen": "2026-12-17T03:15:24Z"
   },
   {
    "tier": "B",
@@ -29072,12 +29204,12 @@
   {
    "tier": "B",
    "track": "swe",
-   "company": "Planet Labs",
-   "title": "Machine Learning & AI Intern",
-   "location": "SF",
+   "company": "Planet",
+   "title": "Intern, Machine Learning & AI",
+   "location": "San Francisco, CA",
    "season": "Summer 2027",
-   "sponsorship": "Other",
-   "source": "simplify",
+   "sponsorship": "unknown",
+   "source": "zshah101",
    "url": "https://job-boards.greenhouse.io/planetlabs/jobs/8458657",
    "first_seen": "2026-12-16T23:45:29Z"
   },
@@ -33705,18 +33837,6 @@
    "tier": "B",
    "track": "swe",
    "company": "Smartsheet",
-   "title": "Software Engineer Intern - Create, Onboarding & Learning Team",
-   "location": "Bellevue, WA",
-   "season": "Summer 2027",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://job-boards.greenhouse.io/smartsheetjobads/jobs/8497149",
-   "first_seen": "2026-12-17T02:45:17Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
-   "company": "Smartsheet",
    "title": "Software Engineering Internship - Subscriptions Team",
    "location": "Bellevue, WA USA",
    "season": "Summer 2027",
@@ -33796,6 +33916,18 @@
    "source": "zshah101",
    "url": "https://job-boards.greenhouse.io/smartsheetjobads/jobs/8477285",
    "first_seen": "2026-12-11T22:15:17Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Smartsheet",
+   "title": "Software Engineering Internship - Create, Onboarding & Learning Team",
+   "location": "Bellevue, WA, USA",
+   "season": "Summer 2027",
+   "sponsorship": "unknown",
+   "source": "zshah101",
+   "url": "https://job-boards.greenhouse.io/smartsheetjobads/jobs/8497149",
+   "first_seen": "2026-12-17T02:45:17Z"
   },
   {
    "tier": "B",
