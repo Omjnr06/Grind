@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-17T04:00:25Z",
+ "generated_at": "2026-12-17T04:15:20Z",
  "counts": {
   "target": 580,
   "relevant": 2682
@@ -33835,6 +33835,54 @@
   },
   {
    "tier": "B",
+   "track": "swe",
+   "company": "Smartsheet",
+   "title": "Software Engineering Intern, Table Team",
+   "location": "Bellevue, WA",
+   "season": "Summer",
+   "sponsorship": "Other",
+   "source": "vanshb03",
+   "url": "https://go.vansh.nyc/1Ue",
+   "first_seen": "2026-12-07T22:15:17Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Smartsheet",
+   "title": "Software Engineering Intern, Knowledge Graph",
+   "location": "Bellevue, WA",
+   "season": "Summer",
+   "sponsorship": "Other",
+   "source": "vanshb03",
+   "url": "https://go.vansh.nyc/1V5",
+   "first_seen": "2026-12-08T19:45:19Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Smartsheet",
+   "title": "Revenue Operations Analytics Intern",
+   "location": "Bellevue, WA",
+   "season": "Summer",
+   "sponsorship": "Other",
+   "source": "vanshb03",
+   "url": "https://go.vansh.nyc/22w",
+   "first_seen": "2026-12-16T09:30:23Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Smartsheet",
+   "title": "Software Engineer Intern, Create, Onboarding & Learning Team",
+   "location": "Bellevue, WA",
+   "season": "Summer",
+   "sponsorship": "Other",
+   "source": "vanshb03",
+   "url": "https://go.vansh.nyc/23s",
+   "first_seen": "2026-12-17T03:30:21Z"
+  },
+  {
+   "tier": "B",
    "track": "pm",
    "company": "Smartsheet",
    "title": "Product Management Intern - AI Experiences Team",
@@ -33952,54 +34000,6 @@
    "source": "zshah101",
    "url": "https://job-boards.greenhouse.io/smartsheetjobads/jobs/8497149",
    "first_seen": "2026-12-17T02:45:17Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
-   "company": "Smartsheet Job Ads",
-   "title": "Software Engineering Intern, Table Team",
-   "location": "Bellevue, WA",
-   "season": "Summer",
-   "sponsorship": "Other",
-   "source": "vanshb03",
-   "url": "https://go.vansh.nyc/1Ue",
-   "first_seen": "2026-12-07T22:15:17Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
-   "company": "Smartsheet Job Ads",
-   "title": "Software Engineering Intern, Knowledge Graph",
-   "location": "Bellevue, WA",
-   "season": "Summer",
-   "sponsorship": "Other",
-   "source": "vanshb03",
-   "url": "https://go.vansh.nyc/1V5",
-   "first_seen": "2026-12-08T19:45:19Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
-   "company": "Smartsheet Job Ads",
-   "title": "Revenue Operations Analytics Intern",
-   "location": "Bellevue, WA",
-   "season": "Summer",
-   "sponsorship": "Other",
-   "source": "vanshb03",
-   "url": "https://go.vansh.nyc/22w",
-   "first_seen": "2026-12-16T09:30:23Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
-   "company": "Smartsheet Job Ads",
-   "title": "Software Engineer Intern, Create, Onboarding & Learning Team",
-   "location": "Bellevue, WA",
-   "season": "Summer",
-   "sponsorship": "Other",
-   "source": "vanshb03",
-   "url": "https://go.vansh.nyc/23s",
-   "first_seen": "2026-12-17T03:30:21Z"
   },
   {
    "tier": "B",
