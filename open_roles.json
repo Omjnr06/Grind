@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-17T16:30:24Z",
+ "generated_at": "2026-12-17T16:45:17Z",
  "counts": {
   "target": 579,
-  "relevant": 2695
+  "relevant": 2697
  },
  "roles": [
   {
@@ -14156,6 +14156,18 @@
   {
    "tier": "B",
    "track": "swe",
+   "company": "Clarius Mobile Health",
+   "title": "Software Development Co-op",
+   "location": "Vancouver, BC, Canada",
+   "season": "",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://www.comeet.com/jobs/clarius/D7.009/software-development-coop/A7.578",
+   "first_seen": "2026-12-17T16:45:17Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
    "company": "Clearwater Analytics",
    "title": "Software Development Intern",
    "location": "London, United Kingdom",
@@ -18004,6 +18016,18 @@
    "source": "simplify",
    "url": "https://gresearch.wd103.myworkdayjobs.com/G-Research/job/London-UK/Machine-Learning-Engineer-Intern_R3773",
    "first_seen": "2026-10-26T18:56:03Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "G-Research",
+   "title": "Architecture and Innovation Software Engineer Intern",
+   "location": "London, UK",
+   "season": "Spring 2027, Summer 2027",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://gresearch.wd103.myworkdayjobs.com/G-Research/job/London-UK/Architecture-and-Innovation-Software-Engineering-Internship_R3891",
+   "first_seen": "2026-12-17T16:45:17Z"
   },
   {
    "tier": "B",
