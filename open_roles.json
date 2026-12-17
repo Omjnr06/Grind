@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-17T07:30:20Z",
+ "generated_at": "2026-12-17T07:45:21Z",
  "counts": {
   "target": 580,
-  "relevant": 2682
+  "relevant": 2681
  },
  "roles": [
   {
@@ -12748,18 +12748,6 @@
    "source": "simplify",
    "url": "https://canadiansolar.wd5.myworkdayjobs.com/CanadianSolar/job/Kitchener-ON/Data-Engineering-Intern_10001603",
    "first_seen": "2026-11-28T02:15:16Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
-   "company": "Canadian Tire",
-   "title": "Business Analyst Student Intern - Months",
-   "location": "Mississauga, ON, Canada",
-   "season": "Winter 2027",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://canadiantirecorporation.wd3.myworkdayjobs.com/Enterprise_External_Careers_Site/job/Mississauga-ON/Business-Analyst-Student--12-Months----Winter-2027_JR168743",
-   "first_seen": "2026-12-03T23:45:25Z"
   },
   {
    "tier": "B",
