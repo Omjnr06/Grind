@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-17T20:45:17Z",
+ "generated_at": "2026-12-17T20:52:10Z",
  "counts": {
   "target": 579,
   "relevant": 2700
@@ -34063,18 +34063,6 @@
   },
   {
    "tier": "B",
-   "track": "swe",
-   "company": "Smartsheet",
-   "title": "Software Engineer Intern, Create, Onboarding & Learning Team",
-   "location": "Bellevue, WA",
-   "season": "Summer",
-   "sponsorship": "Other",
-   "source": "vanshb03",
-   "url": "https://go.vansh.nyc/23s",
-   "first_seen": "2026-12-17T03:30:21Z"
-  },
-  {
-   "tier": "B",
    "track": "pm",
    "company": "Smartsheet",
    "title": "Product Management Intern - AI Experiences Team",
@@ -34192,6 +34180,18 @@
    "source": "zshah101",
    "url": "https://job-boards.greenhouse.io/smartsheetjobads/jobs/8497149",
    "first_seen": "2026-12-17T02:45:17Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Smartsheet",
+   "title": "Software Engineer Intern, Create, Onboarding & Learning Team",
+   "location": "Toronto, Canada",
+   "season": "Summer",
+   "sponsorship": "Other",
+   "source": "vanshb03",
+   "url": "https://go.vansh.nyc/23s",
+   "first_seen": "2026-12-17T03:30:21Z"
   },
   {
    "tier": "B",
