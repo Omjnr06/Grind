@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-17T20:15:24Z",
+ "generated_at": "2026-12-17T20:30:43Z",
  "counts": {
   "target": 579,
-  "relevant": 2700
+  "relevant": 2699
  },
  "roles": [
   {
@@ -34024,18 +34024,6 @@
    "source": "vanshb03",
    "url": "https://go.vansh.nyc/1u",
    "first_seen": "2026-10-25T11:51:52Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
-   "company": "Smartsheet",
-   "title": "Software Engineering Intern, Table Team",
-   "location": "Bellevue, WA",
-   "season": "Summer",
-   "sponsorship": "Other",
-   "source": "vanshb03",
-   "url": "https://go.vansh.nyc/1Ue",
-   "first_seen": "2026-12-07T22:15:17Z"
   },
   {
    "tier": "B",
