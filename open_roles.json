@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-17T01:00:30Z",
+ "generated_at": "2026-12-17T01:15:24Z",
  "counts": {
   "target": 573,
-  "relevant": 2672
+  "relevant": 2673
  },
  "roles": [
   {
@@ -37324,6 +37324,18 @@
    "source": "simplify",
    "url": "https://uottawa.wd3.myworkdayjobs.com/uOttawa_External_Career_Site/job/Ottawa-ON/Assistant-e--au-dveloppement-d-outils-pdagogiques-interactifs-et-d-IA_JR41657",
    "first_seen": "2026-12-12T00:15:18Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "University of Phoenix",
+   "title": "Data Engineer Intern",
+   "location": "Remote / United States",
+   "season": "Summer",
+   "sponsorship": "Other",
+   "source": "vanshb03",
+   "url": "https://go.vansh.nyc/23p",
+   "first_seen": "2026-12-17T01:15:24Z"
   },
   {
    "tier": "B",
