@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-17T00:30:21Z",
+ "generated_at": "2026-12-17T00:45:18Z",
  "counts": {
   "target": 573,
-  "relevant": 2670
+  "relevant": 2672
  },
  "roles": [
   {
@@ -21561,18 +21561,6 @@
    "tier": "B",
    "track": "swe",
    "company": "Infleqtion",
-   "title": "Embedded Systems Intern, Time-Sensitive Networks",
-   "location": "Madison, WI / Chicago, IL / Louisville, CO",
-   "season": "Summer",
-   "sponsorship": "Other",
-   "source": "vanshb03",
-   "url": "https://go.vansh.nyc/214",
-   "first_seen": "2026-12-15T05:15:21Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
-   "company": "Infleqtion",
    "title": "Software Engineering Intern",
    "location": "Redwood City, CA",
    "season": "Summer",
@@ -29296,6 +29284,30 @@
    "source": "vanshb03",
    "url": "https://go.vansh.nyc/236",
    "first_seen": "2026-12-16T23:45:29Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Port Authority NY NJ",
+   "title": "Data Analytics & Business Intelligence Intern",
+   "location": "New York, NY",
+   "season": "Summer",
+   "sponsorship": "Other",
+   "source": "vanshb03",
+   "url": "https://go.vansh.nyc/23l",
+   "first_seen": "2026-12-17T00:45:18Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Port Authority NY NJ",
+   "title": "Strategic Analysis & Forecasting Intern",
+   "location": "New York, NY",
+   "season": "Summer",
+   "sponsorship": "Other",
+   "source": "vanshb03",
+   "url": "https://go.vansh.nyc/23m",
+   "first_seen": "2026-12-17T00:45:18Z"
   },
   {
    "tier": "B",
@@ -37312,6 +37324,18 @@
    "source": "simplify",
    "url": "https://uottawa.wd3.myworkdayjobs.com/uOttawa_External_Career_Site/job/Ottawa-ON/Assistant-e--au-dveloppement-d-outils-pdagogiques-interactifs-et-d-IA_JR41657",
    "first_seen": "2026-12-12T00:15:18Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "University of Phoenix",
+   "title": "Data Engineer Intern",
+   "location": "Remote in USA",
+   "season": "Summer 2027",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://uop.avature.net/careers/JobDetail/26122",
+   "first_seen": "2026-12-17T00:45:18Z"
   },
   {
    "tier": "B",
