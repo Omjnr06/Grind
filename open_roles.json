@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-17T16:45:17Z",
+ "generated_at": "2026-12-17T16:55:24Z",
  "counts": {
   "target": 579,
-  "relevant": 2697
+  "relevant": 2698
  },
  "roles": [
   {
@@ -19484,6 +19484,18 @@
   {
    "tier": "B",
    "track": "swe",
+   "company": "Granite Construction",
+   "title": "People Analytics Intern, Data Engineering",
+   "location": "Vancouver, Canada",
+   "season": "Summer",
+   "sponsorship": "Other",
+   "source": "vanshb03",
+   "url": "https://go.vansh.nyc/23a",
+   "first_seen": "2026-12-02T23:45:17Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
    "company": "Graviton",
    "title": "Quantitative Researcher Intern",
    "location": "London, UK / Amsterdam, Netherlands / NYC / Singapore",
@@ -21758,7 +21770,7 @@
    "season": "Summer 2027",
    "sponsorship": "unknown",
    "source": "zshah101",
-   "url": "https://jobs.smartrecruiters.com/InfiniteQuant/744000143287594",
+   "url": "https://jobs.smartrecruiters.com/InfiniteQuant/744000144281579",
    "first_seen": "2026-08-13T12:07:39Z"
   },
   {
