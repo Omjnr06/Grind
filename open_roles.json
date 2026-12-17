@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-17T04:30:23Z",
+ "generated_at": "2026-12-17T04:45:16Z",
  "counts": {
   "target": 580,
-  "relevant": 2682
+  "relevant": 2683
  },
  "roles": [
   {
@@ -24400,6 +24400,18 @@
    "source": "simplify",
    "url": "https://careersen-mackenzieinvestments.icims.com/jobs/6844/job?mobile=true&needsRedirect=false",
    "first_seen": "2026-12-15T16:15:19Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Mackenzie Investments",
+   "title": "AI Program Intern",
+   "location": "Toronto, Canada",
+   "season": "Winter",
+   "sponsorship": "Other",
+   "source": "vanshb03",
+   "url": "https://go.vansh.nyc/1F8",
+   "first_seen": "2026-11-21T00:00:24Z"
   },
   {
    "tier": "B",
