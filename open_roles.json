@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-17T02:30:23Z",
+ "generated_at": "2026-12-17T02:45:17Z",
  "counts": {
-  "target": 571,
-  "relevant": 2674
+  "target": 573,
+  "relevant": 2675
  },
  "roles": [
   {
@@ -4209,6 +4209,18 @@
    "tier": "A",
    "track": "swe",
    "company": "Tesla",
+   "title": "Machine Learning Software Engineer Intern - Information Security",
+   "location": "Bellevue, WA",
+   "season": "Summer 2027",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://www.tesla.com/careers/search/job/293242",
+   "first_seen": "2026-12-17T02:45:17Z"
+  },
+  {
+   "tier": "A",
+   "track": "swe",
+   "company": "Tesla",
    "title": "Software Engineering Intern, People Products",
    "location": "Berkeley Heights, NJ",
    "season": "Summer",
@@ -4816,6 +4828,18 @@
    "source": "simplify",
    "url": "https://www.tesla.com/careers/search/job/293013",
    "first_seen": "2026-12-15T20:45:17Z"
+  },
+  {
+   "tier": "A",
+   "track": "swe",
+   "company": "Tesla",
+   "title": "Software Engineer Intern - Service Engineering Toolbox Team",
+   "location": "Palo Alto, CA",
+   "season": "Summer 2027",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://www.tesla.com/careers/search/job/293239",
+   "first_seen": "2026-12-17T02:45:17Z"
   },
   {
    "tier": "A",
@@ -33676,6 +33700,18 @@
    "source": "simplify",
    "url": "https://job-boards.greenhouse.io/smartsheetur/jobs/8471315",
    "first_seen": "2026-12-10T00:45:19Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Smartsheet",
+   "title": "Software Engineer Intern - Create, Onboarding & Learning Team",
+   "location": "Bellevue, WA",
+   "season": "Summer 2027",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://job-boards.greenhouse.io/smartsheetjobads/jobs/8497149",
+   "first_seen": "2026-12-17T02:45:17Z"
   },
   {
    "tier": "B",
