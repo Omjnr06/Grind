@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-17T11:00:49Z",
+ "generated_at": "2026-12-17T11:15:17Z",
  "counts": {
-  "target": 580,
-  "relevant": 2695
+  "target": 579,
+  "relevant": 2696
  },
  "roles": [
   {
@@ -5217,18 +5217,6 @@
    "tier": "A",
    "track": "swe",
    "company": "TikTok",
-   "title": "Backend Software Engineer Intern, Social Friending",
-   "location": "San Jose, CA",
-   "season": "Summer",
-   "sponsorship": "Other",
-   "source": "vanshb03",
-   "url": "https://go.vansh.nyc/6i",
-   "first_seen": "2026-10-25T11:51:52Z"
-  },
-  {
-   "tier": "A",
-   "track": "swe",
-   "company": "TikTok",
    "title": "Frontend Engineer Intern, TikTok-Open Platform",
    "location": "San Jose, CA",
    "season": "Summer",
@@ -6988,6 +6976,18 @@
    "source": "simplify",
    "url": "https://jobs.ashbyhq.com/42dot/da2487a2-afa1-464e-9f08-bf448e2b2f3b/application?embed=true",
    "first_seen": "2026-10-28T01:41:27Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "4AG Robotics",
+   "title": "Robotics Software Co-op",
+   "location": "Salmon Arm, BC, Canada",
+   "season": "Winter 2027",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://ats.rippling.com/4ag/jobs/216e770d-264b-49bf-a67f-e87130de2077",
+   "first_seen": "2026-12-03T23:45:25Z"
   },
   {
    "tier": "B",
