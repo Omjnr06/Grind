@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-17T05:30:24Z",
+ "generated_at": "2026-12-17T05:45:17Z",
  "counts": {
   "target": 580,
-  "relevant": 2683
+  "relevant": 2682
  },
  "roles": [
   {
@@ -17056,18 +17056,6 @@
    "source": "earlycareers_eu",
    "url": "https://www.linkedin.com/jobs/view/4475566165",
    "first_seen": "2026-10-19T13:03:50Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
-   "company": "Eversource Energy",
-   "title": "GIS Intern",
-   "location": "Manchester, NH",
-   "season": "Summer 2027",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://eversource.wd1.myworkdayjobs.com/ExternalSite/job/Manchester-NH/XMLNAME-2027-Summer--GIS-Intern--NH-_R-032537",
-   "first_seen": "2026-11-10T23:45:16Z"
   },
   {
    "tier": "B",
