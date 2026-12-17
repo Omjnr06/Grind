@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-17T22:15:22Z",
+ "generated_at": "2026-12-17T22:30:26Z",
  "counts": {
   "target": 579,
-  "relevant": 2701
+  "relevant": 2700
  },
  "roles": [
   {
@@ -23920,18 +23920,6 @@
    "source": "vanshb03",
    "url": "https://go.vansh.nyc/1vf",
    "first_seen": "2026-11-11T21:45:17Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
-   "company": "Lila Sciences",
-   "title": "Agentic Simulations for Materials Science Co-op",
-   "location": "Cambridge, MA / San Francisco, CA",
-   "season": "Winter",
-   "sponsorship": "Other",
-   "source": "vanshb03",
-   "url": "https://go.vansh.nyc/T3",
-   "first_seen": "2026-10-26T22:57:43Z"
   },
   {
    "tier": "B",
