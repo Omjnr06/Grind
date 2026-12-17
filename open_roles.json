@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-17T03:15:24Z",
+ "generated_at": "2026-12-17T03:30:21Z",
  "counts": {
   "target": 580,
-  "relevant": 2679
+  "relevant": 2680
  },
  "roles": [
   {
@@ -33964,6 +33964,18 @@
    "source": "vanshb03",
    "url": "https://go.vansh.nyc/22w",
    "first_seen": "2026-12-16T09:30:23Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Smartsheet Job Ads",
+   "title": "Software Engineer Intern, Create, Onboarding & Learning Team",
+   "location": "Bellevue, WA",
+   "season": "Summer",
+   "sponsorship": "Other",
+   "source": "vanshb03",
+   "url": "https://go.vansh.nyc/23s",
+   "first_seen": "2026-12-17T03:30:21Z"
   },
   {
    "tier": "B",
