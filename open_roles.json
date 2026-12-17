@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-17T13:30:28Z",
+ "generated_at": "2026-12-17T13:45:17Z",
  "counts": {
   "target": 579,
-  "relevant": 2695
+  "relevant": 2694
  },
  "roles": [
   {
@@ -18268,18 +18268,6 @@
    "source": "vanshb03",
    "url": "https://go.vansh.nyc/222",
    "first_seen": "2026-12-16T00:45:18Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
-   "company": "GEICO",
-   "title": "TDP Software and AI Intern",
-   "location": "Palo Alto, CA / NYC / Bethesda, MD",
-   "season": "Summer 2027",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://geico.wd1.myworkdayjobs.com/en-US/External/job/Bethesda-MD/TDP-Software-and-AI-Internship_R0067024",
-   "first_seen": "2026-12-09T00:45:16Z"
   },
   {
    "tier": "B",
