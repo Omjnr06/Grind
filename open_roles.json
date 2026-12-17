@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-17T23:30:24Z",
+ "generated_at": "2026-12-17T23:45:19Z",
  "counts": {
   "target": 579,
-  "relevant": 2698
+  "relevant": 2700
  },
  "roles": [
   {
@@ -22149,6 +22149,18 @@
    "tier": "B",
    "track": "swe",
    "company": "Jain Global",
+   "title": "Commodities Quantitative Research Extern Intern",
+   "location": "London, UK / Houston, TX",
+   "season": "",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://jainglobal.wd5.myworkdayjobs.com/ExternalSite/job/Houston-Texas/Commodities-Extern_JR100684",
+   "first_seen": "2026-12-17T23:45:19Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Jain Global",
    "title": "Data Engineer Intern",
    "location": "New York, New York",
    "season": "Summer 2027",
@@ -25456,6 +25468,18 @@
    "source": "simplify",
    "url": "https://www.metacareers.com/jobs/1560905132724186",
    "first_seen": "2026-11-10T23:45:16Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Meta",
+   "title": "Research Scientist Intern - Multimodal Sensor Foundation Models",
+   "location": "Burlingame, CA",
+   "season": "",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://www.metacareers.com/jobs/1559676779328422",
+   "first_seen": "2026-12-17T23:45:19Z"
   },
   {
    "tier": "B",
