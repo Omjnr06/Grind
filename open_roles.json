@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-18T19:30:26Z",
+ "generated_at": "2026-12-18T19:45:23Z",
  "counts": {
-  "target": 572,
-  "relevant": 2698
+  "target": 570,
+  "relevant": 2700
  },
  "roles": [
   {
@@ -3057,18 +3057,6 @@
    "tier": "A",
    "track": "swe",
    "company": "Meta",
-   "title": "Research Scientist Intern - Multimodal Behavioral Modeling - Hearing Science",
-   "location": "Redmond, WA",
-   "season": "",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://www.metacareers.com/jobs/1141752241867684",
-   "first_seen": "2026-10-26T18:56:03Z"
-  },
-  {
-   "tier": "A",
-   "track": "swe",
-   "company": "Meta",
    "title": "Research Scientist Intern - Multimodal Behavioral AI",
    "location": "Redmond, WA",
    "season": "",
@@ -3184,18 +3172,6 @@
    "source": "simplify",
    "url": "https://www.metacareers.com/jobs/1416472113892601",
    "first_seen": "2026-12-02T00:15:25Z"
-  },
-  {
-   "tier": "A",
-   "track": "swe",
-   "company": "Meta",
-   "title": "Research Scientist Intern - Agentic Robot Policy",
-   "location": "Redmond, WA",
-   "season": "",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://www.metacareers.com/jobs/2145755106044175",
-   "first_seen": "2026-12-03T23:45:25Z"
   },
   {
    "tier": "A",
@@ -11236,6 +11212,18 @@
    "source": "zshah101",
    "url": "https://jobs.smartrecruiters.com/Bertelsmann-Jobs/744000157546634",
    "first_seen": "2026-10-23T21:39:35Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Biogen",
+   "title": "Real World Data Analytics Intern",
+   "location": "Remote in USA",
+   "season": "Summer 2027",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://biibhr.wd3.myworkdayjobs.com/external/job/Remote-USA/Intern--Real-World-Data-Analytics_REQ24750",
+   "first_seen": "2026-12-18T19:45:23Z"
   },
   {
    "tier": "B",
@@ -25243,18 +25231,6 @@
   },
   {
    "tier": "B",
-   "track": "pm",
-   "company": "Medline",
-   "title": "Product Management Intern - Summer 2027",
-   "location": "Chicago, IL / Northfield, IL",
-   "season": "Summer 2027",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://medline.wd5.myworkdayjobs.com/en-US/Medline/job/Northfield-Illinois/Product-Management-Intern---Summer-2027_R2616983",
-   "first_seen": "2026-10-26T22:57:43Z"
-  },
-  {
-   "tier": "B",
    "track": "swe",
    "company": "Medpace",
    "title": "Software QA Test Engineer Intern",
@@ -27860,6 +27836,18 @@
   {
    "tier": "B",
    "track": "swe",
+   "company": "Oil-Dri Corporation of America",
+   "title": "Application Delivery Intern",
+   "location": "Chicago, IL",
+   "season": "Summer 2027",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://jobs.dayforcehcm.com/en-US/odc/CANDIDATEPORTAL/jobs/12876",
+   "first_seen": "2026-12-18T19:45:23Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
    "company": "Old Mission",
    "title": "Software Engineer Intern (Summer 2027, June Start)",
    "location": "Chicago, IL",
@@ -29776,6 +29764,18 @@
    "source": "simplify",
    "url": "https://proofpoint.wd5.myworkdayjobs.com/proofpointcareers/job/Draper-UT/Software-Engineer-Intern_R15093",
    "first_seen": "2026-12-08T00:45:17Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Proofpoint",
+   "title": "AI Engineer Intern",
+   "location": "Washington / Toronto, ON, Canada / California / Texas / Florida / NYC / Illinois",
+   "season": "",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://proofpoint.wd5.myworkdayjobs.com/proofpointcareers/job/California/AI-Engineer-Intern-Role_R15172-1",
+   "first_seen": "2026-12-18T19:45:23Z"
   },
   {
    "tier": "B",
