@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-18T12:30:22Z",
+ "generated_at": "2026-12-18T12:45:21Z",
  "counts": {
   "target": 572,
-  "relevant": 2699
+  "relevant": 2701
  },
  "roles": [
   {
@@ -18561,6 +18561,18 @@
    "tier": "B",
    "track": "swe",
    "company": "General Motors",
+   "title": "Machine Learning Intern - Autonomous Vehicles - Software Validation",
+   "location": "Sunnyvale, CA",
+   "season": "Summer 2027",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://generalmotors.wd5.myworkdayjobs.com/Careers_GM/job/Sunnyvale-California-United-States-of-America/XMLNAME-2027-Summer-Intern---Machine-Learning-Intern--Autonomous-Vehicles--Software-Validation--PhD-_JR-202621649",
+   "first_seen": "2026-12-18T12:45:21Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "General Motors",
    "title": "AI Research Intern - Embodied AI",
    "location": "Sunnyvale, CA",
    "season": "Summer 2027",
@@ -18604,6 +18616,18 @@
    "source": "simplify",
    "url": "https://generalmotors.wd5.myworkdayjobs.com/en-CA/Careers_GM/job/Sunnyvale-California-United-States-of-America/XMLNAME-2027-Summer-Intern--SEAM--Embodied-AI_JR-202622143",
    "first_seen": "2026-10-15T23:50:17Z"
+  },
+  {
+   "tier": "B",
+   "track": "pm",
+   "company": "General Motors",
+   "title": "Product Management Intern - Vehicle Autonomy",
+   "location": "Sunnyvale, CA",
+   "season": "Summer 2027",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://generalmotors.wd5.myworkdayjobs.com/en-CA/Careers_GM/job/Sunnyvale-California-United-States-of-America/XMLNAME-2027-Intern---Product-Management--Vehicle-Autonomy--MS-or-MBA-_JR-202622449",
+   "first_seen": "2026-10-26T18:56:03Z"
   },
   {
    "tier": "B",
