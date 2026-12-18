@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-18T01:15:24Z",
+ "generated_at": "2026-12-18T01:30:31Z",
  "counts": {
   "target": 579,
-  "relevant": 2699
+  "relevant": 2700
  },
  "roles": [
   {
@@ -31624,6 +31624,18 @@
    "source": "zshah101",
    "url": "https://boards.greenhouse.io/robinhood/jobs/8142961?t=gh_src=&gh_jid=8142961",
    "first_seen": "2026-09-14T20:34:43Z"
+  },
+  {
+   "tier": "B",
+   "track": "pm",
+   "company": "Roblox",
+   "title": "Analytics Data Product Intern",
+   "location": "San Mateo, CA",
+   "season": "Summer",
+   "sponsorship": "Other",
+   "source": "vanshb03",
+   "url": "https://go.vansh.nyc/247",
+   "first_seen": "2026-12-18T01:30:31Z"
   },
   {
    "tier": "B",
