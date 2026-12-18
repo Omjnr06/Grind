@@ -1,7 +1,7 @@
 {
- "generated_at": "2026-12-18T16:30:26Z",
+ "generated_at": "2026-12-18T16:45:37Z",
  "counts": {
-  "target": 572,
+  "target": 573,
   "relevant": 2702
  },
  "roles": [
@@ -1156,6 +1156,18 @@
    "source": "simplify",
    "url": "https://jobs.apple.com/en-us/details/200697249",
    "first_seen": "2026-12-07T15:45:17Z"
+  },
+  {
+   "tier": "A",
+   "track": "swe",
+   "company": "Apple",
+   "title": "Software Engineer Intern - AI & Data Platforms",
+   "location": "London, UK",
+   "season": "",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://jobs.apple.com/en-us/details/200699899",
+   "first_seen": "2026-12-18T16:45:37Z"
   },
   {
    "tier": "A",
