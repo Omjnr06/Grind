@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-17T23:45:19Z",
+ "generated_at": "2026-12-18T00:00:24Z",
  "counts": {
   "target": 579,
-  "relevant": 2700
+  "relevant": 2699
  },
  "roles": [
   {
@@ -25888,18 +25888,6 @@
    "source": "simplify",
    "url": "https://mufgub.wd3.myworkdayjobs.com/mufg-careers/job/London/XMLNAME-2027-MUFG-UK-Summer-Analyst-Programme--Global-Markets---Markets-Engineering_10080069-WD-1",
    "first_seen": "2026-10-26T18:56:03Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
-   "company": "Moderna",
-   "title": "mRNA Design Engineering Co-op",
-   "location": "Cambridge, MA",
-   "season": "Winter",
-   "sponsorship": "Does Not Offer Sponsorship",
-   "source": "vanshb03",
-   "url": "https://go.vansh.nyc/1fa",
-   "first_seen": "2026-11-04T01:23:45Z"
   },
   {
    "tier": "B",
