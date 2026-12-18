@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-18T18:00:32Z",
+ "generated_at": "2026-12-18T18:15:24Z",
  "counts": {
   "target": 573,
-  "relevant": 2695
+  "relevant": 2696
  },
  "roles": [
   {
@@ -12033,6 +12033,18 @@
    "tier": "B",
    "track": "swe",
    "company": "Braze",
+   "title": "Application Security Intern",
+   "location": "New York City",
+   "season": "Summer 2027",
+   "sponsorship": "unknown",
+   "source": "zshah101",
+   "url": "https://job-boards.greenhouse.io/braze/jobs/8494675",
+   "first_seen": "2026-12-18T18:15:24Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Braze",
    "title": "Intern, Software Engineering",
    "location": "New York City, NY",
    "season": "Not stated",
@@ -19209,6 +19221,18 @@
    "tier": "B",
    "track": "swe",
    "company": "GoFundMe",
+   "title": "Infrastructure Security Intern (2027)",
+   "location": "San Francisco, CA",
+   "season": "Summer 2027",
+   "sponsorship": "unknown",
+   "source": "zshah101",
+   "url": "https://job-boards.greenhouse.io/gofundme/jobs/8380612",
+   "first_seen": "2026-12-18T18:15:24Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "GoFundMe",
    "title": "Machine Learning Engineer Intern, Summer 2027",
    "location": "San Francisco, CA",
    "season": "Summer 2027",
@@ -21717,11 +21741,11 @@
    "tier": "B",
    "track": "swe",
    "company": "InfiniteQuant",
-   "title": "Quantitative Researcher - Internship - Summer 2027",
+   "title": "Quantitative Researcher Intern - Summer 2027",
    "location": "Dubai - United Arab Emirates / NYC",
    "season": "Summer 2027",
-   "sponsorship": "unknown",
-   "source": "zshah101",
+   "sponsorship": "Other",
+   "source": "simplify",
    "url": "https://jobs.smartrecruiters.com/InfiniteQuant/744000143307421",
    "first_seen": "2026-10-26T18:56:03Z"
   },
@@ -33052,18 +33076,6 @@
    "source": "simplify",
    "url": "https://job-boards.greenhouse.io/scaleai/jobs/4744402005",
    "first_seen": "2026-10-30T00:55:22Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
-   "company": "Schonfeld",
-   "title": "2027 Cybersecurity Operations Intern",
-   "location": "New York, New York, United States",
-   "season": "Summer 2027",
-   "sponsorship": "unknown",
-   "source": "zshah101",
-   "url": "https://job-boards.greenhouse.io/schonfeld/jobs/8171696",
-   "first_seen": "2026-09-04T19:01:45Z"
   },
   {
    "tier": "B",
