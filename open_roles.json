@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-18T12:45:21Z",
+ "generated_at": "2026-12-18T13:00:34Z",
  "counts": {
   "target": 572,
-  "relevant": 2701
+  "relevant": 2705
  },
  "roles": [
   {
@@ -14651,10 +14651,10 @@
    "company": "Corsair",
    "title": "Data Scientist Intern",
    "location": "Milpitas, CA",
-   "season": "Summer 2027",
+   "season": "Summer",
    "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://edix.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/9062",
+   "source": "vanshb03",
+   "url": "https://go.vansh.nyc/24a",
    "first_seen": "2026-12-18T03:30:25Z"
   },
   {
@@ -14687,10 +14687,10 @@
    "company": "Corsair",
    "title": "AI Innovation Intern",
    "location": "Milpitas, CA",
-   "season": "Summer 2027",
+   "season": "Summer",
    "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://edix.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/9043",
+   "source": "vanshb03",
+   "url": "https://go.vansh.nyc/24q",
    "first_seen": "2026-12-18T10:30:28Z"
   },
   {
@@ -14759,10 +14759,10 @@
    "company": "Corsair",
    "title": "AI & Automation Intern",
    "location": "Milpitas, CA",
-   "season": "Summer 2027",
+   "season": "Summer",
    "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://edix.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/9068",
+   "source": "vanshb03",
+   "url": "https://go.vansh.nyc/24x",
    "first_seen": "2026-12-18T10:45:17Z"
   },
   {
@@ -14775,42 +14775,6 @@
    "sponsorship": "Other",
    "source": "simplify",
    "url": "https://edix.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/9059",
-   "first_seen": "2026-12-18T10:45:17Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
-   "company": "Corsair",
-   "title": "Software Engineer Intern: Web Platform",
-   "location": "Milpitas, CA",
-   "season": "Summer 2027",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://edix.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/9067",
-   "first_seen": "2026-12-18T10:45:17Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
-   "company": "Corsair",
-   "title": "Software Engineer Intern",
-   "location": "Milpitas, CA",
-   "season": "Summer 2027",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://edix.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/9069",
-   "first_seen": "2026-12-18T10:45:17Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
-   "company": "Corsair",
-   "title": "Software Engineering: Ecommerce Platform Intern",
-   "location": "Milpitas, CA",
-   "season": "Summer 2027",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://edix.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/9065",
    "first_seen": "2026-12-18T10:45:17Z"
   },
   {
@@ -14841,12 +14805,48 @@
    "tier": "B",
    "track": "swe",
    "company": "Corsair",
-   "title": "Junior Front-End Developer Intern",
-   "location": "Milpitas, CA",
+   "title": "FP&A Data Scientist Intern",
+   "location": "Milpitas, CA, United States",
    "season": "Summer 2027",
-   "sponsorship": "Other",
-   "source": "simplify",
+   "sponsorship": "unknown",
+   "source": "zshah101",
+   "url": "https://edix.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/9027",
+   "first_seen": "2026-12-18T13:00:34Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Corsair",
+   "title": "Jr. Front-End Developer Intern",
+   "location": "Milpitas, CA, United States",
+   "season": "Summer 2027",
+   "sponsorship": "unknown",
+   "source": "zshah101",
    "url": "https://edix.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/9042",
+   "first_seen": "2026-12-18T10:45:17Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Corsair",
+   "title": "AI Innovation Intern",
+   "location": "Milpitas, CA, United States",
+   "season": "Summer 2027",
+   "sponsorship": "unknown",
+   "source": "zshah101",
+   "url": "https://edix.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/9043",
+   "first_seen": "2026-12-18T10:30:28Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Corsair",
+   "title": "AI & Automation Intern",
+   "location": "Milpitas, CA, United States",
+   "season": "Summer 2027",
+   "sponsorship": "unknown",
+   "source": "zshah101",
+   "url": "https://edix.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/9045",
    "first_seen": "2026-12-18T10:45:17Z"
   },
   {
@@ -14860,6 +14860,54 @@
    "source": "zshah101",
    "url": "https://edix.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/9061",
    "first_seen": "2026-12-18T01:00:32Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Corsair",
+   "title": "Site Reliability Engineering Intern",
+   "location": "Milpitas, CA, United States",
+   "season": "Summer 2027",
+   "sponsorship": "unknown",
+   "source": "zshah101",
+   "url": "https://edix.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/9064",
+   "first_seen": "2026-12-18T13:00:34Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Corsair",
+   "title": "Software Engineering: eCommerce Platform Intern",
+   "location": "Milpitas, CA, United States",
+   "season": "Summer 2027",
+   "sponsorship": "unknown",
+   "source": "zshah101",
+   "url": "https://edix.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/9065",
+   "first_seen": "2026-12-18T10:45:17Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Corsair",
+   "title": "Software Engineering Intern: Web Platform",
+   "location": "Milpitas, CA, United States",
+   "season": "Summer 2027",
+   "sponsorship": "unknown",
+   "source": "zshah101",
+   "url": "https://edix.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/9067",
+   "first_seen": "2026-12-18T10:45:17Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Corsair",
+   "title": "Software Engineering Intern",
+   "location": "Milpitas, CA, United States",
+   "season": "Summer 2027",
+   "sponsorship": "unknown",
+   "source": "zshah101",
+   "url": "https://edix.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/9069",
+   "first_seen": "2026-12-18T10:45:17Z"
   },
   {
    "tier": "B",
