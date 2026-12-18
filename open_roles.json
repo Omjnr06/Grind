@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-18T14:30:28Z",
+ "generated_at": "2026-12-18T14:45:22Z",
  "counts": {
   "target": 572,
-  "relevant": 2702
+  "relevant": 2700
  },
  "roles": [
   {
@@ -13905,18 +13905,6 @@
    "tier": "B",
    "track": "swe",
    "company": "Citi",
-   "title": "Technology Placement Analyst Intern - Application Development",
-   "location": "Belfast, UK",
-   "season": "Summer 2027",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://citi.wd5.myworkdayjobs.com/2/job/Belfast--United-Kingdom/Technology---Application-Development--Placement-Analyst--Belfast-2027_261002927",
-   "first_seen": "2026-10-26T18:56:03Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
-   "company": "Citi",
    "title": "Technology Analyst Intern, Application Development",
    "location": "Jersey City, NJ / New York, NY",
    "season": "Summer",
@@ -15424,18 +15412,6 @@
    "source": "sndsh404",
    "url": "https://www.ycombinator.com/companies/dedalus-labs/jobs/YtbvXM8-systems-engineer-summer-2027-intern",
    "first_seen": "2026-07-17T02:04:04Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
-   "company": "Definity Financial",
-   "title": "Technology Business Administration Co-op Intern - IT Business Management",
-   "location": "Toronto, ON, Canada / Waterloo, ON, Canada",
-   "season": "Winter 2027",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://hdks.fa.ca2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/9345",
-   "first_seen": "2026-10-26T18:56:03Z"
   },
   {
    "tier": "B",
