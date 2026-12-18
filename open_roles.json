@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-18T20:30:41Z",
+ "generated_at": "2026-12-18T20:45:21Z",
  "counts": {
-  "target": 571,
-  "relevant": 2709
+  "target": 572,
+  "relevant": 2713
  },
  "roles": [
   {
@@ -2728,6 +2728,18 @@
    "source": "simplify",
    "url": "https://www.metacareers.com/jobs/1122232790428355",
    "first_seen": "2026-11-20T23:45:16Z"
+  },
+  {
+   "tier": "A",
+   "track": "swe",
+   "company": "Meta",
+   "title": "Research Scientist Intern - AI & Compute Foundation, MTIA Software",
+   "location": "London, UK",
+   "season": "",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://www.metacareers.com/jobs/2700681457060166",
+   "first_seen": "2026-12-18T20:45:21Z"
   },
   {
    "tier": "A",
@@ -7089,6 +7101,18 @@
    "tier": "B",
    "track": "swe",
    "company": "Accenture",
+   "title": "AI/ML Computational Scientist Intern",
+   "location": "Boston, MA / Seattle, WA / Orlando, FL / Houston, TX / Nashville, TN / SF / Austin, TX / Detroit, MI / Cleveland, OH / LA / Miami, FL / Morristown, NJ / Dallas, TX / Raleigh, NC / Redmond, WA / Philadelphia, PA / Chicago, IL / Charlotte, NC / Arlington County, Arlington, VA / St. Louis, MO / Milwaukee, WI / Carmel, IN / Pittsburgh, PA / Sacramento, CA / Walnut Creek, CA / Kirkland, WA / Albany, NY / Scottsdale, AZ / Columbus, OH / Hartford, CT / Oklahoma City, OK / NYC / Minneapolis, MN / Denver, CO / Mountain View, CA / Atlanta, GA / San Diego, CA / St. Petersburg, FL / Cincinnati, OH / Overland Park, KS",
+   "season": "",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://accenture.wd103.myworkdayjobs.com/AccentureCareers/job/Mountain-View-650-Castro-Corp/AI-ML-Computational-Scientist---Advanced-Degree-Intern---NAELFY27_R00382863",
+   "first_seen": "2026-12-18T20:45:21Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Accenture",
    "title": "Technology Degree Apprentice",
    "location": "Glasgow, UK",
    "season": "Fall 2027",
@@ -7576,6 +7600,18 @@
    "source": "vanshb03",
    "url": "https://go.vansh.nyc/1li",
    "first_seen": "2026-11-07T01:52:47Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Aggreko",
+   "title": "Software Engineer Intern",
+   "location": "Glasgow, UK",
+   "season": "Summer 2027",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://aggreko.wd3.myworkdayjobs.com/aggreko_careers_1/job/Glasgow/Software-Engineering-Intern--Summer-2027_JR22790",
+   "first_seen": "2026-12-18T20:45:21Z"
   },
   {
    "tier": "B",
@@ -14648,6 +14684,18 @@
   {
    "tier": "B",
    "track": "swe",
+   "company": "Corning",
+   "title": "Software Engineer Intern",
+   "location": "Fairport, NY",
+   "season": "Summer 2027",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://corningjobs.corning.com/job/Fairport-Software-Engineering-Intern-Summer-2027-NY-14450/1459988900/?ats=successfactors",
+   "first_seen": "2026-12-18T20:45:21Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
    "company": "Corpay",
    "title": "Software Developer Co-op",
    "location": "Vancouver, BC, Canada",
@@ -18352,6 +18400,18 @@
    "source": "simplify",
    "url": "https://roche.wd3.myworkdayjobs.com/ROG-A2O-GENE/job/South-San-Francisco/XMLNAME-2027-Summer-Intern---AIBT-CsCoE--Agentic-AI-for-Drug-Discovery-_202612-131832",
    "first_seen": "2026-12-14T23:45:21Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Genentech",
+   "title": "Summer Intern: AI for Biology and Translation",
+   "location": "SF",
+   "season": "Summer 2027",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://roche.wd3.myworkdayjobs.com/ROG-A2O-GENE/job/South-San-Francisco/XMLNAME-2027-Summer-Intern---AI-for-Biology-and-Translation--AIBT-_202612-132770",
+   "first_seen": "2026-12-18T20:45:21Z"
   },
   {
    "tier": "B",
