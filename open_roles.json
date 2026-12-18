@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-18T23:30:28Z",
+ "generated_at": "2026-12-18T23:45:23Z",
  "counts": {
-  "target": 572,
-  "relevant": 2710
+  "target": 577,
+  "relevant": 2711
  },
  "roles": [
   {
@@ -4065,6 +4065,18 @@
    "tier": "A",
    "track": "swe",
    "company": "Microsoft",
+   "title": "Research Intern - AI Systems Architecture & Codesign",
+   "location": "Redmond, WA / Mountain View, CA / United States",
+   "season": "Summer 2027",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://apply.careers.microsoft.com/careers/job/1970393557140508",
+   "first_seen": "2026-12-18T23:45:23Z"
+  },
+  {
+   "tier": "A",
+   "track": "swe",
+   "company": "Microsoft",
    "title": "Research Intern - Office of Applied Research",
    "location": "Redmond, WA / NYC",
    "season": "",
@@ -4432,6 +4444,18 @@
    "source": "vanshb03",
    "url": "https://go.vansh.nyc/1aa",
    "first_seen": "2026-11-03T01:14:25Z"
+  },
+  {
+   "tier": "A",
+   "track": "swe",
+   "company": "Tesla",
+   "title": "Software Engineer Intern, Linux Update Systems",
+   "location": "Palo Alto, CA",
+   "season": "Winter",
+   "sponsorship": "Other",
+   "source": "vanshb03",
+   "url": "https://go.vansh.nyc/D",
+   "first_seen": "2026-10-25T11:51:52Z"
   },
   {
    "tier": "A",
@@ -4840,6 +4864,42 @@
    "source": "simplify",
    "url": "https://www.tesla.com/careers/search/job/293227",
    "first_seen": "2026-12-18T03:15:20Z"
+  },
+  {
+   "tier": "A",
+   "track": "swe",
+   "company": "Tesla",
+   "title": "Software Engineer Intern - Vehicle UI Development",
+   "location": "Palo Alto, CA",
+   "season": "Summer 2027",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://www.tesla.com/careers/search/job/283995",
+   "first_seen": "2026-12-18T23:45:23Z"
+  },
+  {
+   "tier": "A",
+   "track": "swe",
+   "company": "Tesla",
+   "title": "Computer Vision Engineer Intern - Cell Qualification",
+   "location": "Palo Alto, CA",
+   "season": "Summer 2027",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://www.tesla.com/careers/search/job/293236",
+   "first_seen": "2026-12-18T23:45:23Z"
+  },
+  {
+   "tier": "A",
+   "track": "swe",
+   "company": "Tesla",
+   "title": "Software Engineer Intern - Robotaxi Experience",
+   "location": "Palo Alto, CA",
+   "season": "Summer 2027",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://www.tesla.com/careers/search/job/293427",
+   "first_seen": "2026-12-18T23:45:23Z"
   },
   {
    "tier": "A",
@@ -12861,18 +12921,6 @@
    "tier": "B",
    "track": "swe",
    "company": "Capital One",
-   "title": "AI Engineering Intern",
-   "location": "San Jose, CA / McLean, VA / NYC",
-   "season": "Summer 2027",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/New-York-NY/Current-PhD--AI-Engineering-Internship-Program---Summer-2027_R249110-1",
-   "first_seen": "2026-10-26T18:56:03Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
-   "company": "Capital One",
    "title": "Applied Research Intern",
    "location": "San Jose, CA / McLean, VA / NYC",
    "season": "Summer 2027",
@@ -13864,6 +13912,18 @@
    "source": "vanshb03",
    "url": "https://go.vansh.nyc/5w",
    "first_seen": "2026-10-25T11:51:52Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Cisco",
+   "title": "Software Engineer Full Stack / Backend 1 Intern",
+   "location": "Research Triangle Park, Durham, NC / Milpitas, CA / SF / San Jose, CA",
+   "season": "Summer 2027",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://cisco.wd5.myworkdayjobs.com/cisco_careers/job/San-Jose-California-US/Software-Engineer-Full-Stack---Backend-I--Intern----United-States_2025924",
+   "first_seen": "2026-10-22T07:49:31Z"
   },
   {
    "tier": "B",
@@ -18579,18 +18639,6 @@
    "sponsorship": "Other",
    "source": "simplify",
    "url": "https://generalmotors.wd5.myworkdayjobs.com/en-CA/Careers_GM/job/Warren-Michigan-United-States-of-America/XMLNAME-2027-Summer-Intern---Digital-Product--Software-Engineering_JR-202620546",
-   "first_seen": "2026-10-26T18:56:03Z"
-  },
-  {
-   "tier": "B",
-   "track": "pm",
-   "company": "General Motors",
-   "title": "Product Management Intern - Digital Product",
-   "location": "Austin, TX / Warren, MI",
-   "season": "Summer 2027",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://generalmotors.wd5.myworkdayjobs.com/en-CA/Careers_GM/job/Warren-Michigan-United-States-of-America/XMLNAME-2027-Summer-Intern---Digital-Product--Product-Management--MBA-_JR-202620538",
    "first_seen": "2026-10-26T18:56:03Z"
   },
   {
@@ -25880,6 +25928,18 @@
   {
    "tier": "B",
    "track": "swe",
+   "company": "Mirego",
+   "title": "Software Developer Intern",
+   "location": "Montreal, QC, Canada / Qu\u00e9bec City, QC, Canada",
+   "season": "Summer 2027",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://jobs.lever.co/mirego/a23beae1-116c-4cd0-8282-2986ca069ebf/apply",
+   "first_seen": "2026-12-18T23:45:23Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
    "company": "Mistral AI",
    "title": "AI Scientist Intern",
    "location": "London, UK / Paris, France / Warsaw, Poland / Z\u00fcrich, Switzerland",
@@ -32764,6 +32824,18 @@
    "source": "simplify",
    "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/California---San-Francisco/Summer-2027-Intern---Software-Engineer--Security-Government-_JR364911-1",
    "first_seen": "2026-10-20T23:14:58Z"
+  },
+  {
+   "tier": "B",
+   "track": "pm",
+   "company": "Salesforce",
+   "title": "Product & Program Management Intern",
+   "location": "SF / NYC",
+   "season": "Summer 2027",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://salesforce.wd12.myworkdayjobs.com/Futureforce_Internships/job/California---San-Francisco/Summer-2027-Intern---Product---Program-Management_JR372808",
+   "first_seen": "2026-12-18T23:45:23Z"
   },
   {
    "tier": "B",
