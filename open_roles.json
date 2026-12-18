@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-18T10:15:23Z",
+ "generated_at": "2026-12-18T10:30:28Z",
  "counts": {
   "target": 574,
-  "relevant": 2691
+  "relevant": 2699
  },
  "roles": [
   {
@@ -14692,6 +14692,102 @@
    "source": "vanshb03",
    "url": "https://go.vansh.nyc/24a",
    "first_seen": "2026-12-18T03:30:25Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Corsair",
+   "title": "E-commerce Data Analytics Intern",
+   "location": "Milpitas, CA",
+   "season": "Summer",
+   "sponsorship": "Other",
+   "source": "vanshb03",
+   "url": "https://go.vansh.nyc/24o",
+   "first_seen": "2026-12-18T10:30:28Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Corsair",
+   "title": "Jr. Front-End Developer Intern",
+   "location": "Milpitas, CA",
+   "season": "Summer",
+   "sponsorship": "Other",
+   "source": "vanshb03",
+   "url": "https://go.vansh.nyc/24p",
+   "first_seen": "2026-12-18T10:30:28Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Corsair",
+   "title": "AI Innovation Intern",
+   "location": "Milpitas, CA",
+   "season": "Summer",
+   "sponsorship": "Other",
+   "source": "vanshb03",
+   "url": "https://go.vansh.nyc/24q",
+   "first_seen": "2026-12-18T10:30:28Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Corsair",
+   "title": "Site Reliability Engineering Intern",
+   "location": "Milpitas, CA",
+   "season": "Summer",
+   "sponsorship": "Other",
+   "source": "vanshb03",
+   "url": "https://go.vansh.nyc/24s",
+   "first_seen": "2026-12-18T10:30:28Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Corsair",
+   "title": "Software Engineering Intern, eCommerce Platform",
+   "location": "Milpitas, CA",
+   "season": "Summer",
+   "sponsorship": "Other",
+   "source": "vanshb03",
+   "url": "https://go.vansh.nyc/24t",
+   "first_seen": "2026-12-18T10:30:28Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Corsair",
+   "title": "Software Engineering Intern, Web Platform",
+   "location": "Milpitas, CA",
+   "season": "Summer",
+   "sponsorship": "Other",
+   "source": "vanshb03",
+   "url": "https://go.vansh.nyc/24u",
+   "first_seen": "2026-12-18T10:30:28Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Corsair",
+   "title": "Software Engineering Intern",
+   "location": "Milpitas, CA",
+   "season": "Summer",
+   "sponsorship": "Other",
+   "source": "vanshb03",
+   "url": "https://go.vansh.nyc/24v",
+   "first_seen": "2026-12-18T10:30:28Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Corsair",
+   "title": "Test Automation Engineer Intern",
+   "location": "Milpitas, CA",
+   "season": "Summer",
+   "sponsorship": "Other",
+   "source": "vanshb03",
+   "url": "https://go.vansh.nyc/24w",
+   "first_seen": "2026-12-18T10:30:28Z"
   },
   {
    "tier": "B",
