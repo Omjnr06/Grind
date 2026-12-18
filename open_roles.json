@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-18T22:45:22Z",
+ "generated_at": "2026-12-18T23:00:31Z",
  "counts": {
   "target": 572,
-  "relevant": 2712
+  "relevant": 2713
  },
  "roles": [
   {
@@ -17176,6 +17176,18 @@
    "source": "zshah101",
    "url": "https://job-boards.greenhouse.io/eulerity/jobs/4709040006",
    "first_seen": "2026-09-01T22:01:05Z"
+  },
+  {
+   "tier": "B",
+   "track": "pm",
+   "company": "Eulerity",
+   "title": "AI-First Product Manager Intern",
+   "location": "New York, NY",
+   "season": "Winter",
+   "sponsorship": "Other",
+   "source": "vanshb03",
+   "url": "https://go.vansh.nyc/25m",
+   "first_seen": "2026-12-18T23:00:31Z"
   },
   {
    "tier": "B",
