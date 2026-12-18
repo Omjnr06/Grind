@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-18T11:00:29Z",
+ "generated_at": "2026-12-18T11:14:52Z",
  "counts": {
   "target": 572,
-  "relevant": 2705
+  "relevant": 2703
  },
  "roles": [
   {
@@ -24572,18 +24572,6 @@
   {
    "tier": "B",
    "track": "swe",
-   "company": "Manulife Financial",
-   "title": "Business Intelligence Analyst Co-op",
-   "location": "Waterloo, ON, Canada",
-   "season": "",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://manulife.wd3.myworkdayjobs.com/en-US/MFCJH_Jobs/job/Waterloo-Ontario/Business-Intelligence-Analyst-Co-op_JR26081126",
-   "first_seen": "2026-12-03T23:45:25Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
    "company": "Maricopa Association of Governments",
    "title": "Socioeconomic Data Intern",
    "location": "Redmond, WA / Mountain View, CA",
@@ -34972,18 +34960,6 @@
    "source": "simplify",
    "url": "https://synopsys.avature.net/careers/JobDetail/20005",
    "first_seen": "2026-12-08T00:45:17Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
-   "company": "Synopsys",
-   "title": "Agentic AI Intern",
-   "location": "Sunnyvale, CA",
-   "season": "Summer 2027",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://synopsys.avature.net/careers/JobDetail/20082",
-   "first_seen": "2026-12-11T23:45:18Z"
   },
   {
    "tier": "B",
