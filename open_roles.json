@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-18T00:01:11Z",
+ "generated_at": "2026-12-18T00:15:44Z",
  "counts": {
   "target": 579,
-  "relevant": 2699
+  "relevant": 2702
  },
  "roles": [
   {
@@ -29828,6 +29828,18 @@
   {
    "tier": "B",
    "track": "swe",
+   "company": "Prophet",
+   "title": "Software Engineer Intern - AI Foundry & Digital Growth",
+   "location": "NYC",
+   "season": "",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://job-boards.greenhouse.io/prophet/jobs/4765482005",
+   "first_seen": "2026-12-18T00:15:44Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
    "company": "Prospect Equities",
    "title": "Backend / Frontend Developer Intern",
    "location": "Toronto, Canada",
@@ -32296,6 +32308,18 @@
    "source": "simplify",
    "url": "https://rbc.wd3.myworkdayjobs.com/RBCEARLYTALENT1/job/TORONTO-Ontario-Canada/XMLNAME-2027-CFO--Summer-Markets-Data-Analyst--4-months-_R-0000195326",
    "first_seen": "2026-12-17T00:15:17Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Royal Bank of Canada",
+   "title": "AI & Data Scientist Intern",
+   "location": "Toronto, ON, Canada",
+   "season": "Summer 2027",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://rbc.wd3.myworkdayjobs.com/RBCEARLYTALENT1/job/TORONTO-Ontario-Canada/XMLNAME-2027-CFO--Summer-AI---Data-Scientist-Intern--12-Months-_R-0000194718",
+   "first_seen": "2026-12-18T00:15:44Z"
   },
   {
    "tier": "B",
@@ -37960,6 +37984,18 @@
    "source": "vanshb03",
    "url": "https://go.vansh.nyc/1br",
    "first_seen": "2026-11-03T01:14:25Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Vanderlande Industries",
+   "title": "Controls Support Engineer Intern",
+   "location": "Remote in USA",
+   "season": "",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://vanderlande.wd3.myworkdayjobs.com/careers/job/US-Remote/Controls-Support-Engineer---Intern_JR39106-1",
+   "first_seen": "2026-12-18T00:15:44Z"
   },
   {
    "tier": "B",
