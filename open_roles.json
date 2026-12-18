@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-18T08:30:27Z",
+ "generated_at": "2026-12-18T08:45:20Z",
  "counts": {
   "target": 575,
-  "relevant": 2695
+  "relevant": 2694
  },
  "roles": [
   {
@@ -25648,18 +25648,6 @@
    "source": "vanshb03",
    "url": "https://go.vansh.nyc/7g",
    "first_seen": "2026-10-25T11:51:52Z"
-  },
-  {
-   "tier": "B",
-   "track": "pm",
-   "company": "Milliman",
-   "title": "AI Product Engineer Intern",
-   "location": "Brookfield, WI / Chicago, IL",
-   "season": "Spring 2027",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://recruiting2.ultipro.com/MIL1017/JobBoard/f54234e9-dfde-b183-fd20-4fbdb19cba7a/OpportunityDetail?opportunityId=d159c041-eb0e-4505-913f-aa006818d620",
-   "first_seen": "2026-11-21T00:15:23Z"
   },
   {
    "tier": "B",
