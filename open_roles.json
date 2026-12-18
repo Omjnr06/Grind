@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-18T09:15:22Z",
+ "generated_at": "2026-12-18T09:30:36Z",
  "counts": {
   "target": 575,
-  "relevant": 2694
+  "relevant": 2695
  },
  "roles": [
   {
@@ -29080,6 +29080,18 @@
    "source": "vanshb03",
    "url": "https://go.vansh.nyc/dc",
    "first_seen": "2026-10-25T11:51:52Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Pika",
+   "title": "Growth Analytics Intern, Applied AI",
+   "location": "Palo Alto, CA",
+   "season": "Winter",
+   "sponsorship": "Other",
+   "source": "vanshb03",
+   "url": "https://go.vansh.nyc/24l",
+   "first_seen": "2026-12-18T09:30:36Z"
   },
   {
    "tier": "B",
