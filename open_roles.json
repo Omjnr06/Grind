@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-18T09:30:36Z",
+ "generated_at": "2026-12-18T09:45:21Z",
  "counts": {
   "target": 575,
-  "relevant": 2695
+  "relevant": 2693
  },
  "roles": [
   {
@@ -14535,18 +14535,6 @@
    "sponsorship": "Other",
    "source": "simplify",
    "url": "https://jobs.ashbyhq.com/composio/eea3c0be-8589-4e3d-a684-de29a9eada0d/application?embed=true",
-   "first_seen": "2026-10-26T18:56:03Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
-   "company": "Composio",
-   "title": "Forward Deployed Engineer Intern",
-   "location": "SF",
-   "season": "Fall 2026, Winter 2027",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://jobs.ashbyhq.com/composio/6b742321-a1e6-46d7-88d1-103bae44df23/application?embed=true",
    "first_seen": "2026-10-26T18:56:03Z"
   },
   {
@@ -34864,18 +34852,6 @@
    "source": "simplify",
    "url": "https://synopsys.avature.net/careers/JobDetail/19536",
    "first_seen": "2026-10-31T01:49:57Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
-   "company": "Synopsys",
-   "title": "Computational Mechanics & Meshing Intern",
-   "location": "Sunnyvale, CA",
-   "season": "Summer 2027",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://synopsys.avature.net/careers/JobDetail/19909",
-   "first_seen": "2026-12-02T23:45:17Z"
   },
   {
    "tier": "B",
