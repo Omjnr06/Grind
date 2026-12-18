@@ -1,7 +1,7 @@
 {
- "generated_at": "2026-12-18T18:30:43Z",
+ "generated_at": "2026-12-18T18:45:40Z",
  "counts": {
-  "target": 573,
+  "target": 572,
   "relevant": 2696
  },
  "roles": [
@@ -3327,18 +3327,6 @@
    "sponsorship": "Other",
    "source": "simplify",
    "url": "https://www.metacareers.com/jobs/1081255008061721",
-   "first_seen": "2026-10-26T18:56:03Z"
-  },
-  {
-   "tier": "A",
-   "track": "swe",
-   "company": "Meta",
-   "title": "Research Scientist Intern - Multi-Agent Systems and Memory",
-   "location": "Seattle, WA / NYC / Bellevue, WA",
-   "season": "",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://www.metacareers.com/jobs/2615214025585454",
    "first_seen": "2026-10-26T18:56:03Z"
   },
   {
