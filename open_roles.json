@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-18T15:30:26Z",
+ "generated_at": "2026-12-18T15:45:23Z",
  "counts": {
   "target": 572,
-  "relevant": 2700
+  "relevant": 2701
  },
  "roles": [
   {
@@ -7420,6 +7420,18 @@
    "source": "vanshb03",
    "url": "https://go.vansh.nyc/1m3",
    "first_seen": "2026-11-07T14:43:47Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "AECOM",
+   "title": "Project Support Intern",
+   "location": "Austin, TX",
+   "season": "Winter 2027",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://jobs.smartrecruiters.com/AECOM2/744000167898229",
+   "first_seen": "2026-12-18T15:45:23Z"
   },
   {
    "tier": "B",
