@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-18T04:30:25Z",
+ "generated_at": "2026-12-18T04:45:21Z",
  "counts": {
   "target": 576,
-  "relevant": 2699
+  "relevant": 2698
  },
  "roles": [
   {
@@ -25816,18 +25816,6 @@
    "source": "vanshb03",
    "url": "https://go.vansh.nyc/1o2",
    "first_seen": "2026-10-26T18:56:03Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
-   "company": "Moderna",
-   "title": "Investigator Site Budgets & Contracts Co-op - Data Integration & Reporting",
-   "location": "Cambridge, MA",
-   "season": "",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://modernatx.wd1.myworkdayjobs.com/en-US/M_tx/job/Cambridge-Massachusetts/XMLNAME-2027-Co-Op--Investigator-Site-Budgets---Contracts-and-Data-Integration---Reporting_R20170",
-   "first_seen": "2026-11-12T23:45:16Z"
   },
   {
    "tier": "B",
