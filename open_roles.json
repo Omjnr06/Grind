@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-18T02:30:21Z",
+ "generated_at": "2026-12-18T02:45:24Z",
  "counts": {
   "target": 573,
-  "relevant": 2697
+  "relevant": 2698
  },
  "roles": [
   {
@@ -29732,6 +29732,18 @@
   {
    "tier": "B",
    "track": "swe",
+   "company": "Prosper Global",
+   "title": "Geospatial Analytics & Mapping Intern",
+   "location": "Remote in USA",
+   "season": "Winter 2027",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://jobs.jobvite.com/prosperglobal/job/ojieBfwa?nl=1&nl=1&fr=false",
+   "first_seen": "2026-12-18T02:45:24Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
    "company": "PTC",
    "title": "Onshape QA Intern",
    "location": "Remote / United States",
@@ -31523,10 +31535,10 @@
    "company": "Roblox",
    "title": "Analytics Data Product Intern",
    "location": "San Mateo, CA",
-   "season": "Summer",
+   "season": "",
    "sponsorship": "Other",
-   "source": "vanshb03",
-   "url": "https://go.vansh.nyc/247",
+   "source": "simplify",
+   "url": "https://careers.roblox.com/jobs/8347779?gh_jid=8347779",
    "first_seen": "2026-12-18T01:30:31Z"
   },
   {
