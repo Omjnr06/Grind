@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-18T21:30:26Z",
+ "generated_at": "2026-12-18T21:45:23Z",
  "counts": {
   "target": 572,
-  "relevant": 2716
+  "relevant": 2715
  },
  "roles": [
   {
@@ -7156,18 +7156,6 @@
    "source": "simplify",
    "url": "https://recruiting2.ultipro.com/her1001acfin/JobBoard/ab33798a-3521-417b-8db8-a8e435c475fa/OpportunityDetail?opportunityId=57946ef1-ca27-4ef4-b48d-829da2dfd217",
    "first_seen": "2026-11-21T00:45:20Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
-   "company": "Acumatica",
-   "title": "Developer Intern",
-   "location": "Montreal, QC, Canada",
-   "season": "Winter 2027",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://jobs.smartrecruiters.com/Acumatica/744000167242234",
-   "first_seen": "2026-12-15T16:15:19Z"
   },
   {
    "tier": "B",
