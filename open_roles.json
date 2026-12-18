@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-18T10:00:31Z",
+ "generated_at": "2026-12-18T10:15:23Z",
  "counts": {
-  "target": 575,
-  "relevant": 2693
+  "target": 574,
+  "relevant": 2691
  },
  "roles": [
   {
@@ -2572,18 +2572,6 @@
    "source": "simplify",
    "url": "https://www.metacareers.com/jobs/1436615821934863",
    "first_seen": "2026-10-26T18:56:03Z"
-  },
-  {
-   "tier": "A",
-   "track": "swe",
-   "company": "Meta",
-   "title": "Research Scientist Intern - Foundation Model Optimization",
-   "location": "Burlingame, CA / Menlo Park, CA / Sunnyvale, CA",
-   "season": "",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://www.metacareers.com/jobs/997597222780035",
-   "first_seen": "2026-11-10T23:45:16Z"
   },
   {
    "tier": "A",
@@ -11564,18 +11552,6 @@
   {
    "tier": "B",
    "track": "swe",
-   "company": "Bloomberg Industry Group",
-   "title": "Data Analyst Intern",
-   "location": "Arlington County, Arlington, VA",
-   "season": "",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://bloomberg.wd1.myworkdayjobs.com/Bloombergindustrygroup_External_Career_Site/job/Arlington-VA---1801-S-Bell-INDG/Data-Analyst-Intern_145487",
-   "first_seen": "2026-12-16T15:45:17Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
    "company": "Blue Origin",
    "title": "Software Developer Intern (Spring 2027)",
    "location": "Seattle, WA (multiple US)",
@@ -14524,18 +14500,6 @@
    "source": "vanshb03",
    "url": "https://go.vansh.nyc/1ek",
    "first_seen": "2026-11-04T01:23:45Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
-   "company": "Composio",
-   "title": "Fullstack Engineer Intern - Product Team",
-   "location": "SF",
-   "season": "Fall 2026, Winter 2027",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://jobs.ashbyhq.com/composio/eea3c0be-8589-4e3d-a684-de29a9eada0d/application?embed=true",
-   "first_seen": "2026-10-26T18:56:03Z"
   },
   {
    "tier": "B",
