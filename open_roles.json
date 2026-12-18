@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-18T10:30:28Z",
+ "generated_at": "2026-12-18T10:45:17Z",
  "counts": {
-  "target": 574,
-  "relevant": 2699
+  "target": 572,
+  "relevant": 2705
  },
  "roles": [
   {
@@ -532,18 +532,6 @@
    "source": "simplify",
    "url": "https://amazon.jobs/en/jobs/10491935/2027-amazon-leadership-accelerator-ala-product-manager-internship",
    "first_seen": "2026-10-26T18:56:03Z"
-  },
-  {
-   "tier": "A",
-   "track": "swe",
-   "company": "Amazon",
-   "title": "Data Scientist Intern",
-   "location": "Seattle, WA",
-   "season": "",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://amazon.jobs/en/jobs/10631567/data-scientist",
-   "first_seen": "2026-12-17T03:15:24Z"
   },
   {
    "tier": "A",
@@ -1228,18 +1216,6 @@
    "source": "zshah101",
    "url": "https://applebank.wd5.myworkdayjobs.com/applebankcareers/job/New-York-NY/XMLNAME-2027-Summer-Intern--Information-Security_2026-1416",
    "first_seen": "2026-10-08T21:45:53Z"
-  },
-  {
-   "tier": "A",
-   "track": "swe",
-   "company": "Bloomberg",
-   "title": "Digital Technology Solutions Level 6 Apprentice - Software Engineering",
-   "location": "London, UK",
-   "season": "Fall 2027",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://bloomberg.avature.net/careers/JobDetail/46587",
-   "first_seen": "2026-12-15T16:15:19Z"
   },
   {
    "tier": "A",
@@ -9776,6 +9752,18 @@
   {
    "tier": "B",
    "track": "swe",
+   "company": "Arup",
+   "title": "Geospatial Digital Consulting Intern",
+   "location": "NYC",
+   "season": "Summer 2027",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://arupjobs.taleo.net/careersection/ex/jobdetail.ftl?job=NEW0002B2",
+   "first_seen": "2026-12-18T10:45:17Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
    "company": "Asana",
    "title": "Software Engineer Intern",
    "location": "Vancouver, Canada",
@@ -10720,18 +10708,6 @@
    "source": "zshah101",
    "url": "https://jobs.ashbyhq.com/base-power/b6b2332e-1226-4575-b2c9-9e5258f2540e",
    "first_seen": "2026-07-22T15:15:34Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
-   "company": "Basecamp Research",
-   "title": "AI for Biology Fellow",
-   "location": "London, UK",
-   "season": "Spring 2027, Summer 2027",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://jobs.ashbyhq.com/basecamp-research/2edcd7c2-c7ec-498c-8124-9516977a13b2/application?embed=true",
-   "first_seen": "2026-12-11T00:15:17Z"
   },
   {
    "tier": "B",
@@ -14687,10 +14663,10 @@
    "company": "Corsair",
    "title": "Data Scientist Intern",
    "location": "Milpitas, CA",
-   "season": "Summer",
+   "season": "Summer 2027",
    "sponsorship": "Other",
-   "source": "vanshb03",
-   "url": "https://go.vansh.nyc/24a",
+   "source": "simplify",
+   "url": "https://edix.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/9062",
    "first_seen": "2026-12-18T03:30:25Z"
   },
   {
@@ -14699,10 +14675,10 @@
    "company": "Corsair",
    "title": "E-commerce Data Analytics Intern",
    "location": "Milpitas, CA",
-   "season": "Summer",
+   "season": "Summer 2027",
    "sponsorship": "Other",
-   "source": "vanshb03",
-   "url": "https://go.vansh.nyc/24o",
+   "source": "simplify",
+   "url": "https://edix.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/9038",
    "first_seen": "2026-12-18T10:30:28Z"
   },
   {
@@ -14723,10 +14699,10 @@
    "company": "Corsair",
    "title": "AI Innovation Intern",
    "location": "Milpitas, CA",
-   "season": "Summer",
+   "season": "Summer 2027",
    "sponsorship": "Other",
-   "source": "vanshb03",
-   "url": "https://go.vansh.nyc/24q",
+   "source": "simplify",
+   "url": "https://edix.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/9043",
    "first_seen": "2026-12-18T10:30:28Z"
   },
   {
@@ -14788,6 +14764,102 @@
    "source": "vanshb03",
    "url": "https://go.vansh.nyc/24w",
    "first_seen": "2026-12-18T10:30:28Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Corsair",
+   "title": "AI & Automation Intern",
+   "location": "Milpitas, CA",
+   "season": "Summer 2027",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://edix.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/9068",
+   "first_seen": "2026-12-18T10:45:17Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Corsair",
+   "title": "Software Engineer Intern: Web Platform",
+   "location": "Milpitas, CA",
+   "season": "Summer 2027",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://edix.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/9067",
+   "first_seen": "2026-12-18T10:45:17Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Corsair",
+   "title": "Software Engineer Intern",
+   "location": "Milpitas, CA",
+   "season": "Summer 2027",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://edix.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/9069",
+   "first_seen": "2026-12-18T10:45:17Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Corsair",
+   "title": "Software Engineering: Ecommerce Platform Intern",
+   "location": "Milpitas, CA",
+   "season": "Summer 2027",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://edix.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/9065",
+   "first_seen": "2026-12-18T10:45:17Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Corsair",
+   "title": "Systems Analytics Intern",
+   "location": "Milpitas, CA",
+   "season": "Summer 2027",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://edix.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/9047",
+   "first_seen": "2026-12-18T10:45:17Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Corsair",
+   "title": "HR Data Analytics Intern",
+   "location": "Milpitas, CA",
+   "season": "Summer 2027",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://edix.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/9059",
+   "first_seen": "2026-12-18T10:45:17Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Corsair",
+   "title": "Customer Care Intern",
+   "location": "Milpitas, CA",
+   "season": "Summer 2027",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://edix.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/9058",
+   "first_seen": "2026-12-18T10:45:17Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Corsair",
+   "title": "Junior Front-End Developer Intern",
+   "location": "Milpitas, CA",
+   "season": "Summer 2027",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://edix.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/9042",
+   "first_seen": "2026-12-18T10:45:17Z"
   },
   {
    "tier": "B",
@@ -16720,6 +16792,18 @@
    "source": "earlycareers_eu",
    "url": "https://www.linkedin.com/jobs/view/4450376410",
    "first_seen": "2026-10-22T13:18:13Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Epic Games",
+   "title": "Machine Learning Intern - Special Projects - Epic Research Group",
+   "location": "London, UK",
+   "season": "Summer 2026, Summer 2027",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://epicgames.com/careers/jobs/5708589004?gh_jid=5708589004",
+   "first_seen": "2026-12-18T10:45:17Z"
   },
   {
    "tier": "B",
@@ -23853,18 +23937,6 @@
    "tier": "B",
    "track": "swe",
    "company": "Lila Sciences",
-   "title": "Agentic Simulations for Materials Science Co-op",
-   "location": "Cambridge, MA / SF",
-   "season": "",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://job-boards.greenhouse.io/lilasciences/jobs/4465059009",
-   "first_seen": "2026-10-26T22:57:43Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
-   "company": "Lila Sciences",
    "title": "Bayesian Methods Co-op",
    "location": "Cambridge, MA / SF",
    "season": "",
@@ -23872,18 +23944,6 @@
    "source": "simplify",
    "url": "https://job-boards.greenhouse.io/lilasciences/jobs/4469148009",
    "first_seen": "2026-10-30T18:50:46Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
-   "company": "Lila Sciences",
-   "title": "Co-Op, AI-Driven Equation Discovery",
-   "location": "Cambridge, MA USA; San Francisco, CA USA",
-   "season": "Not stated",
-   "sponsorship": "unknown",
-   "source": "zshah101",
-   "url": "https://job-boards.greenhouse.io/lilasciences/jobs/4469152009",
-   "first_seen": "2026-10-30T22:43:21Z"
   },
   {
    "tier": "B",
@@ -25852,18 +25912,6 @@
    "source": "vanshb03",
    "url": "https://go.vansh.nyc/13e",
    "first_seen": "2026-11-01T06:30:48Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
-   "company": "Molina Healthcare",
-   "title": "Electronic Data Interchange Intern",
-   "location": "Remote in USA",
-   "season": "Summer 2027",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://hckd.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/2040156",
-   "first_seen": "2026-11-06T17:01:11Z"
   },
   {
    "tier": "B",
