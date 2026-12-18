@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-18T11:30:31Z",
+ "generated_at": "2026-12-18T11:45:21Z",
  "counts": {
   "target": 572,
-  "relevant": 2704
+  "relevant": 2701
  },
  "roles": [
   {
@@ -12561,12 +12561,12 @@
    "tier": "B",
    "track": "swe",
    "company": "Calamos Investments",
-   "title": "Information Technology Research Development Intern",
+   "title": "Data Science Intern",
    "location": "Naperville, IL / Chicago, IL",
    "season": "",
    "sponsorship": "Other",
    "source": "simplify",
-   "url": "https://recruiting2.ultipro.com/cal1001cala/JobBoard/46b96419-fba6-4dd0-a5fa-715bdfcf845b/OpportunityDetail?opportunityId=8ba1e4ff-1ee1-46ab-b93f-9a4e4b6eb487",
+   "url": "https://recruiting2.ultipro.com/cal1001cala/JobBoard/46b96419-fba6-4dd0-a5fa-715bdfcf845b/OpportunityDetail?opportunityId=eb5cd89f-4e14-4b46-ab4d-f68f12bf61af",
    "first_seen": "2026-11-21T00:15:23Z"
   },
   {
@@ -12640,18 +12640,6 @@
    "source": "speedyapply_intl",
    "url": "https://job-boards.eu.greenhouse.io/cambridgeconsultantslimited/jobs/4995733101",
    "first_seen": "2026-10-02T20:59:14Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
-   "company": "Camping World",
-   "title": "BI & AI Analyst Intern",
-   "location": "Chicago, IL",
-   "season": "Summer 2027",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://campingworld.wd5.myworkdayjobs.com/en-US/Jobs/job/Chicago-IL/BI---AI-Analyst-Intern_26_09294",
-   "first_seen": "2026-11-28T02:45:23Z"
   },
   {
    "tier": "B",
@@ -14968,18 +14956,6 @@
    "source": "zshah101",
    "url": "https://cox.wd1.myworkdayjobs.com/Cox_External_Career_Site_1/job/Long-Island-NY/Software-Engineering-Intern---Summer-2027--North-Hills--NY-_R202682171-1",
    "first_seen": "2026-09-09T17:48:15Z"
-  },
-  {
-   "tier": "B",
-   "track": "pm",
-   "company": "CrowdStrike",
-   "title": "IT Launch Intern",
-   "location": "Austin, TX / Redmond, WA / Sunnyvale, CA",
-   "season": "Summer 2027",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://crowdstrike.wd5.myworkdayjobs.com/crowdstrikecareers/job/USA---Sunnyvale-CA/IT-Launch-Intern--Summer-2027-_R31046",
-   "first_seen": "2026-12-11T00:15:17Z"
   },
   {
    "tier": "B",
@@ -32428,18 +32404,6 @@
    "source": "simplify",
    "url": "https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-MA-CAMBRIDGE-BBN06--10--50-Moulton-St--MOULTON-B6/Networking-and-Machine-Learning-Research-Intern--Onsite-_01892566",
    "first_seen": "2026-12-17T19:45:38Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
-   "company": "RTX",
-   "title": "Networking Research Engineer Intern",
-   "location": "Cambridge, MA",
-   "season": "Summer 2027",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-MA-CAMBRIDGE-BBN06--10--50-Moulton-St--MOULTON-B6/Networking-Research-Engineer---Summer-2027-Intern_01892546",
-   "first_seen": "2026-12-10T23:45:17Z"
   },
   {
    "tier": "B",
