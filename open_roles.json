@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-18T17:30:28Z",
+ "generated_at": "2026-12-18T17:45:23Z",
  "counts": {
   "target": 573,
-  "relevant": 2701
+  "relevant": 2697
  },
  "roles": [
   {
@@ -7497,18 +7497,6 @@
    "tier": "B",
    "track": "swe",
    "company": "Affirm",
-   "title": "Software Engineer Intern - Machine Learning (Summer 2027), Early Career",
-   "location": "San Francisco, California, United States",
-   "season": "Summer 2027",
-   "sponsorship": "unknown",
-   "source": "zshah101",
-   "url": "https://job-boards.greenhouse.io/affirm/jobs/8008645003",
-   "first_seen": "2026-10-03T00:12:18Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
-   "company": "Affirm",
    "title": "Software Engineer Intern (Summer 2027), Early Career",
    "location": "San Francisco, California, United States",
    "season": "Summer 2027",
@@ -7953,6 +7941,18 @@
    "tier": "B",
    "track": "swe",
    "company": "Amazon",
+   "title": "Software Dev Engineer Intern",
+   "location": "Berlin, Germany",
+   "season": "",
+   "sponsorship": "",
+   "source": "speedyapply_intl",
+   "url": "https://www.amazon.jobs/jobs/10631867/apply",
+   "first_seen": "2026-12-18T17:45:23Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Amazon",
    "title": "2027 Software Dev Engineer Internship - AWS EC2",
    "location": "Berlin, Germany",
    "season": "",
@@ -8212,6 +8212,18 @@
    "source": "speedyapply_intl",
    "url": "https://www.amazon.jobs/jobs/10590270/apply",
    "first_seen": "2026-11-11T19:30:23Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Amazon",
+   "title": "Software Dev Engineer Intern - AI - Summer 2027 - Amazon Devices & Services",
+   "location": "Taiwan",
+   "season": "",
+   "sponsorship": "",
+   "source": "speedyapply_intl",
+   "url": "https://www.amazon.jobs/jobs/10632879/apply",
+   "first_seen": "2026-12-18T17:45:23Z"
   },
   {
    "tier": "B",
@@ -10089,24 +10101,24 @@
    "tier": "B",
    "track": "swe",
    "company": "Astranis Space Technologies",
-   "title": "Flight Software Intern - Summer 2027",
-   "location": "San Francisco, CA",
-   "season": "",
-   "sponsorship": "",
-   "source": "speedyapply",
-   "url": "https://job-boards.greenhouse.io/astranis/jobs/4704598006",
-   "first_seen": "2026-09-23T18:36:47Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
-   "company": "Astranis Space Technologies",
    "title": "Flight Software Intern - Winter 2027",
    "location": "San Francisco, CA",
    "season": "",
    "sponsorship": "",
    "source": "speedyapply",
    "url": "https://job-boards.greenhouse.io/astranis/jobs/4704595006",
+   "first_seen": "2026-09-23T18:36:47Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Astranis Space Technologies",
+   "title": "Flight Software Intern - Summer 2027",
+   "location": "San Francisco, CA",
+   "season": "",
+   "sponsorship": "",
+   "source": "speedyapply",
+   "url": "https://job-boards.greenhouse.io/astranis/jobs/4704598006",
    "first_seen": "2026-09-23T18:36:47Z"
   },
   {
@@ -11589,24 +11601,24 @@
    "tier": "B",
    "track": "swe",
    "company": "Blue Origin",
-   "title": "Summer 2027 Avionics Software Internship - Undergraduate",
-   "location": "Seattle, WA +3",
-   "season": "",
-   "sponsorship": "",
-   "source": "speedyapply",
-   "url": "https://blueorigin.wd5.myworkdayjobs.com/en-US/blueorigin/job/Greater-Seattle-Area/Summer-2027-Avionics-Software-Internship---Undergraduate_R71424",
-   "first_seen": "2026-09-02T17:08:21Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
-   "company": "Blue Origin",
    "title": "Summer 2027 Software Developer Internship - Graduate",
    "location": "Seattle, WA +3",
    "season": "",
    "sponsorship": "",
    "source": "speedyapply",
    "url": "https://blueorigin.wd5.myworkdayjobs.com/en-US/blueorigin/job/Greater-Seattle-Area/Summer-2027-Software-Developer-Internship---Graduate_R71434",
+   "first_seen": "2026-09-02T17:08:21Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Blue Origin",
+   "title": "Summer 2027 Avionics Software Internship - Undergraduate",
+   "location": "Seattle, WA +3",
+   "season": "",
+   "sponsorship": "",
+   "source": "speedyapply",
+   "url": "https://blueorigin.wd5.myworkdayjobs.com/en-US/blueorigin/job/Greater-Seattle-Area/Summer-2027-Avionics-Software-Internship---Undergraduate_R71424",
    "first_seen": "2026-09-02T17:08:21Z"
   },
   {
@@ -12885,12 +12897,12 @@
    "tier": "B",
    "track": "swe",
    "company": "Capital One",
-   "title": "Intern - Full Stack Software Engineer - Team Integrated Storefront - Summer 2027",
+   "title": "Intern - Full Stack Software Engineer - Team Pickle - Summer 2027",
    "location": "Toronto, Canada",
    "season": "",
    "sponsorship": "",
    "source": "speedyapply_intl",
-   "url": "https://capitalone.wd12.myworkdayjobs.com/en-US/capital_one/job/Toronto-ON/Intern--Full-Stack-Software-Engineer---Team-Integrated-Storefront---Summer-2027_R1007266",
+   "url": "https://capitalone.wd12.myworkdayjobs.com/en-US/capital_one/job/Toronto-ON/Intern--Full-Stack-Software-Engineer---Team-Pickle---Summer-2027_R1007269",
    "first_seen": "2026-12-15T10:00:26Z"
   },
   {
@@ -12904,6 +12916,18 @@
    "source": "speedyapply_intl",
    "url": "https://capitalone.wd12.myworkdayjobs.com/en-US/capital_one/job/Toronto-ON/Intern--Full-Stack-Software-Engineer---Team-Tachyon-One---Summer-2027_R1007273",
    "first_seen": "2026-12-15T10:00:26Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Capital One",
+   "title": "Intern - Backend Software Engineer - Team Customer Acquisitions App Experience - Summer 2027",
+   "location": "Toronto, Canada",
+   "season": "",
+   "sponsorship": "",
+   "source": "speedyapply_intl",
+   "url": "https://capitalone.wd12.myworkdayjobs.com/en-US/capital_one/job/Toronto-ON/Intern--Backend-Software-Engineer---Team-Customer-Acquisitions-App-Experience---Summer-2027_R1007201",
+   "first_seen": "2026-12-16T06:00:28Z"
   },
   {
    "tier": "B",
@@ -12927,18 +12951,6 @@
    "sponsorship": "",
    "source": "speedyapply_intl",
    "url": "https://capitalone.wd12.myworkdayjobs.com/en-US/capital_one/job/Toronto-ON/Intern--Full-Stack-Software-Engineer---Team-Sprout---Summer-2027_R1007268",
-   "first_seen": "2026-12-15T10:00:26Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
-   "company": "Capital One",
-   "title": "Intern - Full Stack Software Engineer - Team Pickle - Summer 2027",
-   "location": "Toronto, Canada",
-   "season": "",
-   "sponsorship": "",
-   "source": "speedyapply_intl",
-   "url": "https://capitalone.wd12.myworkdayjobs.com/en-US/capital_one/job/Toronto-ON/Intern--Full-Stack-Software-Engineer---Team-Pickle---Summer-2027_R1007269",
    "first_seen": "2026-12-15T10:00:26Z"
   },
   {
@@ -13559,10 +13571,10 @@
    "company": "CIBC",
    "title": "2027 Summer Intern - Software Engineering",
    "location": "Chicago, IL",
-   "season": "",
-   "sponsorship": "",
-   "source": "speedyapply",
-   "url": "https://cibc.wd3.myworkdayjobs.com/en-US/campus/job/Chicago-IL/XMLNAME-2027-Summer-Intern---Software-Engineering_2618322",
+   "season": "Summer 2027",
+   "sponsorship": "no-sponsorship",
+   "source": "zshah101",
+   "url": "https://cibc.wd3.myworkdayjobs.com/search/job/Chicago-IL/XMLNAME-2027-Summer-Intern---Software-Engineering_2618322-1",
    "first_seen": "2026-09-05T15:31:30Z"
   },
   {
@@ -13792,18 +13804,6 @@
    "source": "vanshb03",
    "url": "https://go.vansh.nyc/5w",
    "first_seen": "2026-10-25T11:51:52Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
-   "company": "Cisco",
-   "title": "Software Engineer Embedded Systems I - Intern - United States",
-   "location": "San Jose, CA +2",
-   "season": "",
-   "sponsorship": "",
-   "source": "speedyapply",
-   "url": "https://cisco.wd5.myworkdayjobs.com/en-US/cisco_careers/job/San-Jose-California-US/Software-Engineer-Embedded-Systems-I--Intern----United-States_2024641-1",
-   "first_seen": "2026-11-11T19:45:20Z"
   },
   {
    "tier": "B",
@@ -14054,7 +14054,7 @@
    "season": "",
    "sponsorship": "",
    "source": "speedyapply",
-   "url": "https://clearwateranalytics.wd1.myworkdayjobs.com/en-US/clearwater_analytics_careers/job/Office---New-York/Quant-Developer-Intern_R12182",
+   "url": "https://clearwateranalytics.wd1.myworkdayjobs.com/en-US/clearwater_analytics_careers/job/Office---New-York/Quant-Developer-Intern_R12183",
    "first_seen": "2026-09-02T17:08:21Z"
   },
   {
@@ -14397,18 +14397,6 @@
    "tier": "B",
    "track": "swe",
    "company": "Collaborative Robotics",
-   "title": "SWE Intern - Autonomy - Rising Freshmen - Sophomores & Juniors",
-   "location": "Santa Clara, CA",
-   "season": "",
-   "sponsorship": "",
-   "source": "speedyapply",
-   "url": "https://jobs.ashbyhq.com/cobot/bd9e3402-4d7f-48ad-8ce8-febb81364b56",
-   "first_seen": "2026-12-16T21:00:29Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
-   "company": "Collaborative Robotics",
    "title": "SWE Intern - Platform",
    "location": "Santa Clara, CA",
    "season": "",
@@ -14416,6 +14404,18 @@
    "source": "speedyapply",
    "url": "https://jobs.ashbyhq.com/cobot/e51cd317-2fa5-4f58-8bd7-e3cd1e6d1f8a",
    "first_seen": "2026-12-16T06:00:28Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Collaborative Robotics",
+   "title": "SWE Intern - Autonomy - Rising Freshmen - Sophomores & Juniors",
+   "location": "Santa Clara, CA",
+   "season": "",
+   "sponsorship": "",
+   "source": "speedyapply",
+   "url": "https://jobs.ashbyhq.com/cobot/bd9e3402-4d7f-48ad-8ce8-febb81364b56",
+   "first_seen": "2026-12-16T21:00:29Z"
   },
   {
    "tier": "B",
@@ -15011,10 +15011,10 @@
    "company": "Crowe",
    "title": "Data Analytics Developer Intern",
    "location": "Chicago, IL",
-   "season": "",
-   "sponsorship": "",
-   "source": "speedyapply",
-   "url": "https://crowe.wd12.myworkdayjobs.com/en-US/external_careers/job/Chicago-IL-USA/Data-Analytics-Developer-Intern_R-71041",
+   "season": "Fall",
+   "sponsorship": "Does Not Offer Sponsorship",
+   "source": "vanshb03",
+   "url": "https://go.vansh.nyc/7n",
    "first_seen": "2026-08-15T13:05:09Z"
   },
   {
@@ -17492,18 +17492,6 @@
   {
    "tier": "B",
    "track": "swe",
-   "company": "FightCamp",
-   "title": "Developer Productivity Intern - Winter 2027",
-   "location": "San Jose, CA",
-   "season": "",
-   "sponsorship": "",
-   "source": "speedyapply",
-   "url": "https://job-boards.greenhouse.io/figureai/jobs/4724521006",
-   "first_seen": "2026-10-24T08:23:46Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
    "company": "Figma",
    "title": "Software Engineer Intern - Multiple Teams",
    "location": "London, United Kingdom",
@@ -19437,24 +19425,24 @@
    "tier": "B",
    "track": "swe",
    "company": "GPC",
-   "title": "Web Developer Intern",
-   "location": "Birmingham, AL",
-   "season": "",
-   "sponsorship": "",
-   "source": "speedyapply",
-   "url": "https://genpt.wd1.myworkdayjobs.com/en-US/careers/job/Birmingham-AL-USA/Web-Developer-Intern_R26_0000029238",
-   "first_seen": "2026-09-03T17:12:09Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
-   "company": "GPC",
    "title": "Software Engineer - QA Analyst Intern",
    "location": "Birmingham, AL",
    "season": "",
    "sponsorship": "",
    "source": "speedyapply",
    "url": "https://genpt.wd1.myworkdayjobs.com/en-US/careers/job/Birmingham-AL-USA/Software-Engineer---QA-Analyst-Intern_R26_0000029235",
+   "first_seen": "2026-09-03T17:12:09Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "GPC",
+   "title": "Web Developer Intern",
+   "location": "Birmingham, AL",
+   "season": "",
+   "sponsorship": "",
+   "source": "speedyapply",
+   "url": "https://genpt.wd1.myworkdayjobs.com/en-US/careers/job/Birmingham-AL-USA/Web-Developer-Intern_R26_0000029238",
    "first_seen": "2026-09-03T17:12:09Z"
   },
   {
@@ -19473,12 +19461,12 @@
    "tier": "B",
    "track": "swe",
    "company": "GPC",
-   "title": "Cloud SRE Intern",
+   "title": "Customer Software Development Intern",
    "location": "Birmingham, AL",
    "season": "",
    "sponsorship": "",
    "source": "speedyapply",
-   "url": "https://genpt.wd1.myworkdayjobs.com/en-US/careers/job/Birmingham-AL-USA/Cloud-SRE-Intern_R26_0000029134",
+   "url": "https://genpt.wd1.myworkdayjobs.com/en-US/careers/job/Birmingham-AL-USA/Customer-Software-Development-Intern_R26_0000029135",
    "first_seen": "2026-09-02T17:08:21Z"
   },
   {
@@ -20618,7 +20606,7 @@
    "season": "",
    "sponsorship": "",
    "source": "speedyapply",
-   "url": "https://hp.wd5.myworkdayjobs.com/en-US/exteu-ac-careersite/job/San-Francisco-California-United-States-of-America/Software-Product-Security-Intern---HP-IQ_UNI4810-1",
+   "url": "https://hp.wd5.myworkdayjobs.com/en-US/externalcareersite/job/San-Francisco-California-United-States-of-America/Software-Product-Security-Intern---HP-IQ_UNI4810-2",
    "first_seen": "2026-10-29T21:04:34Z"
   },
   {
@@ -22060,6 +22048,18 @@
    "source": "vanshb03",
    "url": "https://go.vansh.nyc/17H",
    "first_seen": "2026-11-01T13:46:06Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Intuitive",
+   "title": "Software Engineering Intern",
+   "location": "Sunnyvale, CA",
+   "season": "",
+   "sponsorship": "",
+   "source": "speedyapply",
+   "url": "https://jobs.smartrecruiters.com/Intuitive/744000167742699-software-engineering-intern?oga=true",
+   "first_seen": "2026-12-18T17:45:23Z"
   },
   {
    "tier": "B",
@@ -26049,24 +26049,24 @@
    "tier": "B",
    "track": "swe",
    "company": "MORSE",
-   "title": "Python Software Engineer Co-op",
-   "location": "Cambridge, MA",
-   "season": "",
-   "sponsorship": "",
-   "source": "speedyapply",
-   "url": "https://job-boards.greenhouse.io/morsecorpcoop/jobs/7968338003",
-   "first_seen": "2026-08-25T13:26:55Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
-   "company": "MORSE",
    "title": "Embedded Software Engineer Graduate Co-op",
    "location": "Cambridge, MA",
    "season": "",
    "sponsorship": "",
    "source": "speedyapply",
    "url": "https://job-boards.greenhouse.io/morsecorpcoop/jobs/7968523003",
+   "first_seen": "2026-08-25T13:26:55Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "MORSE",
+   "title": "Python Software Engineer Co-op",
+   "location": "Cambridge, MA",
+   "season": "",
+   "sponsorship": "",
+   "source": "speedyapply",
+   "url": "https://job-boards.greenhouse.io/morsecorpcoop/jobs/7968338003",
    "first_seen": "2026-08-25T13:26:55Z"
   },
   {
@@ -26192,18 +26192,6 @@
   {
    "tier": "B",
    "track": "swe",
-   "company": "Motorola Solutions",
-   "title": "Software System Technologist Intern - Summer 2027 Internship",
-   "location": "Chicago, IL",
-   "season": "",
-   "sponsorship": "",
-   "source": "speedyapply",
-   "url": "https://motorolasolutions.wd5.myworkdayjobs.com/en-US/careers/job/Chicago-IL/Software-System-Technologist-Intern--Summer-2027-Internship-_R70839",
-   "first_seen": "2026-11-18T20:30:22Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
    "company": "motorola solutions",
    "title": "graduate software engineer",
    "location": "glasgow, scotland, united kingdom",
@@ -26308,18 +26296,6 @@
    "source": "zshah101",
    "url": "https://job-boards.greenhouse.io/muonspace/jobs/5293973007",
    "first_seen": "2026-11-12T23:45:16Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
-   "company": "N1",
-   "title": "Software Engineer Intern (Backend, Rust)",
-   "location": "New York City, NY",
-   "season": "Not stated",
-   "sponsorship": "unknown",
-   "source": "zshah101",
-   "url": "https://jobs.ashbyhq.com/n1/afe7deb5-9cfd-4926-bcb4-058d418592a6",
-   "first_seen": "2026-08-19T20:15:46Z"
   },
   {
    "tier": "B",
@@ -27088,6 +27064,18 @@
    "source": "vanshb03",
    "url": "https://go.vansh.nyc/1y5",
    "first_seen": "2026-11-13T00:00:26Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Northrop Grumman",
+   "title": "2027 S/W Embedded Engineering Intern - Buffalo NY",
+   "location": "Buffalo, NY",
+   "season": "",
+   "sponsorship": "",
+   "source": "speedyapply",
+   "url": "https://ngc.wd1.myworkdayjobs.com/en-US/northrop_grumman_external_site/job/United-States-New-York-Buffalo/XMLNAME-2027-S-W-Embedded-Engineering-Intern---Buffalo-NY_R10264765",
+   "first_seen": "2026-12-18T17:45:23Z"
   },
   {
    "tier": "B",
@@ -29110,7 +29098,7 @@
    "track": "swe",
    "company": "Phoebe",
    "title": "Software Engineering Intern",
-   "location": "New York City, NY",
+   "location": "New York City",
    "season": "Fall 2026",
    "sponsorship": "unknown",
    "source": "zshah101",
@@ -29697,24 +29685,24 @@
    "tier": "B",
    "track": "swe",
    "company": "Priceline",
-   "title": "Software Engineering - Full Stack - Northeastern Co-op",
-   "location": "New York City, NY",
-   "season": "",
-   "sponsorship": "",
-   "source": "speedyapply",
-   "url": "https://priceline.wd1.myworkdayjobs.com/en-US/priceline-collegehiring/job/New-York/Software-Engineering---Full-Stack--Northeastern-Co-op-_R5822",
-   "first_seen": "2026-09-19T16:36:57Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
-   "company": "Priceline",
    "title": "Software Engineering - Web/Javascript - Northeastern Co-op",
    "location": "New York City, NY",
    "season": "",
    "sponsorship": "",
    "source": "speedyapply",
    "url": "https://priceline.wd1.myworkdayjobs.com/en-US/priceline-collegehiring/job/New-York/Software-Engineering---Web-Javascript--Northeastern-Co-op-_R5818",
+   "first_seen": "2026-09-19T16:36:57Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Priceline",
+   "title": "Software Engineering - Full Stack - Northeastern Co-op",
+   "location": "New York City, NY",
+   "season": "",
+   "sponsorship": "",
+   "source": "speedyapply",
+   "url": "https://priceline.wd1.myworkdayjobs.com/en-US/priceline-collegehiring/job/New-York/Software-Engineering---Full-Stack--Northeastern-Co-op-_R5822",
    "first_seen": "2026-09-19T16:36:57Z"
   },
   {
@@ -30088,18 +30076,6 @@
    "source": "simplify",
    "url": "https://qualcomm.eightfold.ai/careers/job/446722247294",
    "first_seen": "2026-11-21T00:15:23Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
-   "company": "Qualcomm",
-   "title": "FY27 Intern - Software - Systems Engineering Team - Data Center Group- 6 months - Cambridge",
-   "location": "Cambridge, United Kingdom",
-   "season": "",
-   "sponsorship": "",
-   "source": "speedyapply_intl",
-   "url": "https://careers.qualcomm.com/careers/job/446722247294",
-   "first_seen": "2026-11-27T21:00:32Z"
   },
   {
    "tier": "B",
@@ -31413,12 +31389,12 @@
    "tier": "B",
    "track": "swe",
    "company": "Rivian",
-   "title": "Software Engineering Intern - Connected Systems - May - December 2027",
+   "title": "Software Engineering Intern - Vehicle Controls - May - December 2027",
    "location": "Vancouver, Canada",
    "season": "",
    "sponsorship": "",
    "source": "speedyapply_intl",
-   "url": "https://jobs.ashbyhq.com/rivianvw.tech/eebfb0d2-b4d7-407b-941e-51f53f5412ec",
+   "url": "https://jobs.ashbyhq.com/rivianvw.tech/a4e49f0a-7e3c-40b1-95a1-28fd907526d0",
    "first_seen": "2026-10-23T18:32:26Z"
   },
   {
@@ -31437,12 +31413,12 @@
    "tier": "B",
    "track": "swe",
    "company": "Rivian",
-   "title": "Software Engineering Intern - Vehicle Controls - May - December 2027",
+   "title": "Software Engineering Intern - Connected Systems - May - December 2027",
    "location": "Vancouver, Canada",
    "season": "",
    "sponsorship": "",
    "source": "speedyapply_intl",
-   "url": "https://jobs.ashbyhq.com/rivianvw.tech/a4e49f0a-7e3c-40b1-95a1-28fd907526d0",
+   "url": "https://jobs.ashbyhq.com/rivianvw.tech/eebfb0d2-b4d7-407b-941e-51f53f5412ec",
    "first_seen": "2026-10-23T18:32:26Z"
   },
   {
@@ -33104,18 +33080,6 @@
   {
    "tier": "B",
    "track": "swe",
-   "company": "Scale AI",
-   "title": "Software Engineering Intern (Summer 2027)",
-   "location": "San Francisco, CA",
-   "season": "Summer 2027",
-   "sponsorship": "unknown",
-   "source": "zshah101",
-   "url": "https://job-boards.greenhouse.io/scaleai/jobs/4730845005",
-   "first_seen": "2026-09-04T19:01:45Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
    "company": "Schonfeld",
    "title": "2027 Cybersecurity Operations Intern",
    "location": "New York, New York, United States",
@@ -34432,18 +34396,6 @@
    "source": "vanshb03",
    "url": "https://go.vansh.nyc/1mf",
    "first_seen": "2026-11-07T19:03:07Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
-   "company": "SRC, Inc",
-   "title": "Engineering Intern",
-   "location": "Syracuse, NY",
-   "season": "Spring 2027",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://jobs.jobvite.com/src-inc/job/oC3GAfwF?nl=1&nl=1&fr=false",
-   "first_seen": "2026-10-26T18:56:03Z"
   },
   {
    "tier": "B",
