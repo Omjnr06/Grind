@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-18T11:15:23Z",
+ "generated_at": "2026-12-18T11:30:31Z",
  "counts": {
   "target": 572,
-  "relevant": 2703
+  "relevant": 2704
  },
  "roles": [
   {
@@ -9754,6 +9754,18 @@
    "track": "swe",
    "company": "Arup",
    "title": "Geospatial Digital Consulting Intern",
+   "location": "New York, NY",
+   "season": "Summer",
+   "sponsorship": "Other",
+   "source": "vanshb03",
+   "url": "https://go.vansh.nyc/24z",
+   "first_seen": "2026-12-18T11:30:31Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Arup",
+   "title": "Geospatial Digital Consulting Intern",
    "location": "NYC",
    "season": "Summer 2027",
    "sponsorship": "Other",
@@ -14781,6 +14793,18 @@
    "tier": "B",
    "track": "swe",
    "company": "Corsair",
+   "title": "HR Data Analytics Intern",
+   "location": "Milpitas, CA",
+   "season": "Summer 2027",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://edix.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/9059",
+   "first_seen": "2026-12-18T10:45:17Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Corsair",
    "title": "Software Engineer Intern: Web Platform",
    "location": "Milpitas, CA",
    "season": "Summer 2027",
@@ -14823,18 +14847,6 @@
    "sponsorship": "Other",
    "source": "simplify",
    "url": "https://edix.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/9047",
-   "first_seen": "2026-12-18T10:45:17Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
-   "company": "Corsair",
-   "title": "HR Data Analytics Intern",
-   "location": "Milpitas, CA",
-   "season": "Summer 2027",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://edix.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/9059",
    "first_seen": "2026-12-18T10:45:17Z"
   },
   {
