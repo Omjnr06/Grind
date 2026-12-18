@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-18T02:00:29Z",
+ "generated_at": "2026-12-18T02:15:23Z",
  "counts": {
   "target": 573,
-  "relevant": 2698
+  "relevant": 2697
  },
  "roles": [
   {
@@ -12676,18 +12676,6 @@
    "source": "simplify",
    "url": "https://campingworld.wd5.myworkdayjobs.com/en-US/Jobs/job/Chicago-IL/BI---AI-Analyst-Intern_26_09294",
    "first_seen": "2026-11-28T02:45:23Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
-   "company": "Camping World",
-   "title": "Junior AI Engineer Intern",
-   "location": "Chicago, IL",
-   "season": "Summer 2027",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://campingworld.wd5.myworkdayjobs.com/en-US/Jobs/job/Chicago-IL/Junior-AI-Engineering-Intern_26_09290",
-   "first_seen": "2026-12-17T17:45:18Z"
   },
   {
    "tier": "B",
