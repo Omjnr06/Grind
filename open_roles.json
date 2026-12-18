@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-18T07:30:23Z",
+ "generated_at": "2026-12-18T07:45:29Z",
  "counts": {
-  "target": 576,
-  "relevant": 2696
+  "target": 575,
+  "relevant": 2695
  },
  "roles": [
   {
@@ -3075,18 +3075,6 @@
    "sponsorship": "Other",
    "source": "simplify",
    "url": "https://www.metacareers.com/jobs/1674394627579563",
-   "first_seen": "2026-10-26T18:56:03Z"
-  },
-  {
-   "tier": "A",
-   "track": "swe",
-   "company": "Meta",
-   "title": "Research Scientist Intern - Robotics",
-   "location": "Redmond, WA",
-   "season": "",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://www.metacareers.com/jobs/2586686598441521",
    "first_seen": "2026-10-26T18:56:03Z"
   },
   {
@@ -29812,18 +29800,6 @@
    "source": "simplify",
    "url": "https://careers.publicisgroupe.com/jobs/182970?icims=1&lang=en-us",
    "first_seen": "2026-11-19T23:45:22Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
-   "company": "Punchcut",
-   "title": "Design Engineer Intern",
-   "location": "SF",
-   "season": "",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://punchcut.bamboohr.com/careers/65/",
-   "first_seen": "2026-11-17T03:15:16Z"
   },
   {
    "tier": "B",
