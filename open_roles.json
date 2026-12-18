@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-18T05:30:36Z",
+ "generated_at": "2026-12-18T05:45:19Z",
  "counts": {
   "target": 576,
-  "relevant": 2698
+  "relevant": 2697
  },
  "roles": [
   {
@@ -23679,18 +23679,6 @@
    "sponsorship": "Other",
    "source": "simplify",
    "url": "https://leonardocompany.wd3.myworkdayjobs.com/LeonardoCareerSite/job/GB---Edinburgh/Industrial-Placement-Test-Software-Engineer_R0034205",
-   "first_seen": "2026-10-26T18:56:03Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
-   "company": "Leonardo",
-   "title": "Analytics Engineer Industrial Placement Intern",
-   "location": "London, UK",
-   "season": "",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://leonardocompany.wd3.myworkdayjobs.com/LeonardoCareerSite/job/GB---London---Whitehall/Industrial-Placement-Analytics-Engineer_R0033595",
    "first_seen": "2026-10-26T18:56:03Z"
   },
   {
