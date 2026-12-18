@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-18T03:15:20Z",
+ "generated_at": "2026-12-18T03:30:25Z",
  "counts": {
   "target": 576,
-  "relevant": 2698
+  "relevant": 2700
  },
  "roles": [
   {
@@ -14764,6 +14764,18 @@
    "source": "simplify",
    "url": "https://corpay.wd103.myworkdayjobs.com/en-US/ext_001/job/Vancouver---Parking/Software-Developer--Co-op-_R05866",
    "first_seen": "2026-10-26T18:56:03Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Corsair",
+   "title": "Data Scientist Intern",
+   "location": "Milpitas, CA",
+   "season": "Summer",
+   "sponsorship": "Other",
+   "source": "vanshb03",
+   "url": "https://go.vansh.nyc/24a",
+   "first_seen": "2026-12-18T03:30:25Z"
   },
   {
    "tier": "B",
@@ -29764,6 +29776,18 @@
    "source": "vanshb03",
    "url": "https://go.vansh.nyc/1ia",
    "first_seen": "2026-11-05T16:51:11Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Prosper Global",
+   "title": "Geospatial Analytics & Mapping Intern",
+   "location": "Remote / United States",
+   "season": "Winter",
+   "sponsorship": "Other",
+   "source": "vanshb03",
+   "url": "https://go.vansh.nyc/249",
+   "first_seen": "2026-12-18T03:30:25Z"
   },
   {
    "tier": "B",
