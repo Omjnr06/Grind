@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-18T06:00:29Z",
+ "generated_at": "2026-12-18T06:15:22Z",
  "counts": {
   "target": 576,
-  "relevant": 2697
+  "relevant": 2696
  },
  "roles": [
   {
@@ -13216,18 +13216,6 @@
    "source": "simplify",
    "url": "https://eicl.fa.em5.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CORP/job/14624",
    "first_seen": "2026-12-15T02:45:18Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
-   "company": "Cartesian Systems",
-   "title": "Research Assistant Micro-Intern - IAP - Alumni Host",
-   "location": "Cambridge, MA",
-   "season": "Winter 2027",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://job-boards.greenhouse.io/cartesiansystems/jobs/4408725009",
-   "first_seen": "2026-10-30T22:43:21Z"
   },
   {
    "tier": "B",
@@ -28857,7 +28845,7 @@
    "tier": "B",
    "track": "swe",
    "company": "Pebl",
-   "title": "ENGINTS1 - DevSecOps Intern",
+   "title": "DevSecOps Intern",
    "location": "Palo Alto, CA",
    "season": "Summer 2027",
    "sponsorship": "unknown",
