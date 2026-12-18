@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-18T13:00:34Z",
+ "generated_at": "2026-12-18T13:15:23Z",
  "counts": {
   "target": 572,
-  "relevant": 2705
+  "relevant": 2704
  },
  "roles": [
   {
@@ -31756,18 +31756,6 @@
    "source": "vanshb03",
    "url": "https://go.vansh.nyc/1uD",
    "first_seen": "2026-11-11T15:15:20Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
-   "company": "Rockwell Automation",
-   "title": "Robotics Integration & Development Co-op",
-   "location": "Waterloo, ON, Canada",
-   "season": "Spring 2027",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://rockwellautomation.wd1.myworkdayjobs.com/External-Rockwell-Automation-Early-Careers/job/Waterloo-Ontario-Canada/Co-op--Robotics-Integration---Development--May---Aug-2027-_R26-9443",
-   "first_seen": "2026-12-11T00:15:17Z"
   },
   {
    "tier": "B",
