@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-18T18:45:40Z",
+ "generated_at": "2026-12-18T19:00:31Z",
  "counts": {
   "target": 572,
-  "relevant": 2696
+  "relevant": 2697
  },
  "roles": [
   {
@@ -33328,6 +33328,18 @@
    "source": "vanshb03",
    "url": "https://go.vansh.nyc/22u",
    "first_seen": "2026-12-16T08:30:23Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Sephora",
+   "title": "Applied AI & Automation Intern",
+   "location": "San Francisco, CA",
+   "season": "Summer",
+   "sponsorship": "Other",
+   "source": "vanshb03",
+   "url": "https://go.vansh.nyc/250",
+   "first_seen": "2026-12-18T19:00:31Z"
   },
   {
    "tier": "B",
