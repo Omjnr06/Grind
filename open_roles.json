@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-18T00:45:22Z",
+ "generated_at": "2026-12-18T01:00:32Z",
  "counts": {
   "target": 579,
-  "relevant": 2702
+  "relevant": 2700
  },
  "roles": [
   {
@@ -14673,18 +14673,6 @@
    "tier": "B",
    "track": "swe",
    "company": "Constellation Brands",
-   "title": "Intern, Full Stack Engineer",
-   "location": "Rochester, New York",
-   "season": "Not stated",
-   "sponsorship": "unknown",
-   "source": "zshah101",
-   "url": "https://cbrands.wd5.myworkdayjobs.com/CBI_External_Careers/job/Rochester-New-York/Intern--Full-Stack-Engineer_R-41600",
-   "first_seen": "2026-11-03T07:55:26Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
-   "company": "Constellation Brands",
    "title": "AI & Automation Engineering Intern",
    "location": "Rochester, NY",
    "season": "Summer",
@@ -14824,6 +14812,18 @@
    "source": "simplify",
    "url": "https://corpay.wd103.myworkdayjobs.com/en-US/ext_001/job/Vancouver---Parking/Software-Developer--Co-op-_R05866",
    "first_seen": "2026-10-26T18:56:03Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Corsair",
+   "title": "Data Scientist Intern",
+   "location": "Milpitas, CA, United States",
+   "season": "Summer 2027",
+   "sponsorship": "unknown",
+   "source": "zshah101",
+   "url": "https://edix.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/9061",
+   "first_seen": "2026-12-18T01:00:32Z"
   },
   {
    "tier": "B",
@@ -27128,30 +27128,6 @@
   {
    "tier": "B",
    "track": "swe",
-   "company": "Northrop Grumman",
-   "title": "Engineering Software and Analysis Intern",
-   "location": "United States-California-Sunnyvale",
-   "season": "Not stated",
-   "sponsorship": "citizens-only",
-   "source": "zshah101",
-   "url": "https://ngc.wd1.myworkdayjobs.com/Northrop_Grumman_External_Site/job/United-States-California-Sunnyvale/Engineering-Software-and-Analysis-Intern_R10258772",
-   "first_seen": "2026-11-03T01:14:25Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
-   "company": "Notion",
-   "title": "Software Engineering Intern, Frontend (Summer 2027)",
-   "location": "New York City, NY +1",
-   "season": "Summer 2027",
-   "sponsorship": "unknown",
-   "source": "zshah101",
-   "url": "https://jobs.ashbyhq.com/notion/43ffba97-b64a-4c6a-ac13-c803253c9413",
-   "first_seen": "2026-11-07T01:52:47Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
    "company": "Notion",
    "title": "Software Engineering Intern, iOS (Summer 2027)",
    "location": "New York, New York",
@@ -27208,6 +27184,18 @@
    "source": "zshah101",
    "url": "https://jobs.ashbyhq.com/notion/3fba1c39-c5cb-47d7-9ad2-1cec4d7e9d0c",
    "first_seen": "2026-08-14T19:54:20Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Notion",
+   "title": "Software Engineering Intern, Full Stack (Summer 2027)",
+   "location": "San Francisco, California",
+   "season": "Summer 2027",
+   "sponsorship": "unknown",
+   "source": "zshah101",
+   "url": "https://jobs.ashbyhq.com/notion/43ffba97-b64a-4c6a-ac13-c803253c9413",
+   "first_seen": "2026-11-07T01:52:47Z"
   },
   {
    "tier": "B",
@@ -29817,6 +29805,18 @@
    "tier": "B",
    "track": "swe",
    "company": "Prophet",
+   "title": "Software Engineer Intern \u2014 AI Foundry & Digital Growth",
+   "location": "New York",
+   "season": "Not stated",
+   "sponsorship": "unknown",
+   "source": "zshah101",
+   "url": "https://job-boards.greenhouse.io/prophet/jobs/4765482005",
+   "first_seen": "2026-12-18T00:15:44Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Prophet",
    "title": "Software Engineer Intern, AI Foundry & Digital Growth",
    "location": "New York, NY",
    "season": "Summer",
@@ -29824,18 +29824,6 @@
    "source": "vanshb03",
    "url": "https://go.vansh.nyc/244",
    "first_seen": "2026-12-18T00:30:20Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
-   "company": "Prophet",
-   "title": "Software Engineer Intern - AI Foundry & Digital Growth",
-   "location": "NYC",
-   "season": "",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://job-boards.greenhouse.io/prophet/jobs/4765482005",
-   "first_seen": "2026-12-18T00:15:44Z"
   },
   {
    "tier": "B",
@@ -34113,18 +34101,6 @@
    "tier": "B",
    "track": "swe",
    "company": "Smartsheet",
-   "title": "Software Engineering Internship - Table Team",
-   "location": "Bellevue, WA, USA",
-   "season": "Summer 2027",
-   "sponsorship": "unknown",
-   "source": "zshah101",
-   "url": "https://job-boards.greenhouse.io/smartsheetjobads/jobs/8443526",
-   "first_seen": "2026-12-08T00:15:17Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
-   "company": "Smartsheet",
    "title": "Software Engineering Internship - vsActual",
    "location": "Bellevue, WA, USA",
    "season": "Summer 2027",
@@ -35733,7 +35709,7 @@
    "tier": "B",
    "track": "swe",
    "company": "TerraPower",
-   "title": "AI Developer Intern - Finance",
+   "title": "AI Analyst Intern",
    "location": "Bellevue, WA",
    "season": "Not stated",
    "sponsorship": "unknown",
