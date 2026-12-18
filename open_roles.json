@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-18T21:15:21Z",
+ "generated_at": "2026-12-18T21:30:26Z",
  "counts": {
   "target": 572,
-  "relevant": 2714
+  "relevant": 2716
  },
  "roles": [
   {
@@ -8308,6 +8308,18 @@
    "source": "vanshb03",
    "url": "https://go.vansh.nyc/gy",
    "first_seen": "2026-10-25T11:51:52Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Ambiq",
+   "title": "MCU Software Security Intern",
+   "location": "Austin, TX",
+   "season": "Summer",
+   "sponsorship": "Does Not Offer Sponsorship",
+   "source": "vanshb03",
+   "url": "https://go.vansh.nyc/25b",
+   "first_seen": "2026-12-18T21:30:26Z"
   },
   {
    "tier": "B",
@@ -32596,6 +32608,18 @@
    "source": "vanshb03",
    "url": "https://go.vansh.nyc/eq",
    "first_seen": "2026-10-25T11:51:52Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Rubrik Job Board",
+   "title": "Software Engineering Intern",
+   "location": "Palo Alto, CA",
+   "season": "Summer",
+   "sponsorship": "Other",
+   "source": "vanshb03",
+   "url": "https://go.vansh.nyc/25c",
+   "first_seen": "2026-12-18T21:30:26Z"
   },
   {
    "tier": "B",
