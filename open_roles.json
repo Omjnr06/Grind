@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-18T17:45:23Z",
+ "generated_at": "2026-12-18T18:00:32Z",
  "counts": {
   "target": 573,
-  "relevant": 2697
+  "relevant": 2695
  },
  "roles": [
   {
@@ -14685,18 +14685,6 @@
    "tier": "B",
    "track": "swe",
    "company": "Corsair",
-   "title": "Site Reliability Engineering Intern",
-   "location": "Milpitas, CA",
-   "season": "Summer",
-   "sponsorship": "Other",
-   "source": "vanshb03",
-   "url": "https://go.vansh.nyc/24s",
-   "first_seen": "2026-12-18T10:30:28Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
-   "company": "Corsair",
    "title": "Software Engineering Intern, eCommerce Platform",
    "location": "Milpitas, CA",
    "season": "Summer",
@@ -14715,30 +14703,6 @@
    "sponsorship": "Other",
    "source": "vanshb03",
    "url": "https://go.vansh.nyc/24u",
-   "first_seen": "2026-12-18T10:30:28Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
-   "company": "Corsair",
-   "title": "Software Engineering Intern",
-   "location": "Milpitas, CA",
-   "season": "Summer",
-   "sponsorship": "Other",
-   "source": "vanshb03",
-   "url": "https://go.vansh.nyc/24v",
-   "first_seen": "2026-12-18T10:30:28Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
-   "company": "Corsair",
-   "title": "Test Automation Engineer Intern",
-   "location": "Milpitas, CA",
-   "season": "Summer",
-   "sponsorship": "Other",
-   "source": "vanshb03",
-   "url": "https://go.vansh.nyc/24w",
    "first_seen": "2026-12-18T10:30:28Z"
   },
   {
@@ -14896,6 +14860,18 @@
    "source": "zshah101",
    "url": "https://edix.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/9069",
    "first_seen": "2026-12-18T10:45:17Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Corsair",
+   "title": "Test Automation Engineer Intern",
+   "location": "San Francisco, CA",
+   "season": "Summer",
+   "sponsorship": "Other",
+   "source": "vanshb03",
+   "url": "https://go.vansh.nyc/24w",
+   "first_seen": "2026-12-18T10:30:28Z"
   },
   {
    "tier": "B",
