@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-18T05:15:22Z",
+ "generated_at": "2026-12-18T05:30:36Z",
  "counts": {
   "target": 576,
   "relevant": 2698
@@ -24563,10 +24563,10 @@
    "company": "Marmon Holdings",
    "title": "Data Science and Business Analytics Intern",
    "location": "Manchester, NH",
-   "season": "",
+   "season": "Summer",
    "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://marmon.wd501.myworkdayjobs.com/Marmon_Internships/job/Manchester-NH/Data-Science-and-Business-Analytics-Intern_JR0000047415",
+   "source": "vanshb03",
+   "url": "https://go.vansh.nyc/24g",
    "first_seen": "2026-12-15T06:15:25Z"
   },
   {
@@ -32373,18 +32373,6 @@
    "tier": "B",
    "track": "swe",
    "company": "RTX",
-   "title": "Networking Research Engineer Intern",
-   "location": "Cambridge, MA",
-   "season": "Summer 2027",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-MA-CAMBRIDGE-BBN06--10--50-Moulton-St--MOULTON-B6/Networking-Research-Engineer---Summer-2027-Intern_01892546",
-   "first_seen": "2026-12-10T23:45:17Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
-   "company": "RTX",
    "title": "Networking and Machine Learning Research Intern",
    "location": "Cambridge, MA",
    "season": "Summer 2027",
@@ -32392,6 +32380,18 @@
    "source": "simplify",
    "url": "https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-MA-CAMBRIDGE-BBN06--10--50-Moulton-St--MOULTON-B6/Networking-and-Machine-Learning-Research-Intern--Onsite-_01892566",
    "first_seen": "2026-12-17T19:45:38Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "RTX",
+   "title": "Networking Research Engineer Intern",
+   "location": "Cambridge, MA",
+   "season": "Summer 2027",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-MA-CAMBRIDGE-BBN06--10--50-Moulton-St--MOULTON-B6/Networking-Research-Engineer---Summer-2027-Intern_01892546",
+   "first_seen": "2026-12-10T23:45:17Z"
   },
   {
    "tier": "B",
