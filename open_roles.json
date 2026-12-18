@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-18T13:30:28Z",
+ "generated_at": "2026-12-18T13:45:20Z",
  "counts": {
   "target": 572,
-  "relevant": 2704
+  "relevant": 2702
  },
  "roles": [
   {
@@ -31689,18 +31689,6 @@
    "tier": "B",
    "track": "swe",
    "company": "Roche",
-   "title": "Computational Science and Informatics Intern - Computational Science and Informatics - Pathology Lab Solution",
-   "location": "Santa Clara, CA",
-   "season": "Summer 2027",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://roche.wd3.myworkdayjobs.com/roche-ext/job/Santa-Clara/XMLNAME-2027-Summer-Intern---Roche-Diagnostic-Solution--RDS---Computational-Science-and-Informatics--CSI----Pathology-Lab-Solution_202611-129666",
-   "first_seen": "2026-12-05T15:15:15Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
-   "company": "Roche",
    "title": "Digital Pathology Intern",
    "location": "Santa Clara, CA",
    "season": "Summer 2027",
@@ -31888,18 +31876,6 @@
    "source": "vanshb03",
    "url": "https://go.vansh.nyc/Xo",
    "first_seen": "2026-10-28T14:12:27Z"
-  },
-  {
-   "tier": "B",
-   "track": "pm",
-   "company": "Royal Bank of Canada",
-   "title": "Creditor Insurance Product Analyst Intern",
-   "location": "Mississauga, ON, Canada",
-   "season": "Summer 2027",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://rbc.wd3.myworkdayjobs.com/ExternalPrivatePostingStudents/job/MISSISSAUGA-Ontario-Canada/XMLNAME-2027-Creditor-Insurance--Summer-Product-Analyst--4-months-_R-0000194819",
-   "first_seen": "2026-12-12T00:45:16Z"
   },
   {
    "tier": "B",
