@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-18T00:15:44Z",
+ "generated_at": "2026-12-18T00:30:20Z",
  "counts": {
   "target": 579,
   "relevant": 2702
@@ -18070,18 +18070,6 @@
    "track": "swe",
    "company": "Garmin",
    "title": "Software Engineer Intern",
-   "location": "Markham, Canada",
-   "season": "Summer",
-   "sponsorship": "Other",
-   "source": "vanshb03",
-   "url": "https://go.vansh.nyc/Lo",
-   "first_seen": "2026-10-26T18:56:03Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
-   "company": "Garmin",
-   "title": "Software Engineer Intern",
    "location": "San Francisco, CA",
    "season": "Summer",
    "sponsorship": "Other",
@@ -29824,6 +29812,18 @@
    "source": "simplify",
    "url": "https://proofpoint.wd5.myworkdayjobs.com/proofpointcareers/job/Draper-UT/Software-Engineer-Intern_R15093",
    "first_seen": "2026-12-08T00:45:17Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Prophet",
+   "title": "Software Engineer Intern, AI Foundry & Digital Growth",
+   "location": "New York, NY",
+   "season": "Summer",
+   "sponsorship": "Other",
+   "source": "vanshb03",
+   "url": "https://go.vansh.nyc/244",
+   "first_seen": "2026-12-18T00:30:20Z"
   },
   {
    "tier": "B",
