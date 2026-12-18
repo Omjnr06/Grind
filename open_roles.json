@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-18T04:00:32Z",
+ "generated_at": "2026-12-18T04:15:22Z",
  "counts": {
   "target": 576,
-  "relevant": 2700
+  "relevant": 2699
  },
  "roles": [
   {
@@ -12184,18 +12184,6 @@
    "source": "simplify",
    "url": "https://wd3.myworkdaysite.com/recruiting/brevanhoward/BH_ExternalCareers/job/New-York/XMLNAME-2027-Summer-Internship-Program---Systematic-Execution-Research--New-York_JR101595",
    "first_seen": "2026-10-26T18:56:03Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
-   "company": "Bridge Neurotech",
-   "title": "Machine Learning Software Engineer Intern",
-   "location": "Redwood City, CA",
-   "season": "",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://jobs.ashbyhq.com/bridgeneurotech/50041fa1-417b-4269-8675-8c8746ed93bf/application?embed=true",
-   "first_seen": "2026-10-28T01:41:27Z"
   },
   {
    "tier": "B",
