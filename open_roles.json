@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-18T01:30:31Z",
+ "generated_at": "2026-12-18T01:45:17Z",
  "counts": {
-  "target": 579,
-  "relevant": 2700
+  "target": 573,
+  "relevant": 2698
  },
  "roles": [
   {
@@ -4711,54 +4711,6 @@
   },
   {
    "tier": "A",
-   "track": "swe",
-   "company": "Tesla",
-   "title": "Software Engineer Intern - AI Tooling",
-   "location": "Palo Alto, CA",
-   "season": "Winter 2027, Spring 2027",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://www.tesla.com/careers/search/job/282291",
-   "first_seen": "2026-10-26T18:56:03Z"
-  },
-  {
-   "tier": "A",
-   "track": "swe",
-   "company": "Tesla",
-   "title": "Software Engineer Intern - Code Hardening & Framework Resilience - Robotaxi",
-   "location": "Palo Alto, CA",
-   "season": "Spring 2027",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://www.tesla.com/careers/search/job/282598",
-   "first_seen": "2026-10-26T18:56:03Z"
-  },
-  {
-   "tier": "A",
-   "track": "swe",
-   "company": "Tesla",
-   "title": "Software Engineer Intern - Autonomy Systems Foundations",
-   "location": "Palo Alto, CA",
-   "season": "Winter 2027, Spring 2027",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://www.tesla.com/careers/search/job/282825",
-   "first_seen": "2026-10-26T18:56:03Z"
-  },
-  {
-   "tier": "A",
-   "track": "swe",
-   "company": "Tesla",
-   "title": "Robotics Physics Modeling Engineer Intern - Model Based Design - Optimus",
-   "location": "Palo Alto, CA",
-   "season": "Spring 2027",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://www.tesla.com/careers/search/job/283128",
-   "first_seen": "2026-10-26T18:56:03Z"
-  },
-  {
-   "tier": "A",
    "track": "pm",
    "company": "Tesla",
    "title": "Commercial Charging Product Management Intern - Energy Engineering",
@@ -4795,18 +4747,6 @@
   },
   {
    "tier": "A",
-   "track": "swe",
-   "company": "Tesla",
-   "title": "Software Engineer Intern - SI Data Infrastructure",
-   "location": "Palo Alto, CA",
-   "season": "Winter 2027, Spring 2027",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://www.tesla.com/careers/search/job/282292",
-   "first_seen": "2026-10-26T18:56:03Z"
-  },
-  {
-   "tier": "A",
    "track": "pm",
    "company": "Tesla",
    "title": "Product Management Intern - Product Management - Megapack Services 3",
@@ -4823,23 +4763,11 @@
    "company": "Tesla",
    "title": "Software Engineer Intern - SI Reinforcement Learning",
    "location": "Palo Alto, CA",
-   "season": "Winter 2027, Spring 2027",
+   "season": "Summer 2027",
    "sponsorship": "Other",
    "source": "simplify",
-   "url": "https://www.tesla.com/careers/search/job/289240",
+   "url": "https://www.tesla.com/careers/search/job/289241",
    "first_seen": "2026-11-07T01:52:47Z"
-  },
-  {
-   "tier": "A",
-   "track": "swe",
-   "company": "Tesla",
-   "title": "Software Engineer Intern - SI Hardware Architecture Simulation",
-   "location": "Palo Alto, CA",
-   "season": "Spring 2027",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://www.tesla.com/careers/search/job/290756",
-   "first_seen": "2026-11-21T00:15:23Z"
   },
   {
    "tier": "A",
@@ -15093,18 +15021,6 @@
    "tier": "B",
    "track": "swe",
    "company": "CVS Health",
-   "title": "Data Engineer Intern",
-   "location": "Hartford, CT / NYC / Woonsocket, RI / Wellesley, MA",
-   "season": "",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://cvshealth.wd1.myworkdayjobs.com/Private_Postings_Intern_Conversion_ONLY/job/NY---New-York/Data-Engineer---UG-Intern-Conversion_R1055224",
-   "first_seen": "2026-12-14T23:45:21Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
-   "company": "CVS Health",
    "title": "Innovation & Technology Internship - Software Engineering: Data & Intelligence Summer 2027 Graduate",
    "location": "New York City, NY",
    "season": "",
@@ -18580,18 +18496,6 @@
    "source": "simplify",
    "url": "https://generalmotors.wd5.myworkdayjobs.com/en-CA/Careers_GM/job/Sunnyvale-California-United-States-of-America/XMLNAME-2027-Summer-Intern--SEAM--Embodied-AI_JR-202622143",
    "first_seen": "2026-10-15T23:50:17Z"
-  },
-  {
-   "tier": "B",
-   "track": "pm",
-   "company": "General Motors",
-   "title": "Product Management Intern - Vehicle Autonomy",
-   "location": "Sunnyvale, CA",
-   "season": "Summer 2027",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://generalmotors.wd5.myworkdayjobs.com/en-CA/Careers_GM/job/Sunnyvale-California-United-States-of-America/XMLNAME-2027-Intern---Product-Management--Vehicle-Autonomy--MS-or-MBA-_JR-202622449",
-   "first_seen": "2026-10-26T18:56:03Z"
   },
   {
    "tier": "B",
