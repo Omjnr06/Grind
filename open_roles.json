@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-18T20:45:21Z",
+ "generated_at": "2026-12-18T20:53:35Z",
  "counts": {
   "target": 572,
-  "relevant": 2713
+  "relevant": 2714
  },
  "roles": [
   {
@@ -23296,6 +23296,18 @@
    "source": "speedyapply",
    "url": "https://jobs.ashbyhq.com/kira/9d275e39-e62b-4ee6-9625-97a3ca6b88fe",
    "first_seen": "2026-11-19T20:30:20Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Kira Learning",
+   "title": "AI Research Engineer Intern",
+   "location": "San Francisco, CA / New York, NY",
+   "season": "Summer",
+   "sponsorship": "Other",
+   "source": "vanshb03",
+   "url": "https://go.vansh.nyc/256",
+   "first_seen": "2026-12-18T20:53:35Z"
   },
   {
    "tier": "B",
