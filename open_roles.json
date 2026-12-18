@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-18T23:45:23Z",
+ "generated_at": "2026-12-18T23:59:40Z",
  "counts": {
-  "target": 577,
-  "relevant": 2711
+  "target": 576,
+  "relevant": 2714
  },
  "roles": [
   {
@@ -6897,18 +6897,6 @@
    "tier": "A",
    "track": "swe",
    "company": "Waymo",
-   "title": "Infrastructure Software Engineer Intern, Simulation",
-   "location": "Mountain View, CA",
-   "season": "Summer",
-   "sponsorship": "Other",
-   "source": "vanshb03",
-   "url": "https://go.vansh.nyc/1W7",
-   "first_seen": "2026-12-09T20:15:19Z"
-  },
-  {
-   "tier": "A",
-   "track": "swe",
-   "company": "Waymo",
    "title": "2027 Summer Intern, BS, SysEng Software Engineer",
    "location": "Mountain View, California, United States; San Francisco, California, United States",
    "season": "Summer 2027",
@@ -12164,6 +12152,18 @@
   {
    "tier": "B",
    "track": "swe",
+   "company": "Braze",
+   "title": "Application Security Intern",
+   "location": "New York, NY",
+   "season": "Summer",
+   "sponsorship": "Other",
+   "source": "vanshb03",
+   "url": "https://go.vansh.nyc/25p",
+   "first_seen": "2026-12-18T23:59:40Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
    "company": "Brevan Howard",
    "title": "Quantitative Analyst Intern",
    "location": "London, UK",
@@ -17236,6 +17236,18 @@
    "source": "vanshb03",
    "url": "https://go.vansh.nyc/25m",
    "first_seen": "2026-12-18T23:00:31Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Eulerity",
+   "title": "Forward Deployed Engineer Intern",
+   "location": "New York, NY",
+   "season": "Winter",
+   "sponsorship": "Other",
+   "source": "vanshb03",
+   "url": "https://go.vansh.nyc/25q",
+   "first_seen": "2026-12-18T23:59:40Z"
   },
   {
    "tier": "B",
@@ -38308,6 +38320,18 @@
    "source": "vanshb03",
    "url": "https://go.vansh.nyc/5k",
    "first_seen": "2026-10-25T11:51:52Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Virtu Financial",
+   "title": "Site Reliability Engineer Intern",
+   "location": "New York, NY",
+   "season": "Summer",
+   "sponsorship": "Other",
+   "source": "vanshb03",
+   "url": "https://go.vansh.nyc/25r",
+   "first_seen": "2026-12-18T23:59:40Z"
   },
   {
    "tier": "B",
