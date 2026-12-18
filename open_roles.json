@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-18T14:00:33Z",
+ "generated_at": "2026-12-18T14:15:23Z",
  "counts": {
   "target": 572,
-  "relevant": 2702
+  "relevant": 2701
  },
  "roles": [
   {
@@ -9700,18 +9700,6 @@
    "source": "simplify",
    "url": "https://ardian.wd103.myworkdayjobs.com/ArdianCareers/job/London/Secondaries---Primaries-Data-Science-Intern---March-2027---London_JR1002355",
    "first_seen": "2026-11-28T01:45:15Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
-   "company": "Aries Global",
-   "title": "Data Intern",
-   "location": "London, UK",
-   "season": "",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://jobs.ashbyhq.com/ariesglobal/669ab0e1-cbbf-49e4-9136-accbff724f54/application?embed=true",
-   "first_seen": "2026-11-03T01:14:25Z"
   },
   {
    "tier": "B",
