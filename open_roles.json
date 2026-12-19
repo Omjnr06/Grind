@@ -1,7 +1,7 @@
 {
- "generated_at": "2026-12-19T09:30:24Z",
+ "generated_at": "2026-12-19T09:45:22Z",
  "counts": {
-  "target": 582,
+  "target": 581,
   "relevant": 2730
  },
  "roles": [
@@ -4096,18 +4096,6 @@
    "source": "speedyapply",
    "url": "https://apply.careers.microsoft.com/careers/job/1970393556983221",
    "first_seen": "2026-09-12T17:06:07Z"
-  },
-  {
-   "tier": "A",
-   "track": "swe",
-   "company": "Microsoft",
-   "title": "Researcher Intern - Coreai",
-   "location": "Redmond, WA / Mountain View, CA",
-   "season": "Summer 2027",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://apply.careers.microsoft.com/careers/job/1970393557027387",
-   "first_seen": "2026-10-26T18:56:03Z"
   },
   {
    "tier": "A",
