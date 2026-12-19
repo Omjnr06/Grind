@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-19T03:00:31Z",
+ "generated_at": "2026-12-19T03:15:22Z",
  "counts": {
   "target": 582,
-  "relevant": 2731
+  "relevant": 2732
  },
  "roles": [
   {
@@ -31160,6 +31160,18 @@
   {
    "tier": "B",
    "track": "swe",
+   "company": "Redwood Research",
+   "title": "Empirical Research Intern",
+   "location": "Berkeley, CA",
+   "season": "",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://jobs.ashbyhq.com/redwoodresearch/15c935f7-bdd3-4a58-aa6d-3686e85f8b24/application?embed=true",
+   "first_seen": "2026-12-19T03:15:22Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
    "company": "Regeneron Pharmaceuticals",
    "title": "Data Analytics Intern, Dashboards & Business Process Automation",
    "location": "Armonk, NY / Warren, NJ / Tarrytown, NY",
@@ -31504,6 +31516,18 @@
    "source": "vanshb03",
    "url": "https://go.vansh.nyc/Y7",
    "first_seen": "2026-10-28T23:30:45Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Revolution Medicines",
+   "title": "R&D Information Operations Intern - Research Informatics",
+   "location": "Redwood City, CA",
+   "season": "Summer 2027",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://www.revmed.com/careers-list/?gh_jid=8238215003",
+   "first_seen": "2026-12-19T03:15:22Z"
   },
   {
    "tier": "B",
@@ -32188,18 +32212,6 @@
    "source": "vanshb03",
    "url": "https://go.vansh.nyc/1uD",
    "first_seen": "2026-11-11T15:15:20Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
-   "company": "Rockwell Automation",
-   "title": "Robotics Research Co-op - Computer Vision",
-   "location": "Waterloo, ON, Canada",
-   "season": "Summer 2027",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://rockwellautomation.wd1.myworkdayjobs.com/External-Rockwell-Automation-Early-Careers/job/Waterloo-Ontario-Canada/Co-op--Robotics-Research---Computer-Vision--Summer-2027-_R26-9111",
-   "first_seen": "2026-12-11T00:15:17Z"
   },
   {
    "tier": "B",
