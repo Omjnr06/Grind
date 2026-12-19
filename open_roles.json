@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-19T07:00:43Z",
+ "generated_at": "2026-12-19T07:15:20Z",
  "counts": {
   "target": 582,
-  "relevant": 2731
+  "relevant": 2730
  },
  "roles": [
   {
@@ -33628,18 +33628,6 @@
    "source": "simplify",
    "url": "https://job-boards.greenhouse.io/scaleai/jobs/4744402005",
    "first_seen": "2026-10-30T00:55:22Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
-   "company": "Schonfeld",
-   "title": "2027 Cybersecurity Operations Intern",
-   "location": "New York, New York, United States",
-   "season": "Summer 2027",
-   "sponsorship": "unknown",
-   "source": "zshah101",
-   "url": "https://job-boards.greenhouse.io/schonfeld/jobs/8171696",
-   "first_seen": "2026-09-04T19:01:45Z"
   },
   {
    "tier": "B",
