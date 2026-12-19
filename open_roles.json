@@ -1,7 +1,7 @@
 {
- "generated_at": "2026-12-19T10:30:26Z",
+ "generated_at": "2026-12-19T10:45:20Z",
  "counts": {
-  "target": 581,
+  "target": 582,
   "relevant": 2731
  },
  "roles": [
@@ -4960,6 +4960,18 @@
    "source": "simplify",
    "url": "https://www.tesla.com/careers/search/job/293427",
    "first_seen": "2026-12-18T23:45:23Z"
+  },
+  {
+   "tier": "A",
+   "track": "swe",
+   "company": "Tesla",
+   "title": "Data Engineer Intern - Fleet Data, Self-Driving",
+   "location": "Palo Alto, CA",
+   "season": "Summer 2027",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://www.tesla.com/careers/search/job/293527",
+   "first_seen": "2026-12-19T10:45:20Z"
   },
   {
    "tier": "A",
@@ -37603,18 +37615,6 @@
   },
   {
    "tier": "B",
-   "track": "pm",
-   "company": "Trane Technologies",
-   "title": "AI Intern - AI Product Management - AI Controls Integration",
-   "location": "Montreal, QC, Canada",
-   "season": "Summer 2027",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://careers.tranetechnologies.com/global/en/job/JR-7608",
-   "first_seen": "2026-12-02T00:45:18Z"
-  },
-  {
-   "tier": "B",
    "track": "swe",
    "company": "TransMarket Group",
    "title": "Junior Data Center/Desktop Engineer Intern",
@@ -39748,6 +39748,18 @@
    "source": "simplify",
    "url": "https://jobs.lever.co/zoox/0f42ac76-3821-4805-8b59-446477d1e1db/apply",
    "first_seen": "2026-11-13T02:45:17Z"
+  },
+  {
+   "tier": "B",
+   "track": "pm",
+   "company": "Zoox",
+   "title": "Process Improvement Intern - Customer Support",
+   "location": "Foster City, CA",
+   "season": "Summer 2027",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://jobs.lever.co/zoox/7ff6f68a-52bd-48ab-87d4-029bcc43fa9f/apply",
+   "first_seen": "2026-12-19T10:45:20Z"
   }
  ]
 }
