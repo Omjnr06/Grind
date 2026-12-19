@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-19T23:00:29Z",
+ "generated_at": "2026-12-19T23:15:22Z",
  "counts": {
   "target": 583,
-  "relevant": 2737
+  "relevant": 2738
  },
  "roles": [
   {
@@ -35968,6 +35968,18 @@
    "source": "speedyapply_intl",
    "url": "https://jobs.ashbyhq.com/telus-digital/63b0654a-9849-4d74-bc3f-94b2ccceb2c2",
    "first_seen": "2026-10-25T18:29:33Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Tencent",
+   "title": "Game Research & Development Intern - Engine Research",
+   "location": "Bellevue, WA",
+   "season": "",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://tencent.wd1.myworkdayjobs.com/Lightspeed/job/US-Washington-Bellevue/Game-Research---Development-Intern--Engine-Research_R107363",
+   "first_seen": "2026-12-19T23:15:22Z"
   },
   {
    "tier": "B",
