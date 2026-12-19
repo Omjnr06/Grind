@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-19T02:30:26Z",
+ "generated_at": "2026-12-19T02:45:23Z",
  "counts": {
-  "target": 583,
-  "relevant": 2733
+  "target": 582,
+  "relevant": 2731
  },
  "roles": [
   {
@@ -916,18 +916,6 @@
    "source": "simplify",
    "url": "https://amazon.jobs/en/jobs/10538066/ml-systems-software-development-engineer-intern-annapurna-labs-2027",
    "first_seen": "2026-10-26T18:56:03Z"
-  },
-  {
-   "tier": "A",
-   "track": "swe",
-   "company": "Amazon",
-   "title": "Robotics Software Development Engineer Intern",
-   "location": "Toronto, ON, Canada",
-   "season": "",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://amazon.jobs/en/jobs/10489593/robotics-software-development-engineer-intern",
-   "first_seen": "2026-12-09T23:45:17Z"
   },
   {
    "tier": "A",
@@ -13984,18 +13972,6 @@
    "source": "vanshb03",
    "url": "https://go.vansh.nyc/cx",
    "first_seen": "2026-10-20T23:14:58Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
-   "company": "Ciena",
-   "title": "AI/ML Layout Engineering Intern",
-   "location": "Ottawa, ON, Canada",
-   "season": "Winter 2027",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://ciena.wd5.myworkdayjobs.com/Careers/job/Ottawa/AI-ML-Layout-Engineering-Intern--Winter-2027-_R032102",
-   "first_seen": "2026-11-12T00:15:18Z"
   },
   {
    "tier": "B",
@@ -37636,18 +37612,6 @@
    "source": "simplify",
    "url": "https://ecnf.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/301987",
    "first_seen": "2026-10-27T01:48:12Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
-   "company": "Trainline",
-   "title": "Engineer Intern",
-   "location": "London, UK",
-   "season": "Summer 2027",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://jobs.ashbyhq.com/trainline/b0174860-8a94-4bd3-a307-373eeab586dd/application?embed=true",
-   "first_seen": "2026-11-18T15:45:20Z"
   },
   {
    "tier": "B",
