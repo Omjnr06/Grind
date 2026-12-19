@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-19T02:15:20Z",
+ "generated_at": "2026-12-19T02:30:26Z",
  "counts": {
   "target": 583,
-  "relevant": 2732
+  "relevant": 2733
  },
  "roles": [
   {
@@ -12346,7 +12346,7 @@
    "track": "swe",
    "company": "Braze",
    "title": "Application Security Intern",
-   "location": "New York, NY",
+   "location": "Toronto, Canada",
    "season": "Summer",
    "sponsorship": "Other",
    "source": "vanshb03",
@@ -17560,6 +17560,18 @@
    "source": "earlycareers_eu",
    "url": "https://www.linkedin.com/jobs/view/4475566165",
    "first_seen": "2026-10-19T13:03:50Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Evolv Technologies",
+   "title": "Front-End Software Engineering Intern",
+   "location": "Sunnyvale, CA",
+   "season": "Summer",
+   "sponsorship": "Other",
+   "source": "vanshb03",
+   "url": "https://go.vansh.nyc/25n",
+   "first_seen": "2026-12-18T23:00:31Z"
   },
   {
    "tier": "B",
