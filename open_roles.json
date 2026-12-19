@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-19T01:30:26Z",
+ "generated_at": "2026-12-19T01:45:20Z",
  "counts": {
-  "target": 584,
-  "relevant": 2738
+  "target": 583,
+  "relevant": 2732
  },
  "roles": [
   {
@@ -4408,18 +4408,6 @@
    "source": "vanshb03",
    "url": "https://go.vansh.nyc/1b2",
    "first_seen": "2026-11-03T01:14:25Z"
-  },
-  {
-   "tier": "A",
-   "track": "swe",
-   "company": "Tesla",
-   "title": "Internship - Fullstack Engineer - Applications Engineering - Winter/Spring 2027",
-   "location": "Fremont, CA",
-   "season": "Winter 2027, Spring 2027",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://www.tesla.com/careers/search/job/280820",
-   "first_seen": "2026-10-26T18:56:03Z"
   },
   {
    "tier": "A",
@@ -23769,18 +23757,6 @@
    "tier": "B",
    "track": "swe",
    "company": "KLA",
-   "title": "Machine Learning Engineer Intern",
-   "location": "Milpitas, CA",
-   "season": "Not stated",
-   "sponsorship": "unknown",
-   "source": "zshah101",
-   "url": "https://kla.wd1.myworkdayjobs.com/Search/job/Milpitas-CA/Product-Development-Engineering-Intern_2641562-1",
-   "first_seen": "2026-11-03T21:15:13Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
-   "company": "KLA",
    "title": "Software Engineer Intern (C++, Linux) \u2013 Summer 2027",
    "location": "Milpitas, CA",
    "season": "Summer 2027",
@@ -31641,18 +31617,6 @@
    "tier": "B",
    "track": "swe",
    "company": "Rippling",
-   "title": "Data Science Intern - Summer 2027",
-   "location": "San Francisco, CA",
-   "season": "Summer 2027",
-   "sponsorship": "unknown",
-   "source": "zshah101",
-   "url": "https://ats.rippling.com/rippling/jobs/f255bf03-9173-4c0a-8a18-7cc43c27ded8",
-   "first_seen": "2026-09-22T19:09:07Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
-   "company": "Rippling",
    "title": "Machine Learning Software Engineer Intern - Summer 2027",
    "location": "San Francisco, CA",
    "season": "Summer 2027",
@@ -34605,30 +34569,6 @@
    "tier": "B",
    "track": "swe",
    "company": "Smartsheet",
-   "title": "Software Engineering Internship - Subscriptions Team",
-   "location": "Bellevue, WA USA",
-   "season": "Summer 2027",
-   "sponsorship": "unknown",
-   "source": "zshah101",
-   "url": "https://job-boards.greenhouse.io/smartsheetur/jobs/8457811",
-   "first_seen": "2026-12-07T23:45:23Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
-   "company": "Smartsheet",
-   "title": "Software Engineering Internship - vsActual",
-   "location": "Bellevue, WA, USA",
-   "season": "Summer 2027",
-   "sponsorship": "unknown",
-   "source": "zshah101",
-   "url": "https://job-boards.greenhouse.io/smartsheetjobads/jobs/8460760",
-   "first_seen": "2026-12-08T02:45:23Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
-   "company": "Smartsheet",
    "title": "Software Engineering Internship - Knowledge Graph Team",
    "location": "Bellevue, WA, USA",
    "season": "Summer 2027",
@@ -37027,18 +36967,6 @@
   },
   {
    "tier": "B",
-   "track": "pm",
-   "company": "Tiffany & Co.",
-   "title": "Product Marketing Intern",
-   "location": "NYC",
-   "season": "",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://eljs.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/64168",
-   "first_seen": "2026-12-12T08:45:17Z"
-  },
-  {
-   "tier": "B",
    "track": "swe",
    "company": "Tiffany & Co.",
    "title": "Global Retail Client Experience Intern",
@@ -38416,18 +38344,6 @@
    "source": "vanshb03",
    "url": "https://go.vansh.nyc/13s",
    "first_seen": "2026-10-29T09:05:59Z"
-  },
-  {
-   "tier": "B",
-   "track": "pm",
-   "company": "USAFacts",
-   "title": "AI Product Intern",
-   "location": "Bellevue, WA",
-   "season": "Not stated",
-   "sponsorship": "unknown",
-   "source": "zshah101",
-   "url": "https://job-boards.greenhouse.io/usafacts/jobs/4478239009",
-   "first_seen": "2026-11-04T01:23:45Z"
   },
   {
    "tier": "B",
