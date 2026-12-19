@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-19T10:00:30Z",
+ "generated_at": "2026-12-19T10:12:52Z",
  "counts": {
   "target": 581,
-  "relevant": 2730
+  "relevant": 2731
  },
  "roles": [
   {
@@ -18616,6 +18616,18 @@
    "source": "simplify",
    "url": "https://gevernova.wd5.myworkdayjobs.com/only_confidential_executive_recruiting/job/Schenectady/Product-Management-Leadership-Program---Summer-Internship_R5061936-2",
    "first_seen": "2026-12-15T19:45:20Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "GE Vernova",
+   "title": "Decarbonization Analyst Intern - Scope 3 Category, SBTi",
+   "location": "Washington, DC / Cambridge, UK",
+   "season": "",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://gevernova.wd5.myworkdayjobs.com/vernova_externalsite/job/Washington-DC/Decarbonization-Analyst-Intern---Scope-3-Category-11---SBTi_R5061206-2",
+   "first_seen": "2026-12-19T10:12:52Z"
   },
   {
    "tier": "B",
