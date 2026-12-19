@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-19T06:30:33Z",
+ "generated_at": "2026-12-19T06:45:21Z",
  "counts": {
   "target": 582,
-  "relevant": 2732
+  "relevant": 2731
  },
  "roles": [
   {
@@ -33592,18 +33592,6 @@
    "source": "speedyapply_intl",
    "url": "https://global-sas.icims.com/jobs/43368/cloud-architecture-intern-%7c-careerstart-internship-program-2027/job",
    "first_seen": "2026-12-01T01:45:24Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
-   "company": "Saviynt",
-   "title": "Research Scientist Intern",
-   "location": "Milpitas, CA",
-   "season": "Summer 2027",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://jobs.lever.co/saviynt/183188c3-c043-4f91-b3f0-30ec4961f4c7/apply",
-   "first_seen": "2026-10-27T07:01:37Z"
   },
   {
    "tier": "B",
