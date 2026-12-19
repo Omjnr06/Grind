@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-19T03:15:22Z",
+ "generated_at": "2026-12-19T03:30:40Z",
  "counts": {
   "target": 582,
   "relevant": 2732
@@ -38613,18 +38613,6 @@
    "tier": "B",
    "track": "swe",
    "company": "Virtu Financial",
-   "title": "Site Reliability Engineer Intern",
-   "location": "New York, NY",
-   "season": "Summer",
-   "sponsorship": "Other",
-   "source": "vanshb03",
-   "url": "https://go.vansh.nyc/25r",
-   "first_seen": "2026-12-18T23:59:40Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
-   "company": "Virtu Financial",
    "title": "2027 Internship - Quantitative Researcher (Undergrad)",
    "location": "New York, NY",
    "season": "Summer 2027",
@@ -38644,6 +38632,18 @@
    "source": "simplify",
    "url": "https://job-boards.greenhouse.io/virtu/jobs/8624424002",
    "first_seen": "2026-10-26T18:56:03Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Virtu Financial",
+   "title": "Site Reliability Engineer Intern",
+   "location": "Redwood City, CA",
+   "season": "Summer",
+   "sponsorship": "Other",
+   "source": "vanshb03",
+   "url": "https://go.vansh.nyc/25r",
+   "first_seen": "2026-12-18T23:59:40Z"
   },
   {
    "tier": "B",
