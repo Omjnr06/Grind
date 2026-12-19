@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-19T17:15:36Z",
+ "generated_at": "2026-12-19T17:30:24Z",
  "counts": {
   "target": 582,
-  "relevant": 2734
+  "relevant": 2735
  },
  "roles": [
   {
@@ -8320,6 +8320,18 @@
    "source": "speedyapply_intl",
    "url": "https://www.amazon.jobs/jobs/10574925/apply",
    "first_seen": "2026-11-11T19:30:23Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Amazon",
+   "title": "Junior Software Development Engineer Intern",
+   "location": "Morrisville, NC",
+   "season": "Summer",
+   "sponsorship": "Other",
+   "source": "vanshb03",
+   "url": "https://go.vansh.nyc/25v",
+   "first_seen": "2026-12-19T00:15:23Z"
   },
   {
    "tier": "B",
