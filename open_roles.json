@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-20T21:15:22Z",
+ "generated_at": "2026-12-20T21:30:24Z",
  "counts": {
   "target": 582,
-  "relevant": 2741
+  "relevant": 2742
  },
  "roles": [
   {
@@ -13936,6 +13936,18 @@
    "source": "vanshb03",
    "url": "https://go.vansh.nyc/26o",
    "first_seen": "2026-12-20T17:30:25Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Chicago Transit Authority",
+   "title": "Transportation Planning Analytics Intern",
+   "location": "Chicago, IL",
+   "season": "Summer",
+   "sponsorship": "Other",
+   "source": "vanshb03",
+   "url": "https://go.vansh.nyc/26r",
+   "first_seen": "2026-12-20T21:30:24Z"
   },
   {
    "tier": "B",
