@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-20T23:31:36Z",
+ "generated_at": "2026-12-20T23:45:21Z",
  "counts": {
   "target": 582,
-  "relevant": 2742
+  "relevant": 2743
  },
  "roles": [
   {
@@ -7156,6 +7156,18 @@
    "source": "simplify",
    "url": "https://jobs.smartrecruiters.com/AbbVie/3743990017292445",
    "first_seen": "2026-12-07T23:45:23Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "AbbVie",
+   "title": "2027 Business Technology Solutions Intern - Data & Software Engineering (Undergraduate)",
+   "location": "North Chicago, IL, United States (Hybrid)",
+   "season": "Summer 2027",
+   "sponsorship": "unknown",
+   "source": "zshah101",
+   "url": "https://jobs.smartrecruiters.com/AbbVie/3743990014697918",
+   "first_seen": "2026-08-20T14:52:09Z"
   },
   {
    "tier": "B",
