@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-20T07:00:39Z",
+ "generated_at": "2026-12-20T07:15:23Z",
  "counts": {
   "target": 582,
-  "relevant": 2737
+  "relevant": 2736
  },
  "roles": [
   {
@@ -38188,18 +38188,6 @@
    "source": "vanshb03",
    "url": "https://go.vansh.nyc/11t",
    "first_seen": "2026-10-31T01:49:57Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
-   "company": "University of Ottawa",
-   "title": "Assistant Intern - Au d\u00e9veloppement d'outils p\u00e9dagogiques interactifs et d'IA",
-   "location": "Ottawa, ON, Canada",
-   "season": "",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://uottawa.wd3.myworkdayjobs.com/uOttawa_External_Career_Site/job/Ottawa-ON/Assistant-e--au-dveloppement-d-outils-pdagogiques-interactifs-et-d-IA_JR41657",
-   "first_seen": "2026-12-12T00:15:18Z"
   },
   {
    "tier": "B",
