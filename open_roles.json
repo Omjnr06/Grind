@@ -1,7 +1,7 @@
 {
- "generated_at": "2026-12-20T05:30:24Z",
+ "generated_at": "2026-12-20T05:45:22Z",
  "counts": {
-  "target": 583,
+  "target": 582,
   "relevant": 2737
  },
  "roles": [
@@ -3568,18 +3568,6 @@
    "source": "simplify",
    "url": "https://apply.careers.microsoft.com/careers/job/1970393557109739",
    "first_seen": "2026-12-02T00:15:25Z"
-  },
-  {
-   "tier": "A",
-   "track": "swe",
-   "company": "Microsoft",
-   "title": "Research Intern - Machine Learning for Biology and Healthcare",
-   "location": "Cambridge, UK",
-   "season": "",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://apply.careers.microsoft.com/careers/job/1970393557075448",
-   "first_seen": "2026-11-19T15:45:18Z"
   },
   {
    "tier": "A",
