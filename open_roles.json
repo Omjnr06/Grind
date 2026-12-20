@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-20T09:15:21Z",
+ "generated_at": "2026-12-20T09:30:27Z",
  "counts": {
   "target": 582,
-  "relevant": 2736
+  "relevant": 2737
  },
  "roles": [
   {
@@ -38140,6 +38140,18 @@
    "source": "simplify",
    "url": "https://fa-eups-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/ULSolutionsCareers/job/10629",
    "first_seen": "2026-10-26T18:56:03Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Unanet",
+   "title": "AI Builder Intern",
+   "location": "Remote / United States",
+   "season": "Summer",
+   "sponsorship": "Other",
+   "source": "vanshb03",
+   "url": "https://go.vansh.nyc/26g",
+   "first_seen": "2026-12-20T09:30:27Z"
   },
   {
    "tier": "B",
