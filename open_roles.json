@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-20T09:30:27Z",
+ "generated_at": "2026-12-20T09:45:34Z",
  "counts": {
   "target": 582,
-  "relevant": 2737
+  "relevant": 2736
  },
  "roles": [
   {
@@ -14128,18 +14128,6 @@
    "source": "vanshb03",
    "url": "https://go.vansh.nyc/5w",
    "first_seen": "2026-10-25T11:51:52Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
-   "company": "Cisco",
-   "title": "Software Engineer Full Stack / Backend 1 Intern",
-   "location": "Research Triangle Park, Durham, NC / Milpitas, CA / SF / San Jose, CA",
-   "season": "Summer 2027",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://cisco.wd5.myworkdayjobs.com/cisco_careers/job/San-Jose-California-US/Software-Engineer-Full-Stack---Backend-I--Intern----United-States_2025924",
-   "first_seen": "2026-10-22T07:49:31Z"
   },
   {
    "tier": "B",
