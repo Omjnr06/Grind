@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-20T14:15:22Z",
+ "generated_at": "2026-12-20T14:37:33Z",
  "counts": {
   "target": 582,
-  "relevant": 2736
+  "relevant": 2737
  },
  "roles": [
   {
@@ -21592,6 +21592,18 @@
    "source": "vanshb03",
    "url": "https://go.vansh.nyc/17t",
    "first_seen": "2026-11-01T13:46:06Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "iA Financial Group",
+   "title": "Investment Data Management and Governance Analyst Student Intern",
+   "location": "Montreal, QC, Canada / Qu\u00e9bec City, QC, Canada",
+   "season": "",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://ia.wd3.myworkdayjobs.com/Professional/job/Quebec-Quebec/tudiant-e--Analyste--Gestion-et-Gouvernance-de-donnes-d-investissement_JR10028509",
+   "first_seen": "2026-12-20T14:37:33Z"
   },
   {
    "tier": "B",
