@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-20T08:00:40Z",
+ "generated_at": "2026-12-20T08:15:21Z",
  "counts": {
   "target": 582,
-  "relevant": 2735
+  "relevant": 2736
  },
  "roles": [
   {
@@ -26068,6 +26068,18 @@
    "source": "vanshb03",
    "url": "https://go.vansh.nyc/1r8",
    "first_seen": "2026-11-10T18:50:36Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Metropolitan Transportation Authority",
+   "title": "Open Data Engineer Intern",
+   "location": "NYC",
+   "season": "Summer 2027",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://jobs.jobvite.com/metropolitantransportationauthority/job/otDdBfwE?nl=1&nl=1&fr=false",
+   "first_seen": "2026-12-15T20:15:18Z"
   },
   {
    "tier": "B",
