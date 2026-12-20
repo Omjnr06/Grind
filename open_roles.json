@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-20T10:30:28Z",
+ "generated_at": "2026-12-20T10:45:21Z",
  "counts": {
   "target": 582,
-  "relevant": 2736
+  "relevant": 2735
  },
  "roles": [
   {
@@ -10066,10 +10066,10 @@
    "track": "swe",
    "company": "Asana",
    "title": "Software Engineer Intern",
-   "location": "Vancouver, Canada",
-   "season": "",
-   "sponsorship": "",
-   "source": "speedyapply_intl",
+   "location": "Vancouver, BC, Canada",
+   "season": "Summer 2027",
+   "sponsorship": "Other",
+   "source": "simplify",
    "url": "https://www.asana.com/jobs/apply/8443370?gh_jid=8443370",
    "first_seen": "2026-12-11T05:45:17Z"
   },
@@ -14128,18 +14128,6 @@
    "source": "vanshb03",
    "url": "https://go.vansh.nyc/5w",
    "first_seen": "2026-10-25T11:51:52Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
-   "company": "Cisco",
-   "title": "Software Engineer Full Stack / Backend 1 Intern",
-   "location": "San Jose, CA",
-   "season": "Summer 2027",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://careers.cisco.com/global/en/job/2025924",
-   "first_seen": "2026-12-19T00:15:23Z"
   },
   {
    "tier": "B",
