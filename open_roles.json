@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-20T05:00:28Z",
+ "generated_at": "2026-12-20T05:15:27Z",
  "counts": {
   "target": 583,
-  "relevant": 2738
+  "relevant": 2737
  },
  "roles": [
   {
@@ -14836,18 +14836,6 @@
    "source": "zshah101",
    "url": "https://apply.workable.com/connectprep/j/1AF4F8C65F/",
    "first_seen": "2026-10-25T21:05:59Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
-   "company": "Constellation Brands",
-   "title": "Intern, AI & Automation Engineering",
-   "location": "Rochester, New York",
-   "season": "Not stated",
-   "sponsorship": "unknown",
-   "source": "zshah101",
-   "url": "https://cbrands.wd5.myworkdayjobs.com/CBI_External_Careers/job/Rochester-New-York/Intern--AI---Automation-Engineering_R-41655",
-   "first_seen": "2026-11-05T01:46:59Z"
   },
   {
    "tier": "B",
