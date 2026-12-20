@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-20T00:30:25Z",
+ "generated_at": "2026-12-20T00:45:22Z",
  "counts": {
   "target": 583,
   "relevant": 2738
@@ -36117,7 +36117,7 @@
    "tier": "B",
    "track": "swe",
    "company": "Tenstorrent",
-   "title": "RISC-5 CPU Intern",
+   "title": "RISC-V CPU Intern",
    "location": "Boston, MA / Austin, TX / Santa Clara, CA / Fort Collins, CO",
    "season": "Winter",
    "sponsorship": "Other",
