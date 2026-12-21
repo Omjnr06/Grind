@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-21T20:00:32Z",
+ "generated_at": "2026-12-21T20:15:44Z",
  "counts": {
   "target": 583,
-  "relevant": 2736
+  "relevant": 2740
  },
  "roles": [
   {
@@ -10173,6 +10173,18 @@
    "tier": "B",
    "track": "swe",
    "company": "ASML",
+   "title": "Algorithm Apps Engineer Intern",
+   "location": "San Jose, CA",
+   "season": "",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://asml.wd3.myworkdayjobs.com/asmlext1/job/San-Jose-CA-USA/Internship-Algoritm-Apps-Engineer_J-00361586",
+   "first_seen": "2026-12-21T20:15:44Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "ASML",
    "title": "Internship - Application Software QA Engineer",
    "location": "San Jose, CA",
    "season": "",
@@ -20323,6 +20335,18 @@
   },
   {
    "tier": "B",
+   "track": "pm",
+   "company": "Henry Ford Health",
+   "title": "Product Operations Intern - Government Products",
+   "location": "Remote in USA / Troy, MI",
+   "season": "Summer 2027",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://jobs.smartrecruiters.com/HenryFordHealth1/3743990017564436",
+   "first_seen": "2026-12-21T20:15:44Z"
+  },
+  {
+   "tier": "B",
    "track": "swe",
    "company": "HERE Technologies",
    "title": "Physical-AI Research Intern",
@@ -23068,6 +23092,18 @@
    "source": "simplify",
    "url": "https://job-boards.greenhouse.io/jomboymedia/jobs/4477954009",
    "first_seen": "2026-11-04T01:23:45Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Jonas Software",
+   "title": "AI Software Engineer Intern",
+   "location": "Markham, ON, Canada",
+   "season": "Winter 2027",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://talentmanagementsolution.wd3.myworkdayjobs.com/JonasSoftwareCanada/job/Canada---Markham---Ontario/AI-Software-Engineering-Intern_R55999-1",
+   "first_seen": "2026-12-21T20:15:44Z"
   },
   {
    "tier": "B",
@@ -32860,6 +32896,18 @@
    "source": "simplify",
    "url": "https://rbc.wd3.myworkdayjobs.com/RBCEARLYTALENT1/job/TORONTO-Ontario-Canada/XMLNAME-2027-Summer---GRM--Quantitative-Risk-Intern--4-Months-_R-0000195404-1",
    "first_seen": "2026-12-21T16:15:23Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Royal Bank of Canada",
+   "title": "Credit Modeling Intern - Credit Modeling & Methodology",
+   "location": "Toronto, ON, Canada",
+   "season": "Summer 2027",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://rbc.wd3.myworkdayjobs.com/RBCEARLYTALENT1/job/TORONTO-Ontario-Canada/XMLNAME-2027-Summer---GRM--Credit-Modeling---Methodology--Intern--4-Months-_R-0000195582-1",
+   "first_seen": "2026-12-21T20:15:44Z"
   },
   {
    "tier": "B",
