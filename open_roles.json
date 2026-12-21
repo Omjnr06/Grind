@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-21T19:30:38Z",
+ "generated_at": "2026-12-21T19:45:22Z",
  "counts": {
   "target": 583,
-  "relevant": 2735
+  "relevant": 2738
  },
  "roles": [
   {
@@ -7780,6 +7780,18 @@
    "source": "zshah101",
    "url": "https://job-boards.greenhouse.io/aidashinc/jobs/4436057009",
    "first_seen": "2026-10-16T16:49:19Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Airbnb",
+   "title": "Data Science Intern - Guest & Host",
+   "location": "SF",
+   "season": "Summer 2027",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://careers.airbnb.com/positions/8506861?gh_jid=8506861",
+   "first_seen": "2026-12-21T19:45:22Z"
   },
   {
    "tier": "B",
@@ -18916,6 +18928,42 @@
    "source": "simplify",
    "url": "https://roche.wd3.myworkdayjobs.com/ROG-A2O-GENE/job/South-San-Francisco/XMLNAME-2027-Summer-Intern---Data-and-Digital-Catalysts_202612-132043",
    "first_seen": "2026-12-17T00:15:17Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Genentech",
+   "title": "AI for Drug Discovery Intern - Small Molecule Team",
+   "location": "South SF",
+   "season": "Summer 2027",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://roche.wd3.myworkdayjobs.com/ROG-A2O-GENE/job/South-San-Francisco/XMLNAME-2027-Summer-Intern---Roche-Genentech-AI-for-Drug-Discovery--Small-Molecule-Team_202612-132649-1",
+   "first_seen": "2026-12-21T19:45:22Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Genentech",
+   "title": "AI Foundational Research Intern - Multiple Teams",
+   "location": "South SF",
+   "season": "Summer 2027",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://roche.wd3.myworkdayjobs.com/ROG-A2O-GENE/job/South-San-Francisco/XMLNAME-2027-Summer-Intern---AI-Foundational-Research--AIBT--DELTA-_202612-132642-1",
+   "first_seen": "2026-12-21T19:45:22Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Genentech",
+   "title": "Summer Intern - Structure & Simulation, AIDD",
+   "location": "South SF",
+   "season": "Summer 2027",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://roche.wd3.myworkdayjobs.com/ROG-A2O-GENE/job/South-San-Francisco/XMLNAME-2027-Summer-Intern---Structure---Simulation--AIDD-_202612-131333",
+   "first_seen": "2026-12-21T19:45:22Z"
   },
   {
    "tier": "B",
@@ -36616,18 +36664,6 @@
    "source": "simplify",
    "url": "https://job-boards.greenhouse.io/thealleninstitute/jobs/8404052",
    "first_seen": "2026-11-21T00:15:23Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
-   "company": "The American Housing Corporation",
-   "title": "Software Engineering Intern",
-   "location": "Austin, TX",
-   "season": "Summer 2027",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://jobs.ashbyhq.com/american-housing/b74655eb-0ac4-4603-8fbc-557b14247c9b/application?embed=true",
-   "first_seen": "2026-12-08T23:45:16Z"
   },
   {
    "tier": "B",
