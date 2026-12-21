@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-21T10:30:38Z",
+ "generated_at": "2026-12-21T10:45:23Z",
  "counts": {
   "target": 582,
-  "relevant": 2737
+  "relevant": 2739
  },
  "roles": [
   {
@@ -23373,6 +23373,18 @@
    "tier": "B",
    "track": "swe",
    "company": "JPMorganChase",
+   "title": "2027 AI Research Associate Program - Internship",
+   "location": "New York, NY, United States",
+   "season": "Summer 2027",
+   "sponsorship": "unknown",
+   "source": "zshah101",
+   "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/210800354",
+   "first_seen": "2026-10-14T18:13:19Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "JPMorganChase",
    "title": "2027 Quantitative Research - Risk and Treasury - Summer Internship - Associate - United States",
    "location": "New York, NY, United States; Plano, TX, United States; Chicago, IL, United States",
    "season": "Summer 2027",
@@ -31144,6 +31156,18 @@
    "source": "simplify",
    "url": "https://job-boards.greenhouse.io/quberesearchandtechnologies/jobs/8926633002",
    "first_seen": "2026-11-02T18:36:52Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Qube Research & Technologies",
+   "title": "Data Engineering Intern",
+   "location": "London, UK / Paris, France",
+   "season": "",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://job-boards.greenhouse.io/quberesearchandtechnologies/jobs/8623972002",
+   "first_seen": "2026-10-29T16:03:48Z"
   },
   {
    "tier": "B",
