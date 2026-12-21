@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-21T18:00:29Z",
+ "generated_at": "2026-12-21T18:15:23Z",
  "counts": {
   "target": 583,
-  "relevant": 2742
+  "relevant": 2741
  },
  "roles": [
   {
@@ -21279,18 +21279,6 @@
    "sponsorship": "Other",
    "source": "simplify",
    "url": "https://huaweicanada.recruitee.com/o/co-op-engineer-ai-software-engineering",
-   "first_seen": "2026-11-13T03:15:16Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
-   "company": "Huawei",
-   "title": "Researcher Intern - Multimodal AI & Interaction",
-   "location": "Markham, ON, Canada",
-   "season": "",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://huaweicanada.recruitee.com/o/intern-researcher-multimodal-ai-interaction",
    "first_seen": "2026-11-13T03:15:16Z"
   },
   {
