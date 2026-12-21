@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-21T02:45:21Z",
+ "generated_at": "2026-12-21T03:00:47Z",
  "counts": {
   "target": 582,
-  "relevant": 2744
+  "relevant": 2743
  },
  "roles": [
   {
@@ -23416,18 +23416,6 @@
    "source": "vanshb03",
    "url": "https://go.vansh.nyc/3t",
    "first_seen": "2026-10-25T11:51:52Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
-   "company": "Jump Trading",
-   "title": "Campus Quantitative Trader (Intern)",
-   "location": "Chicago; New York",
-   "season": "Not stated",
-   "sponsorship": "unknown",
-   "source": "zshah101",
-   "url": "https://www.jumptrading.com/hr/job?gh_jid=7848371",
-   "first_seen": "2026-07-17T02:04:04Z"
   },
   {
    "tier": "B",
