@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-21T06:00:28Z",
+ "generated_at": "2026-12-21T06:15:27Z",
  "counts": {
   "target": 582,
   "relevant": 2743
@@ -32889,18 +32889,6 @@
    "tier": "B",
    "track": "swe",
    "company": "Royal Bank of Canada",
-   "title": "Wealth Management Data Analyst Intern",
-   "location": "Toronto, ON, Canada / Vancouver, BC, Canada",
-   "season": "Summer 2027",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://rbc.wd3.myworkdayjobs.com/ExternalPrivatePostingStudents/job/TORONTO-Ontario-Canada/XMLNAME-2027-Wealth-Management-Summer-Data-Analyst--4-16-months-_R-0000194759",
-   "first_seen": "2026-12-11T00:45:19Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
-   "company": "Royal Bank of Canada",
    "title": "Machine Learning Software Engineer Co-op - Machine Learning Software Engineer",
    "location": "Toronto, ON, Canada / Vancouver, BC, Canada",
    "season": "Summer 2027",
@@ -32908,6 +32896,18 @@
    "source": "simplify",
    "url": "https://rbc.wd3.myworkdayjobs.com/rbcglobal1/job/TORONTO-Ontario-Canada/XMLNAME-2027-Summer-Student-Opportunities-RBC-Borealis---Machine-Learning-Software-Engineer--4-8-Months_R-0000194837-1",
    "first_seen": "2026-12-14T08:15:19Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Royal Bank of Canada",
+   "title": "Wealth Management Data Analyst Intern",
+   "location": "Toronto, ON, Canada / Vancouver, BC, Canada",
+   "season": "Summer 2027",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://rbc.wd3.myworkdayjobs.com/RBCEARLYTALENT1/job/TORONTO-Ontario-Canada/XMLNAME-2027-Wealth-Management-Summer-Data-Analyst--4-16-months-_R-0000194759-2",
+   "first_seen": "2026-12-11T00:45:19Z"
   },
   {
    "tier": "B",
