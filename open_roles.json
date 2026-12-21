@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-21T18:45:23Z",
+ "generated_at": "2026-12-21T19:00:32Z",
  "counts": {
   "target": 583,
-  "relevant": 2739
+  "relevant": 2738
  },
  "roles": [
   {
@@ -34636,18 +34636,6 @@
    "source": "vanshb03",
    "url": "https://go.vansh.nyc/1u",
    "first_seen": "2026-10-25T11:51:52Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
-   "company": "Smartsheet",
-   "title": "Software Engineering Intern, Knowledge Graph",
-   "location": "Bellevue, WA",
-   "season": "Summer",
-   "sponsorship": "Other",
-   "source": "vanshb03",
-   "url": "https://go.vansh.nyc/1V5",
-   "first_seen": "2026-12-08T19:45:19Z"
   },
   {
    "tier": "B",
