@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-21T15:30:46Z",
+ "generated_at": "2026-12-21T15:45:21Z",
  "counts": {
-  "target": 582,
-  "relevant": 2738
+  "target": 583,
+  "relevant": 2739
  },
  "roles": [
   {
@@ -3652,6 +3652,18 @@
    "source": "simplify",
    "url": "https://apply.careers.microsoft.com/careers/job/1970393557139610",
    "first_seen": "2026-12-17T17:45:18Z"
+  },
+  {
+   "tier": "A",
+   "track": "swe",
+   "company": "Microsoft",
+   "title": "Applied Scientist Intern - Multi-Person Tracking",
+   "location": "Cambridge, UK",
+   "season": "",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://apply.careers.microsoft.com/careers/job/1970393557140133",
+   "first_seen": "2026-12-21T15:45:21Z"
   },
   {
    "tier": "A",
@@ -24477,18 +24489,6 @@
    "tier": "B",
    "track": "swe",
    "company": "Lila Sciences",
-   "title": "Bayesian Methods Co-op",
-   "location": "Cambridge, MA / SF",
-   "season": "",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://job-boards.greenhouse.io/lilasciences/jobs/4469148009",
-   "first_seen": "2026-10-30T18:50:46Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
-   "company": "Lila Sciences",
    "title": "Co-op, Software, Applied AI Platform Engineer",
    "location": "San Francisco, CA USA",
    "season": "Not stated",
@@ -25204,6 +25204,18 @@
    "source": "simplify",
    "url": "https://mmc.wd1.myworkdayjobs.com/en-US/MMC/job/New-York---1166/Summer-Intern--Master-s-Finance-Innovation---Technology--FIT---New-York--2027_R_369586",
    "first_seen": "2026-10-26T18:56:03Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Marsh",
+   "title": "Government Health Consulting Financial Intern",
+   "location": "Seattle, WA / Phoenix, AZ / Minneapolis, MN",
+   "season": "Summer 2027",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://mmc.wd1.myworkdayjobs.com/mmc/job/Minneapolis---South-Seventh/Government-Health-Consulting-Financial-Summer-Intern---College-Program-2027_R_362071",
+   "first_seen": "2026-12-21T15:45:21Z"
   },
   {
    "tier": "B",
@@ -32488,6 +32500,18 @@
    "source": "simplify",
    "url": "https://rbc.wd3.myworkdayjobs.com/RBCEARLYTALENT1/job/TORONTO-Ontario-Canada/Summer-2027--PCO-National-Office---Technical-Operations_R-0000190455-2",
    "first_seen": "2026-12-14T08:15:19Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Royal Bank of Canada",
+   "title": "Capital Markets AidenEdge Program Winter Analyst Intern",
+   "location": "NYC",
+   "season": "Winter 2027",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://rbc.wd3.myworkdayjobs.com/ExternalPrivatePostingStudents/job/BROOKFIELD-PLACE-FKA-3-WORLD-FINANCIAL-CENTER-200-VESEY-STREETNEW-YORK/XMLNAME-2027-Capital-Markets--AidenEdge-Program-Winter-Analyst--4-Months-_R-0000186586-1",
+   "first_seen": "2026-12-21T15:45:21Z"
   },
   {
    "tier": "B",
