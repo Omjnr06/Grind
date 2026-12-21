@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-21T14:00:30Z",
+ "generated_at": "2026-12-21T14:15:22Z",
  "counts": {
   "target": 582,
-  "relevant": 2738
+  "relevant": 2737
  },
  "roles": [
   {
@@ -32968,18 +32968,6 @@
    "source": "vanshb03",
    "url": "https://go.vansh.nyc/d4",
    "first_seen": "2026-10-25T11:51:52Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
-   "company": "RTX",
-   "title": "Software Engineer Co-op",
-   "location": "Remote in USA / Richardson, TX",
-   "season": "",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-CO-AURORA-S77--16470-E-Hughes-Dr--BLDG-S77/Part-Time-Software-Engineer-Co-op-Remote-_01883451",
-   "first_seen": "2026-10-22T21:30:42Z"
   },
   {
    "tier": "B",
