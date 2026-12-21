@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-21T11:30:29Z",
+ "generated_at": "2026-12-21T11:45:22Z",
  "counts": {
   "target": 582,
-  "relevant": 2739
+  "relevant": 2740
  },
  "roles": [
   {
@@ -34996,6 +34996,18 @@
    "source": "simplify",
    "url": "https://boards.greenhouse.io/spacex/jobs/8621756002",
    "first_seen": "2026-08-05T14:43:11Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "SPAICE Technology",
+   "title": "Computer Vision Intern",
+   "location": "London, UK",
+   "season": "Summer 2027",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://jobs.ashbyhq.com/spaice-tech/e3f67cc8-c383-478a-89dc-bd535605cd9b/application?embed=true",
+   "first_seen": "2026-12-21T11:45:22Z"
   },
   {
    "tier": "B",
