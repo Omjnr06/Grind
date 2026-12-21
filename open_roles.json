@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-21T23:30:30Z",
+ "generated_at": "2026-12-21T23:45:21Z",
  "counts": {
   "target": 583,
-  "relevant": 2740
+  "relevant": 2741
  },
  "roles": [
   {
@@ -10688,6 +10688,18 @@
   {
    "tier": "B",
    "track": "swe",
+   "company": "Axon",
+   "title": "2027 US Software Engineering Internship",
+   "location": "Seattle, Washington, United States",
+   "season": "Summer 2027",
+   "sponsorship": "unknown",
+   "source": "zshah101",
+   "url": "https://job-boards.greenhouse.io/axontalentcommunity/jobs/7837133003",
+   "first_seen": "2026-08-07T23:02:00Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
    "company": "AXQ Capital",
    "title": "Quantitative Research Intern (Summer 2027)",
    "location": "New York",
@@ -11536,18 +11548,6 @@
    "source": "zshah101",
    "url": "https://jobs.smartrecruiters.com/Bertelsmann-Jobs/744000157546634",
    "first_seen": "2026-10-23T21:39:35Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
-   "company": "Biogen",
-   "title": "Real World Data Analytics Intern",
-   "location": "Remote in USA",
-   "season": "Summer 2027",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://biibhr.wd3.myworkdayjobs.com/external/job/Remote-USA/Intern--Real-World-Data-Analytics_REQ24750",
-   "first_seen": "2026-12-18T19:45:23Z"
   },
   {
    "tier": "B",
@@ -15664,18 +15664,6 @@
    "source": "speedyapply_intl",
    "url": "https://apply.workable.com/datavisor-jobs/j/2FB6A93BF6/",
    "first_seen": "2026-11-05T22:27:01Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
-   "company": "Davidson Kempner",
-   "title": "Quantitative Investment Research Intern",
-   "location": "London, UK",
-   "season": "Winter 2027",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://job-boards.greenhouse.io/5364856uhdfnvbkldfnbhrpkdfgbdvtyhro/jobs/8926928002",
-   "first_seen": "2026-11-25T03:15:25Z"
   },
   {
    "tier": "B",
@@ -32901,6 +32889,18 @@
    "tier": "B",
    "track": "swe",
    "company": "Royal Bank of Canada",
+   "title": "GenAI Engineer Co-op",
+   "location": "Toronto, ON, Canada",
+   "season": "Summer 2027",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://rbc.wd3.myworkdayjobs.com/RBCEARLYTALENT1/job/TORONTO-Ontario-Canada/XMLNAME-2027-CAE--Summer-GenAI-Engineer-Co-op--4-months-_R-0000195701",
+   "first_seen": "2026-12-21T23:45:21Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Royal Bank of Canada",
    "title": "Data Specialist Intern",
    "location": "Toronto, ON, Canada / Halifax Regional Municipality, NS, Canada",
    "season": "Summer 2027",
@@ -35572,6 +35572,18 @@
    "source": "simplify",
    "url": "https://synopsys.avature.net/careers/JobDetail/20028",
    "first_seen": "2026-12-16T19:45:18Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Synopsys",
+   "title": "AI for Power and Ground Design Intern",
+   "location": "Sunnyvale, CA",
+   "season": "Summer 2027",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://synopsys.avature.net/careers/JobDetail/20154",
+   "first_seen": "2026-12-21T23:45:21Z"
   },
   {
    "tier": "B",
