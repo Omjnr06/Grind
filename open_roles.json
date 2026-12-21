@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-21T22:00:30Z",
+ "generated_at": "2026-12-21T22:15:45Z",
  "counts": {
   "target": 583,
-  "relevant": 2742
+  "relevant": 2741
  },
  "roles": [
   {
@@ -36256,18 +36256,6 @@
    "source": "vanshb03",
    "url": "https://go.vansh.nyc/1lv",
    "first_seen": "2026-08-07T13:47:34Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
-   "company": "Terranova",
-   "title": "AI Intern",
-   "location": "Berkeley, CA",
-   "season": "",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://jobs.ashbyhq.com/terranova/b6ce03c4-07b6-45e1-94e9-24b3ec17d942/application?embed=true",
-   "first_seen": "2026-11-17T10:15:22Z"
   },
   {
    "tier": "B",
