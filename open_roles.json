@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-21T18:30:26Z",
+ "generated_at": "2026-12-21T18:45:23Z",
  "counts": {
   "target": 583,
-  "relevant": 2741
+  "relevant": 2739
  },
  "roles": [
   {
@@ -9124,18 +9124,6 @@
    "source": "vanshb03",
    "url": "https://go.vansh.nyc/g5",
    "first_seen": "2026-10-25T11:51:52Z"
-  },
-  {
-   "tier": "B",
-   "track": "pm",
-   "company": "Angel Host",
-   "title": "AI Product Engineer Intern Co-op",
-   "location": "Montreal, QC, Canada",
-   "season": "Winter 2026, Winter 2027",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://angelhost.bamboohr.com/careers/123/",
-   "first_seen": "2026-11-17T07:45:18Z"
   },
   {
    "tier": "B",
@@ -24212,18 +24200,6 @@
   {
    "tier": "B",
    "track": "swe",
-   "company": "Lazard",
-   "title": "Data Governance Intern",
-   "location": "NYC",
-   "season": "Summer 2027",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://icbpjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/LazardProfessionalCareers/job/6894",
-   "first_seen": "2026-12-05T00:15:17Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
    "company": "Learfield",
    "title": "Partner Intelligence Intern",
    "location": "New York, NY",
@@ -33098,7 +33074,7 @@
    "season": "Summer 2027",
    "sponsorship": "Other",
    "source": "simplify",
-   "url": "https://ryan.wd1.myworkdayjobs.com/RyanCareers/job/North-York/Summer-2027-Intern--Software-Engineering_R0020807-1",
+   "url": "https://ryan.wd1.myworkdayjobs.com/RyanCareers/job/Summer-2027-Intern--Software-Engineering_R0020806-1",
    "first_seen": "2026-11-06T17:01:11Z"
   },
   {
