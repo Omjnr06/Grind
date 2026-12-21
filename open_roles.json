@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-21T07:00:31Z",
+ "generated_at": "2026-12-21T07:15:22Z",
  "counts": {
   "target": 582,
-  "relevant": 2742
+  "relevant": 2741
  },
  "roles": [
   {
@@ -33172,18 +33172,6 @@
    "source": "vanshb03",
    "url": "https://go.vansh.nyc/209",
    "first_seen": "2026-12-14T22:15:20Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
-   "company": "Salesforce",
-   "title": "AI Builder Intern",
-   "location": "NYC",
-   "season": "Summer 2027",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/New-York---New-York/Summer-2027-Intern---AI-Builder_JR372300-1",
-   "first_seen": "2026-12-14T23:45:21Z"
   },
   {
    "tier": "B",
