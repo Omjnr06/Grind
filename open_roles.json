@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-21T19:45:22Z",
+ "generated_at": "2026-12-21T20:00:32Z",
  "counts": {
   "target": 583,
-  "relevant": 2738
+  "relevant": 2736
  },
  "roles": [
   {
@@ -7580,18 +7580,6 @@
   {
    "tier": "B",
    "track": "swe",
-   "company": "Aerotech",
-   "title": "Electrical/Computer Engineering Co-op",
-   "location": "Markham, Canada",
-   "season": "Summer",
-   "sponsorship": "Other",
-   "source": "vanshb03",
-   "url": "https://go.vansh.nyc/Lr",
-   "first_seen": "2026-10-26T18:56:03Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
    "company": "AeroVironment",
    "title": "Software Engineering Intern",
    "location": "Montreal, QC, Canada",
@@ -13911,18 +13899,6 @@
    "sponsorship": "Other",
    "source": "vanshb03",
    "url": "https://go.vansh.nyc/26m",
-   "first_seen": "2026-12-20T17:30:25Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
-   "company": "Chicago Transit Authority",
-   "title": "Safety Data Analyst Intern",
-   "location": "Chicago, IL",
-   "season": "Summer",
-   "sponsorship": "Other",
-   "source": "vanshb03",
-   "url": "https://go.vansh.nyc/26n",
    "first_seen": "2026-12-20T17:30:25Z"
   },
   {
