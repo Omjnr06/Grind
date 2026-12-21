@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-21T19:15:23Z",
+ "generated_at": "2026-12-21T19:25:45Z",
  "counts": {
   "target": 583,
-  "relevant": 2736
+  "relevant": 2735
  },
  "roles": [
   {
@@ -13888,18 +13888,6 @@
    "source": "zshah101",
    "url": "https://job-boards.greenhouse.io/ctccampusboard/jobs/4708230005",
    "first_seen": "2026-07-20T18:18:50Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
-   "company": "Chicago Transit Authority",
-   "title": "Transit Data Analyst Intern",
-   "location": "Chicago, IL",
-   "season": "Summer",
-   "sponsorship": "Other",
-   "source": "vanshb03",
-   "url": "https://go.vansh.nyc/26l",
-   "first_seen": "2026-12-20T17:30:25Z"
   },
   {
    "tier": "B",
