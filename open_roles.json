@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-21T15:00:31Z",
+ "generated_at": "2026-12-21T15:15:38Z",
  "counts": {
   "target": 582,
-  "relevant": 2737
+  "relevant": 2738
  },
  "roles": [
   {
@@ -26728,6 +26728,18 @@
    "source": "simplify",
    "url": "https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Glasgow-UK-ZUK118/Intern-C--Developer_R70541",
    "first_seen": "2026-12-18T20:15:36Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Motorola Solutions",
+   "title": "Front End Software Engineer Intern",
+   "location": "Glasgow, UK",
+   "season": "Summer 2027",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Glasgow-UK-ZUK118/Intern-Front-End-Software-Engineer_R70544",
+   "first_seen": "2026-12-21T15:15:38Z"
   },
   {
    "tier": "B",
