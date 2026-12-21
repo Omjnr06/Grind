@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-21T16:00:29Z",
+ "generated_at": "2026-12-21T16:15:23Z",
  "counts": {
   "target": 583,
-  "relevant": 2739
+  "relevant": 2742
  },
  "roles": [
   {
@@ -27080,6 +27080,18 @@
   {
    "tier": "B",
    "track": "swe",
+   "company": "NCR Voyix",
+   "title": "Software Engineer Intern",
+   "location": "Bath, UK",
+   "season": "Summer 2027",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://ncr.wd1.myworkdayjobs.com/ext_non_us/job/BATH-GBR/Software-Engineer-Intern-_R0159242",
+   "first_seen": "2026-12-21T16:15:23Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
    "company": "Nebo",
    "title": "Full Stack Engineering Intern",
    "location": "Bellevue, WA",
@@ -28888,6 +28900,18 @@
    "source": "simplify",
    "url": "https://jobs.smartrecruiters.com/PAConsulting/744000159817990",
    "first_seen": "2026-11-05T16:51:11Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Paccar",
+   "title": "Pricing & Sales Analytics Intern",
+   "location": "Bellevue, WA",
+   "season": "Summer 2027",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://jobs.paccar.com/job/Bellevue-Pricing-&-Sales-Analytics-Intern-Summer-2027-WA-98004/1468318033/?ats=successfactors",
+   "first_seen": "2026-12-21T16:15:23Z"
   },
   {
    "tier": "B",
@@ -32872,6 +32896,18 @@
    "source": "simplify",
    "url": "https://rbc.wd3.myworkdayjobs.com/RBCEARLYTALENT1/job/TORONTO-Ontario-Canada/XMLNAME-2027-CFO--Summer-AI---Data-Scientist-Intern--12-Months-_R-0000194718",
    "first_seen": "2026-12-18T00:15:44Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Royal Bank of Canada",
+   "title": "Quantitative Risk Intern - Group Risk Management",
+   "location": "Toronto, ON, Canada",
+   "season": "Summer 2027",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://rbc.wd3.myworkdayjobs.com/rbcglobal1/job/TORONTO-Ontario-Canada/XMLNAME-2027-Summer---GRM--Quantitative-Risk-Intern--4-Months-_R-0000195404",
+   "first_seen": "2026-12-21T16:15:23Z"
   },
   {
    "tier": "B",
