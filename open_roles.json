@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-22T00:00:35Z",
+ "generated_at": "2026-12-22T00:15:22Z",
  "counts": {
   "target": 583,
-  "relevant": 2740
+  "relevant": 2745
  },
  "roles": [
   {
@@ -8768,6 +8768,18 @@
   {
    "tier": "B",
    "track": "swe",
+   "company": "AMETEK",
+   "title": "Artificial Intelligence Co-op",
+   "location": "Rochester, NY",
+   "season": "",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://jobs.ametek.com/job/Rochester-Artificial-Intelligence-(AI)-Co-Op-NY-14605/1460518300/?ats=successfactors",
+   "first_seen": "2026-12-22T00:15:22Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
    "company": "Amgen",
    "title": "Graduate Intern",
    "location": "Remote in USA",
@@ -10120,6 +10132,18 @@
    "source": "vanshb03",
    "url": "https://go.vansh.nyc/1yZ",
    "first_seen": "2026-11-13T22:30:22Z"
+  },
+  {
+   "tier": "B",
+   "track": "pm",
+   "company": "ASML",
+   "title": "Optical Imaging Product Engineer Intern",
+   "location": "San Jose, CA",
+   "season": "",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://asml.wd3.myworkdayjobs.com/asmlext1/job/San-Jose-CA-USA/Internship-Optical-Imaging-Product-Engineer_J-00355188",
+   "first_seen": "2026-11-28T01:45:15Z"
   },
   {
    "tier": "B",
@@ -13484,6 +13508,18 @@
   {
    "tier": "B",
    "track": "swe",
+   "company": "Carlsberg Britvic",
+   "title": "Supply Chain Intern",
+   "location": "Hemel Hempstead, UK",
+   "season": "Summer 2027",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://careers.carlsberg.com/CarlsbergMarstons/job/Hemel-Hempstead-Supply-Chain-Industrial-Placement/1467701733/?ats=successfactors",
+   "first_seen": "2026-12-22T00:15:22Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
    "company": "CarMax",
    "title": "Software Engineering Intern, HR Platform",
    "location": "Toronto, Canada",
@@ -13756,6 +13792,18 @@
    "source": "zshah101",
    "url": "https://centene.wd5.myworkdayjobs.com/Centene_External/job/Remote-MO/Portfolio-Data-Analyst-Intern--Undergraduate---Summer-2027-_1667733-1",
    "first_seen": "2026-10-30T06:38:22Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Centific",
+   "title": "Technical Intern",
+   "location": "Remote in USA",
+   "season": "",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://centific.wd1.myworkdayjobs.com/Centific_Global/job/Remote-Work-USA/Technical-Intern--Masters-or-PhD--20_JR108789-1",
+   "first_seen": "2026-12-22T00:15:22Z"
   },
   {
    "tier": "B",
@@ -16564,6 +16612,18 @@
    "source": "simplify",
    "url": "https://eaton.eightfold.ai/careers/job/687240420337",
    "first_seen": "2026-12-18T20:15:36Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Echo Neurotechnologies",
+   "title": "Machine Learning Intern",
+   "location": "SF",
+   "season": "",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://job-boards.greenhouse.io/echo/jobs/4552580009",
+   "first_seen": "2026-12-22T00:15:22Z"
   },
   {
    "tier": "B",
