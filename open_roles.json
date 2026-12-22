@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-21T23:45:21Z",
+ "generated_at": "2026-12-22T00:00:35Z",
  "counts": {
   "target": 583,
-  "relevant": 2741
+  "relevant": 2740
  },
  "roles": [
   {
@@ -25768,18 +25768,6 @@
    "source": "vanshb03",
    "url": "https://go.vansh.nyc/1xk",
    "first_seen": "2026-11-12T20:00:24Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
-   "company": "Mercedes-Benz in the UK",
-   "title": "Software Developer Intern",
-   "location": "San Jose, CA",
-   "season": "Summer",
-   "sponsorship": "Other",
-   "source": "vanshb03",
-   "url": "https://go.vansh.nyc/24J",
-   "first_seen": "2026-12-18T14:30:28Z"
   },
   {
    "tier": "B",
