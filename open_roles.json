@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-22T00:30:26Z",
+ "generated_at": "2026-12-22T00:45:23Z",
  "counts": {
   "target": 583,
-  "relevant": 2746
+  "relevant": 2752
  },
  "roles": [
   {
@@ -23985,6 +23985,18 @@
    "tier": "B",
    "track": "swe",
    "company": "KLA Corporation",
+   "title": "Software Intern",
+   "location": "Milpitas, CA",
+   "season": "",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://kla.wd1.myworkdayjobs.com/UR/job/Milpitas-CA/Software-Intern_2642700",
+   "first_seen": "2026-10-30T00:55:22Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "KLA Corporation",
    "title": "Image Processing Intern",
    "location": "Milpitas, CA",
    "season": "",
@@ -27788,6 +27800,18 @@
   {
    "tier": "B",
    "track": "swe",
+   "company": "Nuro",
+   "title": "Scenario Reconstruction Intern",
+   "location": "Mountain View, CA",
+   "season": "Summer 2027",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://nuro.ai/careersitem?gh_jid=8470431",
+   "first_seen": "2026-12-22T00:45:23Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
    "company": "Nutanix",
    "title": "Software Developer Co-op",
    "location": "Vancouver, BC, Canada",
@@ -28240,6 +28264,18 @@
    "source": "speedyapply",
    "url": "https://nvidia.wd5.myworkdayjobs.com/en-US/nvidiaexternalcareersite/job/US-CA-Santa-Clara/Developer-Relationship-Management-Intern--NVIDIA-DRIVE-Automotive---Summer-2027_JR2029332",
    "first_seen": "2026-12-02T10:45:17Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "NVIDIA",
+   "title": "Treasury Accounting AI Solution Engineer Intern",
+   "location": "Santa Clara, CA / United States",
+   "season": "Summer 2027",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Treasury-Accounting-AI-Solution-Engineer-Intern---Summer-2027_JR2031589",
+   "first_seen": "2026-12-22T00:45:23Z"
   },
   {
    "tier": "B",
@@ -33160,6 +33196,18 @@
    "source": "simplify",
    "url": "https://ryan.wd1.myworkdayjobs.com/RyanCareers/job/Summer-2027-Intern--Software-Engineering_R0020806-1",
    "first_seen": "2026-11-06T17:01:11Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Ryder System",
+   "title": "AI Intern",
+   "location": "Remote / United States",
+   "season": "Summer",
+   "sponsorship": "Other",
+   "source": "vanshb03",
+   "url": "https://go.vansh.nyc/27a",
+   "first_seen": "2026-12-22T00:30:26Z"
   },
   {
    "tier": "B",
@@ -38288,6 +38336,18 @@
   {
    "tier": "B",
    "track": "swe",
+   "company": "United Imaging Healthcare",
+   "title": "AI Engineer Intern",
+   "location": "Bellevue, WA",
+   "season": "",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://recruiting.paylocity.com/Recruiting/Jobs/Details/4730450",
+   "first_seen": "2026-12-22T00:45:23Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
    "company": "United Wholesale Mortgage",
    "title": "Technology Intern Program",
    "location": "Remote / United States",
@@ -39700,6 +39760,18 @@
    "source": "vanshb03",
    "url": "https://go.vansh.nyc/20m",
    "first_seen": "2026-12-15T00:00:28Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Yunex Traffic",
+   "title": "Data Analytics Engineer Apprentice",
+   "location": "Dorset, UK",
+   "season": "Fall 2027",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://jobs.yunextraffic.com/job/Dorset-Degree-Apprentice-Data-Analytics-Engineer-BH23-6BU/1376915157/?ats=successfactors",
+   "first_seen": "2026-12-22T00:45:23Z"
   },
   {
    "tier": "B",
