@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-22T02:00:46Z",
+ "generated_at": "2026-12-22T02:15:22Z",
  "counts": {
   "target": 583,
-  "relevant": 2752
+  "relevant": 2751
  },
  "roles": [
   {
@@ -25588,18 +25588,6 @@
    "source": "zshah101",
    "url": "https://jobs.lever.co/matchgroup/573621f6-9931-4e39-840a-1d04171be2ff",
    "first_seen": "2026-11-06T22:04:04Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
-   "company": "Maxinsights",
-   "title": "Machine Learning Engineer Intern - Video Foundation Models & Agentic AI",
-   "location": "Santa Clara, CA",
-   "season": "",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://jobs.ashbyhq.com/maxinsights/5c921b00-e1eb-47d1-8a1b-ca50e5ac926d/application?embed=true",
-   "first_seen": "2026-11-10T03:30:10Z"
   },
   {
    "tier": "B",
