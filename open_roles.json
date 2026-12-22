@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-22T16:45:24Z",
+ "generated_at": "2026-12-22T17:00:34Z",
  "counts": {
   "target": 584,
-  "relevant": 2750
+  "relevant": 2753
  },
  "roles": [
   {
@@ -12225,6 +12225,18 @@
    "tier": "B",
    "track": "swe",
    "company": "Bosch",
+   "title": "Software Engineer Intern, Agentic AI Platform",
+   "location": "Sunnyvale, CA",
+   "season": "Summer",
+   "sponsorship": "Other",
+   "source": "vanshb03",
+   "url": "https://go.vansh.nyc/27t",
+   "first_seen": "2026-12-22T17:00:34Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Bosch",
    "title": "Artificial Intelligence / Machine Learning: Foundation Models - Intern",
    "location": "Sunnyvale, CA, United States",
    "season": "Not stated",
@@ -12261,6 +12273,18 @@
    "tier": "B",
    "track": "swe",
    "company": "Bosch",
+   "title": "Software Engineering Intern \u2013 Agentic AI Platform",
+   "location": "Sunnyvale, CA, United States",
+   "season": "Not stated",
+   "sponsorship": "unknown",
+   "source": "zshah101",
+   "url": "https://jobs.smartrecruiters.com/BoschGroup/744000168532854",
+   "first_seen": "2026-12-22T16:45:24Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Bosch",
    "title": "AI Research Intern \u2013 Time Series Foundation Models",
    "location": "Sunnyvale, California, United States",
    "season": "Not stated",
@@ -12280,18 +12304,6 @@
    "source": "simplify",
    "url": "https://jobs.smartrecruiters.com/BoschGroup/744000154911489",
    "first_seen": "2026-10-17T18:26:47Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
-   "company": "Bosch Home Comfort",
-   "title": "Software Engineer Intern - Agentic AI Platform",
-   "location": "Sunnyvale, CA",
-   "season": "",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://jobs.smartrecruiters.com/BoschGroup/744000168532854",
-   "first_seen": "2026-12-22T16:45:24Z"
   },
   {
    "tier": "B",
@@ -16665,11 +16677,11 @@
    "tier": "B",
    "track": "swe",
    "company": "Echo Neurotechnologies",
-   "title": "Machine Learning Intern",
-   "location": "SF",
-   "season": "",
-   "sponsorship": "Other",
-   "source": "simplify",
+   "title": "ML Intern",
+   "location": "San Francisco, CA",
+   "season": "Not stated",
+   "sponsorship": "unknown",
+   "source": "zshah101",
    "url": "https://job-boards.greenhouse.io/echo/jobs/4552580009",
    "first_seen": "2026-12-22T00:15:22Z"
   },
@@ -22286,7 +22298,7 @@
    "season": "Summer 2027",
    "sponsorship": "unknown",
    "source": "zshah101",
-   "url": "https://jobs.smartrecruiters.com/InfiniteQuant/744000144281579",
+   "url": "https://jobs.smartrecruiters.com/InfiniteQuant/744000145263134",
    "first_seen": "2026-08-13T12:07:39Z"
   },
   {
@@ -22298,7 +22310,7 @@
    "season": "Summer 2027",
    "sponsorship": "unknown",
    "source": "zshah101",
-   "url": "https://jobs.smartrecruiters.com/InfiniteQuant/744000144592181",
+   "url": "https://jobs.smartrecruiters.com/InfiniteQuant/744000145264634",
    "first_seen": "2026-08-07T03:37:21Z"
   },
   {
@@ -22624,6 +22636,18 @@
    "source": "zshah101",
    "url": "https://jobs.smartrecruiters.com/Intuitive/744000158313919",
    "first_seen": "2026-10-28T19:32:41Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Intuitive Surgical",
+   "title": "Computer Vision Software Engineering Intern",
+   "location": "Sunnyvale, CA, United States",
+   "season": "Not stated",
+   "sponsorship": "unknown",
+   "source": "zshah101",
+   "url": "https://jobs.smartrecruiters.com/Intuitive/744000168572679",
+   "first_seen": "2026-12-22T17:00:34Z"
   },
   {
    "tier": "B",
@@ -28180,6 +28204,18 @@
    "source": "vanshb03",
    "url": "https://go.vansh.nyc/23v",
    "first_seen": "2026-12-17T07:15:18Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "NVIDIA",
+   "title": "Treasury Accounting AI Solution Engineer Intern",
+   "location": "Santa Clara, CA",
+   "season": "Summer",
+   "sponsorship": "Other",
+   "source": "vanshb03",
+   "url": "https://go.vansh.nyc/27s",
+   "first_seen": "2026-12-22T17:00:34Z"
   },
   {
    "tier": "B",
