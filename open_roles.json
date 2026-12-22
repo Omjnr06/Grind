@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-22T17:30:27Z",
+ "generated_at": "2026-12-22T17:45:24Z",
  "counts": {
   "target": 584,
-  "relevant": 2753
+  "relevant": 2752
  },
  "roles": [
   {
@@ -21160,18 +21160,6 @@
    "source": "simplify",
    "url": "https://hp.wd5.myworkdayjobs.com/EXTEU-AC-CareerSite/job/Spring-Texas-United-States-of-America/Software-Internship-Roles---HP-Solutions--HPS-_3167906",
    "first_seen": "2026-08-24T10:50:50Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
-   "company": "HP Inc.",
-   "title": "Business Analyst Intern",
-   "location": "Reading, UK",
-   "season": "Summer 2027",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://hp.wd5.myworkdayjobs.com/externalcareersite/job/Reading-Berkshire-United-Kingdom/Placement-Year---Business-Analyst-Intern_UNI4893-1",
-   "first_seen": "2026-10-26T18:56:03Z"
   },
   {
    "tier": "B",
