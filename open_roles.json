@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-22T20:00:32Z",
+ "generated_at": "2026-12-22T20:15:24Z",
  "counts": {
   "target": 584,
-  "relevant": 2738
+  "relevant": 2746
  },
  "roles": [
   {
@@ -8072,6 +8072,18 @@
   {
    "tier": "B",
    "track": "swe",
+   "company": "Alterra Labs",
+   "title": "Research Fellow",
+   "location": "NYC",
+   "season": "",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://jobs.ashbyhq.com/alterra-labs/2e1bc073-1526-4ed5-813d-7c961240c18c/application?embed=true",
+   "first_seen": "2026-12-22T20:15:24Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
    "company": "Amazon",
    "title": "2027 Software Dev Engineer Intern - Netherlands",
    "location": "Amsterdam, The Netherlands",
@@ -11524,6 +11536,18 @@
    "source": "zshah101",
    "url": "https://jobs.smartrecruiters.com/Bertelsmann-Jobs/744000157546634",
    "first_seen": "2026-10-23T21:39:35Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Biogen",
+   "title": "Real World Data Analytics Intern",
+   "location": "Remote in USA",
+   "season": "Summer 2027",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://biibhr.wd3.myworkdayjobs.com/external/job/Remote-USA/Intern--Real-World-Data-Analytics_REQ24750",
+   "first_seen": "2026-12-18T19:45:23Z"
   },
   {
    "tier": "B",
@@ -20096,6 +20120,18 @@
   {
    "tier": "B",
    "track": "swe",
+   "company": "GVF Group",
+   "title": "Junior AgInt Specialist Intern",
+   "location": "Cambridge, ON, Canada",
+   "season": "",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://gvf.bamboohr.com/careers/251/",
+   "first_seen": "2026-12-22T20:15:24Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
    "company": "Haleon",
    "title": "Supply Chain & Logistics Industrial Placement Intern",
    "location": "Weybridge, UK",
@@ -21952,6 +21988,18 @@
    "source": "simplify",
    "url": "https://iheartmedia.wd5.myworkdayjobs.com/External_iHM/job/New-York-NY-55th-St/Digital-Product-Management-Intern_Req39758-3",
    "first_seen": "2026-12-04T23:45:16Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Illinois Tool Works",
+   "title": "Software Development Intern",
+   "location": "Pennsylvania / Delaware / Washington, DC / Vermont / Connecticut / Florida / New Hampshire / South Carolina / Georgia / Virginia / Rhode Island / NYC / Maryland / Massachusetts / North Carolina / New Jersey / Louisiana",
+   "season": "Summer 2027",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://itw.wd5.myworkdayjobs.com/external/job/Remote-FL---Job-Posting-Location-Only/Software-Development-Intern--Summer-2027_JR11781",
+   "first_seen": "2026-12-22T20:15:24Z"
   },
   {
    "tier": "B",
@@ -31232,6 +31280,18 @@
   {
    "tier": "B",
    "track": "swe",
+   "company": "Rally Assets",
+   "title": "Impact Analyst Intern - Two positions available",
+   "location": "Toronto, ON, Canada",
+   "season": "Summer 2027",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://rallyassets.bamboohr.com/careers/77/",
+   "first_seen": "2026-12-22T20:15:24Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
    "company": "Rambus",
    "title": "CAD Engineer Intern",
    "location": "San Jose, CA",
@@ -32920,6 +32980,30 @@
    "source": "simplify",
    "url": "https://rbc.wd3.myworkdayjobs.com/RBCEARLYTALENT1/job/TORONTO-Ontario-Canada/XMLNAME-2027-CAE--Summer-GenAI-Engineer-Co-op--4-months-_R-0000195701",
    "first_seen": "2026-12-21T23:45:21Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Royal Bank of Canada",
+   "title": "Financial Crimes Reporting Intern",
+   "location": "Toronto, ON, Canada",
+   "season": "Summer 2027",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://rbc.wd3.myworkdayjobs.com/RBCEARLYTALENT1/job/TORONTO-Ontario-Canada/Summer-2027---GRM--Financial-Crimes-Reporting-Intern--4-months-_R-0000195925-1",
+   "first_seen": "2026-12-22T20:15:24Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Royal Bank of Canada",
+   "title": "Data Analyst Co-op - AI Analytics, Automation",
+   "location": "Toronto, ON, Canada",
+   "season": "Summer 2027",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://rbc.wd3.myworkdayjobs.com/RBCEARLYTALENT1/job/TORONTO-Ontario-Canada/XMLNAME-2027-CFO--Summer-Data-Analyst-Treasury-Data--AI-Analytics--and-Automation--8-Months-_R-0000195931",
+   "first_seen": "2026-12-22T20:15:24Z"
   },
   {
    "tier": "B",
@@ -35320,6 +35404,18 @@
    "source": "simplify",
    "url": "https://jobs.ashbyhq.com/subtotal/3891929c-0ee6-46ea-a833-4efba2862801/application?embed=true",
    "first_seen": "2026-10-28T23:30:45Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Sun Life",
+   "title": "Data Analyst Intern",
+   "location": "Montreal, QC, Canada / Toronto, ON, Canada / Waterloo, ON, Canada",
+   "season": "Summer 2027",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://sunlife.wd3.myworkdayjobs.com/en-US/Campus/job/Waterloo-Ontario/Student--Data-Analyst--Summer-Fall-2027-_JR00130313",
+   "first_seen": "2026-12-22T20:15:24Z"
   },
   {
    "tier": "B",
