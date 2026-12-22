@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-22T02:30:27Z",
+ "generated_at": "2026-12-22T02:45:30Z",
  "counts": {
   "target": 583,
-  "relevant": 2746
+  "relevant": 2748
  },
  "roles": [
   {
@@ -10708,18 +10708,6 @@
    "source": "vanshb03",
    "url": "https://go.vansh.nyc/Ip",
    "first_seen": "2026-10-26T18:56:03Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
-   "company": "Axon",
-   "title": "2027 US Software Engineering Internship",
-   "location": "Seattle, Washington, United States",
-   "season": "Summer 2027",
-   "sponsorship": "unknown",
-   "source": "zshah101",
-   "url": "https://job-boards.greenhouse.io/axontalentcommunity/jobs/7837133003",
-   "first_seen": "2026-08-07T23:02:00Z"
   },
   {
    "tier": "B",
@@ -33957,6 +33945,54 @@
    "tier": "B",
    "track": "swe",
    "company": "Seagate Technology",
+   "title": "Software Engineer Intern - Edge Engineering, Client Software",
+   "location": "Bloomington, MN / Fremont, CA / Shakopee, MN / Remote in USA / Longmont, CO / Edina, MN",
+   "season": "Summer 2027",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://seagatecareers.com/job/Fremont-Software-Engineering-Summer-2027-Intern-Edge-Engineering-Client-Software-CA-94536/1457786400/?ats=successfactors",
+   "first_seen": "2026-12-22T02:45:30Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Seagate Technology",
+   "title": "Machine Learning Intern",
+   "location": "Londonderry, UK",
+   "season": "Fall 2027",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://seagatecareers.com/job/DerryLondonderry-AI-Machine-Learning-Intern/1456355900/?ats=successfactors",
+   "first_seen": "2026-12-22T02:45:30Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Seagate Technology",
+   "title": "Manufacturing Execution Systems Intern",
+   "location": "Londonderry, UK",
+   "season": "Fall 2027",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://seagatecareers.com/job/DerryLondonderry-Manufacturing-Execution-Systems-Intern/1456793500/?ats=successfactors",
+   "first_seen": "2026-12-22T02:45:30Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Seagate Technology",
+   "title": "IT Intern",
+   "location": "Londonderry, UK",
+   "season": "Summer 2027",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://seagatecareers.com/job/DerryLondonderry-IT-Intern/1457092000/?ats=successfactors",
+   "first_seen": "2026-12-22T02:45:30Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Seagate Technology",
    "title": "Embedded Firmware Intern, Research Group",
    "location": "San Francisco, CA / Palo Alto, CA / New York, NY",
    "season": "Fall",
@@ -39412,18 +39448,6 @@
    "source": "vanshb03",
    "url": "https://go.vansh.nyc/239",
    "first_seen": "2026-11-11T23:45:17Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
-   "company": "Workday",
-   "title": "Machine Learning Engineer Intern",
-   "location": "Toronto, ON, Canada / Vancouver, BC, Canada",
-   "season": "Winter 2027, Summer 2027",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://workday.wd5.myworkdayjobs.com/Workday_Early_Career/job/Canada-BC-Vancouver/Machine-Learning-Engineer-Intern_JR-0110806",
-   "first_seen": "2026-10-26T18:56:03Z"
   },
   {
    "tier": "B",
