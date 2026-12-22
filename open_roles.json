@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-22T14:15:23Z",
+ "generated_at": "2026-12-22T14:30:27Z",
  "counts": {
   "target": 584,
-  "relevant": 2745
+  "relevant": 2746
  },
  "roles": [
   {
@@ -24064,6 +24064,18 @@
    "source": "vanshb03",
    "url": "https://go.vansh.nyc/Os",
    "first_seen": "2026-10-26T18:56:03Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Kodiak Robotics",
+   "title": "Software Intern",
+   "location": "Mountain View, CA",
+   "season": "Summer",
+   "sponsorship": "Other",
+   "source": "vanshb03",
+   "url": "https://go.vansh.nyc/27p",
+   "first_seen": "2026-12-22T14:30:27Z"
   },
   {
    "tier": "B",
