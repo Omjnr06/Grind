@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-22T15:30:27Z",
+ "generated_at": "2026-12-22T15:45:21Z",
  "counts": {
   "target": 584,
-  "relevant": 2746
+  "relevant": 2747
  },
  "roles": [
   {
@@ -20157,12 +20157,12 @@
    "tier": "B",
    "track": "swe",
    "company": "Hammond Power Solutions",
-   "title": "HRIS & Data Analytics Co-op",
+   "title": "Simulation Platform Developer Co-op",
    "location": "Guelph, ON, Canada",
    "season": "Winter 2027",
    "sponsorship": "Other",
    "source": "simplify",
-   "url": "https://recruiting.ultipro.ca/HAM5000HAMM/JobBoard/d886e470-2a21-498f-9532-54d7b09cb302/OpportunityDetail?opportunityId=e30ceaf5-d981-44b4-9348-bd71f8ae6a63",
+   "url": "https://recruiting.ultipro.ca/HAM5000HAMM/JobBoard/d886e470-2a21-498f-9532-54d7b09cb302/OpportunityDetail?opportunityId=9c46ab82-0c7f-409b-82df-c1360984d7d5",
    "first_seen": "2026-12-04T16:10:11Z"
   },
   {
@@ -30004,6 +30004,18 @@
    "source": "vanshb03",
    "url": "https://go.vansh.nyc/1gp",
    "first_seen": "2026-11-04T15:45:13Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "PNC Financial Services",
+   "title": "Technology Undergraduate Intern",
+   "location": "Cleveland, OH / Birmingham, AL / Dallas, TX / Pittsburgh, PA / Phoenix, AZ / Denver, CO",
+   "season": "Summer 2027",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://pnc.wd5.myworkdayjobs.com/External/job/PA---Pittsburgh-15222/Technology-Undergraduate-Intern_R244977-1",
+   "first_seen": "2026-12-22T15:45:21Z"
   },
   {
    "tier": "B",
