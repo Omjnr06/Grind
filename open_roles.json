@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-22T07:00:30Z",
+ "generated_at": "2026-12-22T07:15:23Z",
  "counts": {
   "target": 584,
-  "relevant": 2748
+  "relevant": 2747
  },
  "roles": [
   {
@@ -33047,10 +33047,10 @@
    "company": "RTX",
    "title": "Networking and Machine Learning Research Intern",
    "location": "Cambridge, MA",
-   "season": "Summer 2027",
+   "season": "Summer",
    "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-MA-CAMBRIDGE-BBN06--10--50-Moulton-St--MOULTON-B6/Networking-and-Machine-Learning-Research-Intern--Onsite-_01892566",
+   "source": "vanshb03",
+   "url": "https://go.vansh.nyc/24e",
    "first_seen": "2026-12-17T19:45:38Z"
   },
   {
@@ -35416,18 +35416,6 @@
    "source": "vanshb03",
    "url": "https://go.vansh.nyc/1l4",
    "first_seen": "2026-11-06T22:04:04Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
-   "company": "Sun Life",
-   "title": "Associate Software Engineer",
-   "location": "Waterloo, ON, Canada",
-   "season": "",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://sunlife.wd3.myworkdayjobs.com/en-US/Campus/job/Waterloo-Ontario/Student--Associate-Software-Engineer--Winter-2027-_JR00127614",
-   "first_seen": "2026-12-15T03:15:17Z"
   },
   {
    "tier": "B",
