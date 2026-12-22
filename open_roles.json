@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-22T16:00:35Z",
+ "generated_at": "2026-12-22T16:15:26Z",
  "counts": {
   "target": 584,
-  "relevant": 2747
+  "relevant": 2749
  },
  "roles": [
   {
@@ -13816,6 +13816,30 @@
    "source": "zshah101",
    "url": "https://centene.wd5.myworkdayjobs.com/Centene_External/job/Remote-MO/Portfolio-Data-Analyst-Intern--Undergraduate---Summer-2027-_1667733-1",
    "first_seen": "2026-10-30T06:38:22Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Centrica",
+   "title": "Technology Intern",
+   "location": "Reading, UK",
+   "season": "Summer 2027",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://centrica.wd3.myworkdayjobs.com/Centrica/job/Reading/Technology-Summer-Intern_R0093714",
+   "first_seen": "2026-12-22T16:15:26Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Centrica",
+   "title": "Commercial Analyst Intern",
+   "location": "United Kingdom",
+   "season": "Summer 2027",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://centrica.wd3.myworkdayjobs.com/Centrica/job/Reading/Commercial-Analyst-Summer-Intern_R0093720",
+   "first_seen": "2026-12-22T16:15:26Z"
   },
   {
    "tier": "B",
