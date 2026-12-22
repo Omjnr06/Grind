@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-22T18:30:27Z",
+ "generated_at": "2026-12-22T18:45:23Z",
  "counts": {
   "target": 584,
-  "relevant": 2751
+  "relevant": 2750
  },
  "roles": [
   {
@@ -12844,18 +12844,6 @@
    "source": "vanshb03",
    "url": "https://go.vansh.nyc/21W",
    "first_seen": "2026-12-16T00:45:18Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
-   "company": "CACI",
-   "title": "Software Development/Engineer Intern",
-   "location": "Remote in USA",
-   "season": "Summer 2027",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://caci.wd1.myworkdayjobs.com/external/job/Remote-Any-State/Software-Development-Engineer-Intern---Summer-2027_334752",
-   "first_seen": "2026-12-15T15:45:20Z"
   },
   {
    "tier": "B",
