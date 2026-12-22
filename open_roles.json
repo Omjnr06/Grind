@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-22T22:00:30Z",
+ "generated_at": "2026-12-22T22:15:24Z",
  "counts": {
   "target": 584,
-  "relevant": 2750
+  "relevant": 2749
  },
  "roles": [
   {
@@ -19701,18 +19701,6 @@
    "tier": "B",
    "track": "swe",
    "company": "GoFundMe",
-   "title": "Infrastructure Security Intern (2027)",
-   "location": "San Francisco, CA",
-   "season": "Summer 2027",
-   "sponsorship": "unknown",
-   "source": "zshah101",
-   "url": "https://job-boards.greenhouse.io/gofundme/jobs/8380612",
-   "first_seen": "2026-12-18T18:15:24Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
-   "company": "GoFundMe",
    "title": "Machine Learning Engineer Intern, Summer 2027",
    "location": "San Francisco, CA",
    "season": "Summer 2027",
@@ -34032,7 +34020,7 @@
    "title": "AI Engineer Intern - Fury Team (Summer 2027)",
    "location": "Sunnyvale, CA",
    "season": "Summer 2027",
-   "sponsorship": "unknown",
+   "sponsorship": "citizens-only",
    "source": "zshah101",
    "url": "https://jobs.ashbyhq.com/scout-ai/3b639e39-abd7-4a0c-9bea-e1cd0a72db99",
    "first_seen": "2026-10-24T08:23:46Z"
@@ -34044,7 +34032,7 @@
    "title": "Embedded Software Engineer Intern (Summer 2027)",
    "location": "Sunnyvale, CA",
    "season": "Summer 2027",
-   "sponsorship": "unknown",
+   "sponsorship": "citizens-only",
    "source": "zshah101",
    "url": "https://jobs.ashbyhq.com/scout-ai/58cb9e6d-c026-4318-8f0f-4f34ca159292",
    "first_seen": "2026-12-09T00:00:33Z"
