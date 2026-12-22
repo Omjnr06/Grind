@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-22T22:30:28Z",
+ "generated_at": "2026-12-22T22:45:39Z",
  "counts": {
   "target": 584,
-  "relevant": 2749
+  "relevant": 2748
  },
  "roles": [
   {
@@ -13084,18 +13084,6 @@
    "source": "simplify",
    "url": "https://campingworld.wd5.myworkdayjobs.com/en-US/Jobs/job/Lincolnshire-IL/AI-Intern_26_09088",
    "first_seen": "2026-11-28T02:45:23Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
-   "company": "Canadian Solar",
-   "title": "Data Engineer Intern",
-   "location": "Kitchener, ON, Canada",
-   "season": "",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://canadiansolar.wd5.myworkdayjobs.com/CanadianSolar/job/Kitchener-ON/Data-Engineering-Intern_10001603",
-   "first_seen": "2026-11-28T02:15:16Z"
   },
   {
    "tier": "B",
