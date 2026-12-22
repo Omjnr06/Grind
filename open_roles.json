@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-22T02:15:22Z",
+ "generated_at": "2026-12-22T02:30:27Z",
  "counts": {
   "target": 583,
-  "relevant": 2751
+  "relevant": 2746
  },
  "roles": [
   {
@@ -12237,6 +12237,18 @@
    "tier": "B",
    "track": "swe",
    "company": "Bosch",
+   "title": "AI/ML: Foundation Models - Intern",
+   "location": "Sunnyvale, CA, United States",
+   "season": "Not stated",
+   "sponsorship": "unknown",
+   "source": "zshah101",
+   "url": "https://jobs.smartrecruiters.com/BoschGroup/744000168328399",
+   "first_seen": "2026-12-22T02:30:27Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Bosch",
    "title": "AI Research Intern \u2013 Time Series Foundation Models",
    "location": "Sunnyvale, California, United States",
    "season": "Not stated",
@@ -14644,18 +14656,6 @@
    "source": "zshah101",
    "url": "https://cohesity.wd5.myworkdayjobs.com/Cohesity_Careers/job/Santa-Clara-CA---USA-Office/Software-Engineering-Intern--Summer-2027-_R04791-2",
    "first_seen": "2026-10-27T01:48:12Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
-   "company": "Coinbase",
-   "title": "Analytics Engineer Intern",
-   "location": "Hybrid - New York, NY",
-   "season": "Summer 2027",
-   "sponsorship": "unknown",
-   "source": "zshah101",
-   "url": "https://www.coinbase.com/careers/positions/8175471?gh_jid=8175471",
-   "first_seen": "2026-09-09T00:36:31Z"
   },
   {
    "tier": "B",
@@ -23865,18 +23865,6 @@
    "tier": "B",
    "track": "swe",
    "company": "KLA",
-   "title": "Software Intern",
-   "location": "Milpitas, CA",
-   "season": "Not stated",
-   "sponsorship": "unknown",
-   "source": "zshah101",
-   "url": "https://kla.wd1.myworkdayjobs.com/Search/job/Milpitas-CA/Software-Intern_2642700-1",
-   "first_seen": "2026-10-29T21:04:34Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
-   "company": "KLA",
    "title": "Applications Development Engineer Intern",
    "location": "Milpitas, CA",
    "season": "",
@@ -24280,18 +24268,6 @@
    "source": "simplify",
    "url": "https://iadugs.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/1837",
    "first_seen": "2026-11-10T18:50:36Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
-   "company": "Leidos",
-   "title": "AI/Automation Development Intern - Assessment & Authorization",
-   "location": "6314 Remote/Teleworker US",
-   "season": "Not stated",
-   "sponsorship": "citizens-only",
-   "source": "zshah101",
-   "url": "https://leidos.wd5.myworkdayjobs.com/External/job/6314-RemoteTeleworker-US/AI-Automation-Development-Intern---Assessment---Authorization_R-00195319",
-   "first_seen": "2026-11-07T01:52:47Z"
   },
   {
    "tier": "B",
@@ -27574,18 +27550,6 @@
    "track": "pm",
    "company": "Niural",
    "title": "AI Product Operator Intern",
-   "location": "New York City",
-   "season": "Not stated",
-   "sponsorship": "unknown",
-   "source": "zshah101",
-   "url": "https://jobs.ashbyhq.com/Niural/0daacf58-a15d-4c6f-bfa0-0fc069e4956e",
-   "first_seen": "2026-11-06T22:04:04Z"
-  },
-  {
-   "tier": "B",
-   "track": "pm",
-   "company": "Niural",
-   "title": "AI Product Operator Intern",
    "location": "NYC",
    "season": "",
    "sponsorship": "Other",
@@ -29380,18 +29344,6 @@
    "source": "simplify",
    "url": "https://jobs.lever.co/parallelwireless/d30be600-d1cd-4579-9875-ac70c72a4426/apply",
    "first_seen": "2026-10-26T18:56:03Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
-   "company": "Parspec",
-   "title": "Applied AI Engineer Intern",
-   "location": "Hybrid - San Mateo, California",
-   "season": "Not stated",
-   "sponsorship": "unknown",
-   "source": "zshah101",
-   "url": "https://jobs.ashbyhq.com/parspec/0a897c21-0df7-40ba-85f2-694bf6678504",
-   "first_seen": "2026-11-07T07:59:16Z"
   },
   {
    "tier": "B",
@@ -38968,18 +38920,6 @@
    "source": "simplify",
    "url": "https://jobs.ashbyhq.com/vmax/7344d5fd-6fa3-4bce-b7bd-e73aa4dd568b/application?embed=true",
    "first_seen": "2026-10-26T18:56:03Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
-   "company": "Voya Financial",
-   "title": "Summer Intern \u2013 Renewable Energy Infrastructure Debt",
-   "location": "New York, NY",
-   "season": "Not stated",
-   "sponsorship": "unknown",
-   "source": "zshah101",
-   "url": "https://godirect.wd5.myworkdayjobs.com/voya_jobs/job/New-York-NY/Summer-Intern---Renewable-Energy-Infrastructure-Debt_JR0033386",
-   "first_seen": "2026-11-06T22:04:04Z"
   },
   {
    "tier": "B",
