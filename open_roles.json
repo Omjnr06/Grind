@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-22T06:00:30Z",
+ "generated_at": "2026-12-22T06:15:41Z",
  "counts": {
   "target": 584,
-  "relevant": 2750
+  "relevant": 2748
  },
  "roles": [
   {
@@ -31389,18 +31389,6 @@
    "tier": "B",
    "track": "swe",
    "company": "Regeneron Pharmaceuticals",
-   "title": "Workplace Strategy & Planning Analytics Intern",
-   "location": "Tarrytown, NY",
-   "season": "Summer 2027",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://regeneron.wd1.myworkdayjobs.com/en-US/Careers/job/TARRYTOWN/XMLNAME-2027-Summer-Intern-Workplace-Strategy---Planning-Analytics_R53154-1",
-   "first_seen": "2026-11-28T02:15:16Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
-   "company": "Regeneron Pharmaceuticals",
    "title": "IT, Digital Enablement & Information Security Intern",
    "location": "Tarrytown, NY / Sleepy Hollow, NY",
    "season": "Summer",
@@ -36196,18 +36184,6 @@
    "source": "simplify",
    "url": "https://tencent.wd1.myworkdayjobs.com/OA_Huoshui_Platform/job/United-Kingdom-London/LLM-Agent-Research-Intern_R108250",
    "first_seen": "2026-10-26T18:56:03Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
-   "company": "Tencent",
-   "title": "Multimodal Algorithm Researcher Intern - Omni-Modal",
-   "location": "Palo Alto, CA",
-   "season": "",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://tencent.wd1.myworkdayjobs.com/OA_Huoshui_Platform/job/US-California-Palo-Alto/Hunyuan-Multimodal-Algorithm-Researcher-Intern-Omni-Modal---_R107051-1",
-   "first_seen": "2026-10-31T13:53:54Z"
   },
   {
    "tier": "B",
