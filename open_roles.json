@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-22T23:30:25Z",
+ "generated_at": "2026-12-22T23:45:25Z",
  "counts": {
-  "target": 584,
-  "relevant": 2747
+  "target": 585,
+  "relevant": 2752
  },
  "roles": [
   {
@@ -4996,6 +4996,18 @@
    "source": "simplify",
    "url": "https://www.tesla.com/careers/search/job/293543",
    "first_seen": "2026-12-22T03:15:42Z"
+  },
+  {
+   "tier": "A",
+   "track": "swe",
+   "company": "Tesla",
+   "title": "Cell Engineer Intern - Cell Qualification, Fleet Analysis",
+   "location": "Palo Alto, CA",
+   "season": "Summer 2027",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://www.tesla.com/careers/search/job/293429",
+   "first_seen": "2026-12-22T23:45:25Z"
   },
   {
    "tier": "A",
@@ -15572,6 +15584,18 @@
   {
    "tier": "B",
    "track": "swe",
+   "company": "CYLNDR Studios",
+   "title": "Junior Developer Intern",
+   "location": "Durham, NC / NYC",
+   "season": "Summer 2027",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://job-boards.greenhouse.io/cylndrstudios/jobs/8510153",
+   "first_seen": "2026-12-22T23:45:25Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
    "company": "D. E. Shaw",
    "title": "Software Developer Intern",
    "location": "New York, NY",
@@ -16936,6 +16960,30 @@
    "source": "vanshb03",
    "url": "https://go.vansh.nyc/1mg",
    "first_seen": "2026-11-07T19:03:07Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Encepta",
+   "title": "Software Developer Co-op",
+   "location": "Burnaby, BC, Canada",
+   "season": "Winter 2027",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://encepta.bamboohr.com/careers/189/",
+   "first_seen": "2026-12-22T23:45:25Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Encepta",
+   "title": "Data Architecture Co-op",
+   "location": "Burnaby, BC, Canada",
+   "season": "Winter 2027, Summer 2027",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://encepta.bamboohr.com/careers/190/",
+   "first_seen": "2026-12-22T23:45:25Z"
   },
   {
    "tier": "B",
@@ -30273,6 +30321,18 @@
    "tier": "B",
    "track": "swe",
    "company": "Port Authority NY NJ",
+   "title": "Summer Intern - Tunnel, Bridges, And Terminals, Revenue and Recovery",
+   "location": "NYC",
+   "season": "Summer 2027",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://jobs.jobvite.com/panynj/job/otOeBfwQ?nl=1&nl=1&fr=false",
+   "first_seen": "2026-12-22T23:45:25Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Port Authority NY NJ",
    "title": "Strategic Analysis & Forecasting Intern",
    "location": "San Francisco, CA",
    "season": "Summer",
@@ -36016,6 +36076,18 @@
    "source": "simplify",
    "url": "https://job-boards.greenhouse.io/tanium/jobs/8181019",
    "first_seen": "2026-12-05T00:15:17Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Tapestry",
+   "title": "Software Engineer Intern - Backend",
+   "location": "NYC",
+   "season": "Winter 2027",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://job-boards.greenhouse.io/tapestryenergy/jobs/8995772002",
+   "first_seen": "2026-12-22T23:45:25Z"
   },
   {
    "tier": "B",
