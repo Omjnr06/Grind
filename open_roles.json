@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-22T18:00:36Z",
+ "generated_at": "2026-12-22T18:15:23Z",
  "counts": {
   "target": 584,
-  "relevant": 2752
+  "relevant": 2751
  },
  "roles": [
   {
@@ -34264,18 +34264,6 @@
    "source": "zshah101",
    "url": "https://job-boards.greenhouse.io/sevenresearch/jobs/5503416008",
    "first_seen": "2026-12-05T13:33:53Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
-   "company": "SharkNinja",
-   "title": "Applied AI & Analytics Co-op",
-   "location": "Miami, FL / Needham, MA / NYC",
-   "season": "Spring 2027",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://job-boards.greenhouse.io/sharkninjaoperatingllc/jobs/4725275006",
-   "first_seen": "2026-11-07T01:52:47Z"
   },
   {
    "tier": "B",
