@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-22T20:30:26Z",
+ "generated_at": "2026-12-22T20:45:25Z",
  "counts": {
   "target": 584,
-  "relevant": 2746
+  "relevant": 2749
  },
  "roles": [
   {
@@ -20132,6 +20132,18 @@
   {
    "tier": "B",
    "track": "swe",
+   "company": "Hadean",
+   "title": "Software Engineer Intern",
+   "location": "London, UK",
+   "season": "Winter 2027",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://hadean.teamtailor.com/jobs/8660838-software-engineer-intern-2027-start-london?ats=teamtailor",
+   "first_seen": "2026-12-22T20:45:25Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
    "company": "Haleon",
    "title": "Supply Chain & Logistics Industrial Placement Intern",
    "location": "Weybridge, UK",
@@ -21400,6 +21412,18 @@
    "source": "simplify",
    "url": "https://huaweicanada.recruitee.com/o/intern-researcher-embodied-ai-4",
    "first_seen": "2026-12-08T00:15:17Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Huawei",
+   "title": "Researcher, Digital Agents Intern",
+   "location": "Montreal, QC, Canada / Markham, ON, Canada",
+   "season": "",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://huaweicanada.recruitee.com/o/intern-researcher-digital-agents-1",
+   "first_seen": "2026-12-22T20:45:25Z"
   },
   {
    "tier": "B",
@@ -28216,6 +28240,18 @@
    "source": "simplify",
    "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Sparse-Linear-Algebra-Libraries-Intern---Summer-2027_JR2027429",
    "first_seen": "2026-10-26T18:56:03Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "NVIDIA",
+   "title": "Technical Marketing Engineer Intern - Physical AI",
+   "location": "Santa Clara, CA",
+   "season": "Summer 2027",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Technical-Marketing-Engineer-Intern--Physical-AI---Summer-2027_JR2031675",
+   "first_seen": "2026-12-22T20:45:25Z"
   },
   {
    "tier": "B",
