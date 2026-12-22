@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-22T19:30:26Z",
+ "generated_at": "2026-12-22T19:45:27Z",
  "counts": {
   "target": 584,
-  "relevant": 2736
+  "relevant": 2738
  },
  "roles": [
   {
@@ -18944,6 +18944,18 @@
   {
    "tier": "B",
    "track": "swe",
+   "company": "Genentech",
+   "title": "Bioanalytical Sciences Intern - RBIO Project Management & AI Operations",
+   "location": "South SF",
+   "season": "Summer 2027",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://roche.wd3.myworkdayjobs.com/ROG-A2O-GENE/job/South-San-Francisco/XMLNAME-2027-Summer-Intern---BioAnalytical-Sciences---RBIO-Project-Management---AI-Operations_202612-132140-1",
+   "first_seen": "2026-12-22T19:45:27Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
    "company": "General Dynamics Information Technology",
    "title": "Systems Engineer Intern",
    "location": "Redmond, WA",
@@ -24280,6 +24292,18 @@
    "source": "vanshb03",
    "url": "https://go.vansh.nyc/ea",
    "first_seen": "2026-10-25T11:51:52Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Leidos",
+   "title": "AI/Automation Development Intern - Assessment & Authorization",
+   "location": "Remote in USA",
+   "season": "",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://leidos.wd5.myworkdayjobs.com/External/job/6314-RemoteTeleworker-US/AI-Automation-Development-Intern---Assessment---Authorization_R-00199781",
+   "first_seen": "2026-12-22T19:45:27Z"
   },
   {
    "tier": "B",
