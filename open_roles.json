@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-23T21:15:23Z",
+ "generated_at": "2026-12-23T21:30:30Z",
  "counts": {
   "target": 580,
-  "relevant": 2757
+  "relevant": 2758
  },
  "roles": [
   {
@@ -23548,6 +23548,18 @@
    "source": "speedyapply_intl",
    "url": "https://jobs.lever.co/kepler/a21a7ac3-806d-43c8-9429-e88b4bdeb4e7",
    "first_seen": "2026-12-23T19:00:53Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Kepler Communications Inc.",
+   "title": "Guidance, Navigation and Control (GNC) Software Intern",
+   "location": "Toronto, Canada",
+   "season": "Summer",
+   "sponsorship": "Other",
+   "source": "vanshb03",
+   "url": "https://go.vansh.nyc/28w",
+   "first_seen": "2026-12-23T21:30:30Z"
   },
   {
    "tier": "B",
