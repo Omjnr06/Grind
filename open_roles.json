@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-23T00:00:33Z",
+ "generated_at": "2026-12-23T00:15:24Z",
  "counts": {
   "target": 585,
-  "relevant": 2753
+  "relevant": 2758
  },
  "roles": [
   {
@@ -11757,6 +11757,18 @@
    "tier": "B",
    "track": "swe",
    "company": "Bloom Energy",
+   "title": "System Test Engineering Software Intern",
+   "location": "Fremont, CA",
+   "season": "Summer 2027",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://bloomenergy.wd1.myworkdayjobs.com/bloomenergycareers/job/Fremont-California/System-Test-Engineering-Software-Intern_JR-25946",
+   "first_seen": "2026-12-23T00:15:24Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Bloom Energy",
    "title": "Data Science Intern",
    "location": "San Francisco, CA",
    "season": "Summer",
@@ -22312,6 +22324,18 @@
    "source": "zshah101",
    "url": "https://jobs.smartrecruiters.com/InfiniteQuant/744000145264634",
    "first_seen": "2026-08-07T03:37:21Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Infleqtion",
+   "title": "Quantum Software Intern",
+   "location": "Chicago, IL",
+   "season": "Summer 2027",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://apply.workable.com/infleqtion/j/EB77DE8198/apply",
+   "first_seen": "2026-12-23T00:15:24Z"
   },
   {
    "tier": "B",
@@ -35516,6 +35540,18 @@
   {
    "tier": "B",
    "track": "swe",
+   "company": "Sun Life",
+   "title": "Associate Software Engineer",
+   "location": "Waterloo, ON, Canada",
+   "season": "",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://sunlife.wd3.myworkdayjobs.com/en-US/Campus/job/Waterloo-Ontario/Student--Associate-Software-Engineer--Winter-2027-_JR00127614",
+   "first_seen": "2026-12-15T03:15:17Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
    "company": "Superhuman",
    "title": "Machine Learning Research Intern",
    "location": "Toronto, ON, Canada / NYC",
@@ -35764,6 +35800,30 @@
    "source": "simplify",
    "url": "https://synopsys.avature.net/careers/JobDetail/20154",
    "first_seen": "2026-12-21T23:45:21Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Synopsys",
+   "title": "AI Intern",
+   "location": "Sunnyvale, CA",
+   "season": "Summer 2027",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://synopsys.avature.net/careers/JobDetail/20168",
+   "first_seen": "2026-12-23T00:15:24Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Synopsys",
+   "title": "Agentic AI for Digital Implementation Intern",
+   "location": "Sunnyvale, CA",
+   "season": "Summer 2027",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://synopsys.avature.net/careers/JobDetail/20153",
+   "first_seen": "2026-12-23T00:15:24Z"
   },
   {
    "tier": "B",
