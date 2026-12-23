@@ -1,7 +1,7 @@
 {
- "generated_at": "2026-12-23T06:30:26Z",
+ "generated_at": "2026-12-23T06:45:24Z",
  "counts": {
-  "target": 583,
+  "target": 582,
   "relevant": 2756
  },
  "roles": [
@@ -2788,18 +2788,6 @@
    "source": "simplify",
    "url": "https://www.metacareers.com/jobs/2281070982817094",
    "first_seen": "2026-10-26T18:56:03Z"
-  },
-  {
-   "tier": "A",
-   "track": "swe",
-   "company": "Meta",
-   "title": "Research Scientist Intern",
-   "location": "London, UK",
-   "season": "",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://www.metacareers.com/jobs/1418948513778654",
-   "first_seen": "2026-10-26T22:57:43Z"
   },
   {
    "tier": "A",
