@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-23T02:30:24Z",
+ "generated_at": "2026-12-23T02:45:24Z",
  "counts": {
   "target": 585,
-  "relevant": 2761
+  "relevant": 2760
  },
  "roles": [
   {
@@ -19761,6 +19761,18 @@
    "tier": "B",
    "track": "swe",
    "company": "GoFundMe",
+   "title": "Infrastructure Security Intern (2027)",
+   "location": "San Francisco, CA",
+   "season": "Summer 2027",
+   "sponsorship": "unknown",
+   "source": "zshah101",
+   "url": "https://job-boards.greenhouse.io/gofundme/jobs/8380612",
+   "first_seen": "2026-12-18T18:15:24Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "GoFundMe",
    "title": "Machine Learning Engineer Intern, Summer 2027",
    "location": "San Francisco, CA",
    "season": "Summer 2027",
@@ -22672,18 +22684,6 @@
    "source": "zshah101",
    "url": "https://jobs.smartrecruiters.com/Intuitive/744000168572679",
    "first_seen": "2026-12-22T17:00:34Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
-   "company": "Intuitive Surgical",
-   "title": "Computer Vision Engineering Intern",
-   "location": "Sunnyvale, CA, United States (Remote)",
-   "season": "Not stated",
-   "sponsorship": "unknown",
-   "source": "zshah101",
-   "url": "https://jobs.smartrecruiters.com/Intuitive/744000165830379",
-   "first_seen": "2026-12-07T23:45:23Z"
   },
   {
    "tier": "B",
@@ -34005,18 +34005,6 @@
    "tier": "B",
    "track": "swe",
    "company": "Schonfeld",
-   "title": "2027 Cybersecurity Operations Intern",
-   "location": "New York, New York, United States",
-   "season": "Summer 2027",
-   "sponsorship": "unknown",
-   "source": "zshah101",
-   "url": "https://job-boards.greenhouse.io/schonfeld/jobs/8171696",
-   "first_seen": "2026-09-04T19:01:45Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
-   "company": "Schonfeld",
    "title": "Business Analytics Intern",
    "location": "New York, NY",
    "season": "Summer",
@@ -36189,11 +36177,11 @@
    "tier": "B",
    "track": "swe",
    "company": "Tapestry",
-   "title": "Software Engineer Intern - Backend",
-   "location": "NYC",
-   "season": "Winter 2027",
-   "sponsorship": "Other",
-   "source": "simplify",
+   "title": "2027 Intern, Software Engineering (Backend)",
+   "location": "New York, NY",
+   "season": "Summer 2027",
+   "sponsorship": "unknown",
+   "source": "zshah101",
    "url": "https://job-boards.greenhouse.io/tapestryenergy/jobs/8995772002",
    "first_seen": "2026-12-22T23:45:25Z"
   },
