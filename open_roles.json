@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-23T00:30:31Z",
+ "generated_at": "2026-12-23T00:45:20Z",
  "counts": {
   "target": 585,
-  "relevant": 2759
+  "relevant": 2761
  },
  "roles": [
   {
@@ -13996,6 +13996,18 @@
    "source": "vanshb03",
    "url": "https://go.vansh.nyc/26r",
    "first_seen": "2026-12-20T21:30:24Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Chubb",
+   "title": "Summer Intern - Analytics",
+   "location": "Markham, ON, Canada",
+   "season": "Summer 2027",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://fa-ewgu-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/39746",
+   "first_seen": "2026-12-23T00:45:20Z"
   },
   {
    "tier": "B",
@@ -31912,6 +31924,18 @@
    "source": "speedyapply",
    "url": "https://jobs.ashbyhq.com/rilla/0e111ca4-3837-43d2-8507-6030a0dc32d9",
    "first_seen": "2026-09-16T18:36:18Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Rio Tinto",
+   "title": "Data Engineer Intern",
+   "location": "Montreal, QC, Canada / Labrador City, NL, Canada / Sept-Iles, QC, Canada",
+   "season": "Summer 2027",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://riotinto.wd3.myworkdayjobs.com/riotinto_careers/job/Labrador-City/Intern-Data_R73056",
+   "first_seen": "2026-12-23T00:45:20Z"
   },
   {
    "tier": "B",
