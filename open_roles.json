@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-23T18:00:36Z",
+ "generated_at": "2026-12-23T18:15:23Z",
  "counts": {
   "target": 581,
-  "relevant": 2753
+  "relevant": 2754
  },
  "roles": [
   {
@@ -36064,6 +36064,18 @@
    "source": "zshah101",
    "url": "https://target.wd5.myworkdayjobs.com/targetcareers/job/7000-Target-Pkwy-NNCD-0375-Brooklyn-ParkMN-55445/Software-Engineering-Summer-Internship-Minneapolis--MN--Starting-June-2027-_R0000451082",
    "first_seen": "2026-09-10T22:04:39Z"
+  },
+  {
+   "tier": "B",
+   "track": "pm",
+   "company": "tarte cosmetics",
+   "title": "Product Development Intern",
+   "location": "NYC",
+   "season": "Summer 2027",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://apply.workable.com/tarte-inc/j/5A398C1AC3/apply",
+   "first_seen": "2026-12-23T18:15:23Z"
   },
   {
    "tier": "B",
