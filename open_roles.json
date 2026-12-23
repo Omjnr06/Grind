@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-23T05:30:37Z",
+ "generated_at": "2026-12-23T05:45:31Z",
  "counts": {
-  "target": 585,
-  "relevant": 2761
+  "target": 583,
+  "relevant": 2759
  },
  "roles": [
   {
@@ -1144,18 +1144,6 @@
    "source": "speedyapply_intl",
    "url": "https://jobs.apple.com/en-us/details/200694477-1251",
    "first_seen": "2026-11-13T19:30:21Z"
-  },
-  {
-   "tier": "A",
-   "track": "swe",
-   "company": "Apple",
-   "title": "AIML Resident - Applied Sensing & Health",
-   "location": "Cupertino, CA",
-   "season": "Summer 2027",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://jobs.apple.com/en-us/details/200700419",
-   "first_seen": "2026-12-17T03:15:24Z"
   },
   {
    "tier": "A",
@@ -4791,18 +4779,6 @@
    "sponsorship": "Other",
    "source": "simplify",
    "url": "https://www.tesla.com/careers/search/job/283841",
-   "first_seen": "2026-10-26T18:56:03Z"
-  },
-  {
-   "tier": "A",
-   "track": "swe",
-   "company": "Tesla",
-   "title": "Robotics Modeling & Simulation Engineer Intern",
-   "location": "Palo Alto, CA",
-   "season": "Spring 2027",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://www.tesla.com/careers/search/job/284436",
    "first_seen": "2026-10-26T18:56:03Z"
   },
   {
@@ -10420,18 +10396,6 @@
    "source": "speedyapply",
    "url": "https://job-boards.greenhouse.io/astranis/jobs/4704595006",
    "first_seen": "2026-09-23T18:36:47Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
-   "company": "AstraZeneca",
-   "title": "Research Assistant Intern - AI Drug Discovery in Preclinical Hematology",
-   "location": "Cambridge, MA",
-   "season": "Summer 2027",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://astrazeneca.wd3.myworkdayjobs.com/en-US/Careers/job/US---Cambridge-Kendall-SQ---MA/Summer-2027-Research-Assistant---AI-Drug-Discovery-in-Preclinical-Hematology_R-266232",
-   "first_seen": "2026-12-10T02:45:20Z"
   },
   {
    "tier": "B",
@@ -27916,18 +27880,6 @@
    "source": "vanshb03",
    "url": "https://go.vansh.nyc/10o",
    "first_seen": "2026-10-30T06:38:22Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
-   "company": "NVIDIA",
-   "title": "Research and Engineering Intern - Agentic Systems Intelligence",
-   "location": "Austin, TX / Redmond, WA / Santa Clara, CA",
-   "season": "Summer 2027",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Research-and-Engineering-Intern--Agentic-Systems-Intelligence---Summer-2027_JR2028260",
-   "first_seen": "2026-11-06T09:52:32Z"
   },
   {
    "tier": "B",
