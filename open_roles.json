@@ -1,7 +1,7 @@
 {
- "generated_at": "2026-12-23T14:30:45Z",
+ "generated_at": "2026-12-23T14:45:36Z",
  "counts": {
-  "target": 582,
+  "target": 581,
   "relevant": 2754
  },
  "roles": [
@@ -1084,18 +1084,6 @@
    "source": "simplify",
    "url": "https://jobs.apple.com/en-us/details/200696199",
    "first_seen": "2026-11-20T23:45:16Z"
-  },
-  {
-   "tier": "A",
-   "track": "swe",
-   "company": "Apple",
-   "title": "Machine Learning Research Intern - Science of Training",
-   "location": "Cambridge, UK",
-   "season": "Spring 2027",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://jobs.apple.com/en-us/details/200697050",
-   "first_seen": "2026-12-02T00:45:18Z"
   },
   {
    "tier": "A",
@@ -23906,7 +23894,7 @@
    "season": "",
    "sponsorship": "Other",
    "source": "simplify",
-   "url": "https://kla.wd1.myworkdayjobs.com/search/job/Milpitas-CA/Applications-Development-Engineering-Intern---BBP_2641507-1",
+   "url": "https://kla.wd1.myworkdayjobs.com/UR/job/Milpitas-CA/Applications-Development-Engineering-Intern---BBP_2641507",
    "first_seen": "2026-10-26T18:56:03Z"
   },
   {
