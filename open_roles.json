@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-23T10:30:28Z",
+ "generated_at": "2026-12-23T10:45:22Z",
  "counts": {
   "target": 582,
-  "relevant": 2753
+  "relevant": 2755
  },
  "roles": [
   {
@@ -23582,7 +23582,7 @@
    "season": "Winter 2027",
    "sponsorship": "Other",
    "source": "simplify",
-   "url": "https://jobs.ashbyhq.com/keyrock/6b46ce15-7e6b-4213-9eb4-41cc64577e24/application?embed=true",
+   "url": "https://jobs.ashbyhq.com/keyrock/959a9226-816b-4894-80e6-feaa79018d03/application?embed=true",
    "first_seen": "2026-10-29T16:03:48Z"
   },
   {
@@ -24760,6 +24760,18 @@
    "source": "vanshb03",
    "url": "https://go.vansh.nyc/dy",
    "first_seen": "2026-10-25T11:51:52Z"
+  },
+  {
+   "tier": "B",
+   "track": "pm",
+   "company": "Lumentum",
+   "title": "SW Developer Support Intern - Program Management Office",
+   "location": "San Jose, CA",
+   "season": "",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://lumentum.wd5.myworkdayjobs.com/LITE/job/USA---CA---San-Jose-Ridder/Internship---SW-Developer-Support---Program-Management-Office_20261729",
+   "first_seen": "2026-11-22T00:15:17Z"
   },
   {
    "tier": "B",
@@ -27160,6 +27172,18 @@
    "source": "vanshb03",
    "url": "https://go.vansh.nyc/1nM",
    "first_seen": "2026-11-09T10:36:56Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "NERv Technology Inc. D.B.A. FluidAI Medical",
+   "title": "Data and AI Engineering Associate",
+   "location": "Kitchener, ON, Canada",
+   "season": "",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://ats.rippling.com/fluidai-medical-careers/jobs/e52b9e0d-0c04-42be-8da6-288203e18e52",
+   "first_seen": "2026-10-26T18:56:03Z"
   },
   {
    "tier": "B",
