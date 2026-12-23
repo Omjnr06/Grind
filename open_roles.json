@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-23T20:00:29Z",
+ "generated_at": "2026-12-23T20:15:25Z",
  "counts": {
   "target": 580,
-  "relevant": 2750
+  "relevant": 2753
  },
  "roles": [
   {
@@ -24343,6 +24343,18 @@
   },
   {
    "tier": "B",
+   "track": "swe",
+   "company": "LEGO",
+   "title": "Analytics Intern",
+   "location": "London, UK",
+   "season": "",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://lego.wd103.myworkdayjobs.com/LEGO_External/job/London/Analytics-Intern_0000040842",
+   "first_seen": "2026-12-23T20:15:25Z"
+  },
+  {
+   "tier": "B",
    "track": "pm",
    "company": "Legrand",
    "title": "Product Management Intern",
@@ -27184,6 +27196,18 @@
    "source": "vanshb03",
    "url": "https://go.vansh.nyc/1zs",
    "first_seen": "2026-11-14T01:15:17Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "NetApp",
+   "title": "AI Intern",
+   "location": "San Jose, CA",
+   "season": "Summer",
+   "sponsorship": "Other",
+   "source": "vanshb03",
+   "url": "https://go.vansh.nyc/28i",
+   "first_seen": "2026-12-23T20:15:25Z"
   },
   {
    "tier": "B",
@@ -30292,6 +30316,18 @@
    "source": "simplify",
    "url": "https://jobs.jobvite.com/panynj/job/otOeBfwQ?nl=1&nl=1&fr=false",
    "first_seen": "2026-12-22T23:45:25Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Port Authority NY NJ",
+   "title": "Roadside Tolling and Data Analytics Intern",
+   "location": "NYC",
+   "season": "Summer 2027",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://jobs.jobvite.com/panynj/job/oaMeBfwv?nl=1&nl=1&fr=false",
+   "first_seen": "2026-12-23T20:15:25Z"
   },
   {
    "tier": "B",
