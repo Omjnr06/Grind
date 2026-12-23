@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-23T05:15:42Z",
+ "generated_at": "2026-12-23T05:30:37Z",
  "counts": {
   "target": 585,
-  "relevant": 2760
+  "relevant": 2761
  },
  "roles": [
   {
@@ -22000,6 +22000,18 @@
    "source": "simplify",
    "url": "https://job-boards.greenhouse.io/idmeuniversityrecruiting/jobs/7986695003",
    "first_seen": "2026-10-26T18:56:03Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Idaho National Laboratory",
+   "title": "Embedded Software Engineering Intern",
+   "location": "Lake Success, NY",
+   "season": "Summer",
+   "sponsorship": "Other",
+   "source": "vanshb03",
+   "url": "https://go.vansh.nyc/27x",
+   "first_seen": "2026-12-22T19:30:26Z"
   },
   {
    "tier": "B",
