@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-23T20:45:23Z",
+ "generated_at": "2026-12-23T21:00:46Z",
  "counts": {
   "target": 580,
-  "relevant": 2756
+  "relevant": 2757
  },
  "roles": [
   {
@@ -8800,18 +8800,6 @@
    "source": "simplify",
    "url": "https://amgen.wd1.myworkdayjobs.com/careers/job/United-States---Remote/Grad-Intern---R-D-TSRS-Data-Sciences-Operations---Analytic--Summer-2027-_R-260585",
    "first_seen": "2026-11-05T08:43:29Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
-   "company": "Amgen",
-   "title": "Software Engineer Intern",
-   "location": "San Francisco, CA",
-   "season": "Fall",
-   "sponsorship": "Other",
-   "source": "vanshb03",
-   "url": "https://go.vansh.nyc/3o",
-   "first_seen": "2026-10-25T11:51:52Z"
   },
   {
    "tier": "B",
@@ -30273,6 +30261,18 @@
    "tier": "B",
    "track": "swe",
    "company": "Port Authority NY NJ",
+   "title": "Roadside Tolling and Data Analytics Intern",
+   "location": "New York, NY",
+   "season": "Summer",
+   "sponsorship": "Other",
+   "source": "vanshb03",
+   "url": "https://go.vansh.nyc/28q",
+   "first_seen": "2026-12-23T21:00:46Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Port Authority NY NJ",
    "title": "Summer Intern - Regional Planning",
    "location": "NYC",
    "season": "Summer 2027",
@@ -37168,6 +37168,18 @@
    "source": "speedyapply",
    "url": "https://thomsonreuters.wd5.myworkdayjobs.com/en-US/external_career_site/job/United-States-of-America-Rochester-New-York/Software-Engineer-Co-Op_JREQ203587",
    "first_seen": "2026-09-11T17:12:33Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Thomson Reuters",
+   "title": "Research Engineer Intern",
+   "location": "Toronto, Canada",
+   "season": "Spring",
+   "sponsorship": "Other",
+   "source": "vanshb03",
+   "url": "https://go.vansh.nyc/28u",
+   "first_seen": "2026-12-23T21:00:46Z"
   },
   {
    "tier": "B",
