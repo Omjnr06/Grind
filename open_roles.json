@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-23T10:00:32Z",
+ "generated_at": "2026-12-23T10:15:25Z",
  "counts": {
   "target": 582,
-  "relevant": 2756
+  "relevant": 2753
  },
  "roles": [
   {
@@ -15320,18 +15320,6 @@
   {
    "tier": "B",
    "track": "swe",
-   "company": "CrowdStrike",
-   "title": "Rev Ops Launch Intern - Summer 2027",
-   "location": "Sunnyvale, CA",
-   "season": "Summer 2027",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://crowdstrike.wd5.myworkdayjobs.com/crowdstrikecareers/job/USA---Sunnyvale-CA/Rev-Ops-Launch-Intern--Summer-2027-_R30625",
-   "first_seen": "2026-12-15T20:15:18Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
    "company": "Crowe",
    "title": "Data Analytics Developer Intern",
    "location": "Chicago, IL",
@@ -24775,18 +24763,6 @@
   },
   {
    "tier": "B",
-   "track": "pm",
-   "company": "Lumentum",
-   "title": "SW Developer Support Intern - Program Management Office",
-   "location": "San Jose, CA",
-   "season": "",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://lumentum.wd5.myworkdayjobs.com/LITE/job/USA---CA---San-Jose-Ridder/Internship---SW-Developer-Support---Program-Management-Office_20261729",
-   "first_seen": "2026-11-22T00:15:17Z"
-  },
-  {
-   "tier": "B",
    "track": "swe",
    "company": "Lumentum",
    "title": "Data Science & Analytics Intern",
@@ -26481,6 +26457,18 @@
    "tier": "B",
    "track": "swe",
    "company": "Moderna",
+   "title": "Biometrics Intern",
+   "location": "Cambridge, MA",
+   "season": "Summer 2027",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://modernatx.wd1.myworkdayjobs.com/en-US/M_tx/job/Cambridge-Massachusetts/Intern--Biometrics_R19865",
+   "first_seen": "2026-12-23T10:15:25Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Moderna",
    "title": "mRNA Design Engineer Co-op",
    "location": "South San Francisco, CA",
    "season": "Winter",
@@ -27172,18 +27160,6 @@
    "source": "vanshb03",
    "url": "https://go.vansh.nyc/1nM",
    "first_seen": "2026-11-09T10:36:56Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
-   "company": "NERv Technology Inc. D.B.A. FluidAI Medical",
-   "title": "Data and AI Engineering Associate",
-   "location": "Kitchener, ON, Canada",
-   "season": "",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://ats.rippling.com/fluidai-medical-careers/jobs/e52b9e0d-0c04-42be-8da6-288203e18e52",
-   "first_seen": "2026-10-26T18:56:03Z"
   },
   {
    "tier": "B",
@@ -32308,18 +32284,6 @@
    "source": "vanshb03",
    "url": "https://go.vansh.nyc/gv",
    "first_seen": "2026-10-25T11:51:52Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
-   "company": "Robert Bosch Venture Capital",
-   "title": "Quality Projects Intern",
-   "location": "Worcester, UK",
-   "season": "Summer 2027",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://jobs.smartrecruiters.com/BoschGroup/744000159363644",
-   "first_seen": "2026-11-03T15:38:15Z"
   },
   {
    "tier": "B",
