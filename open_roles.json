@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-23T06:00:34Z",
+ "generated_at": "2026-12-23T06:15:25Z",
  "counts": {
   "target": 583,
-  "relevant": 2759
+  "relevant": 2756
  },
  "roles": [
   {
@@ -1144,6 +1144,18 @@
    "source": "speedyapply_intl",
    "url": "https://jobs.apple.com/en-us/details/200694477-1251",
    "first_seen": "2026-11-13T19:30:21Z"
+  },
+  {
+   "tier": "A",
+   "track": "swe",
+   "company": "Apple",
+   "title": "AIML Resident - Applied Sensing & Health",
+   "location": "Cupertino, CA",
+   "season": "Summer 2027",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://jobs.apple.com/en-us/details/200700419",
+   "first_seen": "2026-12-17T03:15:24Z"
   },
   {
    "tier": "A",
@@ -3484,18 +3496,6 @@
    "source": "simplify",
    "url": "https://www.metacareers.com/jobs/1851348099357899",
    "first_seen": "2026-10-26T18:56:03Z"
-  },
-  {
-   "tier": "A",
-   "track": "swe",
-   "company": "Meta",
-   "title": "Research Intern - Machine Perception for Input and Interaction",
-   "location": "Sunnyvale, CA",
-   "season": "",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://www.metacareers.com/jobs/2621256928341063",
-   "first_seen": "2026-12-16T00:15:28Z"
   },
   {
    "tier": "A",
@@ -18813,18 +18813,6 @@
    "tier": "B",
    "track": "swe",
    "company": "Genentech",
-   "title": "2027 Fall Intern - Multiple Teams",
-   "location": "South SF",
-   "season": "Summer 2027",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://roche.wd3.myworkdayjobs.com/ROG-A2O-GENE/job/South-San-Francisco/XMLNAME-2027-Fall-Intern---Pharmaceutical-Technical-Development---Analytical-Development---Digital-Sciences_202612-131225",
-   "first_seen": "2026-12-09T23:45:17Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
-   "company": "Genentech",
    "title": "Clinical AI Intern - AI for Biology & Translation - AIBT",
    "location": "South SF",
    "season": "Summer 2027",
@@ -22624,18 +22612,6 @@
    "source": "speedyapply",
    "url": "https://jobs.smartrecruiters.com/Intuitive/744000167342199-manufacturing-software-engineering-intern?oga=true",
    "first_seen": "2026-10-29T21:04:34Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
-   "company": "Intuitive Surgical",
-   "title": "Medical Imaging Intern",
-   "location": "Sunnyvale, CA",
-   "season": "Summer 2027",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://jobs.smartrecruiters.com/Intuitive/744000164668289",
-   "first_seen": "2026-12-02T02:45:15Z"
   },
   {
    "tier": "B",
@@ -35764,18 +35740,6 @@
    "source": "simplify",
    "url": "https://synopsys.avature.net/careers/JobDetail/20028",
    "first_seen": "2026-12-16T19:45:18Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
-   "company": "Synopsys",
-   "title": "AI for Power and Ground Design Intern",
-   "location": "Sunnyvale, CA",
-   "season": "Summer 2027",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://synopsys.avature.net/careers/JobDetail/20154",
-   "first_seen": "2026-12-21T23:45:21Z"
   },
   {
    "tier": "B",
