@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-23T11:00:48Z",
+ "generated_at": "2026-12-23T11:15:25Z",
  "counts": {
   "target": 582,
-  "relevant": 2755
+  "relevant": 2757
  },
  "roles": [
   {
@@ -7257,6 +7257,18 @@
    "tier": "B",
    "track": "swe",
    "company": "Accenture",
+   "title": "Technology Apprentice",
+   "location": "Leeds, UK",
+   "season": "Fall 2027",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://accenture.pinpointhq.com/en/postings/ba12d56d-e651-4a3c-8b47-06a2cdc5bff2?ats=pinpointhq",
+   "first_seen": "2026-12-23T11:15:25Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Accenture",
    "title": "AI Engineer Apprentice",
    "location": "Manchester, UK",
    "season": "Spring 2027",
@@ -7264,6 +7276,18 @@
    "source": "simplify",
    "url": "https://accenture.pinpointhq.com/en/postings/5ccdc16c-a443-441c-9728-ec68d0735724?ats=pinpointhq",
    "first_seen": "2026-12-01T11:15:17Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Accenture",
+   "title": "Technology Apprentice",
+   "location": "Manchester, UK",
+   "season": "Fall 2027",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://accenture.pinpointhq.com/en/postings/3128cd06-a384-437f-b9d4-0621f65ab28f?ats=pinpointhq",
+   "first_seen": "2026-12-23T11:15:25Z"
   },
   {
    "tier": "B",
@@ -13396,18 +13420,6 @@
    "source": "simplify",
    "url": "https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/Toronto-ON/Intern--Backend-Software-Engineer---Team-BackToTheCRedit---Summer-2027_R1007271",
    "first_seen": "2026-12-14T23:45:21Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
-   "company": "Capula",
-   "title": "Trading and Research Intern",
-   "location": "London, UK",
-   "season": "Summer 2027",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://apply.workable.com/capula-investment-management-ltd/j/A15A62A8BE/apply",
-   "first_seen": "2026-10-26T18:56:03Z"
   },
   {
    "tier": "B",
@@ -23582,7 +23594,7 @@
    "season": "Winter 2027",
    "sponsorship": "Other",
    "source": "simplify",
-   "url": "https://jobs.ashbyhq.com/keyrock/959a9226-816b-4894-80e6-feaa79018d03/application?embed=true",
+   "url": "https://jobs.ashbyhq.com/keyrock/6b46ce15-7e6b-4213-9eb4-41cc64577e24/application?embed=true",
    "first_seen": "2026-10-29T16:03:48Z"
   },
   {
@@ -27799,6 +27811,18 @@
   },
   {
    "tier": "B",
+   "track": "pm",
+   "company": "Nowadays",
+   "title": "Product Engineer Intern",
+   "location": "SF",
+   "season": "Winter 2027",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://jobs.ashbyhq.com/nowadays/598950fa-5bda-404b-909e-6d00db383e6a/application?embed=true",
+   "first_seen": "2026-12-23T11:15:25Z"
+  },
+  {
+   "tier": "B",
    "track": "swe",
    "company": "Nuovo Photography",
    "title": "Software Developer Intern",
@@ -28935,18 +28959,6 @@
    "sponsorship": "Other",
    "source": "vanshb03",
    "url": "https://go.vansh.nyc/1io",
-   "first_seen": "2026-10-30T00:55:22Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
-   "company": "Overland AI",
-   "title": "Software Engineering Intern",
-   "location": "Seattle, WA",
-   "season": "Summer 2027",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://ats.rippling.com/overland-ai/jobs/37dd9f44-cdb1-4e2e-98c5-800b9b8cb40e",
    "first_seen": "2026-10-30T00:55:22Z"
   },
   {
@@ -36280,6 +36292,18 @@
    "source": "simplify",
    "url": "https://tencent.wd1.myworkdayjobs.com/OA_Huoshui_Platform/job/United-Kingdom-London/LLM-Agent-Research-Intern_R108250",
    "first_seen": "2026-10-26T18:56:03Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Tencent",
+   "title": "Researcher Intern",
+   "location": "Palo Alto, CA",
+   "season": "",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://tencent.wd1.myworkdayjobs.com/OA_Huoshui_Platform/job/US-California-Palo-Alto/Researcher-Intern_R108545",
+   "first_seen": "2026-12-23T11:15:25Z"
   },
   {
    "tier": "B",
