@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-23T14:45:36Z",
+ "generated_at": "2026-12-23T14:50:58Z",
  "counts": {
   "target": 581,
-  "relevant": 2754
+  "relevant": 2753
  },
  "roles": [
   {
@@ -24940,18 +24940,6 @@
    "source": "vanshb03",
    "url": "https://go.vansh.nyc/1xd",
    "first_seen": "2026-11-12T20:00:24Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
-   "company": "Lyte AI",
-   "title": "Software Engineering Intern",
-   "location": "Dallas, TX / Washington, DC / Seattle, WA / San Diego, CA",
-   "season": "Summer",
-   "sponsorship": "Other",
-   "source": "vanshb03",
-   "url": "https://go.vansh.nyc/1in",
-   "first_seen": "2026-11-05T16:51:11Z"
   },
   {
    "tier": "B",
