@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-23T13:30:28Z",
+ "generated_at": "2026-12-23T13:45:21Z",
  "counts": {
   "target": 582,
-  "relevant": 2757
+  "relevant": 2755
  },
  "roles": [
   {
@@ -32347,18 +32347,6 @@
   },
   {
    "tier": "B",
-   "track": "pm",
-   "company": "Robert Bosch Venture Capital",
-   "title": "Product Management Intern",
-   "location": "Worcester, UK",
-   "season": "Summer 2027",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://jobs.smartrecruiters.com/BoschGroup/744000164273439",
-   "first_seen": "2026-11-30T16:15:21Z"
-  },
-  {
-   "tier": "B",
    "track": "swe",
    "company": "Robinhood",
    "title": "Software Engineering Intern, iOS (Summer 2027)",
@@ -35824,18 +35812,6 @@
    "source": "vanshb03",
    "url": "https://go.vansh.nyc/20c",
    "first_seen": "2026-12-14T17:15:20Z"
-  },
-  {
-   "tier": "B",
-   "track": "pm",
-   "company": "T-Mobile",
-   "title": "AI Product Innovation Intern",
-   "location": "Bellevue, WA",
-   "season": "Summer 2027",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://tmobile.wd1.myworkdayjobs.com/External/job/Bellevue-Washington/Summer-2027-AI-Product-Innovation-Internship_REQ385135",
-   "first_seen": "2026-12-16T16:15:19Z"
   },
   {
    "tier": "B",
