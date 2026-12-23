@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-23T22:30:31Z",
+ "generated_at": "2026-12-23T22:45:23Z",
  "counts": {
-  "target": 580,
-  "relevant": 2758
+  "target": 576,
+  "relevant": 2759
  },
  "roles": [
   {
@@ -2973,18 +2973,6 @@
    "tier": "A",
    "track": "swe",
    "company": "Meta",
-   "title": "Research Scientist Intern - Audio AI",
-   "location": "Menlo Park, CA / Bellevue, WA",
-   "season": "",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://www.metacareers.com/jobs/1160814043168431",
-   "first_seen": "2026-10-26T22:57:43Z"
-  },
-  {
-   "tier": "A",
-   "track": "swe",
-   "company": "Meta",
    "title": "Research Scientist Intern - User Modeling and Reinforcement Learning",
    "location": "Menlo Park, CA / Bellevue, WA",
    "season": "",
@@ -3424,18 +3412,6 @@
    "source": "simplify",
    "url": "https://www.metacareers.com/jobs/4529244430625751",
    "first_seen": "2026-11-16T23:45:17Z"
-  },
-  {
-   "tier": "A",
-   "track": "swe",
-   "company": "Meta",
-   "title": "Research Scientist Intern - GenAI Safety",
-   "location": "SF / Menlo Park, CA",
-   "season": "",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://www.metacareers.com/jobs/993713283787464",
-   "first_seen": "2026-11-04T01:23:45Z"
   },
   {
    "tier": "A",
@@ -4065,18 +4041,6 @@
    "tier": "A",
    "track": "swe",
    "company": "Microsoft",
-   "title": "Research Intern",
-   "location": "Redmond, WA / Mountain View, CA",
-   "season": "",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://apply.careers.microsoft.com/careers/job/1970393557045445",
-   "first_seen": "2026-10-26T18:56:03Z"
-  },
-  {
-   "tier": "A",
-   "track": "swe",
-   "company": "Microsoft",
    "title": "Research Intern - AI /Machine Learning Numerics & Efficiency",
    "location": "Redmond, WA / Mountain View, CA",
    "season": "",
@@ -4108,18 +4072,6 @@
    "source": "simplify",
    "url": "https://apply.careers.microsoft.com/careers/job/1970393557140508",
    "first_seen": "2026-12-18T23:45:23Z"
-  },
-  {
-   "tier": "A",
-   "track": "swe",
-   "company": "Microsoft",
-   "title": "Research Intern - Office of Applied Research",
-   "location": "Redmond, WA / NYC",
-   "season": "",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://apply.careers.microsoft.com/careers/job/1970393557051409",
-   "first_seen": "2026-10-31T01:49:57Z"
   },
   {
    "tier": "A",
@@ -23548,6 +23500,18 @@
    "source": "speedyapply_intl",
    "url": "https://jobs.lever.co/kepler/a21a7ac3-806d-43c8-9429-e88b4bdeb4e7",
    "first_seen": "2026-12-23T19:00:53Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Kepler Communications Inc.",
+   "title": "Flight Software Engineer Intern",
+   "location": "Toronto, Canada",
+   "season": "Summer",
+   "sponsorship": "Other",
+   "source": "vanshb03",
+   "url": "https://go.vansh.nyc/28a",
+   "first_seen": "2026-12-23T16:30:27Z"
   },
   {
    "tier": "B",
