@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-23T09:15:21Z",
+ "generated_at": "2026-12-23T09:30:47Z",
  "counts": {
   "target": 582,
   "relevant": 2756
@@ -33933,6 +33933,18 @@
    "tier": "B",
    "track": "swe",
    "company": "Schonfeld",
+   "title": "2027 Cybersecurity Operations Intern",
+   "location": "New York, New York, United States",
+   "season": "Summer 2027",
+   "sponsorship": "unknown",
+   "source": "zshah101",
+   "url": "https://job-boards.greenhouse.io/schonfeld/jobs/8171696",
+   "first_seen": "2026-09-04T19:01:45Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Schonfeld",
    "title": "Business Analytics Intern",
    "location": "New York, NY",
    "season": "Summer",
@@ -36484,18 +36496,6 @@
    "source": "speedyapply",
    "url": "https://jobs.ashbyhq.com/Terranova/8fdce1f7-a1df-4e64-8f10-c78771a399da",
    "first_seen": "2026-07-22T15:15:34Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
-   "company": "TerraPower",
-   "title": "AI Analyst Intern",
-   "location": "Bellevue, WA",
-   "season": "Not stated",
-   "sponsorship": "unknown",
-   "source": "zshah101",
-   "url": "https://job-boards.greenhouse.io/terrapowerllc/jobs/4535287009",
-   "first_seen": "2026-12-05T00:45:20Z"
   },
   {
    "tier": "B",
