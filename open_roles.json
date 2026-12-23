@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-23T22:00:32Z",
+ "generated_at": "2026-12-23T22:15:23Z",
  "counts": {
   "target": 580,
-  "relevant": 2759
+  "relevant": 2758
  },
  "roles": [
   {
@@ -24412,18 +24412,6 @@
    "source": "vanshb03",
    "url": "https://go.vansh.nyc/27Q",
    "first_seen": "2026-12-23T00:30:31Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
-   "company": "Leidos",
-   "title": "AI/Automation Development Intern - Assessment & Authorization",
-   "location": "Remote in USA",
-   "season": "",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://leidos.wd5.myworkdayjobs.com/External/job/6314-RemoteTeleworker-US/AI-Automation-Development-Intern---Assessment---Authorization_R-00199781",
-   "first_seen": "2026-12-22T19:45:27Z"
   },
   {
    "tier": "B",
