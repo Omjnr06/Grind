@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-23T19:00:53Z",
+ "generated_at": "2026-12-23T19:15:24Z",
  "counts": {
   "target": 581,
-  "relevant": 2753
+  "relevant": 2748
  },
  "roles": [
   {
@@ -10072,18 +10072,6 @@
    "source": "vanshb03",
    "url": "https://go.vansh.nyc/24z",
    "first_seen": "2026-12-18T11:30:31Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
-   "company": "Arup",
-   "title": "Geospatial Digital Consulting Intern",
-   "location": "NYC",
-   "season": "Summer 2027",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://arupjobs.taleo.net/careersection/ex/jobdetail.ftl?job=NEW0002B2",
-   "first_seen": "2026-12-18T10:45:17Z"
   },
   {
    "tier": "B",
@@ -20745,18 +20733,6 @@
    "tier": "B",
    "track": "swe",
    "company": "Highmark Health",
-   "title": "Enterprise Master Data Management Analyst Graduate Intern",
-   "location": "New Mexico / Washington / Kansas / Pennsylvania / North Dakota / Oregon / Delaware / Iowa / California / Washington, DC / Vermont / Wyoming / Connecticut / Texas / Montana / Florida / New Hampshire / Nevada / South Carolina / South Dakota / Georgia / Arizona / Mississippi / Tennessee / Virginia / Arkansas / Minnesota / Colorado / Nebraska / Rhode Island / Utah / Kentucky / West Virginia / NYC / Maryland / Hawaii / Wisconsin / Maine / Massachusetts / North Carolina / Oklahoma / Missouri / Ohio / New Jersey / Indiana / Louisiana / Alaska / Michigan / Illinois / Alabama / Idaho",
-   "season": "Summer 2027",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://highmarkhealth.wd1.myworkdayjobs.com/highmark/job/PA-Working-at-Home---Pennsylvania/Summer-2027-Enterprise-Master-Data-Management-Analyst-Graduate-Intern_J289856",
-   "first_seen": "2026-10-27T01:48:12Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
-   "company": "Highmark Health",
    "title": "Vulnerability Management Analyst Undergraduate Intern",
    "location": "Remote / United States",
    "season": "Summer",
@@ -21448,18 +21424,6 @@
    "source": "simplify",
    "url": "https://huaweicanada.recruitee.com/o/intern-researcher-digital-agents-1",
    "first_seen": "2026-12-22T20:45:25Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
-   "company": "Huawei",
-   "title": "Researcher Intern",
-   "location": "Montreal, QC, Canada / Ottawa, ON, Canada",
-   "season": "",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://huaweicanada.recruitee.com/o/intern-researcher-5",
-   "first_seen": "2026-11-13T03:15:16Z"
   },
   {
    "tier": "B",
@@ -25576,18 +25540,6 @@
    "source": "vanshb03",
    "url": "https://go.vansh.nyc/gm",
    "first_seen": "2026-10-25T11:51:52Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
-   "company": "Mastercard",
-   "title": "Software Engineer Intern",
-   "location": "Toronto, ON, Canada",
-   "season": "Summer 2027",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://mastercard.wd1.myworkdayjobs.com/Campus/job/Toronto-Canada/Software-Engineer-Intern--Summer-2027---Toronto--Canada_R-287619",
-   "first_seen": "2026-12-11T23:45:18Z"
   },
   {
    "tier": "B",
@@ -30808,18 +30760,6 @@
    "source": "vanshb03",
    "url": "https://go.vansh.nyc/1jr",
    "first_seen": "2026-11-06T02:41:14Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
-   "company": "Qualcomm",
-   "title": "GPU Compiler Intern",
-   "location": "Cambridge, UK",
-   "season": "",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://qualcomm.eightfold.ai/careers/job/446722152489",
-   "first_seen": "2026-11-16T16:15:18Z"
   },
   {
    "tier": "B",
