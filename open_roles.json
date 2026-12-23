@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-23T23:30:33Z",
+ "generated_at": "2026-12-23T23:45:27Z",
  "counts": {
   "target": 576,
-  "relevant": 2759
+  "relevant": 2761
  },
  "roles": [
   {
@@ -7423,6 +7423,30 @@
   },
   {
    "tier": "B",
+   "track": "pm",
+   "company": "Adobe",
+   "title": "GTM AI Product Management Intern",
+   "location": "San Jose, CA",
+   "season": "Summer 2027",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://adobe.wd5.myworkdayjobs.com/external_experienced/job/San-Jose/XMLNAME-2027-Intern---GTM-AI-Product-Management-Intern_R173510",
+   "first_seen": "2026-12-23T23:45:27Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Adobe",
+   "title": "GTM AI Engineer Intern",
+   "location": "San Jose, CA",
+   "season": "Summer 2027",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://adobe.wd5.myworkdayjobs.com/external_experienced/job/San-Jose/XMLNAME-2027-Intern---GTM-AI-Engineer-Intern_R173509",
+   "first_seen": "2026-12-23T23:45:27Z"
+  },
+  {
+   "tier": "B",
    "track": "swe",
    "company": "Adobe",
    "title": "Machine Learning Engineer Intern",
@@ -14661,12 +14685,12 @@
    "tier": "B",
    "track": "swe",
    "company": "Coinbase",
-   "title": "People Analytics Intern",
+   "title": "Machine Learning Engineer Intern",
    "location": "SF / Bellevue, WA / Mountain View, CA / Vancouver, BC, Canada",
    "season": "Summer 2027",
    "sponsorship": "Other",
    "source": "simplify",
-   "url": "https://boards.greenhouse.io/embed/job_app?token=8175517",
+   "url": "https://boards.greenhouse.io/embed/job_app?token=8175441",
    "first_seen": "2026-07-17T02:04:04Z"
   },
   {
@@ -23121,18 +23145,6 @@
    "tier": "B",
    "track": "swe",
    "company": "Jonas Software",
-   "title": "Software Engineer Intern",
-   "location": "Remote in USA",
-   "season": "",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://talentmanagementsolution.wd3.myworkdayjobs.com/JonasSoftwareUSA/job/Remote---USA/Software-Engineer---Intern_R55584",
-   "first_seen": "2026-12-01T00:15:17Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
-   "company": "Jonas Software",
    "title": "DevOps Winter Intern",
    "location": "Toronto, Canada",
    "season": "",
@@ -26320,6 +26332,18 @@
    "source": "simplify",
    "url": "https://jobs.ashbyhq.com/mistral.ai/f7245b49-92a0-4111-bba1-343183de7d97/application?embed=true",
    "first_seen": "2026-11-07T01:52:47Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Mistral AI",
+   "title": "Applied Scientist Intern",
+   "location": "London, UK / \u00cele-de-France, France",
+   "season": "",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://jobs.ashbyhq.com/mistral.ai/c8beaf12-675c-4b63-a07c-8bad9260c08c/application?embed=true",
+   "first_seen": "2026-12-23T23:45:27Z"
   },
   {
    "tier": "B",
