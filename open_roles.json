@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-23T21:30:30Z",
+ "generated_at": "2026-12-23T21:45:31Z",
  "counts": {
   "target": 580,
-  "relevant": 2758
+  "relevant": 2757
  },
  "roles": [
   {
@@ -31204,18 +31204,6 @@
    "source": "vanshb03",
    "url": "https://go.vansh.nyc/es",
    "first_seen": "2026-10-25T11:51:52Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
-   "company": "Qualcomm",
-   "title": "Applied AI Engineering Intern - Hardware Systems",
-   "location": "Vancouver, BC, Canada",
-   "season": "Summer 2027",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://qualcomm.eightfold.ai/careers/job/446721678733",
-   "first_seen": "2026-10-22T21:30:42Z"
   },
   {
    "tier": "B",
