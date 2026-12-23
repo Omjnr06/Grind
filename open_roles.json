@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-23T11:15:25Z",
+ "generated_at": "2026-12-23T11:30:30Z",
  "counts": {
   "target": 582,
-  "relevant": 2757
+  "relevant": 2758
  },
  "roles": [
   {
@@ -27808,6 +27808,18 @@
    "source": "simplify",
    "url": "https://jobs.ashbyhq.com/notion/3fba1c39-c5cb-47d7-9ad2-1cec4d7e9d0c/application?embed=true",
    "first_seen": "2026-10-26T18:56:03Z"
+  },
+  {
+   "tier": "B",
+   "track": "pm",
+   "company": "Nowadays",
+   "title": "Product Engineer Intern",
+   "location": "San Francisco, CA",
+   "season": "Winter",
+   "sponsorship": "Other",
+   "source": "vanshb03",
+   "url": "https://go.vansh.nyc/282",
+   "first_seen": "2026-12-23T11:30:30Z"
   },
   {
    "tier": "B",
