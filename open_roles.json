@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-23T21:45:31Z",
+ "generated_at": "2026-12-23T22:00:32Z",
  "counts": {
   "target": 580,
-  "relevant": 2757
+  "relevant": 2759
  },
  "roles": [
   {
@@ -16029,6 +16029,18 @@
    "tier": "B",
    "track": "swe",
    "company": "DoorDash",
+   "title": "Software Engineer, Intern - Labs (Summer 2027)",
+   "location": "San Francisco, CA +1",
+   "season": "Summer 2027",
+   "sponsorship": "unknown",
+   "source": "zshah101",
+   "url": "https://job-boards.greenhouse.io/doordashusa/jobs/8263774",
+   "first_seen": "2026-10-08T09:42:27Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "DoorDash",
    "title": "Machine Learning Intern (Masters) - Summer 2027",
    "location": "San Francisco, CA;  Sunnyvale, CA ; New York City, NY; Seattle, WA",
    "season": "Summer 2027",
@@ -16036,18 +16048,6 @@
    "source": "zshah101",
    "url": "https://job-boards.greenhouse.io/doordashusa/jobs/8204111",
    "first_seen": "2026-09-26T00:42:48Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
-   "company": "DoorDash",
-   "title": "Software Engineer, Intern - Labs (Summer 2027)",
-   "location": "San Francisco, CA; Sunnyvale, CA",
-   "season": "Summer 2027",
-   "sponsorship": "unknown",
-   "source": "zshah101",
-   "url": "https://job-boards.greenhouse.io/doordashusa/jobs/8263774",
-   "first_seen": "2026-10-08T09:42:27Z"
   },
   {
    "tier": "B",
@@ -28484,6 +28484,18 @@
   {
    "tier": "B",
    "track": "swe",
+   "company": "OceanX",
+   "title": "Data & AI Intern",
+   "location": "New York City, NY",
+   "season": "Summer 2027",
+   "sponsorship": "no-sponsorship",
+   "source": "zshah101",
+   "url": "https://job-boards.greenhouse.io/oceanx/jobs/6301295004",
+   "first_seen": "2026-12-23T22:00:32Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
    "company": "Octaura",
    "title": "Data Engineer Intern",
    "location": "NYC",
@@ -33657,6 +33669,30 @@
    "tier": "B",
    "track": "swe",
    "company": "Samsung Research America",
+   "title": "2027 Summer Intern, Security Research Engineer (KNOX)",
+   "location": "665 Clyde Avenue, Mountain View,  CA, USA",
+   "season": "Summer 2027",
+   "sponsorship": "unknown",
+   "source": "zshah101",
+   "url": "https://job-boards.greenhouse.io/samsungresearchamericainternship/jobs/8993554002",
+   "first_seen": "2026-12-23T22:00:32Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Samsung Research America",
+   "title": "2027 Summer Intern, Agentic Browser Research Engineer",
+   "location": "665 Clyde Avenue, Mountain View,  CA, USA",
+   "season": "Summer 2027",
+   "sponsorship": "unknown",
+   "source": "zshah101",
+   "url": "https://job-boards.greenhouse.io/samsungresearchamericainternship/jobs/8994178002",
+   "first_seen": "2026-12-23T20:45:23Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Samsung Research America",
    "title": "2027 Summer Intern, AI Wireless Research",
    "location": "Berkeley Heights, New Jersey, United States",
    "season": "Summer 2027",
@@ -33712,18 +33748,6 @@
    "source": "simplify",
    "url": "https://job-boards.greenhouse.io/samsungresearchamericainternship/jobs/8983715002",
    "first_seen": "2026-12-17T00:15:17Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
-   "company": "Samsung Research America",
-   "title": "Research Intern - Agentic Browser Research Engineer",
-   "location": "Mountain View, CA",
-   "season": "Summer 2027",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://job-boards.greenhouse.io/samsungresearchamericainternship/jobs/8994178002",
-   "first_seen": "2026-12-23T20:45:23Z"
   },
   {
    "tier": "B",
