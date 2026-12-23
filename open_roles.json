@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-23T19:30:29Z",
+ "generated_at": "2026-12-23T19:45:21Z",
  "counts": {
-  "target": 581,
-  "relevant": 2748
+  "target": 580,
+  "relevant": 2750
  },
  "roles": [
   {
@@ -2704,18 +2704,6 @@
    "source": "simplify",
    "url": "https://www.metacareers.com/jobs/1839680137188723",
    "first_seen": "2026-10-26T18:56:03Z"
-  },
-  {
-   "tier": "A",
-   "track": "swe",
-   "company": "Meta",
-   "title": "Research Scientist Intern - Generative AI & Computational Photography",
-   "location": "Cambridge, MA / Burlingame, CA / Redmond, WA / Sunnyvale, CA",
-   "season": "",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://www.metacareers.com/jobs/2572072169967580",
-   "first_seen": "2026-11-05T08:43:29Z"
   },
   {
    "tier": "A",
@@ -11344,6 +11332,18 @@
    "source": "simplify",
    "url": "https://jobs.ashbyhq.com/bayesianhealth/4fc0701b-2fd3-4ee0-b39a-04c15e93b269/application?embed=true",
    "first_seen": "2026-12-10T00:15:17Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "BDO Canada",
+   "title": "Technical Consulting Co-op Intern - Multiple Teams",
+   "location": "Toronto, ON, Canada / Calgary, AB, Canada / Oakville, ON, Canada / Ottawa, ON, Canada / Vancouver, BC, Canada / Halifax Regional Municipality, NS, Canada",
+   "season": "Summer 2027",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://bdo.wd3.myworkdayjobs.com/BDO/job/Toronto---Bay-St/Co-op-or-Intern--Technical-Consulting--Data-Engineering--DevOps-Engineering--Full-Stack-Development----May-2027_JR7558",
+   "first_seen": "2026-12-23T19:45:21Z"
   },
   {
    "tier": "B",
@@ -23169,6 +23169,18 @@
    "tier": "B",
    "track": "swe",
    "company": "Jonas Software",
+   "title": "Software Engineer Intern",
+   "location": "Remote in USA",
+   "season": "",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://talentmanagementsolution.wd3.myworkdayjobs.com/JonasSoftwareUSA/job/Remote---USA/Software-Engineer---Intern_R55584",
+   "first_seen": "2026-12-01T00:15:17Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Jonas Software",
    "title": "DevOps Winter Intern",
    "location": "Toronto, Canada",
    "season": "",
@@ -30476,18 +30488,6 @@
   {
    "tier": "B",
    "track": "swe",
-   "company": "Proofpoint",
-   "title": "AI Engineer Intern",
-   "location": "Washington / Toronto, ON, Canada / California / Texas / Florida / NYC / Illinois",
-   "season": "",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://proofpoint.wd5.myworkdayjobs.com/proofpointcareers/job/California/AI-Engineer-Intern-Role_R15172-1",
-   "first_seen": "2026-12-18T19:45:23Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
    "company": "Prophet",
    "title": "Software Engineer Intern \u2014 AI Foundry & Digital Growth",
    "location": "New York",
@@ -37096,6 +37096,18 @@
    "source": "speedyapply",
    "url": "https://thomsonreuters.wd5.myworkdayjobs.com/en-US/external_career_site/job/United-States-of-America-Rochester-New-York/Software-Engineer-Co-Op_JREQ203587",
    "first_seen": "2026-09-11T17:12:33Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Thomson Reuters",
+   "title": "Research Engineer Intern",
+   "location": "Toronto, ON, Canada",
+   "season": "Spring 2027",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://thomsonreuters.wd5.myworkdayjobs.com/en-US/External_Career_Site/job/Canada-Toronto-Ontario/Research-Engineer-Intern_JREQ207059",
+   "first_seen": "2026-12-23T19:45:21Z"
   },
   {
    "tier": "B",
