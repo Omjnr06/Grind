@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-23T12:00:44Z",
+ "generated_at": "2026-12-23T12:15:23Z",
  "counts": {
   "target": 582,
   "relevant": 2758
@@ -32335,6 +32335,18 @@
   },
   {
    "tier": "B",
+   "track": "swe",
+   "company": "Robert Bosch LLC",
+   "title": "Software Engineering Intern, Agentic AI Platform",
+   "location": "Sunnyvale, CA",
+   "season": "Summer",
+   "sponsorship": "Other",
+   "source": "vanshb03",
+   "url": "https://go.vansh.nyc/284",
+   "first_seen": "2026-12-23T12:15:23Z"
+  },
+  {
+   "tier": "B",
    "track": "pm",
    "company": "Robert Bosch Venture Capital",
    "title": "Product Management Intern",
@@ -32632,18 +32644,6 @@
    "source": "simplify",
    "url": "https://rbc.wd3.myworkdayjobs.com/RBCEARLYTALENT1/job/TORONTO-Ontario-Canada/Summer-2027--PCO-National-Office---Technical-Operations_R-0000190455-2",
    "first_seen": "2026-12-14T08:15:19Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
-   "company": "Royal Bank of Canada",
-   "title": "Capital Markets AidenEdge Program Winter Analyst Intern",
-   "location": "NYC",
-   "season": "Winter 2027",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://rbc.wd3.myworkdayjobs.com/ExternalPrivatePostingStudents/job/BROOKFIELD-PLACE-FKA-3-WORLD-FINANCIAL-CENTER-200-VESEY-STREETNEW-YORK/XMLNAME-2027-Capital-Markets--AidenEdge-Program-Winter-Analyst--4-Months-_R-0000186586-1",
-   "first_seen": "2026-12-21T15:45:21Z"
   },
   {
    "tier": "B",
