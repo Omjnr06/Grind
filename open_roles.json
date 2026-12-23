@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-23T00:15:24Z",
+ "generated_at": "2026-12-23T00:30:31Z",
  "counts": {
   "target": 585,
-  "relevant": 2758
+  "relevant": 2759
  },
  "roles": [
   {
@@ -24417,6 +24417,18 @@
    "tier": "B",
    "track": "swe",
    "company": "Leidos",
+   "title": "AI/Automation Development Intern, Assessment & Authorization",
+   "location": "Remote / United States",
+   "season": "Summer",
+   "sponsorship": "Other",
+   "source": "vanshb03",
+   "url": "https://go.vansh.nyc/27Q",
+   "first_seen": "2026-12-23T00:30:31Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Leidos",
    "title": "AI/Automation Development Intern - Assessment & Authorization",
    "location": "Remote in USA",
    "season": "",
@@ -28228,18 +28240,6 @@
    "source": "vanshb03",
    "url": "https://go.vansh.nyc/23v",
    "first_seen": "2026-12-17T07:15:18Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
-   "company": "NVIDIA",
-   "title": "Treasury Accounting AI Solution Engineer Intern",
-   "location": "Santa Clara, CA",
-   "season": "Summer",
-   "sponsorship": "Other",
-   "source": "vanshb03",
-   "url": "https://go.vansh.nyc/27s",
-   "first_seen": "2026-12-22T17:00:34Z"
   },
   {
    "tier": "B",
@@ -36028,6 +36028,18 @@
    "source": "simplify",
    "url": "https://jobs.lever.co/tahoebio-ai/8c201ed5-7ee1-4fdf-aa6b-fa8efb43c336/apply",
    "first_seen": "2026-12-15T03:15:17Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Takeda",
+   "title": "Business Excellence Intern",
+   "location": "San Francisco, CA",
+   "season": "Summer",
+   "sponsorship": "Other",
+   "source": "vanshb03",
+   "url": "https://go.vansh.nyc/27u",
+   "first_seen": "2026-12-22T19:00:31Z"
   },
   {
    "tier": "B",
