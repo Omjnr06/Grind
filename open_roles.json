@@ -1,7 +1,7 @@
 {
- "generated_at": "2026-12-24T03:30:30Z",
+ "generated_at": "2026-12-24T03:45:22Z",
  "counts": {
-  "target": 577,
+  "target": 579,
   "relevant": 2770
  },
  "roles": [
@@ -4053,6 +4053,18 @@
    "tier": "A",
    "track": "swe",
    "company": "Microsoft",
+   "title": "Research Intern",
+   "location": "Redmond, WA / Mountain View, CA",
+   "season": "",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://apply.careers.microsoft.com/careers/job/1970393557045445",
+   "first_seen": "2026-10-26T18:56:03Z"
+  },
+  {
+   "tier": "A",
+   "track": "swe",
+   "company": "Microsoft",
    "title": "Research Intern - AI /Machine Learning Numerics & Efficiency",
    "location": "Redmond, WA / Mountain View, CA",
    "season": "",
@@ -4084,6 +4096,18 @@
    "source": "simplify",
    "url": "https://apply.careers.microsoft.com/careers/job/1970393557140508",
    "first_seen": "2026-12-18T23:45:23Z"
+  },
+  {
+   "tier": "A",
+   "track": "swe",
+   "company": "Microsoft",
+   "title": "Research Intern - Office of Applied Research",
+   "location": "Redmond, WA / NYC",
+   "season": "",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://apply.careers.microsoft.com/careers/job/1970393557051409",
+   "first_seen": "2026-10-31T01:49:57Z"
   },
   {
    "tier": "A",
