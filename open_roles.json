@@ -1,7 +1,7 @@
 {
- "generated_at": "2026-12-24T01:00:32Z",
+ "generated_at": "2026-12-24T01:15:24Z",
  "counts": {
-  "target": 576,
+  "target": 577,
   "relevant": 2770
  },
  "roles": [
@@ -1708,6 +1708,18 @@
    "source": "vanshb03",
    "url": "https://go.vansh.nyc/1s7",
    "first_seen": "2026-11-10T22:15:18Z"
+  },
+  {
+   "tier": "A",
+   "track": "swe",
+   "company": "ByteDance",
+   "title": "Software Engineer Project Intern, AI Agent Security",
+   "location": "San Jose, CA",
+   "season": "Summer",
+   "sponsorship": "Other",
+   "source": "vanshb03",
+   "url": "https://go.vansh.nyc/28L",
+   "first_seen": "2026-12-24T01:15:24Z"
   },
   {
    "tier": "A",
