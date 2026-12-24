@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-24T07:00:29Z",
+ "generated_at": "2026-12-24T07:15:21Z",
  "counts": {
   "target": 579,
-  "relevant": 2768
+  "relevant": 2767
  },
  "roles": [
   {
@@ -38764,18 +38764,6 @@
    "source": "vanshb03",
    "url": "https://go.vansh.nyc/1br",
    "first_seen": "2026-11-03T01:14:25Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
-   "company": "Vanderlande Industries",
-   "title": "Controls Support Engineer Intern",
-   "location": "Remote in USA",
-   "season": "",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://vanderlande.wd3.myworkdayjobs.com/careers/job/US-Remote/Controls-Support-Engineer---Intern_JR39106-1",
-   "first_seen": "2026-12-18T00:15:44Z"
   },
   {
    "tier": "B",
