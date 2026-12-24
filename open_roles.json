@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-24T12:00:49Z",
+ "generated_at": "2026-12-24T12:15:22Z",
  "counts": {
   "target": 577,
-  "relevant": 2765
+  "relevant": 2767
  },
  "roles": [
   {
@@ -20128,6 +20128,30 @@
    "source": "simplify",
    "url": "https://job-boards.greenhouse.io/gsacapital/jobs/8570661002",
    "first_seen": "2026-11-10T18:50:36Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Guardant Health",
+   "title": "Performance Analytics Intern",
+   "location": "Palo Alto, CA",
+   "season": "Summer 2027",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://gh.wd1.myworkdayjobs.com/gh/job/Palo-Alto-CA/Performance-Analytics-Intern_R-101707-2",
+   "first_seen": "2026-12-24T12:15:22Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Guardant Health",
+   "title": "Software AI Intern",
+   "location": "Palo Alto, CA",
+   "season": "Summer 2027",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://gh.wd1.myworkdayjobs.com/gh/job/Palo-Alto-CA/Software-AI-Intern_R-101696-1",
+   "first_seen": "2026-12-24T12:15:22Z"
   },
   {
    "tier": "B",
