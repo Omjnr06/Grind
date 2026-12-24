@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-24T06:30:29Z",
+ "generated_at": "2026-12-24T06:42:23Z",
  "counts": {
   "target": 579,
-  "relevant": 2770
+  "relevant": 2768
  },
  "roles": [
   {
@@ -26673,18 +26673,6 @@
    "tier": "B",
    "track": "swe",
    "company": "Moog",
-   "title": "Computer Science Intern - Data Analytics",
-   "location": "Buffalo, NY",
-   "season": "Spring 2027",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://moog.wd5.myworkdayjobs.com/moog_external_career_site/job/Buffalo-NY/Intern--IT-Computer-Science---Data-Analytics_R-26-21766",
-   "first_seen": "2026-12-02T23:45:17Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
-   "company": "Moog",
    "title": "Design Engineer Intern, Embedded Systems",
    "location": "San Francisco, CA",
    "season": "Summer",
@@ -35764,18 +35752,6 @@
    "source": "simplify",
    "url": "https://synopsys.avature.net/careers/JobDetail/19805",
    "first_seen": "2026-12-04T07:45:16Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
-   "company": "Synopsys",
-   "title": "AI Engineering Intern",
-   "location": "Mississauga, ON, Canada",
-   "season": "Summer 2027",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://synopsys.avature.net/careers/JobDetail/20043",
-   "first_seen": "2026-12-16T16:15:19Z"
   },
   {
    "tier": "B",
