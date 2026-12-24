@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-24T13:45:22Z",
+ "generated_at": "2026-12-24T14:00:33Z",
  "counts": {
   "target": 577,
-  "relevant": 2769
+  "relevant": 2768
  },
  "roles": [
   {
@@ -30664,18 +30664,6 @@
    "source": "vanshb03",
    "url": "https://go.vansh.nyc/1ia",
    "first_seen": "2026-11-05T16:51:11Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
-   "company": "Prosper Global",
-   "title": "Geospatial Analytics & Mapping Intern",
-   "location": "Remote / United States",
-   "season": "Winter",
-   "sponsorship": "Other",
-   "source": "vanshb03",
-   "url": "https://go.vansh.nyc/249",
-   "first_seen": "2026-12-18T03:30:25Z"
   },
   {
    "tier": "B",
