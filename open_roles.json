@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-24T00:33:42Z",
+ "generated_at": "2026-12-24T00:45:21Z",
  "counts": {
   "target": 576,
-  "relevant": 2768
+  "relevant": 2769
  },
  "roles": [
   {
@@ -34624,6 +34624,18 @@
    "source": "simplify",
    "url": "https://jobs.ashbyhq.com/silnahealth.com/46da25e7-e7c7-48e2-9973-4df9fe1bcd5f/application?embed=true",
    "first_seen": "2026-12-15T19:45:20Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Silna Health",
+   "title": "AI Deployment Analyst Intern",
+   "location": "NYC",
+   "season": "Summer 2027",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://jobs.ashbyhq.com/silnahealth.com/adee4411-305e-4eac-9a31-d0554295f1a4/application?embed=true",
+   "first_seen": "2026-12-24T00:45:21Z"
   },
   {
    "tier": "B",
