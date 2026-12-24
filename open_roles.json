@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-24T20:04:24Z",
+ "generated_at": "2026-12-24T20:15:22Z",
  "counts": {
   "target": 578,
-  "relevant": 2771
+  "relevant": 2775
  },
  "roles": [
   {
@@ -12608,6 +12608,18 @@
   {
    "tier": "B",
    "track": "swe",
+   "company": "Brooklyn Public Library",
+   "title": "Web Applications Intern - Web Applications",
+   "location": "Brooklyn, NY",
+   "season": "Summer 2027",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://brooklynpubliclibrary.wd12.myworkdayjobs.com/BPL/job/Central-Library/SUNY-Summer-Intern--WebApps-_JR2026-438",
+   "first_seen": "2026-12-24T20:15:22Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
    "company": "Build AI",
    "title": "Research Intern",
    "location": "SF / Shenzhen, Guangdong Province, China",
@@ -20776,6 +20788,18 @@
    "source": "speedyapply",
    "url": "https://hpe.wd5.myworkdayjobs.com/en-US/jobsathpe/job/Sunnyvale-California-United-States-of-America/Cloud-Developer-Intern_1214074",
    "first_seen": "2026-12-11T03:15:17Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Hewlett Packard Enterprise",
+   "title": "Technology Solutions Intern",
+   "location": "Sunnyvale, CA",
+   "season": "",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://hpe.wd5.myworkdayjobs.com/jobsathpe/job/Sunnyvale-California-United-States-of-America/Technology-Solutions-Intern_1214137",
+   "first_seen": "2026-12-24T20:15:22Z"
   },
   {
    "tier": "B",
@@ -30237,6 +30261,18 @@
    "tier": "B",
    "track": "swe",
    "company": "Point72",
+   "title": "Quantitative Researcher Intern",
+   "location": "London, UK / Paris, France / Hong Kong",
+   "season": "Spring 2027, Summer 2027",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://boards.greenhouse.io/point72/jobs/8999284002",
+   "first_seen": "2026-12-24T20:15:22Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Point72",
    "title": "Summer 2027 Quantitative Research Internship",
    "location": "New York",
    "season": "Summer 2027",
@@ -35608,6 +35644,18 @@
    "source": "vanshb03",
    "url": "https://go.vansh.nyc/1l4",
    "first_seen": "2026-11-06T22:04:04Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Sun Life",
+   "title": "Associate Software Engineer",
+   "location": "Waterloo, ON, Canada",
+   "season": "",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://sunlife.wd3.myworkdayjobs.com/en-US/Campus/job/Waterloo-Ontario/Student--Associate-Software-Engineer--Winter-2027-_JR00127614",
+   "first_seen": "2026-12-15T03:15:17Z"
   },
   {
    "tier": "B",
