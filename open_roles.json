@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-24T13:30:28Z",
+ "generated_at": "2026-12-24T13:45:22Z",
  "counts": {
   "target": 577,
-  "relevant": 2768
+  "relevant": 2769
  },
  "roles": [
   {
@@ -20164,6 +20164,18 @@
    "source": "simplify",
    "url": "https://gh.wd1.myworkdayjobs.com/gh/job/Palo-Alto-CA/Software-Engineer-Intern--_R-101699-1",
    "first_seen": "2026-12-24T13:15:23Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Guardant Health",
+   "title": "Machine Learning Intern",
+   "location": "Palo Alto, CA",
+   "season": "Summer 2027",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://gh.wd1.myworkdayjobs.com/gh/job/Redwood-City-CA/Clinical-Education-Intern_R-101672-1",
+   "first_seen": "2026-12-24T13:45:22Z"
   },
   {
    "tier": "B",
