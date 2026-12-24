@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-24T00:00:38Z",
+ "generated_at": "2026-12-24T00:15:42Z",
  "counts": {
   "target": 576,
-  "relevant": 2762
+  "relevant": 2768
  },
  "roles": [
   {
@@ -7136,6 +7136,18 @@
   {
    "tier": "B",
    "track": "swe",
+   "company": "Abridge",
+   "title": "Research Scientist Intern",
+   "location": "NYC",
+   "season": "Summer 2027",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://jobs.ashbyhq.com/abridge/6c83323b-1d45-4da2-aa14-962dfaab5ce6/application?embed=true",
+   "first_seen": "2026-12-24T00:15:42Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
    "company": "Abundant",
    "title": "Research Intern Fellow",
    "location": "San Francisco, CA",
@@ -8992,6 +9004,18 @@
    "source": "speedyapply_intl",
    "url": "https://analogdevices.wd1.myworkdayjobs.com/en-US/external/job/United-Kingdom-Edinburgh-SC-Freer/Software-Tools-Engineering-Intern_R267128",
    "first_seen": "2026-10-21T17:26:19Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Analog Devices",
+   "title": "AI and Agentic Engineering Intern",
+   "location": "San Jose, CA / Canada / United States",
+   "season": "",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://analogdevices.wd1.myworkdayjobs.com/External/job/US-CA-San-Jose-Rio-Robles/AI-and-Agentic-Engineering-Intern--PhD-_R2610126",
+   "first_seen": "2026-12-24T00:15:42Z"
   },
   {
    "tier": "B",
@@ -14828,6 +14852,18 @@
   {
    "tier": "B",
    "track": "swe",
+   "company": "Connor, Clark & Lunn Financial Group",
+   "title": "Investment Data Architecture Intern",
+   "location": "Vancouver, BC, Canada",
+   "season": "Summer 2027",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://cclfg.cclgroup.com/careers/opportunities/posting/?gh_jid=4566507009",
+   "first_seen": "2026-10-29T16:03:48Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
    "company": "Constellation Brands",
    "title": "AI & Automation Engineering Intern",
    "location": "Rochester, NY",
@@ -18952,6 +18988,18 @@
    "source": "simplify",
    "url": "https://roche.wd3.myworkdayjobs.com/ROG-A2O-GENE/job/South-San-Francisco/XMLNAME-2027-Summer-Intern---BioAnalytical-Sciences---RBIO-Project-Management---AI-Operations_202612-132140-1",
    "first_seen": "2026-12-22T19:45:27Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Genentech",
+   "title": "Intern - Multiple Teams",
+   "location": "South SF",
+   "season": "Summer 2027",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://roche.wd3.myworkdayjobs.com/ROG-A2O-GENE/job/South-San-Francisco/XMLNAME-2027-Fall-Intern----Pharma-Technical-Development-Program---Purification--Microbiology--and-Virology--PMV-_202612-133079",
+   "first_seen": "2026-12-24T00:15:42Z"
   },
   {
    "tier": "B",
@@ -26144,6 +26192,18 @@
   {
    "tier": "B",
    "track": "swe",
+   "company": "Metropolitan Transportation Authority",
+   "title": "Ridership Analysis Modeling Intern",
+   "location": "NYC",
+   "season": "Summer 2027",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://jobs.jobvite.com/metropolitantransportationauthority/job/oqTfBfwT?nl=1&nl=1&fr=false",
+   "first_seen": "2026-12-24T00:15:42Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
    "company": "Microchip Technology",
    "title": "ASIC Verification Engineer Intern",
    "location": "San Jose, CA",
@@ -28468,6 +28528,18 @@
    "source": "zshah101",
    "url": "https://job-boards.greenhouse.io/oceanx/jobs/6301295004",
    "first_seen": "2026-12-23T22:00:32Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "OceanX",
+   "title": "Ocean Data Applications Intern",
+   "location": "NYC",
+   "season": "Summer 2027",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://job-boards.greenhouse.io/oceanx/jobs/6301906004",
+   "first_seen": "2026-12-24T00:15:42Z"
   },
   {
    "tier": "B",
