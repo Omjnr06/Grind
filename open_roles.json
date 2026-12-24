@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-24T20:45:20Z",
+ "generated_at": "2026-12-24T21:00:30Z",
  "counts": {
   "target": 578,
-  "relevant": 2776
+  "relevant": 2777
  },
  "roles": [
   {
@@ -29740,6 +29740,18 @@
    "source": "zshah101",
    "url": "https://jobs.ashbyhq.com/pebl/10c7b7d7-835c-46a9-b107-81577ed3c4a0",
    "first_seen": "2026-11-22T01:30:19Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Pegasystems",
+   "title": "Software Engineer Intern",
+   "location": "Waltham, MA / Manchester, NH / United States",
+   "season": "Summer",
+   "sponsorship": "Other",
+   "source": "vanshb03",
+   "url": "https://go.vansh.nyc/295",
+   "first_seen": "2026-12-24T21:00:30Z"
   },
   {
    "tier": "B",
