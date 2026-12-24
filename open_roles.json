@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-24T09:00:32Z",
+ "generated_at": "2026-12-24T09:15:26Z",
  "counts": {
   "target": 579,
   "relevant": 2766
@@ -23481,18 +23481,6 @@
    "tier": "B",
    "track": "swe",
    "company": "JPMorganChase",
-   "title": "2027 AI Research Associate Program - Internship",
-   "location": "New York, NY, United States",
-   "season": "Summer 2027",
-   "sponsorship": "unknown",
-   "source": "zshah101",
-   "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/210800354",
-   "first_seen": "2026-10-14T18:13:19Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
-   "company": "JPMorganChase",
    "title": "2027 Quantitative Research - Risk and Treasury - Summer Internship - Associate - United States",
    "location": "New York, NY, United States; Plano, TX, United States; Chicago, IL, United States",
    "season": "Summer 2027",
@@ -39280,6 +39268,18 @@
    "source": "simplify",
    "url": "https://jobs.ashbyhq.com/wayve/cc8748b7-4391-4a04-a302-75413ccd0ee1/application?embed=true",
    "first_seen": "2026-12-02T15:45:20Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Wayve",
+   "title": "Intern, Spatial AI",
+   "location": "Office - Sunnyvale USA",
+   "season": "Summer 2027",
+   "sponsorship": "unknown",
+   "source": "zshah101",
+   "url": "https://jobs.ashbyhq.com/wayve/4647155f-9251-4dd8-90e7-66acf43da25d",
+   "first_seen": "2026-12-24T09:15:26Z"
   },
   {
    "tier": "B",
