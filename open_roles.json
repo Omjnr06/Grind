@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-24T10:30:25Z",
+ "generated_at": "2026-12-24T10:45:28Z",
  "counts": {
-  "target": 576,
-  "relevant": 2766
+  "target": 577,
+  "relevant": 2765
  },
  "roles": [
   {
@@ -903,6 +903,18 @@
    "sponsorship": "Other",
    "source": "simplify",
    "url": "https://amazon.jobs/en/jobs/10538066/ml-systems-software-development-engineer-intern-annapurna-labs-2027",
+   "first_seen": "2026-10-26T18:56:03Z"
+  },
+  {
+   "tier": "A",
+   "track": "swe",
+   "company": "Amazon",
+   "title": "Applied Scientist Intern",
+   "location": "United Kingdom",
+   "season": "",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://amazon.jobs/en/jobs/10567694/2027-applied-scientist-internship-phd-amazon-university-talent-acquisition",
    "first_seen": "2026-10-26T18:56:03Z"
   },
   {
@@ -6940,18 +6952,6 @@
    "source": "simplify",
    "url": "https://jobs.ashbyhq.com/42dot/da2487a2-afa1-464e-9f08-bf448e2b2f3b/application?embed=true",
    "first_seen": "2026-10-28T01:41:27Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
-   "company": "4AG Robotics",
-   "title": "Robotics Software Co-op",
-   "location": "Salmon Arm, BC, Canada",
-   "season": "Winter 2027",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://ats.rippling.com/4ag/jobs/216e770d-264b-49bf-a67f-e87130de2077",
-   "first_seen": "2026-12-03T23:45:25Z"
   },
   {
    "tier": "B",
