@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-24T14:30:30Z",
+ "generated_at": "2026-12-24T14:45:23Z",
  "counts": {
   "target": 577,
-  "relevant": 2769
+  "relevant": 2766
  },
  "roles": [
   {
@@ -18801,18 +18801,6 @@
    "tier": "B",
    "track": "swe",
    "company": "Genentech",
-   "title": "Clinical AI Intern - AI for Biology & Translation - AIBT",
-   "location": "South SF",
-   "season": "Summer 2027",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://roche.wd3.myworkdayjobs.com/ROG-A2O-GENE/job/South-San-Francisco/XMLNAME-2027-Summer-Intern---Clinical-AI---AI-for-Biology---Translation--AIBT-_202612-131156",
-   "first_seen": "2026-12-11T00:45:19Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
-   "company": "Genentech",
    "title": "Scientific Reasoning & Agents Intern",
    "location": "South SF",
    "season": "Summer 2027, Fall 2027",
@@ -20174,7 +20162,7 @@
    "season": "Summer 2027",
    "sponsorship": "Other",
    "source": "simplify",
-   "url": "https://gh.wd1.myworkdayjobs.com/gh/job/Redwood-City-CA/Clinical-Education-Intern_R-101672-1",
+   "url": "https://gh.wd1.myworkdayjobs.com/gh/job/Palo-Alto-CA/Machine-Learning-Intern_R-101683-1",
    "first_seen": "2026-12-24T13:45:22Z"
   },
   {
@@ -21279,18 +21267,6 @@
    "sponsorship": "Other",
    "source": "simplify",
    "url": "https://huaweicanada.recruitee.com/o/intern-researcher-llms-agentic-ai-and-rl",
-   "first_seen": "2026-11-13T03:15:16Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
-   "company": "Huawei",
-   "title": "Intern Researcher - AI Foundation Model Training",
-   "location": "Markham, ON, Canada",
-   "season": "",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://huaweicanada.recruitee.com/o/intern-researcher-ai-foundation-model-training",
    "first_seen": "2026-11-13T03:15:16Z"
   },
   {
@@ -30676,18 +30652,6 @@
    "source": "vanshb03",
    "url": "https://go.vansh.nyc/1ia",
    "first_seen": "2026-11-05T16:51:11Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
-   "company": "Prosper Global",
-   "title": "Geospatial Analytics & Mapping Intern",
-   "location": "Remote in USA",
-   "season": "Winter 2027",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://jobs.jobvite.com/prosperglobal/job/ojieBfwa?nl=1&nl=1&fr=false",
-   "first_seen": "2026-12-18T02:45:24Z"
   },
   {
    "tier": "B",
