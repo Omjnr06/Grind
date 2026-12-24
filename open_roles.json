@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-23T23:45:27Z",
+ "generated_at": "2026-12-24T00:00:38Z",
  "counts": {
   "target": 576,
-  "relevant": 2761
+  "relevant": 2762
  },
  "roles": [
   {
@@ -7413,6 +7413,18 @@
    "tier": "B",
    "track": "swe",
    "company": "Adobe",
+   "title": "GTM AI Engineer Intern",
+   "location": "San Jose, CA",
+   "season": "Summer 2027",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://adobe.wd5.myworkdayjobs.com/external_experienced/job/San-Jose/XMLNAME-2027-Intern---GTM-AI-Engineer-Intern_R173509",
+   "first_seen": "2026-12-23T23:45:27Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Adobe",
    "title": "AI & Architecture Intern",
    "location": "San Jose, CA",
    "season": "Summer 2027",
@@ -7431,18 +7443,6 @@
    "sponsorship": "Other",
    "source": "simplify",
    "url": "https://adobe.wd5.myworkdayjobs.com/external_experienced/job/San-Jose/XMLNAME-2027-Intern---GTM-AI-Product-Management-Intern_R173510",
-   "first_seen": "2026-12-23T23:45:27Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
-   "company": "Adobe",
-   "title": "GTM AI Engineer Intern",
-   "location": "San Jose, CA",
-   "season": "Summer 2027",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://adobe.wd5.myworkdayjobs.com/external_experienced/job/San-Jose/XMLNAME-2027-Intern---GTM-AI-Engineer-Intern_R173509",
    "first_seen": "2026-12-23T23:45:27Z"
   },
   {
@@ -36136,6 +36136,18 @@
    "source": "vanshb03",
    "url": "https://go.vansh.nyc/1jl",
    "first_seen": "2026-11-05T22:27:01Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "TD Synnex",
+   "title": "AI Pioneer Intern",
+   "location": "Mississauga, Canada",
+   "season": "Summer",
+   "sponsorship": "Other",
+   "source": "vanshb03",
+   "url": "https://go.vansh.nyc/28E",
+   "first_seen": "2026-12-24T00:00:38Z"
   },
   {
    "tier": "B",
