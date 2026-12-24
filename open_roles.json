@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-24T08:00:42Z",
+ "generated_at": "2026-12-24T08:15:23Z",
  "counts": {
   "target": 579,
-  "relevant": 2767
+  "relevant": 2766
  },
  "roles": [
   {
@@ -18808,18 +18808,6 @@
    "source": "zshah101",
    "url": "https://job-boards.greenhouse.io/gelbergroup/jobs/4734092006",
    "first_seen": "2026-12-04T22:45:14Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
-   "company": "Genentech",
-   "title": "Agentic AI Intern - AI for Drug Discovery",
-   "location": "NYC",
-   "season": "Summer 2027",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://roche.wd3.myworkdayjobs.com/ROG-A2O-GENE/job/New-York/XMLNAME-2027-Summer-Intern---Agentic-AI---AI-for-Drug-Discovery_202612-131324",
-   "first_seen": "2026-12-11T00:45:19Z"
   },
   {
    "tier": "B",
