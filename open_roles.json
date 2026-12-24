@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-24T16:00:34Z",
+ "generated_at": "2026-12-24T16:15:39Z",
  "counts": {
-  "target": 577,
-  "relevant": 2766
+  "target": 578,
+  "relevant": 2768
  },
  "roles": [
   {
@@ -3580,6 +3580,18 @@
    "source": "simplify",
    "url": "https://apply.careers.microsoft.com/careers/job/1970393557140133",
    "first_seen": "2026-12-21T15:45:21Z"
+  },
+  {
+   "tier": "A",
+   "track": "swe",
+   "company": "Microsoft",
+   "title": "Research Intern - Robotics and Control",
+   "location": "Cambridge, UK",
+   "season": "",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://apply.careers.microsoft.com/careers/job/1970393557158988",
+   "first_seen": "2026-12-24T16:15:39Z"
   },
   {
    "tier": "A",
@@ -18968,6 +18980,18 @@
   {
    "tier": "B",
    "track": "swe",
+   "company": "Genentech",
+   "title": "Summer Intern - Functional Genomics, Automation",
+   "location": "South SF",
+   "season": "Summer 2027",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://roche.wd3.myworkdayjobs.com/ROG-A2O-GENE/job/South-San-Francisco/XMLNAME-2027-Summer-Intern---Functional-Genomics--Automation-_202612-133071",
+   "first_seen": "2026-12-24T16:15:39Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
    "company": "General Dynamics Information Technology",
    "title": "Systems Engineer Intern",
    "location": "Redmond, WA",
@@ -20104,6 +20128,18 @@
    "source": "simplify",
    "url": "https://job-boards.greenhouse.io/gsacapital/jobs/8570661002",
    "first_seen": "2026-11-10T18:50:36Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "GSMA",
+   "title": "Research Associate Intern - 6G & AI Systems",
+   "location": "London, UK",
+   "season": "Fall 2027",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://gsma.wd3.myworkdayjobs.com/External_Careers/job/London/Research-Associate---6G---AI-Systems_R-03437",
+   "first_seen": "2026-12-24T16:15:39Z"
   },
   {
    "tier": "B",
