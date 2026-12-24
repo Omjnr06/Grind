@@ -1,7 +1,7 @@
 {
- "generated_at": "2026-12-24T11:00:29Z",
+ "generated_at": "2026-12-24T11:15:24Z",
  "counts": {
-  "target": 577,
+  "target": 574,
   "relevant": 2765
  },
  "roles": [
@@ -232,18 +232,6 @@
    "source": "speedyapply_intl",
    "url": "https://www.amazon.jobs/jobs/10626930/apply",
    "first_seen": "2026-12-13T04:15:17Z"
-  },
-  {
-   "tier": "A",
-   "track": "swe",
-   "company": "Amazon",
-   "title": "Data Engineer Intern",
-   "location": "London, UK",
-   "season": "",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://amazon.jobs/en/jobs/10602219/data-engineer-internship",
-   "first_seen": "2026-11-11T15:45:17Z"
   },
   {
    "tier": "A",
@@ -525,18 +513,6 @@
    "tier": "A",
    "track": "swe",
    "company": "Amazon",
-   "title": "Data Science Intern",
-   "location": "Seattle, WA",
-   "season": "",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://amazon.jobs/en/jobs/10556927/2027-data-science-internship-united-states-phd-or-masters-student",
-   "first_seen": "2026-10-26T18:56:03Z"
-  },
-  {
-   "tier": "A",
-   "track": "swe",
-   "company": "Amazon",
    "title": "Applied Scientist Intern - Automated Reasoning",
    "location": "Seattle, WA",
    "season": "",
@@ -724,18 +700,6 @@
    "source": "zshah101",
    "url": "https://www.amazon.jobs/en/jobs/10559746/software-development-engineer-intern-summer-2027-usa-amazon-dedicated-cloud-adc",
    "first_seen": "2026-09-25T04:51:58Z"
-  },
-  {
-   "tier": "A",
-   "track": "swe",
-   "company": "Amazon",
-   "title": "Software Development Engineer Intern - Robotics",
-   "location": "Seattle, WA / Nashville, TN / Austin, TX / North Reading, MA / Arlington County, Arlington, VA / Bellevue, WA / Westborough, MA",
-   "season": "Summer 2027, Spring 2027, Fall 2027",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://amazon.jobs/en/jobs/10529525/software-development-engineer-intern-robotics-2027",
-   "first_seen": "2026-09-04T07:02:47Z"
   },
   {
    "tier": "A",
@@ -6956,6 +6920,18 @@
   {
    "tier": "B",
    "track": "swe",
+   "company": "4AG Robotics",
+   "title": "Robotics Software Co-op",
+   "location": "Salmon Arm, BC, Canada",
+   "season": "Winter 2027",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://ats.rippling.com/4ag/jobs/216e770d-264b-49bf-a67f-e87130de2077",
+   "first_seen": "2026-12-03T23:45:25Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
    "company": "a2 innovation lab",
    "title": "internship & training program 2026",
    "location": "on, walloon region, belgium",
@@ -7216,18 +7192,6 @@
    "source": "simplify",
    "url": "https://accenture.pinpointhq.com/en/postings/5ccdc16c-a443-441c-9728-ec68d0735724?ats=pinpointhq",
    "first_seen": "2026-12-01T11:15:17Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
-   "company": "Accenture",
-   "title": "Technology Apprentice",
-   "location": "Manchester, UK",
-   "season": "Fall 2027",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://accenture.pinpointhq.com/en/postings/3128cd06-a384-437f-b9d4-0621f65ab28f?ats=pinpointhq",
-   "first_seen": "2026-12-23T11:15:25Z"
   },
   {
    "tier": "B",
