@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-24T16:30:26Z",
+ "generated_at": "2026-12-24T16:45:22Z",
  "counts": {
   "target": 578,
   "relevant": 2768
@@ -30659,7 +30659,7 @@
    "company": "Prophet",
    "title": "Software Engineer Intern \u2014 AI Foundry & Digital Growth",
    "location": "New York",
-   "season": "Not stated",
+   "season": "Summer 2027",
    "sponsorship": "unknown",
    "source": "zshah101",
    "url": "https://job-boards.greenhouse.io/prophet/jobs/4765482005",
@@ -33328,6 +33328,18 @@
    "source": "vanshb03",
    "url": "https://go.vansh.nyc/27a",
    "first_seen": "2026-12-22T00:30:26Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "S&P Global",
+   "title": "Client Analytics and Insights Intern - Client Analytics and Insights, Totem",
+   "location": "London, UK",
+   "season": "Summer 2027",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://spgi.wd5.myworkdayjobs.com/en-US/SPGI_Careers/job/London-UK/Summer-Intern---Client-Analytics-and-Insights---Totem_333901-1",
+   "first_seen": "2026-12-24T16:45:22Z"
   },
   {
    "tier": "B",
@@ -38835,18 +38847,6 @@
    "sponsorship": "offers",
    "source": "zshah101",
    "url": "https://job-boards.greenhouse.io/verkada/jobs/5210942007",
-   "first_seen": "2026-08-25T18:55:13Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
-   "company": "Verkada",
-   "title": "Embedded Software Engineering Intern 2027",
-   "location": "San Mateo, CA United States",
-   "season": "Summer 2027",
-   "sponsorship": "offers",
-   "source": "zshah101",
-   "url": "https://job-boards.greenhouse.io/verkada/jobs/5211595007",
    "first_seen": "2026-08-25T18:55:13Z"
   },
   {
