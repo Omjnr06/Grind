@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-24T20:30:25Z",
+ "generated_at": "2026-12-24T20:45:20Z",
  "counts": {
   "target": 578,
-  "relevant": 2775
+  "relevant": 2776
  },
  "roles": [
   {
@@ -35308,6 +35308,18 @@
    "source": "simplify",
    "url": "https://soti.wd3.myworkdayjobs.com/SOTI-Next-Gen/job/Mississauga-Canada--Meadowvale-Office-HQ/Software-Developer-Intern---Full-Stack-Development--May-2027---12-months-_R10748",
    "first_seen": "2026-12-03T00:45:17Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "SOTI",
+   "title": "Software Developer Intern - Devops",
+   "location": "Mississauga, ON, Canada",
+   "season": "Spring 2027",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://soti.wd3.myworkdayjobs.com/SOTI-Next-Gen/job/Mississauga-Canada--Meadowvale-Office-HQ/Software-Developer-Intern--DevOps---May-2027-12-Months-_R10826-1",
+   "first_seen": "2026-12-24T20:45:20Z"
   },
   {
    "tier": "B",
