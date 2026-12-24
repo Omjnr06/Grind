@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-24T14:00:33Z",
+ "generated_at": "2026-12-24T14:15:21Z",
  "counts": {
   "target": 577,
-  "relevant": 2768
+  "relevant": 2769
  },
  "roles": [
   {
@@ -20138,7 +20138,7 @@
    "season": "Summer 2027",
    "sponsorship": "Other",
    "source": "simplify",
-   "url": "https://gh.wd1.myworkdayjobs.com/gh/job/Palo-Alto-CA/Software-AI-Intern_R-101696-1",
+   "url": "https://gh.wd1.myworkdayjobs.com/gh/job/Palo-Alto-CA/Software-AI-Intern_R-101694-1",
    "first_seen": "2026-12-24T12:15:22Z"
   },
   {
@@ -20176,6 +20176,18 @@
    "source": "simplify",
    "url": "https://gh.wd1.myworkdayjobs.com/gh/job/Redwood-City-CA/Clinical-Education-Intern_R-101672-1",
    "first_seen": "2026-12-24T13:45:22Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Guardant Health",
+   "title": "AI/Data Science Intern",
+   "location": "Palo Alto, CA",
+   "season": "Summer 2027",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://gh.wd1.myworkdayjobs.com/gh/job/Palo-Alto-CA/AI-Data-Science-Intern_R-101701-1",
+   "first_seen": "2026-12-24T14:15:21Z"
   },
   {
    "tier": "B",
