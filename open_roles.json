@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-24T13:00:30Z",
+ "generated_at": "2026-12-24T13:15:23Z",
  "counts": {
   "target": 577,
-  "relevant": 2767
+  "relevant": 2768
  },
  "roles": [
   {
@@ -18813,18 +18813,6 @@
    "tier": "B",
    "track": "swe",
    "company": "Genentech",
-   "title": "2027 Summer Intern - Multimodal AI - Lab Automation",
-   "location": "South SF",
-   "season": "Summer 2027",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://roche.wd3.myworkdayjobs.com/ROG-A2O-GENE/job/South-San-Francisco/XMLNAME-2027-Summer-Intern---Multimodal-AI---Lab-Automation_202612-130830",
-   "first_seen": "2026-12-11T00:45:19Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
-   "company": "Genentech",
    "title": "Scientific Reasoning & Agents Intern",
    "location": "South SF",
    "season": "Summer 2027, Fall 2027",
@@ -20152,6 +20140,30 @@
    "source": "simplify",
    "url": "https://gh.wd1.myworkdayjobs.com/gh/job/Palo-Alto-CA/Software-AI-Intern_R-101696-1",
    "first_seen": "2026-12-24T12:15:22Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Guardant Health",
+   "title": "Web Applications Intern",
+   "location": "Palo Alto, CA",
+   "season": "Summer 2027",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://gh.wd1.myworkdayjobs.com/gh/job/Palo-Alto-CA/Web-Applications-Intern_R-101704-1",
+   "first_seen": "2026-12-24T13:15:23Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Guardant Health",
+   "title": "Software Engineer Intern",
+   "location": "Palo Alto, CA",
+   "season": "Summer 2027",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://gh.wd1.myworkdayjobs.com/gh/job/Palo-Alto-CA/Software-Engineer-Intern--_R-101699-1",
+   "first_seen": "2026-12-24T13:15:23Z"
   },
   {
    "tier": "B",
