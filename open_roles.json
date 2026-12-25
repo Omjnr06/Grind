@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-25T17:30:29Z",
+ "generated_at": "2026-12-25T17:45:22Z",
  "counts": {
   "target": 566,
-  "relevant": 2785
+  "relevant": 2784
  },
  "roles": [
   {
@@ -16552,18 +16552,6 @@
    "source": "simplify",
    "url": "https://jobs.dayforcehcm.com/en-US/eclipse/Studentportal/jobs/4220",
    "first_seen": "2026-12-14T18:45:20Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
-   "company": "Eclipse Automation",
-   "title": "Software Developer Co-op",
-   "location": "Cambridge, ON, Canada",
-   "season": "",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://jobs.dayforcehcm.com/en-US/eclipse/CANDIDATEPORTAL/jobs/4184",
-   "first_seen": "2026-10-20T16:57:30Z"
   },
   {
    "tier": "B",
