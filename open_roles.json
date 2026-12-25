@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-25T02:30:27Z",
+ "generated_at": "2026-12-25T02:45:33Z",
  "counts": {
   "target": 578,
-  "relevant": 2778
+  "relevant": 2777
  },
  "roles": [
   {
@@ -18532,18 +18532,6 @@
    "source": "zshah101",
    "url": "https://job-boards.greenhouse.io/galaxydigitalservices/jobs/6250002004",
    "first_seen": "2026-11-06T22:04:04Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
-   "company": "Galaxy",
-   "title": "Risk Intern",
-   "location": "NYC",
-   "season": "Summer 2027",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://job-boards.greenhouse.io/galaxydigitalservices/jobs/6250062004",
-   "first_seen": "2026-12-11T00:45:19Z"
   },
   {
    "tier": "B",
