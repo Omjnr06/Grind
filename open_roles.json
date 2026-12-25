@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-25T06:00:30Z",
+ "generated_at": "2026-12-25T06:15:22Z",
  "counts": {
   "target": 578,
-  "relevant": 2777
+  "relevant": 2776
  },
  "roles": [
   {
@@ -35884,18 +35884,6 @@
    "source": "simplify",
    "url": "https://synopsys.avature.net/careers/JobDetail/19909",
    "first_seen": "2026-12-02T23:45:17Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
-   "company": "Synopsys",
-   "title": "R&D Engineering Intern",
-   "location": "Sunnyvale, CA",
-   "season": "Summer 2027",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://synopsys.avature.net/careers/JobDetail/20028",
-   "first_seen": "2026-12-16T19:45:18Z"
   },
   {
    "tier": "B",
