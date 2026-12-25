@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-25T15:30:28Z",
+ "generated_at": "2026-12-25T15:45:22Z",
  "counts": {
   "target": 565,
-  "relevant": 2773
+  "relevant": 2774
  },
  "roles": [
   {
@@ -20044,6 +20044,18 @@
    "source": "simplify",
    "url": "https://gsknch.wd3.myworkdayjobs.com/GSKCareers/job/Weybridge-St-Georges-Avenue/Supply-Chain---Logistics-Industrial-Placement_547606",
    "first_seen": "2026-12-11T15:45:18Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Halff",
+   "title": "GIS Intern - Infrastructure Management & Data Analytics",
+   "location": "Austin, TX",
+   "season": "",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://halff.rec.pro.ukg.net/HAL1501HAIC/JobBoard/44c6b7ed-cc49-4627-8bf6-667350b560ee/OpportunityDetail?opportunityId=bb116813-c2e9-47be-84d2-28f11e8d2088",
+   "first_seen": "2026-12-25T15:45:22Z"
   },
   {
    "tier": "B",
