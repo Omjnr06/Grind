@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-25T23:00:48Z",
+ "generated_at": "2026-12-25T23:15:23Z",
  "counts": {
   "target": 566,
-  "relevant": 2819
+  "relevant": 2818
  },
  "roles": [
   {
@@ -20536,18 +20536,6 @@
    "source": "simplify",
    "url": "https://jobs.ashbyhq.com/heliux/c71c0650-b6f7-491f-b291-6b280f58ee9c/application?embed=true",
    "first_seen": "2026-10-26T18:56:03Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
-   "company": "Helsing",
-   "title": "AI Research Intern - 3D Computer Vision - Spatial Intelligence Team",
-   "location": "London, UK / Barcelona, Spain / Paris, France / Berlin, Germany / Munich, Germany",
-   "season": "",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://jobs.ashbyhq.com/282fac21-5bf2-4821-b2e2-c3b80daa375d/6fc5dcac-5449-493b-af25-2dfd90646c60/application?embed=true",
-   "first_seen": "2026-12-16T11:15:18Z"
   },
   {
    "tier": "B",
