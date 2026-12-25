@@ -1,7 +1,7 @@
 {
- "generated_at": "2026-12-25T09:30:26Z",
+ "generated_at": "2026-12-25T09:45:23Z",
  "counts": {
-  "target": 578,
+  "target": 572,
   "relevant": 2776
  },
  "roles": [
@@ -5157,18 +5157,6 @@
    "tier": "A",
    "track": "swe",
    "company": "TikTok",
-   "title": "Backend Software Engineer Intern, Product Infrastructure",
-   "location": "San Jose, CA",
-   "season": "Summer",
-   "sponsorship": "Offers Sponsorship",
-   "source": "vanshb03",
-   "url": "https://go.vansh.nyc/64",
-   "first_seen": "2026-10-25T11:51:52Z"
-  },
-  {
-   "tier": "A",
-   "track": "swe",
-   "company": "TikTok",
    "title": "Software Engineer Intern",
    "location": "San Jose, CA",
    "season": "Summer",
@@ -5307,18 +5295,6 @@
    "sponsorship": "Other",
    "source": "vanshb03",
    "url": "https://go.vansh.nyc/17N",
-   "first_seen": "2026-10-26T18:56:03Z"
-  },
-  {
-   "tier": "A",
-   "track": "swe",
-   "company": "TikTok",
-   "title": "Data Science Intern, TikTok LIVE",
-   "location": "San Jose, CA",
-   "season": "Summer",
-   "sponsorship": "Other",
-   "source": "vanshb03",
-   "url": "https://go.vansh.nyc/17O",
    "first_seen": "2026-10-26T18:56:03Z"
   },
   {
@@ -5757,30 +5733,6 @@
    "tier": "A",
    "track": "swe",
    "company": "TikTok",
-   "title": "Backend Software Engineer Intern - Innovative Growth",
-   "location": "San Jose, CA",
-   "season": "Summer 2027",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://lifeattiktok.com/search/7667934860750063925",
-   "first_seen": "2026-08-04T15:42:58Z"
-  },
-  {
-   "tier": "A",
-   "track": "swe",
-   "company": "TikTok",
-   "title": "Backend Software Engineer Intern - Digital Content Center",
-   "location": "San Jose, CA",
-   "season": "Summer 2027",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://lifeattiktok.com/search/7667934302872537397",
-   "first_seen": "2026-08-04T15:42:58Z"
-  },
-  {
-   "tier": "A",
-   "track": "swe",
-   "company": "TikTok",
    "title": "Software Engineer Intern - Social Friending",
    "location": "San Jose, CA",
    "season": "Summer 2027",
@@ -5800,18 +5752,6 @@
    "source": "simplify",
    "url": "https://lifeattiktok.com/search/7667934169444485429",
    "first_seen": "2026-10-26T18:56:03Z"
-  },
-  {
-   "tier": "A",
-   "track": "swe",
-   "company": "TikTok",
-   "title": "Backend Software Engineer Intern",
-   "location": "San Jose, CA",
-   "season": "Summer 2027",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://lifeattiktok.com/search/7667933335084124469",
-   "first_seen": "2026-08-04T15:42:58Z"
   },
   {
    "tier": "A",
@@ -5841,12 +5781,12 @@
    "tier": "A",
    "track": "swe",
    "company": "TikTok",
-   "title": "Frontend Software Engineer Intern - Ads Measurement Signal and Privacy",
+   "title": "Backend Software Engineer Intern",
    "location": "San Jose, CA",
    "season": "Summer 2027",
    "sponsorship": "Other",
    "source": "simplify",
-   "url": "https://lifeattiktok.com/search/7668584161852229893",
+   "url": "https://lifeattiktok.com/search/7667935739300317493",
    "first_seen": "2026-08-04T15:42:58Z"
   },
   {
@@ -6448,18 +6388,6 @@
    "source": "simplify",
    "url": "https://lifeattiktok.com/search/7707222170826623285",
    "first_seen": "2026-11-13T03:15:16Z"
-  },
-  {
-   "tier": "A",
-   "track": "swe",
-   "company": "TikTok",
-   "title": "Machine Learning Scientist Intern - Local Services",
-   "location": "San Jose, CA",
-   "season": "Summer 2027",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://lifeattiktok.com/search/7703925583541979445",
-   "first_seen": "2026-11-13T08:15:17Z"
   },
   {
    "tier": "A",
