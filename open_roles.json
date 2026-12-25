@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-25T00:00:31Z",
+ "generated_at": "2026-12-25T00:08:51Z",
  "counts": {
-  "target": 578,
-  "relevant": 2777
+  "target": 579,
+  "relevant": 2778
  },
  "roles": [
   {
@@ -952,6 +952,18 @@
    "source": "simplify",
    "url": "https://amazon.jobs/en/jobs/10633697/jr-software-development-engineer-vancouver-bc-jr-developer-program",
    "first_seen": "2026-12-19T00:15:23Z"
+  },
+  {
+   "tier": "A",
+   "track": "pm",
+   "company": "Amazon",
+   "title": "Technical Product Manager Intern",
+   "location": "Vancouver, BC, Canada",
+   "season": "Summer 2027",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://amazon.jobs/en/jobs/10637588/product-manager-technical-pmt-intern-summer-2027",
+   "first_seen": "2026-12-25T00:08:51Z"
   },
   {
    "tier": "A",
@@ -38464,6 +38476,18 @@
    "source": "simplify",
    "url": "https://twosigma.avature.net/careers/JobDetail/14016",
    "first_seen": "2026-10-26T18:56:03Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Type One Energy",
+   "title": "Computational Physicist Intern",
+   "location": "Vancouver, BC, Canada",
+   "season": "Summer 2027",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://ats.rippling.com/type-one-energy-group/jobs/ac9de477-1d3e-4581-85cb-6b8188da7554",
+   "first_seen": "2026-12-25T00:08:51Z"
   },
   {
    "tier": "B",
