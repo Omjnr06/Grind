@@ -1,7 +1,7 @@
 {
- "generated_at": "2026-12-25T01:30:42Z",
+ "generated_at": "2026-12-25T01:45:22Z",
  "counts": {
-  "target": 579,
+  "target": 578,
   "relevant": 2779
  },
  "roles": [
@@ -6291,18 +6291,6 @@
    "sponsorship": "Other",
    "source": "simplify",
    "url": "https://lifeattiktok.com/search/7677493272788683013",
-   "first_seen": "2026-10-26T18:56:03Z"
-  },
-  {
-   "tier": "A",
-   "track": "swe",
-   "company": "TikTok",
-   "title": "Applied Scientist Intern - Multiple Teams",
-   "location": "San Jose, CA",
-   "season": "Summer 2027",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://lifeattiktok.com/search/7633670871815670069",
    "first_seen": "2026-10-26T18:56:03Z"
   },
   {
