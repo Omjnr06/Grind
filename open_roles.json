@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-25T20:45:23Z",
+ "generated_at": "2026-12-25T21:00:30Z",
  "counts": {
   "target": 566,
-  "relevant": 2814
+  "relevant": 2818
  },
  "roles": [
   {
@@ -11756,6 +11756,18 @@
   {
    "tier": "B",
    "track": "swe",
+   "company": "Bloom Energy",
+   "title": "System Test Engineering Software Intern",
+   "location": "Toronto, Canada",
+   "season": "Summer",
+   "sponsorship": "Other",
+   "source": "vanshb03",
+   "url": "https://go.vansh.nyc/29t",
+   "first_seen": "2026-12-23T00:15:24Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
    "company": "Bloom Nutrition",
    "title": "Influencer Marketing Data Analyst Intern",
    "location": "Austin, TX",
@@ -15644,18 +15656,6 @@
   {
    "tier": "B",
    "track": "swe",
-   "company": "Dalio Family Office",
-   "title": "Data & AI Intern",
-   "location": "New York, NY",
-   "season": "Summer",
-   "sponsorship": "Other",
-   "source": "vanshb03",
-   "url": "https://go.vansh.nyc/29x",
-   "first_seen": "2026-12-25T18:45:21Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
    "company": "Databricks",
    "title": "Student Fellows Program",
    "location": "data and AI fellowship",
@@ -15753,6 +15753,18 @@
    "tier": "B",
    "track": "swe",
    "company": "Deloitte",
+   "title": "Technology and Transformation Intern, AI and Data, Data Modernization and Migration",
+   "location": "Montreal, Canada",
+   "season": "Summer",
+   "sponsorship": "Other",
+   "source": "vanshb03",
+   "url": "https://go.vansh.nyc/29U",
+   "first_seen": "2026-12-25T21:00:30Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Deloitte",
    "title": "Technology and Transformation Intern - AI and Data, Data Modernization and Migration",
    "location": "Montreal, QC, Canada",
    "season": "Summer 2027",
@@ -15796,6 +15808,18 @@
    "source": "simplify",
    "url": "https://careers.deloitte.ca/job/Montreal,-QC-Tech-&-Transformation-Engineering-Co-opIntern-2027-Multiple-Locations-QC-H3B-4T9/1460588100/?ats=successfactors",
    "first_seen": "2026-12-25T20:45:23Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Deloitte",
+   "title": "Analyst Intern, Financial Engineering & Modeling",
+   "location": "Toronto, Canada",
+   "season": "Summer",
+   "sponsorship": "Other",
+   "source": "vanshb03",
+   "url": "https://go.vansh.nyc/29S",
+   "first_seen": "2026-12-25T21:00:30Z"
   },
   {
    "tier": "B",
@@ -27088,6 +27112,30 @@
    "source": "zshah101",
    "url": "https://job-boards.greenhouse.io/muonspace/jobs/5293973007",
    "first_seen": "2026-11-12T23:45:16Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Nabors",
+   "title": "AI Center of Excellence Intern",
+   "location": "Montreal, Canada",
+   "season": "Summer",
+   "sponsorship": "Other",
+   "source": "vanshb03",
+   "url": "https://go.vansh.nyc/29w",
+   "first_seen": "2026-12-25T18:45:21Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Nabors",
+   "title": "RigLINE Intern",
+   "location": "Montreal, Canada / Toronto, Canada",
+   "season": "Summer",
+   "sponsorship": "Other",
+   "source": "vanshb03",
+   "url": "https://go.vansh.nyc/29v",
+   "first_seen": "2026-12-25T18:45:21Z"
   },
   {
    "tier": "B",
