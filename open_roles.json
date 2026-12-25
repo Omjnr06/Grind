@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-25T16:00:52Z",
+ "generated_at": "2026-12-25T16:15:23Z",
  "counts": {
-  "target": 565,
-  "relevant": 2774
+  "target": 566,
+  "relevant": 2778
  },
  "roles": [
   {
@@ -2524,6 +2524,18 @@
    "source": "vanshb03",
    "url": "https://go.vansh.nyc/15I",
    "first_seen": "2026-11-01T13:46:06Z"
+  },
+  {
+   "tier": "A",
+   "track": "swe",
+   "company": "IBM",
+   "title": "Applied AI Specialist Intern - Front-End Development",
+   "location": "Austin, TX / San Jose, CA / Durham, NC / Lowell, MA",
+   "season": "Winter 2027",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://careers.ibm.com/en_US/careers/JobDetail?jobId=148056",
+   "first_seen": "2026-12-25T16:15:23Z"
   },
   {
    "tier": "A",
@@ -22580,6 +22592,18 @@
   {
    "tier": "B",
    "track": "swe",
+   "company": "Ipsos",
+   "title": "Research Analyst Co-op - Channel Performance",
+   "location": "Toronto, ON, Canada",
+   "season": "",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://ecqf.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/IpsosCareers/job/10335",
+   "first_seen": "2026-12-25T16:15:23Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
    "company": "iRhythm Technologies",
    "title": "Embedded SDET Co-op",
    "location": "San Francisco, CA",
@@ -25660,6 +25684,18 @@
    "source": "simplify",
    "url": "https://jobs.jobvite.com/mckinstry/job/olobBfwf?nl=1&nl=1&fr=false",
    "first_seen": "2026-12-04T23:45:16Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "McLaren",
+   "title": "Data Engineering Industrial Placement Intern",
+   "location": "Woking, UK",
+   "season": "Summer 2027",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://mclaren.avature.net/careers/JobDetail/59976",
+   "first_seen": "2026-12-25T16:15:23Z"
   },
   {
    "tier": "B",
@@ -34444,6 +34480,30 @@
    "source": "vanshb03",
    "url": "https://go.vansh.nyc/1ka",
    "first_seen": "2026-11-06T17:01:11Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Siemens",
+   "title": "Infrastructure & Security Software Engineer Intern - Electronic Board Systems",
+   "location": "Remote in USA",
+   "season": "Summer 2027",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://siemens.avature.net/en_US/externaljobs/JobDetail/532871",
+   "first_seen": "2026-12-25T16:15:23Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Siemens",
+   "title": "Software Development Intern - Simulation and Test Solutions",
+   "location": "Remote in USA",
+   "season": "Summer 2027",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://siemens.avature.net/en_US/externaljobs/JobDetail/531928",
+   "first_seen": "2026-12-25T16:15:23Z"
   },
   {
    "tier": "B",
