@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-25T16:30:29Z",
+ "generated_at": "2026-12-25T16:45:24Z",
  "counts": {
   "target": 566,
-  "relevant": 2781
+  "relevant": 2785
  },
  "roles": [
   {
@@ -14872,6 +14872,18 @@
    "source": "zshah101",
    "url": "https://www.corcept.com/careers/current-opportunities/?gh_jid=6290310004",
    "first_seen": "2026-12-15T20:15:18Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Cornerstone",
+   "title": "AI and Automation Intern",
+   "location": "United Kingdom",
+   "season": "",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://cornerstonenetwork.wd107.myworkdayjobs.com/cornerstone/job/United-Kingdom-Office-Based/AI-and-Automation-Intern_VN1116-1",
+   "first_seen": "2026-12-25T16:45:24Z"
   },
   {
    "tier": "B",
@@ -34485,6 +34497,18 @@
    "tier": "B",
    "track": "swe",
    "company": "Siemens",
+   "title": "Software Engineer Intern - Strategic Student Program",
+   "location": "Altrincham, UK",
+   "season": "",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://siemens.avature.net/en_US/externaljobs/JobDetail/531076",
+   "first_seen": "2026-12-25T16:45:24Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Siemens",
    "title": "Software Development Intern, Simulation and Test Solutions",
    "location": "Remote / United States",
    "season": "Summer",
@@ -34528,6 +34552,30 @@
    "source": "simplify",
    "url": "https://siemens.avature.net/en_US/externaljobs/JobDetail/531928",
    "first_seen": "2026-12-25T16:15:23Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Siemens",
+   "title": "Scientific ML for Fluid Dynamics Simulations Intern",
+   "location": "Remote in USA / Princeton, NJ",
+   "season": "",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://siemens.avature.net/en_US/externaljobs/JobDetail/531764",
+   "first_seen": "2026-12-25T16:45:24Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Siemens",
+   "title": "System Simulation and AI-driven Design Engineer Intern",
+   "location": "Remote in USA / Princeton, NJ",
+   "season": "",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://siemens.avature.net/en_US/externaljobs/JobDetail/531763",
+   "first_seen": "2026-12-25T16:45:24Z"
   },
   {
    "tier": "B",
