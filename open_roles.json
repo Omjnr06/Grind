@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-25T15:00:33Z",
+ "generated_at": "2026-12-25T15:15:30Z",
  "counts": {
   "target": 565,
-  "relevant": 2772
+  "relevant": 2773
  },
  "roles": [
   {
@@ -16521,18 +16521,6 @@
    "tier": "B",
    "track": "swe",
    "company": "Eclipse Automation",
-   "title": "Software Developer Co-op",
-   "location": "Cambridge, ON, Canada",
-   "season": "",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://jobs.dayforcehcm.com/en-US/eclipse/CANDIDATEPORTAL/jobs/4184",
-   "first_seen": "2026-10-20T16:57:30Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
-   "company": "Eclipse Automation",
    "title": "Automation Service Solutions Co-op",
    "location": "Cambridge, ON, Canada",
    "season": "",
@@ -16540,6 +16528,18 @@
    "source": "simplify",
    "url": "https://jobs.dayforcehcm.com/en-US/eclipse/Studentportal/jobs/4220",
    "first_seen": "2026-12-14T18:45:20Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Eclipse Automation",
+   "title": "Software Developer Co-op",
+   "location": "Cambridge, ON, Canada",
+   "season": "",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://jobs.dayforcehcm.com/en-US/eclipse/CANDIDATEPORTAL/jobs/4184",
+   "first_seen": "2026-10-20T16:57:30Z"
   },
   {
    "tier": "B",
@@ -35920,6 +35920,18 @@
    "source": "simplify",
    "url": "https://jobs.lever.co/tahoebio-ai/8c201ed5-7ee1-4fdf-aa6b-fa8efb43c336/apply",
    "first_seen": "2026-12-15T03:15:17Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Takeda",
+   "title": "Deviation Data Analysis and Continuous Improvement Intern",
+   "location": "Brooklyn Park, MN",
+   "season": "Summer 2027",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://takeda.wd502.myworkdayjobs.com/external/job/Brooklyn-Park-MN/XMLNAME-2027-Summer-Internship-Program--Deviation-Data-Analysis-and-Continuous-Improvement-Intern_R0193743",
+   "first_seen": "2026-12-25T15:15:30Z"
   },
   {
    "tier": "B",
