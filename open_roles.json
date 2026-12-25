@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-25T10:00:32Z",
+ "generated_at": "2026-12-25T10:15:22Z",
  "counts": {
-  "target": 572,
-  "relevant": 2776
+  "target": 570,
+  "relevant": 2773
  },
  "roles": [
   {
@@ -5721,18 +5721,6 @@
    "tier": "A",
    "track": "swe",
    "company": "TikTok",
-   "title": "Machine Learning Scientist Intern - Content Ecology - LLM Application",
-   "location": "San Jose, CA",
-   "season": "Summer 2027",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://lifeattiktok.com/search/7667933770625599749",
-   "first_seen": "2026-10-26T18:56:03Z"
-  },
-  {
-   "tier": "A",
-   "track": "swe",
-   "company": "TikTok",
    "title": "Software Engineer Intern - Social Friending",
    "location": "San Jose, CA",
    "season": "Summer 2027",
@@ -6195,18 +6183,6 @@
    "sponsorship": "Other",
    "source": "simplify",
    "url": "https://lifeattiktok.com/search/7677467052537776437",
-   "first_seen": "2026-10-26T18:56:03Z"
-  },
-  {
-   "tier": "A",
-   "track": "pm",
-   "company": "TikTok",
-   "title": "Product Manager Intern - Pgc",
-   "location": "San Jose, CA",
-   "season": "Summer 2027",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://lifeattiktok.com/search/7673365923163638069",
    "first_seen": "2026-10-26T18:56:03Z"
   },
   {
@@ -18753,18 +18729,6 @@
    "tier": "B",
    "track": "swe",
    "company": "Genentech",
-   "title": "2027 Summer Intern - AIBT",
-   "location": "South SF",
-   "season": "Summer 2027",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://roche.wd3.myworkdayjobs.com/ROG-A2O-GENE/job/South-San-Francisco/XMLNAME-2027-Summer-Intern---AIBT_202612-131320",
-   "first_seen": "2026-12-11T23:45:18Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
-   "company": "Genentech",
    "title": "Computational Sciences Intern - Center of Excellence",
    "location": "South SF",
    "season": "Summer 2027",
@@ -27148,18 +27112,6 @@
    "source": "vanshb03",
    "url": "https://go.vansh.nyc/1nM",
    "first_seen": "2026-11-09T10:36:56Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
-   "company": "NERv Technology Inc. D.B.A. FluidAI Medical",
-   "title": "Data and AI Engineering Associate",
-   "location": "Kitchener, ON, Canada",
-   "season": "",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://ats.rippling.com/fluidai-medical-careers/jobs/e52b9e0d-0c04-42be-8da6-288203e18e52",
-   "first_seen": "2026-10-26T18:56:03Z"
   },
   {
    "tier": "B",
@@ -36364,18 +36316,6 @@
    "source": "simplify",
    "url": "https://tencent.wd1.myworkdayjobs.com/OA_Huoshui_Platform/job/United-Kingdom-London/LLM-Agent-Research-Intern_R108250",
    "first_seen": "2026-10-26T18:56:03Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
-   "company": "Tencent",
-   "title": "Researcher Intern",
-   "location": "Palo Alto, CA",
-   "season": "",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://tencent.wd1.myworkdayjobs.com/OA_Huoshui_Platform/job/US-California-Palo-Alto/Researcher-Intern_R108545",
-   "first_seen": "2026-12-23T11:15:25Z"
   },
   {
    "tier": "B",
