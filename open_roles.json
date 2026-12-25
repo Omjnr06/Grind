@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-25T04:45:24Z",
+ "generated_at": "2026-12-25T05:00:33Z",
  "counts": {
-  "target": 566,
-  "relevant": 2559
+  "target": 564,
+  "relevant": 2526
  },
  "roles": [
   {
@@ -904,18 +904,6 @@
    "source": "vanshb03",
    "url": "https://go.vansh.nyc/17v",
    "first_seen": "2026-11-01T13:46:06Z"
-  },
-  {
-   "tier": "A",
-   "track": "swe",
-   "company": "apple",
-   "title": "internship - machine learning research - speech-to-speech translation",
-   "location": "cambridge, england, united kingdom",
-   "season": "",
-   "sponsorship": "",
-   "source": "earlycareers_eu",
-   "url": "https://www.linkedin.com/jobs/view/4481117448",
-   "first_seen": "2026-10-22T13:18:13Z"
   },
   {
    "tier": "A",
@@ -2608,18 +2596,6 @@
    "source": "simplify",
    "url": "https://www.metacareers.com/jobs/1382697917119311",
    "first_seen": "2026-11-12T11:15:18Z"
-  },
-  {
-   "tier": "A",
-   "track": "swe",
-   "company": "meta",
-   "title": "research intern - self-improving agentic systems and ai research agents",
-   "location": "london, england, united kingdom",
-   "season": "",
-   "sponsorship": "",
-   "source": "earlycareers_eu",
-   "url": "https://www.linkedin.com/jobs/view/4479430248",
-   "first_seen": "2026-10-22T13:18:13Z"
   },
   {
    "tier": "A",
@@ -6836,18 +6812,6 @@
   {
    "tier": "B",
    "track": "swe",
-   "company": "a2 innovation lab",
-   "title": "internship & training program 2026",
-   "location": "on, walloon region, belgium",
-   "season": "",
-   "sponsorship": "",
-   "source": "earlycareers_eu",
-   "url": "https://www.linkedin.com/jobs/view/4446616616",
-   "first_seen": "2026-10-22T13:18:13Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
    "company": "ABB",
    "title": "R&D Software Engineer Intern",
    "location": "Vancouver, Canada",
@@ -8384,30 +8348,6 @@
   {
    "tier": "B",
    "track": "swe",
-   "company": "american express",
-   "title": "campus - internship programme - undergraduate - ai engineer - 2027 (uk - burgess hill)",
-   "location": "burgess hill, england, united kingdom",
-   "season": "",
-   "sponsorship": "",
-   "source": "earlycareers_eu",
-   "url": "https://www.linkedin.com/jobs/view/4465771171",
-   "first_seen": "2026-10-22T13:18:13Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
-   "company": "american express",
-   "title": "campus - internship programme - undergraduate - ai engineer - 2027 (uk - london)",
-   "location": "london, england, united kingdom",
-   "season": "",
-   "sponsorship": "",
-   "source": "earlycareers_eu",
-   "url": "https://www.linkedin.com/jobs/view/4465769210",
-   "first_seen": "2026-10-22T13:18:13Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
    "company": "American Express",
    "title": "AI Engineer Intern, Enterprise Technology Services",
    "location": "New York, NY",
@@ -8548,18 +8488,6 @@
    "source": "simplify",
    "url": "https://amgen.wd1.myworkdayjobs.com/careers/job/United-States---Remote/Grad-Intern---R-D-TSRS-Data-Sciences-Operations---Analytic--Summer-2027-_R-260585",
    "first_seen": "2026-11-05T08:43:29Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
-   "company": "amodo design",
-   "title": "graduate software engineer",
-   "location": "london, england, united kingdom",
-   "season": "",
-   "sponsorship": "",
-   "source": "earlycareers_eu",
-   "url": "https://www.linkedin.com/jobs/view/4464867777",
-   "first_seen": "2026-10-19T13:03:50Z"
   },
   {
    "tier": "B",
@@ -8948,54 +8876,6 @@
   {
    "tier": "B",
    "track": "swe",
-   "company": "apple",
-   "title": "internship - software engineering - ai-assisted baseband debugging evaluation, wte",
-   "location": "munich, bavaria, germany",
-   "season": "",
-   "sponsorship": "",
-   "source": "earlycareers_eu",
-   "url": "https://www.linkedin.com/jobs/view/4480223557",
-   "first_seen": "2026-10-22T13:18:13Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
-   "company": "apple",
-   "title": "internship computer vision & machine learning research - llm efficiency",
-   "location": "munich, bavaria, germany",
-   "season": "",
-   "sponsorship": "",
-   "source": "earlycareers_eu",
-   "url": "https://www.linkedin.com/jobs/view/4472370802",
-   "first_seen": "2026-10-22T13:18:13Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
-   "company": "apple",
-   "title": "internship computer vision & machine learning research",
-   "location": "munich, bavaria, germany",
-   "season": "",
-   "sponsorship": "",
-   "source": "earlycareers_eu",
-   "url": "https://www.linkedin.com/jobs/view/4471983359",
-   "first_seen": "2026-10-22T13:18:13Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
-   "company": "apple",
-   "title": "research scientist intern \u2013 human-centric generative ai",
-   "location": "munich, bavaria, germany",
-   "season": "",
-   "sponsorship": "",
-   "source": "earlycareers_eu",
-   "url": "https://www.linkedin.com/jobs/view/4480463644",
-   "first_seen": "2026-10-22T13:18:13Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
    "company": "Apple",
    "title": "Internship - Software Engineering - AI-Assisted Baseband Debugging Evaluation - WTE",
    "location": "Munich, Germany",
@@ -9028,30 +8908,6 @@
    "source": "speedyapply_intl",
    "url": "https://jobs.apple.com/en-us/details/200695428-2911",
    "first_seen": "2026-11-19T20:30:20Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
-   "company": "apple",
-   "title": "ai/ml internship: self-improving ai agents for cybersecurity, sear",
-   "location": "paris, \u00eele-de-france, france",
-   "season": "",
-   "sponsorship": "",
-   "source": "earlycareers_eu",
-   "url": "https://www.linkedin.com/jobs/view/4479920193",
-   "first_seen": "2026-10-22T13:18:13Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
-   "company": "apple",
-   "title": "internship - machine learning research",
-   "location": "paris, \u00eele-de-france, france",
-   "season": "",
-   "sponsorship": "",
-   "source": "earlycareers_eu",
-   "url": "https://www.linkedin.com/jobs/view/4479373164",
-   "first_seen": "2026-10-22T13:18:13Z"
   },
   {
    "tier": "B",
@@ -9220,42 +9076,6 @@
    "source": "vanshb03",
    "url": "https://go.vansh.nyc/33",
    "first_seen": "2026-10-25T11:51:52Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
-   "company": "apple",
-   "title": "internship - machine learning (foundation models)",
-   "location": "zurich, zurich, switzerland",
-   "season": "",
-   "sponsorship": "",
-   "source": "earlycareers_eu",
-   "url": "https://www.linkedin.com/jobs/view/4469073745",
-   "first_seen": "2026-10-22T13:18:13Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
-   "company": "apple",
-   "title": "internship computer vision & machine learning research - llm efficiency",
-   "location": "zurich, zurich, switzerland",
-   "season": "",
-   "sponsorship": "",
-   "source": "earlycareers_eu",
-   "url": "https://www.linkedin.com/jobs/view/4472368917",
-   "first_seen": "2026-10-22T13:18:13Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
-   "company": "apple",
-   "title": "internship computer vision & machine learning research",
-   "location": "zurich, zurich, switzerland",
-   "season": "",
-   "sponsorship": "",
-   "source": "earlycareers_eu",
-   "url": "https://www.linkedin.com/jobs/view/4471979448",
-   "first_seen": "2026-10-22T13:18:13Z"
   },
   {
    "tier": "B",
@@ -10096,18 +9916,6 @@
    "source": "simplify",
    "url": "https://job-boards.greenhouse.io/atoms/jobs/8980507002",
    "first_seen": "2026-10-28T01:41:27Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
-   "company": "aurora energy research",
-   "title": "graduate software engineering programme (oxford, 2027)",
-   "location": "oxford, england, united kingdom",
-   "season": "",
-   "sponsorship": "",
-   "source": "earlycareers_eu",
-   "url": "https://www.linkedin.com/jobs/view/4471994808",
-   "first_seen": "2026-10-19T13:03:50Z"
   },
   {
    "tier": "B",
@@ -11632,18 +11440,6 @@
    "source": "simplify",
    "url": "https://jobs.lever.co/bosonai/3b66f322-55eb-4c4b-9b36-028dfcdd85e9/apply",
    "first_seen": "2026-10-26T18:56:03Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
-   "company": "boston consulting group (bcg)",
-   "title": "forward deployed ai engineer, internship, united kingdom - bcg x",
-   "location": "london, england, united kingdom",
-   "season": "",
-   "sponsorship": "",
-   "source": "earlycareers_eu",
-   "url": "https://www.linkedin.com/jobs/view/4390725142",
-   "first_seen": "2026-10-22T13:18:13Z"
   },
   {
    "tier": "B",
@@ -13768,18 +13564,6 @@
    "source": "simplify",
    "url": "https://jobs.ashbyhq.com/coderabbit/3e1860f2-46d9-4141-8618-ea8491e2723a/application?embed=true",
    "first_seen": "2026-12-07T23:45:23Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
-   "company": "cohere",
-   "title": "machine learning intern/co-op (winter 2027)",
-   "location": "united kingdom",
-   "season": "",
-   "sponsorship": "",
-   "source": "earlycareers_eu",
-   "url": "https://www.linkedin.com/jobs/view/4414175997",
-   "first_seen": "2026-10-22T13:18:13Z"
   },
   {
    "tier": "B",
@@ -16112,18 +15896,6 @@
   {
    "tier": "B",
    "track": "swe",
-   "company": "epic games",
-   "title": "machine learning intern",
-   "location": "greater london, england, united kingdom",
-   "season": "",
-   "sponsorship": "",
-   "source": "earlycareers_eu",
-   "url": "https://www.linkedin.com/jobs/view/4450376410",
-   "first_seen": "2026-10-22T13:18:13Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
    "company": "Epic Games",
    "title": "Machine Learning Intern - Special Projects - Epic Research Group",
    "location": "London, UK",
@@ -16492,18 +16264,6 @@
    "source": "simplify",
    "url": "https://job-boards.greenhouse.io/eulerity/jobs/4737533006",
    "first_seen": "2026-12-19T00:15:23Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
-   "company": "european tech recruit",
-   "title": "open to graduates - software research engineer (paye) - retrieval and agent intelligence - software development / llm / ai agents / rag / python",
-   "location": "edinburgh, scotland, united kingdom",
-   "season": "",
-   "sponsorship": "",
-   "source": "earlycareers_eu",
-   "url": "https://www.linkedin.com/jobs/view/4475566165",
-   "first_seen": "2026-10-19T13:03:50Z"
   },
   {
    "tier": "B",
@@ -21848,18 +21608,6 @@
   {
    "tier": "B",
    "track": "swe",
-   "company": "jpmorganchase",
-   "title": "2027 ai research associate program - internship",
-   "location": "greater london, england, united kingdom",
-   "season": "",
-   "sponsorship": "",
-   "source": "earlycareers_eu",
-   "url": "https://www.linkedin.com/jobs/view/4480154056",
-   "first_seen": "2026-10-22T13:18:13Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
    "company": "Judi Health",
    "title": "AI Solutions Intern",
    "location": "NYC",
@@ -22900,18 +22648,6 @@
    "source": "simplify",
    "url": "https://hq-lifeway.icims.com/jobs/27217/job?mobile=true&needsRedirect=false",
    "first_seen": "2026-11-23T23:45:15Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
-   "company": "light",
-   "title": "ai engineering intern",
-   "location": "london, england, united kingdom",
-   "season": "",
-   "sponsorship": "",
-   "source": "earlycareers_eu",
-   "url": "https://www.linkedin.com/jobs/view/4464738076",
-   "first_seen": "2026-10-22T13:18:13Z"
   },
   {
    "tier": "B",
@@ -24092,18 +23828,6 @@
   {
    "tier": "B",
    "track": "swe",
-   "company": "medpace",
-   "title": "ai engineering intern (12 months)",
-   "location": "london, england, united kingdom",
-   "season": "",
-   "sponsorship": "",
-   "source": "earlycareers_eu",
-   "url": "https://www.linkedin.com/jobs/view/4442901779",
-   "first_seen": "2026-10-22T13:18:13Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
    "company": "Medpace",
    "title": "Informatics Intern",
    "location": "London, UK",
@@ -24500,18 +24224,6 @@
   {
    "tier": "B",
    "track": "swe",
-   "company": "microsoft",
-   "title": "software engineering internship opportunities - coreai",
-   "location": "prague, prague, worldwide",
-   "season": "",
-   "sponsorship": "",
-   "source": "earlycareers_eu",
-   "url": "https://www.linkedin.com/jobs/view/4474730842",
-   "first_seen": "2026-10-22T13:18:13Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
    "company": "Microsoft",
    "title": "Research Intern - Algorithms for Inference Acceleration",
    "location": "United States",
@@ -24868,18 +24580,6 @@
    "source": "speedyapply",
    "url": "https://motorolasolutions.wd5.myworkdayjobs.com/en-US/careers/job/Chicago-IL/Software-System-Technologist-Intern--Summer-2027-Internship-_R70840",
    "first_seen": "2026-12-23T19:00:53Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
-   "company": "motorola solutions",
-   "title": "graduate software engineer",
-   "location": "glasgow, scotland, united kingdom",
-   "season": "",
-   "sponsorship": "",
-   "source": "earlycareers_eu",
-   "url": "https://www.linkedin.com/jobs/view/4462412131",
-   "first_seen": "2026-09-18T00:58:31Z"
   },
   {
    "tier": "B",
@@ -26440,30 +26140,6 @@
    "source": "simplify",
    "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/Canada-Toronto/Deep-Learning-Software-Engineering-Intern---Summer-2027_JR2028999-1",
    "first_seen": "2026-12-02T08:15:20Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
-   "company": "nxp semiconductors",
-   "title": "intern ai and software engineer - automotive mpus",
-   "location": "glasgow, scotland, united kingdom",
-   "season": "",
-   "sponsorship": "",
-   "source": "earlycareers_eu",
-   "url": "https://www.linkedin.com/jobs/view/4455371606",
-   "first_seen": "2026-10-22T13:18:13Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
-   "company": "nxp semiconductors",
-   "title": "graduate ai and software engineer - automotive mpus",
-   "location": "glasgow, scotland, united kingdom",
-   "season": "",
-   "sponsorship": "",
-   "source": "earlycareers_eu",
-   "url": "https://www.linkedin.com/jobs/view/4466307687",
-   "first_seen": "2026-10-19T13:03:50Z"
   },
   {
    "tier": "B",
@@ -29576,42 +29252,6 @@
   {
    "tier": "B",
    "track": "swe",
-   "company": "reply",
-   "title": "graduate ai software developer",
-   "location": "london area, united kingdom",
-   "season": "",
-   "sponsorship": "",
-   "source": "earlycareers_eu",
-   "url": "https://www.linkedin.com/jobs/view/4440469242",
-   "first_seen": "2026-10-19T13:03:50Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
-   "company": "reply",
-   "title": "graduate ai software developer",
-   "location": "manchester area, united kingdom",
-   "season": "",
-   "sponsorship": "",
-   "source": "earlycareers_eu",
-   "url": "https://www.linkedin.com/jobs/view/4474894903",
-   "first_seen": "2026-10-19T13:03:50Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
-   "company": "reply",
-   "title": "graduate ai software developer",
-   "location": "manchester, england, united kingdom",
-   "season": "",
-   "sponsorship": "",
-   "source": "earlycareers_eu",
-   "url": "https://www.linkedin.com/jobs/view/4465543861",
-   "first_seen": "2026-10-19T13:03:50Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
    "company": "Republic Airways",
    "title": "Data Analytics Intern",
    "location": "Remote / United States / Canada / Santa Clara, CA / Charlotte, NC / New York, NY",
@@ -31088,18 +30728,6 @@
   {
    "tier": "B",
    "track": "swe",
-   "company": "rse",
-   "title": "graduate software engineer",
-   "location": "bellshill, scotland, united kingdom",
-   "season": "",
-   "sponsorship": "",
-   "source": "earlycareers_eu",
-   "url": "https://www.linkedin.com/jobs/view/4473637511",
-   "first_seen": "2026-10-19T13:03:50Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
    "company": "RSM",
    "title": "Business Intelligence Consulting Intern",
    "location": "Toronto, Canada / Calgary, Canada / Edmonton, Canada",
@@ -32032,18 +31660,6 @@
    "source": "sndsh404",
    "url": "https://jobs.gem.com/soeffects/am9icG9zdDqLIuZagE8SU-HqhGf7TGYo",
    "first_seen": "2026-07-21T14:55:28Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
-   "company": "seebyte",
-   "title": "graduate software developers",
-   "location": "edinburgh, scotland, united kingdom",
-   "season": "",
-   "sponsorship": "",
-   "source": "earlycareers_eu",
-   "url": "https://www.linkedin.com/jobs/view/4475010690",
-   "first_seen": "2026-10-19T13:03:50Z"
   },
   {
    "tier": "B",
@@ -33956,18 +33572,6 @@
   {
    "tier": "B",
    "track": "swe",
-   "company": "tencent",
-   "title": "generative ai research intern",
-   "location": "london, england, united kingdom",
-   "season": "",
-   "sponsorship": "",
-   "source": "earlycareers_eu",
-   "url": "https://www.linkedin.com/jobs/view/4481578655",
-   "first_seen": "2026-10-22T13:18:13Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
    "company": "Tencent",
    "title": "LLM Agent Research Intern",
    "location": "London, UK",
@@ -34204,18 +33808,6 @@
    "source": "simplify",
    "url": "https://job-boards.greenhouse.io/terrapowerllc/jobs/4557005009",
    "first_seen": "2026-12-16T22:45:18Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
-   "company": "tesco ireland",
-   "title": "ims technology \u2013 software engineering graduate scheme",
-   "location": "edinburgh, scotland, united kingdom",
-   "season": "",
-   "sponsorship": "",
-   "source": "earlycareers_eu",
-   "url": "https://www.linkedin.com/jobs/view/4468571234",
-   "first_seen": "2026-10-19T13:03:50Z"
   },
   {
    "tier": "B",
@@ -35572,18 +35164,6 @@
    "source": "simplify",
    "url": "https://job-boards.greenhouse.io/transmarketgroup/jobs/5151569007?gh_jid=5151569007",
    "first_seen": "2026-07-24T09:31:28Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
-   "company": "transreport",
-   "title": "ai agent builder intern (student project / 3- 6 months)",
-   "location": "united kingdom",
-   "season": "",
-   "sponsorship": "",
-   "source": "earlycareers_eu",
-   "url": "https://www.linkedin.com/jobs/view/4468915553",
-   "first_seen": "2026-10-22T13:18:13Z"
   },
   {
    "tier": "B",
