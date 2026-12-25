@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-25T19:30:26Z",
+ "generated_at": "2026-12-25T19:45:26Z",
  "counts": {
   "target": 566,
-  "relevant": 2792
+  "relevant": 2793
  },
  "roles": [
   {
@@ -35596,6 +35596,18 @@
    "source": "vanshb03",
    "url": "https://go.vansh.nyc/ct",
    "first_seen": "2026-10-25T11:51:52Z"
+  },
+  {
+   "tier": "B",
+   "track": "pm",
+   "company": "Stellantis",
+   "title": "Brands Student Program Intern - Jeep",
+   "location": "Auburn Hills, MI / Remote in USA",
+   "season": "Winter 2027, Spring 2027, Summer 2027, Fall 2027",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://myjobs.adp.com/stellantisexternalcx/cx/job-details?reqId=5001227206500",
+   "first_seen": "2026-12-25T19:45:26Z"
   },
   {
    "tier": "B",
