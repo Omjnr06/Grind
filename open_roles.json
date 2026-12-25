@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-25T02:00:28Z",
+ "generated_at": "2026-12-25T02:15:22Z",
  "counts": {
   "target": 578,
-  "relevant": 2779
+  "relevant": 2778
  },
  "roles": [
   {
@@ -13708,18 +13708,6 @@
    "source": "zshah101",
    "url": "https://myhrabc.wd5.myworkdayjobs.com/Global/job/Remote-USA/Software-Intern_R2613763",
    "first_seen": "2026-09-25T22:16:11Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
-   "company": "Centene",
-   "title": "Social Media & AI Undergraduate Summer Intern",
-   "location": "Remote-CA",
-   "season": "Not stated",
-   "sponsorship": "unknown",
-   "source": "zshah101",
-   "url": "https://centene.wd5.myworkdayjobs.com/Centene_External/job/Remote-CA/Social-Media---AI-Undergraduate-Summer-Intern_1667859",
-   "first_seen": "2026-11-09T21:03:13Z"
   },
   {
    "tier": "B",
@@ -36272,18 +36260,6 @@
   {
    "tier": "B",
    "track": "swe",
-   "company": "Tapestry",
-   "title": "2027 Intern, Software Engineering (Backend)",
-   "location": "New York, NY",
-   "season": "Summer 2027",
-   "sponsorship": "unknown",
-   "source": "zshah101",
-   "url": "https://job-boards.greenhouse.io/tapestryenergy/jobs/8995772002",
-   "first_seen": "2026-12-22T23:45:25Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
    "company": "Target",
    "title": "Software Engineering Summer Internship-Minneapolis, MN (Starting June 2027)",
    "location": "7000 Target Pkwy N,NCD-0375 Brooklyn Park,MN 55445",
@@ -38967,6 +38943,18 @@
    "sponsorship": "offers",
    "source": "zshah101",
    "url": "https://job-boards.greenhouse.io/verkada/jobs/5210942007",
+   "first_seen": "2026-08-25T18:55:13Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Verkada",
+   "title": "Embedded Software Engineering Intern 2027",
+   "location": "San Mateo, CA United States",
+   "season": "Summer 2027",
+   "sponsorship": "offers",
+   "source": "zshah101",
+   "url": "https://job-boards.greenhouse.io/verkada/jobs/5211595007",
    "first_seen": "2026-08-25T18:55:13Z"
   },
   {
