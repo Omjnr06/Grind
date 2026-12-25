@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-25T11:30:27Z",
+ "generated_at": "2026-12-25T11:45:24Z",
  "counts": {
-  "target": 564,
-  "relevant": 2771
+  "target": 565,
+  "relevant": 2773
  },
  "roles": [
   {
@@ -495,6 +495,18 @@
    "sponsorship": "Other",
    "source": "simplify",
    "url": "https://amazon.jobs/en/jobs/10564585/2027-summer-applied-science-internship-information-knowledge-management-machine-learning-united-states-phd-student-science-recruiting",
+   "first_seen": "2026-10-26T18:56:03Z"
+  },
+  {
+   "tier": "A",
+   "track": "swe",
+   "company": "Amazon",
+   "title": "Applied Science Intern - Master's Student Science",
+   "location": "Seattle, WA",
+   "season": "Summer 2027",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://amazon.jobs/en/jobs/10564586/2027-applied-science-internship-united-states-master-s-student-science-recruiting",
    "first_seen": "2026-10-26T18:56:03Z"
   },
   {
@@ -14396,6 +14408,18 @@
   {
    "tier": "B",
    "track": "swe",
+   "company": "Co-operators",
+   "title": "Full-Stack Developer Co-op",
+   "location": "Kitchener, ON, Canada",
+   "season": "",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://recruiting.ultipro.com/COO5000COOP/JobBoard/89716f3e-90b1-4ae2-addd-f7e3010fabcd/OpportunityDetail?opportunityId=51db86b9-3b5d-429b-be8e-5c87dc1af94e",
+   "first_seen": "2026-12-25T11:45:24Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
    "company": "CoBot",
    "title": "SWE Intern, Platform",
    "location": "Santa Clara, CA",
@@ -18628,18 +18652,6 @@
    "source": "simplify",
    "url": "https://roche.wd3.myworkdayjobs.com/ROG-A2O-GENE/job/South-San-Francisco/XMLNAME-2027-Summer-Intern---AI-for-Biology-and-Translation--AIBT-_202612-132770",
    "first_seen": "2026-12-18T20:45:21Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
-   "company": "Genentech",
-   "title": "Scientific Reasoning & Agents Intern",
-   "location": "South SF",
-   "season": "Summer 2027, Fall 2027",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://roche.wd3.myworkdayjobs.com/ROG-A2O-GENE/job/South-San-Francisco/XMLNAME-2027-Summer-and-Fall-Intern---Scientific-Reasoning---Agents--Prescient-Design_202612-131027",
-   "first_seen": "2026-12-11T16:15:19Z"
   },
   {
    "tier": "B",
@@ -26032,6 +26044,18 @@
    "source": "vanshb03",
    "url": "https://go.vansh.nyc/1r8",
    "first_seen": "2026-11-10T18:50:36Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Metropolitan Family Services",
+   "title": "Business Intelligence Intern - Information Systems Department",
+   "location": "Chicago, IL",
+   "season": "",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://recruiting.ultipro.com/met1011metrf/JobBoard/15c3e95c-3b21-790a-16f3-df13fbde06e5/OpportunityDetail?opportunityId=c935c3b9-179e-42a6-9e16-b724b4329981",
+   "first_seen": "2026-12-25T11:45:24Z"
   },
   {
    "tier": "B",
@@ -37612,6 +37636,18 @@
    "source": "sndsh404",
    "url": "https://job-boards.greenhouse.io/towerresearchcapital/jobs/8044334",
    "first_seen": "2026-07-21T14:55:28Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Township of Springwater",
+   "title": "Student \u2013 Information Technology/GIS Intern",
+   "location": "Minesing, ON, Canada",
+   "season": "Summer 2027",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://recruiting.ultipro.ca/COR5005CTOS/JobBoard/0978b5bd-56c3-4da2-b794-f846e3f339a3/OpportunityDetail?opportunityId=319d0e0f-6ca8-4703-b4fb-0eae8917a4ad",
+   "first_seen": "2026-12-25T11:45:24Z"
   },
   {
    "tier": "B",
