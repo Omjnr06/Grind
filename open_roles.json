@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-25T21:30:28Z",
+ "generated_at": "2026-12-25T21:45:21Z",
  "counts": {
   "target": 566,
-  "relevant": 2820
+  "relevant": 2819
  },
  "roles": [
   {
@@ -12580,18 +12580,6 @@
    "source": "simplify",
    "url": "https://brooklynpubliclibrary.wd12.myworkdayjobs.com/BPL/job/Central-Library/SUNY-Summer-Intern--WebApps-_JR2026-438",
    "first_seen": "2026-12-24T20:15:22Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
-   "company": "Build AI",
-   "title": "Research Intern",
-   "location": "SF / Shenzhen, Guangdong Province, China",
-   "season": "",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://jobs.ashbyhq.com/build-ai/14e404c4-e189-4e49-9ef7-238da9655caf/application?embed=true",
-   "first_seen": "2026-10-28T01:41:27Z"
   },
   {
    "tier": "B",
