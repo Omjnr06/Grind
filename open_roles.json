@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-25T20:30:27Z",
+ "generated_at": "2026-12-25T20:45:23Z",
  "counts": {
   "target": 566,
-  "relevant": 2805
+  "relevant": 2814
  },
  "roles": [
   {
@@ -15752,6 +15752,102 @@
   {
    "tier": "B",
    "track": "swe",
+   "company": "Deloitte",
+   "title": "Technology and Transformation Intern - AI and Data, Data Modernization and Migration",
+   "location": "Montreal, QC, Canada",
+   "season": "Summer 2027",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://careers.deloitte.ca/job/Montr%C3%A9al,-QC-Tech-et-Transformation-IA-et-Donn%C3%A9es-Modernisation-et-migration-des-donn%C3%A9es-Stage-2027-Montr%C3%A9al-QC-H3B-4T9/1458191400/?ats=successfactors",
+   "first_seen": "2026-12-25T20:45:23Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Deloitte",
+   "title": "Tech & Transformation Intern - AI & Data-Data Modernization & Migration",
+   "location": "Montreal, QC, Canada",
+   "season": "Summer 2027",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://careers.deloitte.ca/job/Montreal,-QC-Tech-&-Transformation-AI-&-Data-Data-Modernization-&-Migration-Internship-2027-Montreal-QC-H3B-4T9/1458191300/?ats=successfactors",
+   "first_seen": "2026-12-25T20:45:23Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Deloitte",
+   "title": "Praticien en ing\u00e9nierie Intern - Eai&D, Ing\u00e9nierie",
+   "location": "Montreal, QC, Canada / Toronto, ON, Canada",
+   "season": "Summer 2027",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://careers.deloitte.ca/job/Montr%C3%A9al,-QC-Technologie-et-Transformation-EAI&D-Ing%C3%A9nierie-Stage-2027-QC-H3B-4T9/1460588000/?ats=successfactors",
+   "first_seen": "2026-12-25T20:45:23Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Deloitte",
+   "title": "Tech & Transformation Co-op/Intern - Engineering",
+   "location": "Montreal, QC, Canada / Toronto, ON, Canada",
+   "season": "Winter 2027",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://careers.deloitte.ca/job/Montreal,-QC-Tech-&-Transformation-Engineering-Co-opIntern-2027-Multiple-Locations-QC-H3B-4T9/1460588100/?ats=successfactors",
+   "first_seen": "2026-12-25T20:45:23Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Deloitte",
+   "title": "Analyst Intern - Analytic Insights",
+   "location": "Toronto, ON, Canada",
+   "season": "Summer 2027",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://careers.deloitte.ca/job/Toronto,-ON-Analyst-Intern,-Analytic-Insights-Summer-2027-Toronto-ON-M5H-0A9/1457358100/?ats=successfactors",
+   "first_seen": "2026-12-25T20:45:23Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Deloitte",
+   "title": "Analyst Intern - Regulatory & Compliance Data & Technology Enablement",
+   "location": "Toronto, ON, Canada",
+   "season": "Summer 2027",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://careers.deloitte.ca/job/Toronto,-ON-Analyst-Intern,-Regulatory-&-Compliance-Data-&-Technology-Enablement-Summer-2027-Toronto-ON-M5H-0A9/1461029100/?ats=successfactors",
+   "first_seen": "2026-12-25T20:45:23Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Deloitte",
+   "title": "Analyst Intern - Financial Engineering & Modeling",
+   "location": "Toronto, ON, Canada",
+   "season": "Summer 2027",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://careers.deloitte.ca/job/Toronto,-ON-Analyst-Intern,-Financial-Engineering-&-Modeling-Summer-2027-Toronto-ON-M5H-0A9/1458576700/?ats=successfactors",
+   "first_seen": "2026-12-25T20:45:23Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Deloitte",
+   "title": "Software Engineer Intern - Innovation CoE",
+   "location": "Toronto, ON, Canada",
+   "season": "",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://careers.deloitte.ca/job/Toronto,-ON-Analyst-Intern,-Software-Engineering,-Innovation-CoE-2027-Toronto-ON-M5H-0A9/1457581600/?ats=successfactors",
+   "first_seen": "2026-12-25T20:45:23Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
    "company": "DensityAI",
    "title": "Technical Intern",
    "location": "Mountain View, CA",
@@ -26920,6 +27016,18 @@
    "source": "speedyapply_intl",
    "url": "https://motorolasolutions.wd5.myworkdayjobs.com/en-US/careers/job/Vancouver-Canada/Firmware-Validation--Co-Op_R71836",
    "first_seen": "2026-12-19T17:00:27Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "MS Transverse Insurance Group",
+   "title": "Data Engineer Intern",
+   "location": "NYC",
+   "season": "",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://msigna.wd5.myworkdayjobs.com/MSTC/job/NY-NYC-Ave-of-Americas/Data-Engineering-Intern_JR-001089",
+   "first_seen": "2026-12-25T20:45:23Z"
   },
   {
    "tier": "B",
