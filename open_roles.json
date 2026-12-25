@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-25T11:00:29Z",
+ "generated_at": "2026-12-25T11:15:33Z",
  "counts": {
-  "target": 566,
-  "relevant": 2772
+  "target": 564,
+  "relevant": 2771
  },
  "roles": [
   {
@@ -495,18 +495,6 @@
    "sponsorship": "Other",
    "source": "simplify",
    "url": "https://amazon.jobs/en/jobs/10564585/2027-summer-applied-science-internship-information-knowledge-management-machine-learning-united-states-phd-student-science-recruiting",
-   "first_seen": "2026-10-26T18:56:03Z"
-  },
-  {
-   "tier": "A",
-   "track": "swe",
-   "company": "Amazon",
-   "title": "Applied Science Intern - Master's Student Science",
-   "location": "Seattle, WA",
-   "season": "Summer 2027",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://amazon.jobs/en/jobs/10564586/2027-applied-science-internship-united-states-master-s-student-science-recruiting",
    "first_seen": "2026-10-26T18:56:03Z"
   },
   {
@@ -5721,30 +5709,6 @@
    "tier": "A",
    "track": "swe",
    "company": "TikTok",
-   "title": "Software Engineer Intern - Social Friending",
-   "location": "San Jose, CA",
-   "season": "Summer 2027",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://lifeattiktok.com/search/7667935399050692917",
-   "first_seen": "2026-08-04T15:42:58Z"
-  },
-  {
-   "tier": "A",
-   "track": "swe",
-   "company": "TikTok",
-   "title": "Machine Learning Scientist Intern",
-   "location": "San Jose, CA",
-   "season": "Summer 2027",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://lifeattiktok.com/search/7667934169444485429",
-   "first_seen": "2026-10-26T18:56:03Z"
-  },
-  {
-   "tier": "A",
-   "track": "swe",
-   "company": "TikTok",
    "title": "Frontend Engineer Intern - Open Platform",
    "location": "San Jose, CA",
    "season": "Summer 2027",
@@ -6015,6 +5979,18 @@
    "sponsorship": "Other",
    "source": "simplify",
    "url": "https://lifeattiktok.com/search/7670420117406452021",
+   "first_seen": "2026-10-26T18:56:03Z"
+  },
+  {
+   "tier": "A",
+   "track": "pm",
+   "company": "TikTok",
+   "title": "AI Safety Evaluation & Governance Product Manager Intern - Multiple Teams",
+   "location": "San Jose, CA",
+   "season": "Summer 2027",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://lifeattiktok.com/search/7670529537944766773",
    "first_seen": "2026-10-26T18:56:03Z"
   },
   {
@@ -37360,18 +37336,6 @@
    "source": "simplify",
    "url": "https://lifeattiktok.com/search/7704912455690504453",
    "first_seen": "2026-11-07T07:59:16Z"
-  },
-  {
-   "tier": "B",
-   "track": "pm",
-   "company": "TikTok",
-   "title": "Product Operations Intern",
-   "location": "LA",
-   "season": "Summer 2027",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://lifeattiktok.com/search/7704784971953916213",
-   "first_seen": "2026-10-26T18:56:03Z"
   },
   {
    "tier": "B",
