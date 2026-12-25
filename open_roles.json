@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-25T17:00:31Z",
+ "generated_at": "2026-12-25T17:15:23Z",
  "counts": {
   "target": 566,
-  "relevant": 2784
+  "relevant": 2785
  },
  "roles": [
   {
@@ -34552,6 +34552,18 @@
    "source": "simplify",
    "url": "https://siemens.avature.net/en_US/externaljobs/JobDetail/531928",
    "first_seen": "2026-12-25T16:15:23Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Siemens",
+   "title": "Research Intern - Machine Learning for Power Systems",
+   "location": "Remote in USA",
+   "season": "Spring 2027",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://siemens.avature.net/en_US/externaljobs/JobDetail/530521",
+   "first_seen": "2026-12-25T17:15:23Z"
   },
   {
    "tier": "B",
