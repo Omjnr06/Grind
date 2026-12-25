@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-25T00:30:32Z",
+ "generated_at": "2026-12-25T00:45:23Z",
  "counts": {
   "target": 579,
-  "relevant": 2778
+  "relevant": 2779
  },
  "roles": [
   {
@@ -30652,6 +30652,18 @@
    "source": "simplify",
    "url": "https://pwc.wd3.myworkdayjobs.com/Global_Campus_Careers/job/Toronto/May-2027---Tax-Technology-Enabled-Delivery--Non-CPA----4-month-Co-op---Toronto_778447WD",
    "first_seen": "2026-12-15T19:45:20Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Primordiant",
+   "title": "Robot Software Intern",
+   "location": "Menlo Park, CA",
+   "season": "Summer",
+   "sponsorship": "Other",
+   "source": "vanshb03",
+   "url": "https://go.vansh.nyc/299",
+   "first_seen": "2026-12-25T00:45:23Z"
   },
   {
    "tier": "B",
