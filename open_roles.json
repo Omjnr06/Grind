@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-25T16:15:23Z",
+ "generated_at": "2026-12-25T16:30:29Z",
  "counts": {
   "target": 566,
-  "relevant": 2778
+  "relevant": 2781
  },
  "roles": [
   {
@@ -34485,6 +34485,30 @@
    "tier": "B",
    "track": "swe",
    "company": "Siemens",
+   "title": "Software Development Intern, Simulation and Test Solutions",
+   "location": "Remote / United States",
+   "season": "Summer",
+   "sponsorship": "Other",
+   "source": "vanshb03",
+   "url": "https://go.vansh.nyc/29l",
+   "first_seen": "2026-12-25T16:30:29Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Siemens",
+   "title": "Infrastructure & Security Software Engineer Intern, Electronic Board Systems",
+   "location": "Remote / United States",
+   "season": "Summer",
+   "sponsorship": "Other",
+   "source": "vanshb03",
+   "url": "https://go.vansh.nyc/29m",
+   "first_seen": "2026-12-25T16:30:29Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Siemens",
    "title": "Infrastructure & Security Software Engineer Intern - Electronic Board Systems",
    "location": "Remote in USA",
    "season": "Summer 2027",
@@ -34504,6 +34528,18 @@
    "source": "simplify",
    "url": "https://siemens.avature.net/en_US/externaljobs/JobDetail/531928",
    "first_seen": "2026-12-25T16:15:23Z"
+  },
+  {
+   "tier": "B",
+   "track": "pm",
+   "company": "Siemens",
+   "title": "Physical Design & Product Engineering Intern, EDA",
+   "location": "Santa Clara, CA",
+   "season": "Summer",
+   "sponsorship": "Other",
+   "source": "vanshb03",
+   "url": "https://go.vansh.nyc/29p",
+   "first_seen": "2026-12-25T16:30:29Z"
   },
   {
    "tier": "B",
