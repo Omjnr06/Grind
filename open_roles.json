@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-25T07:30:27Z",
+ "generated_at": "2026-12-25T07:45:23Z",
  "counts": {
   "target": 578,
   "relevant": 2776
@@ -5757,18 +5757,6 @@
    "tier": "A",
    "track": "swe",
    "company": "TikTok",
-   "title": "Backend Software Engineer Intern",
-   "location": "San Jose, CA",
-   "season": "Summer 2027",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://lifeattiktok.com/search/7667933335084124469",
-   "first_seen": "2026-08-04T15:42:58Z"
-  },
-  {
-   "tier": "A",
-   "track": "swe",
-   "company": "TikTok",
    "title": "Backend Software Engineer Intern - Innovative Growth",
    "location": "San Jose, CA",
    "season": "Summer 2027",
@@ -5812,6 +5800,18 @@
    "source": "simplify",
    "url": "https://lifeattiktok.com/search/7667934169444485429",
    "first_seen": "2026-10-26T18:56:03Z"
+  },
+  {
+   "tier": "A",
+   "track": "swe",
+   "company": "TikTok",
+   "title": "Backend Software Engineer Intern",
+   "location": "San Jose, CA",
+   "season": "Summer 2027",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://lifeattiktok.com/search/7667933335084124469",
+   "first_seen": "2026-08-04T15:42:58Z"
   },
   {
    "tier": "A",
