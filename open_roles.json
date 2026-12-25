@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-25T23:30:24Z",
+ "generated_at": "2026-12-25T23:45:23Z",
  "counts": {
   "target": 566,
-  "relevant": 2818
+  "relevant": 2819
  },
  "roles": [
   {
@@ -15988,6 +15988,18 @@
    "source": "vanshb03",
    "url": "https://go.vansh.nyc/1ep",
    "first_seen": "2026-09-04T19:01:45Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "District Municipality of Muskoka",
+   "title": "Summer Student - 911 Verification Intern - Verification",
+   "location": "Bracebridge, ON, Canada",
+   "season": "Summer 2027",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://recruiting.ultipro.ca/DIS5101MDIM/JobBoard/94fe342c-80bc-4a0d-a1a7-2c820290d10d/OpportunityDetail?opportunityId=c1bd7ca7-1bd6-4cf7-bf62-8c5208993d62",
+   "first_seen": "2026-12-25T23:45:23Z"
   },
   {
    "tier": "B",
