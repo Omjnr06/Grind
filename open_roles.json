@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-25T21:45:21Z",
+ "generated_at": "2026-12-25T22:00:37Z",
  "counts": {
   "target": 566,
-  "relevant": 2819
+  "relevant": 2820
  },
  "roles": [
   {
@@ -39291,6 +39291,18 @@
    "sponsorship": "offers",
    "source": "zshah101",
    "url": "https://job-boards.greenhouse.io/verkada/jobs/5210942007",
+   "first_seen": "2026-08-25T18:55:13Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Verkada",
+   "title": "Embedded Software Engineering Intern 2027",
+   "location": "San Mateo, CA United States",
+   "season": "Summer 2027",
+   "sponsorship": "offers",
+   "source": "zshah101",
+   "url": "https://job-boards.greenhouse.io/verkada/jobs/5211595007",
    "first_seen": "2026-08-25T18:55:13Z"
   },
   {
