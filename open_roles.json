@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-26T10:30:26Z",
+ "generated_at": "2026-12-26T10:45:23Z",
  "counts": {
   "target": 566,
-  "relevant": 2817
+  "relevant": 2824
  },
  "roles": [
   {
@@ -10628,6 +10628,30 @@
   {
    "tier": "B",
    "track": "swe",
+   "company": "Babcock International Group",
+   "title": "Data Analytics Apprentice",
+   "location": "Plymouth, UK",
+   "season": "Fall 2027",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://jobs.babcockinternational.com/Babcock/job/Devonport,-Plymouth-Data-Analytics-Apprenticeship-PL2-2BG/1457295433/?ats=successfactors",
+   "first_seen": "2026-12-26T10:45:23Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Babcock International Group",
+   "title": "AI and Data Science Graduate Apprenticeship - Data Analytics",
+   "location": "Rosyth, Dunfermline, UK",
+   "season": "Fall 2027",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://jobs.babcockinternational.com/Babcock/job/Rosyth,-Dunfermline,-Kirkcaldy-AI-and-Data-Science-Graduate-Apprenticeship-Data-Analytics-KY11-2YD/1443026933/?ats=successfactors",
+   "first_seen": "2026-12-26T10:45:23Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
    "company": "Bank of Montreal",
    "title": "Regulatory Data Analyst Co-op Intern",
    "location": "Chicago, IL",
@@ -17120,6 +17144,18 @@
   {
    "tier": "B",
    "track": "swe",
+   "company": "ENFOS",
+   "title": "Software Engineer Intern",
+   "location": "Durham, NC / Chicago, IL",
+   "season": "Summer 2027",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://job-boards.greenhouse.io/enfos/jobs/4469165009",
+   "first_seen": "2026-12-26T10:45:23Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
    "company": "Engramme",
    "title": "Machine Learning Engineer Co-op",
    "location": "Brookfield, WI / Chicago, IL",
@@ -22160,6 +22196,18 @@
   {
    "tier": "B",
    "track": "swe",
+   "company": "Illinois Housing Development Authority",
+   "title": "Software Engineer Intern",
+   "location": "Chicago, IL",
+   "season": "Summer 2027",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://workforcenow.adp.com/job?cid=ee890b7a-c9a4-4880-b61b-79abf60f096e&jobId=9200948422178_23",
+   "first_seen": "2026-11-20T08:15:18Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
    "company": "Illinois Tool Works",
    "title": "Software Development Intern",
    "location": "Pennsylvania / Delaware / Washington, DC / Vermont / Connecticut / Florida / New Hampshire / South Carolina / Georgia / Virginia / Rhode Island / NYC / Maryland / Massachusetts / North Carolina / New Jersey / Louisiana",
@@ -22264,6 +22312,18 @@
    "source": "zshah101",
    "url": "https://jobs.ashbyhq.com/illumio/78a9e57d-c213-405b-9cf3-6e68109a4ce7",
    "first_seen": "2026-11-24T00:30:19Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "iManage",
+   "title": "Applied AI Intern",
+   "location": "Chicago, IL",
+   "season": "Summer 2027",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://job-boards.greenhouse.io/imanage/jobs/4551811009",
+   "first_seen": "2026-12-26T10:45:23Z"
   },
   {
    "tier": "B",
@@ -36428,6 +36488,42 @@
   {
    "tier": "B",
    "track": "swe",
+   "company": "Take Two",
+   "title": "Player Data Analyst Intern",
+   "location": "London, UK",
+   "season": "Summer 2027",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://job-boards.greenhouse.io/t2earlycareers/jobs/8494557",
+   "first_seen": "2026-12-26T10:45:23Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Take Two",
+   "title": "Data Intelligence Analyst Intern",
+   "location": "NYC",
+   "season": "Summer 2027",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://job-boards.greenhouse.io/t2earlycareers/jobs/8494569",
+   "first_seen": "2026-12-26T10:45:23Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Take Two",
+   "title": "Analytics Intern",
+   "location": "NYC",
+   "season": "Summer 2027",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://job-boards.greenhouse.io/t2earlycareers/jobs/8494689",
+   "first_seen": "2026-12-26T10:45:23Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
    "company": "Takeda",
    "title": "Deviation Data Analysis and Continuous Improvement Intern",
    "location": "Brooklyn Park, MN",
@@ -38752,18 +38848,6 @@
    "source": "simplify",
    "url": "https://twosigma.avature.net/careers/JobDetail/14016",
    "first_seen": "2026-10-26T18:56:03Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
-   "company": "Type One Energy",
-   "title": "Computational Physicist Intern",
-   "location": "Vancouver, BC, Canada",
-   "season": "Summer 2027",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://ats.rippling.com/type-one-energy-group/jobs/ac9de477-1d3e-4581-85cb-6b8188da7554",
-   "first_seen": "2026-12-25T00:08:51Z"
   },
   {
    "tier": "B",
