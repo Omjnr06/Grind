@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-26T04:00:29Z",
+ "generated_at": "2026-12-26T04:15:24Z",
  "counts": {
-  "target": 550,
-  "relevant": 2644
+  "target": 552,
+  "relevant": 2701
  },
  "roles": [
   {
@@ -628,6 +628,18 @@
    "source": "vanshb03",
    "url": "https://go.vansh.nyc/IL",
    "first_seen": "2026-10-26T18:56:03Z"
+  },
+  {
+   "tier": "A",
+   "track": "swe",
+   "company": "Amazon",
+   "title": "Operations Finance Rotational Program Intern",
+   "location": "Seattle, WA / Arlington, VA",
+   "season": "",
+   "sponsorship": "",
+   "source": "sndsh404",
+   "url": "https://www.amazon.jobs/en/jobs/10435673/2027-amazon-operations-finance-rotational-program-summer-internship",
+   "first_seen": "2026-07-17T02:04:04Z"
   },
   {
    "tier": "A",
@@ -1557,6 +1569,30 @@
    "tier": "A",
    "track": "swe",
    "company": "ByteDance",
+   "title": "Student Researcher, Multimodal Interaction & World Model (Seed)",
+   "location": "San Jose, CA",
+   "season": "",
+   "sponsorship": "",
+   "source": "sndsh404",
+   "url": "https://joinbytedance.com/search/7623548747208739077",
+   "first_seen": "2026-07-17T02:04:04Z"
+  },
+  {
+   "tier": "A",
+   "track": "swe",
+   "company": "ByteDance",
+   "title": "Student Researcher, Vision Foundation Model (Seed)",
+   "location": "San Jose, CA",
+   "season": "",
+   "sponsorship": "",
+   "source": "sndsh404",
+   "url": "https://joinbytedance.com/search/7623544831999346997",
+   "first_seen": "2026-07-17T02:04:04Z"
+  },
+  {
+   "tier": "A",
+   "track": "swe",
+   "company": "ByteDance",
    "title": "Software Engineer Intern - AI Infrastructure Compute",
    "location": "San Jose, CA",
    "season": "Summer 2027",
@@ -2215,6 +2251,18 @@
   },
   {
    "tier": "A",
+   "track": "pm",
+   "company": "Databricks",
+   "title": "Product Management Intern (Summer 2027)",
+   "location": "San Francisco, CA",
+   "season": "",
+   "sponsorship": "",
+   "source": "sndsh404",
+   "url": "https://job-boards.greenhouse.io/databricks/jobs/6883068002",
+   "first_seen": "2026-07-17T02:04:04Z"
+  },
+  {
+   "tier": "A",
    "track": "swe",
    "company": "Datadog",
    "title": "Software Engineer Intern",
@@ -2284,6 +2332,18 @@
    "source": "simplify",
    "url": "https://www.google.com/about/careers/applications/jobs/results/112518690523488966",
    "first_seen": "2026-08-25T13:26:55Z"
+  },
+  {
+   "tier": "A",
+   "track": "swe",
+   "company": "Google",
+   "title": "Software Engineering Intern, BS (Summer 2027)",
+   "location": "Mountain View, CA (multiple US)",
+   "season": "",
+   "sponsorship": "",
+   "source": "sndsh404",
+   "url": "https://www.google.com/about/careers/applications/jobs/results/85564713261245126-software-engineering-intern/",
+   "first_seen": "2026-07-21T14:55:28Z"
   },
   {
    "tier": "A",
@@ -6213,30 +6273,6 @@
    "tier": "A",
    "track": "swe",
    "company": "TikTok",
-   "title": "Research Scientist Intern - LLM Applications",
-   "location": "San Jose, CA",
-   "season": "Summer 2027",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://lifeattiktok.com/search/7629187524074342709",
-   "first_seen": "2026-07-17T02:04:04Z"
-  },
-  {
-   "tier": "A",
-   "track": "swe",
-   "company": "TikTok",
-   "title": "Research Scientist Intern - TikTok Recommendation, Nextgen LLM",
-   "location": "San Jose, CA",
-   "season": "Summer 2027",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://lifeattiktok.com/search/7633668061979543813",
-   "first_seen": "2026-07-17T02:04:04Z"
-  },
-  {
-   "tier": "A",
-   "track": "swe",
-   "company": "TikTok",
    "title": "Backend Software Engineer Intern, Global E-Commerce",
    "location": "Seattle, WA",
    "season": "Summer",
@@ -6424,18 +6460,6 @@
    "source": "simplify",
    "url": "https://lifeattiktok.com/search/7676650607912601861",
    "first_seen": "2026-10-26T18:56:03Z"
-  },
-  {
-   "tier": "A",
-   "track": "swe",
-   "company": "TikTok",
-   "title": "Applied Scientist Intern - Multiple Teams",
-   "location": "Seattle, WA",
-   "season": "Summer 2027",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://lifeattiktok.com/search/7633668456744503557",
-   "first_seen": "2026-07-17T02:04:04Z"
   },
   {
    "tier": "A",
@@ -7456,6 +7480,18 @@
    "source": "vanshb03",
    "url": "https://go.vansh.nyc/1qD",
    "first_seen": "2026-11-10T18:50:36Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Akuna Capital",
+   "title": "Software Engineer Intern - C++, Summer 2027",
+   "location": "Chicago, IL",
+   "season": "Summer 2027",
+   "sponsorship": "unknown",
+   "source": "zshah101",
+   "url": "https://www.akunacapital.com/careers/job/8018847/?gh_jid=8018847",
+   "first_seen": "2026-07-17T02:04:04Z"
   },
   {
    "tier": "B",
@@ -8600,6 +8636,30 @@
   {
    "tier": "B",
    "track": "swe",
+   "company": "Apple",
+   "title": "Hardware Undergrad Engineering Internship",
+   "location": "hardware intern (undergrad)",
+   "season": "",
+   "sponsorship": "",
+   "source": "sndsh404",
+   "url": "https://jobs.apple.com/en-us/details/200663981-3810/hardware-undergrad-engineering-internships",
+   "first_seen": "2026-07-17T02:04:04Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Apple",
+   "title": "Machine Learning & AI Undergrad Internship",
+   "location": "ML / AI intern (undergrad)",
+   "season": "",
+   "sponsorship": "",
+   "source": "sndsh404",
+   "url": "https://jobs.apple.com/en-us/details/200664780-3810/machine-learning-and-artificial-intelligence-undergrad-internships",
+   "first_seen": "2026-07-17T02:04:04Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
    "company": "apple",
    "title": "internship - software engineering - ai-assisted baseband debugging evaluation, wte",
    "location": "munich, bavaria, germany",
@@ -8680,6 +8740,18 @@
    "source": "simplify",
    "url": "https://jobs.apple.com/en-us/details/200700397",
    "first_seen": "2026-12-17T03:15:24Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Apple",
+   "title": "Software Undergrad Engineering Internship",
+   "location": "SWE intern (undergrad)",
+   "season": "",
+   "sponsorship": "",
+   "source": "sndsh404",
+   "url": "https://jobs.apple.com/en-us/details/200664785-3810/software-undergrad-engineering-internships",
+   "first_seen": "2026-07-17T02:04:04Z"
   },
   {
    "tier": "B",
@@ -8781,6 +8853,18 @@
    "tier": "B",
    "track": "pm",
    "company": "Applied Materials",
+   "title": "Product Line Management Intern",
+   "location": "Santa Clara, CA",
+   "season": "Summer 2027",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://amat.wd1.myworkdayjobs.com/External/job/Santa-ClaraCA/Summer-2027-Product-Line-Management-Intern--Bachelor-s--Santa-Clara--CA-_R2632872",
+   "first_seen": "2026-12-05T02:45:18Z"
+  },
+  {
+   "tier": "B",
+   "track": "pm",
+   "company": "Applied Materials",
    "title": "Data Intelligence/Technical Program Manager Intern",
    "location": "Santa Clara, CA",
    "season": "Summer 2027",
@@ -8800,18 +8884,6 @@
    "source": "simplify",
    "url": "https://amat.wd1.myworkdayjobs.com/External/job/Santa-ClaraCA/Summer-2027-Data-Finance-Analyst-Intern--Bachelor-s--Santa-Clara--CA-_R2626652",
    "first_seen": "2026-11-28T01:45:15Z"
-  },
-  {
-   "tier": "B",
-   "track": "pm",
-   "company": "Applied Materials",
-   "title": "Product Line Management Intern",
-   "location": "Santa Clara, CA",
-   "season": "Summer 2027",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://amat.wd1.myworkdayjobs.com/External/job/Santa-ClaraCA/Summer-2027-Product-Line-Management-Intern--Bachelor-s--Santa-Clara--CA-_R2632872",
-   "first_seen": "2026-12-05T02:45:18Z"
   },
   {
    "tier": "B",
@@ -9016,6 +9088,30 @@
    "source": "vanshb03",
    "url": "https://go.vansh.nyc/3f",
    "first_seen": "2026-10-25T11:51:52Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Aquatic Capital",
+   "title": "Software Engineer Intern (Summer 2027)",
+   "location": "Chicago, IL",
+   "season": "",
+   "sponsorship": "",
+   "source": "sndsh404",
+   "url": "https://job-boards.greenhouse.io/aquaticcapitalmanagement/jobs/8489233002",
+   "first_seen": "2026-07-17T02:04:04Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Aquatic Capital",
+   "title": "Quantitative Researcher Intern (Summer 2027)",
+   "location": "Chicago, IL",
+   "season": "",
+   "sponsorship": "",
+   "source": "sndsh404",
+   "url": "https://job-boards.greenhouse.io/aquaticcapitalmanagement/jobs/8489186002",
+   "first_seen": "2026-07-17T02:04:04Z"
   },
   {
    "tier": "B",
@@ -10761,6 +10857,18 @@
    "tier": "B",
    "track": "swe",
    "company": "BlackRock",
+   "title": "Summer Internship Program, AMERS (all tracks)",
+   "location": "New York, NY (multiple US)",
+   "season": "",
+   "sponsorship": "",
+   "source": "sndsh404",
+   "url": "https://careers.blackrock.com/job/new-york/2027-summer-internship-program-amers/45831/90628276544",
+   "first_seen": "2026-07-17T02:04:04Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "BlackRock",
    "title": "Quantitative Master\u2019s Intern - Investments - Global Capital Markets",
    "location": "NYC",
    "season": "Summer 2027",
@@ -10984,6 +11092,30 @@
    "source": "simplify",
    "url": "https://bloomberg.wd1.myworkdayjobs.com/Bloombergindustrygroup_External_Career_Site/job/Arlington-VA---1801-S-Bell-INDG/Engineering-Intern---News-Automation_146017",
    "first_seen": "2026-12-04T16:10:11Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Blue Origin",
+   "title": "Software Developer Intern (Spring 2027)",
+   "location": "Seattle, WA (multiple US)",
+   "season": "",
+   "sponsorship": "",
+   "source": "sndsh404",
+   "url": "https://blueorigin.wd5.myworkdayjobs.com/en-US/BlueOrigin/job/Greater-Seattle-Area/Spring-2027--Software-Developer-Internship---Undergraduate_R66216",
+   "first_seen": "2026-07-17T02:04:04Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Blue Origin",
+   "title": "Avionics Software Intern (Spring 2027)",
+   "location": "Seattle, WA (multiple US)",
+   "season": "",
+   "sponsorship": "",
+   "source": "sndsh404",
+   "url": "https://blueorigin.wd5.myworkdayjobs.com/en-US/BlueOrigin/job/Greater-Seattle-Area/Spring-2027-Avionics-Software-Internship---Undergraduate_R66213",
+   "first_seen": "2026-07-17T02:04:04Z"
   },
   {
    "tier": "B",
@@ -12885,6 +13017,18 @@
    "tier": "B",
    "track": "swe",
    "company": "Chicago Trading Company",
+   "title": "Quant Trading Internship - Summer 2027",
+   "location": "Chicago, Illinois, United States",
+   "season": "Summer 2027",
+   "sponsorship": "unknown",
+   "source": "zshah101",
+   "url": "https://job-boards.greenhouse.io/ctccampusboard/jobs/4708188005",
+   "first_seen": "2026-07-21T14:55:28Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Chicago Trading Company",
    "title": "Software Engineering Internship - Summer 2027",
    "location": "Chicago, Illinois, United States",
    "season": "Summer 2027",
@@ -13108,6 +13252,18 @@
    "source": "vanshb03",
    "url": "https://go.vansh.nyc/1yj",
    "first_seen": "2026-11-13T00:15:16Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Circleback",
+   "title": "Software Engineering Intern (Summer 2027)",
+   "location": "San Francisco, CA",
+   "season": "",
+   "sponsorship": "",
+   "source": "sndsh404",
+   "url": "https://www.ycombinator.com/companies/circleback/jobs/QMpriul-software-engineering-intern-summer-2027",
+   "first_seen": "2026-07-17T02:04:04Z"
   },
   {
    "tier": "B",
@@ -14337,6 +14493,18 @@
    "tier": "B",
    "track": "swe",
    "company": "CTGT",
+   "title": "Software Engineering Intern / Research Intern, Interpretability (Summer 2027)",
+   "location": "San Francisco, CA",
+   "season": "",
+   "sponsorship": "",
+   "source": "sndsh404",
+   "url": "https://www.ycombinator.com/companies/ctgt/jobs/b3hTkK4-software-engineering-intern-summer-2027",
+   "first_seen": "2026-07-17T02:04:04Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "CTGT",
    "title": "Software Engineer Intern",
    "location": "SF",
    "season": "Summer 2027",
@@ -14344,6 +14512,18 @@
    "source": "simplify",
    "url": "https://jobs.ashbyhq.com/ctgt/f657c2f5-125e-42b6-a68a-646bbea3d155/application",
    "first_seen": "2026-10-26T18:56:03Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Cubist Systematic Strategies",
+   "title": "Quantitative Developer Intern",
+   "location": "New York, NY",
+   "season": "Summer",
+   "sponsorship": "Other",
+   "source": "vanshb03",
+   "url": "https://go.vansh.nyc/37",
+   "first_seen": "2026-10-25T11:51:52Z"
   },
   {
    "tier": "B",
@@ -14552,6 +14732,42 @@
   {
    "tier": "B",
    "track": "swe",
+   "company": "D. E. Shaw",
+   "title": "Software Developer Intern",
+   "location": "New York, NY",
+   "season": "",
+   "sponsorship": "",
+   "source": "sndsh404",
+   "url": "https://www.deshaw.com/careers/software-developer-intern-new-york-summer-2027-5894",
+   "first_seen": "2026-07-17T02:04:04Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "D. E. Shaw",
+   "title": "Quantitative Analyst Intern",
+   "location": "New York, NY",
+   "season": "",
+   "sponsorship": "",
+   "source": "sndsh404",
+   "url": "https://www.deshaw.com/careers/quantitative-analyst-intern-new-york-summer-2027-5890",
+   "first_seen": "2026-07-17T02:04:04Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "D. E. Shaw",
+   "title": "Systems Engineering Intern",
+   "location": "New York, NY",
+   "season": "",
+   "sponsorship": "",
+   "source": "sndsh404",
+   "url": "https://www.deshaw.com/careers/systems-engineering-intern-new-york-summer-2027-5916",
+   "first_seen": "2026-07-17T02:04:04Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
    "company": "Daimler Truck",
    "title": "Governance, Risk, and Compliance (GRC) Analyst Intern, Cybersecurity",
    "location": "San Francisco, CA",
@@ -14560,6 +14776,18 @@
    "source": "vanshb03",
    "url": "https://go.vansh.nyc/1uo",
    "first_seen": "2026-11-11T06:30:21Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Databricks",
+   "title": "Student Fellows Program",
+   "location": "data and AI fellowship",
+   "season": "",
+   "sponsorship": "",
+   "source": "sndsh404",
+   "url": "https://www.databricks.com/university/student-fellows",
+   "first_seen": "2026-07-17T02:04:04Z"
   },
   {
    "tier": "B",
@@ -14588,18 +14816,6 @@
   {
    "tier": "B",
    "track": "swe",
-   "company": "DE Shaw",
-   "title": "Software Developer Intern",
-   "location": "New York, NY",
-   "season": "Summer",
-   "sponsorship": "Other",
-   "source": "vanshb03",
-   "url": "https://go.vansh.nyc/3g",
-   "first_seen": "2026-07-17T02:04:04Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
    "company": "Decagon",
    "title": "Engineering Intern",
    "location": "San Francisco, CA",
@@ -14608,6 +14824,18 @@
    "source": "vanshb03",
    "url": "https://go.vansh.nyc/Iz",
    "first_seen": "2026-10-26T18:56:03Z"
+  },
+  {
+   "tier": "B",
+   "track": "pm",
+   "company": "Dedalus Labs",
+   "title": "Systems Engineer / Product Manager Intern (Summer 2027)",
+   "location": "San Francisco, CA",
+   "season": "",
+   "sponsorship": "",
+   "source": "sndsh404",
+   "url": "https://www.ycombinator.com/companies/dedalus-labs/jobs/YtbvXM8-systems-engineer-summer-2027-intern",
+   "first_seen": "2026-07-17T02:04:04Z"
   },
   {
    "tier": "B",
@@ -15292,6 +15520,18 @@
    "source": "simplify",
    "url": "https://ebxr.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/214401",
    "first_seen": "2026-10-26T18:56:03Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "DTCC",
+   "title": "Information Technology Intern (2027 Summer)",
+   "location": "Jersey City, NJ (multiple US)",
+   "season": "",
+   "sponsorship": "",
+   "source": "sndsh404",
+   "url": "https://ebxr.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/214158",
+   "first_seen": "2026-07-17T02:04:04Z"
   },
   {
    "tier": "B",
@@ -17014,7 +17254,7 @@
    "track": "swe",
    "company": "Five Rings",
    "title": "Summer Intern 2027 - Quantitative Trader",
-   "location": "New York",
+   "location": "New York, NY",
    "season": "Summer 2027",
    "sponsorship": "unknown",
    "source": "zshah101",
@@ -17026,7 +17266,7 @@
    "track": "swe",
    "company": "Five Rings",
    "title": "Summer Intern 2027 - Software Developer",
-   "location": "New York",
+   "location": "New York, NY",
    "season": "Summer 2027",
    "sponsorship": "unknown",
    "source": "zshah101",
@@ -17068,6 +17308,18 @@
    "source": "zshah101",
    "url": "https://boards.greenhouse.io/flagshippioneeringinc/jobs/8782467002?gh_jid=8782467002",
    "first_seen": "2026-11-03T01:14:25Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Flow Traders",
+   "title": "Quantitative Trading Intern Summer 2027",
+   "location": "New York, NY",
+   "season": "Summer 2027",
+   "sponsorship": "unknown",
+   "source": "zshah101",
+   "url": "https://job-boards.greenhouse.io/flowtraders/jobs/8047166",
+   "first_seen": "2026-07-17T02:04:04Z"
   },
   {
    "tier": "B",
@@ -20444,6 +20696,18 @@
   {
    "tier": "B",
    "track": "swe",
+   "company": "Hudson River Trading",
+   "title": "Software Engineering Intern (Summer 2027, C++ / Python)",
+   "location": "New York, NY (multiple)",
+   "season": "",
+   "sponsorship": "",
+   "source": "sndsh404",
+   "url": "https://www.hudsonrivertrading.com/hrt-job/software-engineering-internship-c-or-python-summer-2027/",
+   "first_seen": "2026-07-17T02:04:04Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
    "company": "Humble Robotics",
    "title": "Embedded Software Engineer - 2027 Internship",
    "location": "San Francisco, CA",
@@ -20985,6 +21249,18 @@
    "tier": "B",
    "track": "swe",
    "company": "IMC Trading",
+   "title": "Hardware Engineer Intern (Summer 2027)",
+   "location": "Chicago, IL",
+   "season": "",
+   "sponsorship": "",
+   "source": "sndsh404",
+   "url": "https://job-boards.eu.greenhouse.io/imc/jobs/4823945101",
+   "first_seen": "2026-07-17T02:04:04Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "IMC Trading",
    "title": "Quantitative Research Intern",
    "location": "Chicago, IL",
    "season": "Summer 2027",
@@ -21004,6 +21280,30 @@
    "source": "simplify",
    "url": "https://job-boards.eu.greenhouse.io/imc/jobs/4823946101",
    "first_seen": "2026-11-05T08:43:29Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "IMC Trading",
+   "title": "Quantitative Trader Intern - Summer 2027",
+   "location": "Chicago, United States",
+   "season": "Summer 2027",
+   "sponsorship": "unknown",
+   "source": "zshah101",
+   "url": "https://job-boards.eu.greenhouse.io/imc/jobs/4823923101",
+   "first_seen": "2026-07-17T02:04:04Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "IMC Trading",
+   "title": "Software Engineer Intern - Summer 2027",
+   "location": "Chicago, United States",
+   "season": "Summer 2027",
+   "sponsorship": "unknown",
+   "source": "zshah101",
+   "url": "https://job-boards.eu.greenhouse.io/imc/jobs/4823924101",
+   "first_seen": "2026-07-17T02:04:04Z"
   },
   {
    "tier": "B",
@@ -22280,6 +22580,18 @@
   {
    "tier": "B",
    "track": "swe",
+   "company": "Kearney & Company",
+   "title": "IT Audit Intern (Summer 2027)",
+   "location": "Alexandria, VA (remote)",
+   "season": "",
+   "sponsorship": "",
+   "source": "sndsh404",
+   "url": "https://careers.kearneyco.com/jobs/5168",
+   "first_seen": "2026-07-21T14:55:28Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
    "company": "Kensington",
    "title": "Software Engineering Intern",
    "location": "Toronto, ON",
@@ -22976,6 +23288,18 @@
   {
    "tier": "B",
    "track": "swe",
+   "company": "LA-Tech.org",
+   "title": "Technical Intern, Software / Cyber / AI (Spring 2027, remote)",
+   "location": "Los Angeles, CA / Remote (US)",
+   "season": "",
+   "sponsorship": "",
+   "source": "sndsh404",
+   "url": "https://pod4.app.loxo.co/job/Mzk2ODktbmxudnJmeGRuOXM0OHE3ZA==",
+   "first_seen": "2026-07-17T02:04:04Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
    "company": "Lactalis",
    "title": "Digital Assets Intern",
    "location": "Buffalo, NY",
@@ -23404,6 +23728,18 @@
    "source": "simplify",
    "url": "https://livenation.wd503.myworkdayjobs.com/LNExternalSite/job/New-York-NY-USA/Product-Management---Festiverse--College-Associate_JR-94753",
    "first_seen": "2026-12-04T23:45:16Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "LiveRamp",
+   "title": "Software Engineer Intern, Pixel Serving",
+   "location": "New York, NY",
+   "season": "",
+   "sponsorship": "",
+   "source": "sndsh404",
+   "url": "https://liveramp.wd5.myworkdayjobs.com/LiveRampCareers/job/New-York/Intern--Software-Engineer---Pixel-Serving_JR012201",
+   "first_seen": "2026-07-17T02:04:04Z"
   },
   {
    "tier": "B",
@@ -25616,6 +25952,18 @@
   {
    "tier": "B",
    "track": "swe",
+   "company": "Naive",
+   "title": "Software Engineer Intern \u23f3",
+   "location": "San Francisco, CA / Remote (US)",
+   "season": "",
+   "sponsorship": "",
+   "source": "sndsh404",
+   "url": "https://www.workatastartup.com/jobs/94647",
+   "first_seen": "2026-07-17T02:04:04Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
    "company": "Nasdaq",
    "title": "Back End Software Developer Co-op",
    "location": "Toronto, Canada",
@@ -25624,6 +25972,18 @@
    "source": "vanshb03",
    "url": "https://go.vansh.nyc/1wb",
    "first_seen": "2026-11-12T08:15:19Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Nash",
+   "title": "Full Stack Engineering Intern \u23f3",
+   "location": "San Francisco, CA",
+   "season": "",
+   "sponsorship": "",
+   "source": "sndsh404",
+   "url": "https://www.workatastartup.com/jobs/94993",
+   "first_seen": "2026-07-17T02:04:04Z"
   },
   {
    "tier": "B",
@@ -25941,6 +26301,18 @@
    "tier": "B",
    "track": "swe",
    "company": "Netic",
+   "title": "Software Engineer Intern, Agent Platform / Full Stack (2026-2027)",
+   "location": "San Francisco, CA",
+   "season": "",
+   "sponsorship": "",
+   "source": "sndsh404",
+   "url": "https://jobs.ashbyhq.com/netic/b0ea7aab-8eea-4d31-96f9-278364180ae7",
+   "first_seen": "2026-07-17T02:04:04Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Netic",
    "title": "Software Engineer Intern",
    "location": "SF",
    "season": "Winter 2026, Summer 2027",
@@ -25948,6 +26320,18 @@
    "source": "simplify",
    "url": "https://jobs.ashbyhq.com/netic/4fdf0ad2-7cc7-465d-8045-80adf42e90f1/application?embed=true",
    "first_seen": "2026-12-01T00:15:17Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Neuralink",
+   "title": "Software Engineer Intern, BCI Applications \u23f3",
+   "location": "Fremont, CA",
+   "season": "",
+   "sponsorship": "",
+   "source": "sndsh404",
+   "url": "https://job-boards.greenhouse.io/neuralink/jobs/6594422003",
+   "first_seen": "2026-07-17T02:04:04Z"
   },
   {
    "tier": "B",
@@ -27176,6 +27560,18 @@
   {
    "tier": "B",
    "track": "swe",
+   "company": "Old Mission",
+   "title": "Software Engineer Intern (Summer 2027, June Start)",
+   "location": "Chicago, IL",
+   "season": "",
+   "sponsorship": "",
+   "source": "sndsh404",
+   "url": "https://job-boards.greenhouse.io/oldmissioncapital/jobs/7796180003",
+   "first_seen": "2026-07-17T02:04:04Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
    "company": "OLG",
    "title": "Front End Developer Intern",
    "location": "New York, NY / Miami, FL / Greenwich, CT / Norwalk, CT / San Francisco, CA",
@@ -27465,6 +27861,42 @@
    "tier": "B",
    "track": "swe",
    "company": "Optiver",
+   "title": "Software Engineer Intern (Austin)",
+   "location": "Austin, TX",
+   "season": "",
+   "sponsorship": "",
+   "source": "sndsh404",
+   "url": "https://www.optiver.com/join-us/jobs/technology/austin/software-engineer-intern-summer-2027-austin/",
+   "first_seen": "2026-07-17T02:04:04Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Optiver",
+   "title": "Software Engineer Intern (Chicago)",
+   "location": "Chicago, IL",
+   "season": "",
+   "sponsorship": "",
+   "source": "sndsh404",
+   "url": "https://www.optiver.com/join-us/jobs/technology/chicago/software-engineer-intern-summer-2027-chicago/",
+   "first_seen": "2026-07-17T02:04:04Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Optiver",
+   "title": "Quantitative Intern",
+   "location": "Chicago, IL",
+   "season": "",
+   "sponsorship": "",
+   "source": "sndsh404",
+   "url": "https://www.optiver.com/join-us/jobs/institutional-sales-and-trading/chicago/quantitative-intern-summer-2027/",
+   "first_seen": "2026-07-17T02:04:04Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Optiver",
    "title": "Software Engineer Intern",
    "location": "London, UK",
    "season": "Summer 2027",
@@ -27652,6 +28084,66 @@
    "source": "zshah101",
    "url": "https://jobs.lever.co/palantir/cd64bcd4-50bb-4aeb-a135-4e0487ffd312",
    "first_seen": "2026-11-05T22:27:01Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Palantir",
+   "title": "Software Engineer Intern (Summer 2027, grad 2028)",
+   "location": "New York, NY (multiple US)",
+   "season": "",
+   "sponsorship": "",
+   "source": "sndsh404",
+   "url": "https://jobs.lever.co/palantir/e27af7ab-41fc-40c9-b31d-02c6cb1c505c",
+   "first_seen": "2026-07-17T02:04:04Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Palantir",
+   "title": "Software Engineer Intern, Infrastructure (Summer 2027, grad 2028)",
+   "location": "New York, NY (multiple US)",
+   "season": "",
+   "sponsorship": "",
+   "source": "sndsh404",
+   "url": "https://jobs.lever.co/palantir/b229baac-494b-4a0d-9a13-2e38806e06f3",
+   "first_seen": "2026-07-17T02:04:04Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Palantir",
+   "title": "Software Engineer Intern, Production Infrastructure (Summer 2027, grad 2028)",
+   "location": "New York, NY (multiple US)",
+   "season": "",
+   "sponsorship": "",
+   "source": "sndsh404",
+   "url": "https://jobs.lever.co/palantir/373367a9-3160-49d8-b7af-2efec062fad1",
+   "first_seen": "2026-07-17T02:04:04Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Palantir",
+   "title": "Forward Deployed Software Engineer Intern, Commercial (Summer 2027, grad Dec 2027 / Spring 2028)",
+   "location": "New York, NY (multiple US)",
+   "season": "",
+   "sponsorship": "",
+   "source": "sndsh404",
+   "url": "https://jobs.lever.co/palantir/d5486403-c050-4920-b2e0-91b69b61ebb2",
+   "first_seen": "2026-07-17T02:04:04Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Palantir",
+   "title": "Year at Palantir, Forward Deployed Software Engineer Intern \u23f3",
+   "location": "New York, NY (multiple US)",
+   "season": "",
+   "sponsorship": "",
+   "source": "sndsh404",
+   "url": "https://jobs.lever.co/palantir/75cc1c09-8ebd-44c8-b3bc-d122cd1fecb3",
+   "first_seen": "2026-07-17T02:04:04Z"
   },
   {
    "tier": "B",
@@ -27928,6 +28420,18 @@
    "source": "simplify",
    "url": "https://jobs.ashbyhq.com/pangramlabs/2d00752c-b3f2-40e1-9c50-60147c858d0b/application?embed=true",
    "first_seen": "2026-10-26T18:56:03Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Paragon",
+   "title": "Forward Deployed Engineer Intern",
+   "location": "San Francisco, CA",
+   "season": "",
+   "sponsorship": "",
+   "source": "sndsh404",
+   "url": "https://www.workatastartup.com/jobs/93642",
+   "first_seen": "2026-07-17T02:04:04Z"
   },
   {
    "tier": "B",
@@ -28660,6 +29164,18 @@
    "source": "vanshb03",
    "url": "https://go.vansh.nyc/9m",
    "first_seen": "2026-10-25T11:51:52Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Point72",
+   "title": "Quantitative Research Intern (Summer 2027)",
+   "location": "New York, NY",
+   "season": "",
+   "sponsorship": "",
+   "source": "sndsh404",
+   "url": "https://job-boards.greenhouse.io/point72/jobs/7297642002",
+   "first_seen": "2026-07-17T02:04:04Z"
   },
   {
    "tier": "B",
@@ -30357,6 +30873,18 @@
    "tier": "B",
    "track": "swe",
    "company": "Rippling",
+   "title": "Software Engineer Intern, Backend / Full Stack / ML (Winter 2027)",
+   "location": "San Francisco, CA / New York, NY / Seattle, WA",
+   "season": "",
+   "sponsorship": "",
+   "source": "sndsh404",
+   "url": "https://ats.rippling.com/rippling/jobs/00cbc991-d2fb-452c-a8b6-2978f109a484",
+   "first_seen": "2026-07-17T02:04:04Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Rippling",
    "title": "Machine Learning Software Engineer Intern",
    "location": "SF",
    "season": "Winter 2027",
@@ -31797,12 +32325,36 @@
    "tier": "B",
    "track": "swe",
    "company": "Salesforce",
+   "title": "Software Engineer Intern (Futureforce)",
+   "location": "Palo Alto, CA / Seattle, WA / Indianapolis, IN / SF / NYC / Bellevue, WA / Atlanta, GA / Burlington, MA",
+   "season": "Summer 2027",
+   "sponsorship": "",
+   "source": "sndsh404",
+   "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/California---San-Francisco/Summer-2027-Intern---Software-Engineer_JR340771-1",
+   "first_seen": "2026-07-17T02:04:04Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Salesforce",
    "title": "Software Engineer Intern",
    "location": "Palo Alto, CA / Seattle, WA / Indianapolis, IN / SF / NYC / Bellevue, WA / Atlanta, GA / Burlington, MA",
    "season": "Summer 2027",
    "sponsorship": "Other",
    "source": "simplify",
-   "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/California---San-Francisco/Summer-2027-Intern---Software-Engineer_JR340771-1",
+   "url": "https://salesforce.wd12.myworkdayjobs.com/Futureforce_Internships/job/California---San-Francisco/Summer-2027-Intern---Software-Engineer_JR340771",
+   "first_seen": "2026-07-17T02:04:04Z"
+  },
+  {
+   "tier": "B",
+   "track": "pm",
+   "company": "Salesforce",
+   "title": "Associate Product Manager Intern (APM)",
+   "location": "San Francisco, CA",
+   "season": "",
+   "sponsorship": "",
+   "source": "sndsh404",
+   "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/California---San-Francisco/Summer-2027-Intern---Associate-Product-Manager--APM-_JR348039-1",
    "first_seen": "2026-07-17T02:04:04Z"
   },
   {
@@ -32540,6 +33092,18 @@
   {
    "tier": "B",
    "track": "swe",
+   "company": "Second Order Effects",
+   "title": "Electrical Engineering Intern (Summer 2027)",
+   "location": "El Segundo, CA / Redmond, WA",
+   "season": "",
+   "sponsorship": "",
+   "source": "sndsh404",
+   "url": "https://jobs.gem.com/soeffects/am9icG9zdDqLIuZagE8SU-HqhGf7TGYo",
+   "first_seen": "2026-07-21T14:55:28Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
    "company": "seebyte",
    "title": "graduate software developers",
    "location": "edinburgh, scotland, united kingdom",
@@ -33160,6 +33724,18 @@
    "source": "vanshb03",
    "url": "https://go.vansh.nyc/1s9",
    "first_seen": "2026-11-10T22:45:19Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Skydio",
+   "title": "Software Engineer Intern (Fall 2026 / Winter 2027)",
+   "location": "San Mateo, CA",
+   "season": "",
+   "sponsorship": "",
+   "source": "sndsh404",
+   "url": "https://jobs.ashbyhq.com/skydio/f6320e9b-4eed-408d-8d37-d509fb0406ee",
+   "first_seen": "2026-07-17T02:04:04Z"
   },
   {
    "tier": "B",
@@ -34036,6 +34612,30 @@
    "source": "vanshb03",
    "url": "https://go.vansh.nyc/1h4",
    "first_seen": "2026-11-04T21:37:26Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Susquehanna",
+   "title": "Quantitative Systematic Trading Intern (Master's, Summer 2027)",
+   "location": "New York, NY",
+   "season": "",
+   "sponsorship": "",
+   "source": "sndsh404",
+   "url": "https://careers.sig.com/jobs/10823",
+   "first_seen": "2026-07-21T14:55:28Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Susquehanna",
+   "title": "Macro Analyst Intern (Summer 2027, June start)",
+   "location": "New York, NY",
+   "season": "",
+   "sponsorship": "",
+   "source": "sndsh404",
+   "url": "https://careers.sig.com/jobs/10725",
+   "first_seen": "2026-07-17T02:04:04Z"
   },
   {
    "tier": "B",
@@ -35600,6 +36200,18 @@
   {
    "tier": "B",
    "track": "swe",
+   "company": "The Trade Desk",
+   "title": "2027 North America Software Engineering Internship",
+   "location": "Bellevue; Boulder; Denver; Irvine; New York; Seattle",
+   "season": "Summer 2027",
+   "sponsorship": "unknown",
+   "source": "zshah101",
+   "url": "https://job-boards.greenhouse.io/thetradedesk/jobs/5187605007",
+   "first_seen": "2026-07-17T02:04:04Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
    "company": "The Voleon Group",
    "title": "Research Intern",
    "location": "Berkeley, CA / NYC",
@@ -36020,6 +36632,30 @@
   {
    "tier": "B",
    "track": "swe",
+   "company": "Tower Research Capital",
+   "title": "Quantitative Trader Intern (Summer 2027)",
+   "location": "New York, NY / Chicago, IL",
+   "season": "",
+   "sponsorship": "",
+   "source": "sndsh404",
+   "url": "https://job-boards.greenhouse.io/towerresearchcapital/jobs/8024128",
+   "first_seen": "2026-07-21T14:55:28Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Tower Research Capital",
+   "title": "Quantitative Developer Intern (Summer 2027)",
+   "location": "New York, NY / Chicago, IL",
+   "season": "",
+   "sponsorship": "",
+   "source": "sndsh404",
+   "url": "https://job-boards.greenhouse.io/towerresearchcapital/jobs/8044334",
+   "first_seen": "2026-07-21T14:55:28Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
    "company": "Township of Springwater",
    "title": "Student \u2013 Information Technology/GIS Intern",
    "location": "Minesing, ON, Canada",
@@ -36344,6 +36980,18 @@
   {
    "tier": "B",
    "track": "swe",
+   "company": "Trata",
+   "title": "Research Scientist Intern \u23f3",
+   "location": "San Francisco, CA / New York, NY",
+   "season": "",
+   "sponsorship": "",
+   "source": "sndsh404",
+   "url": "https://www.workatastartup.com/jobs/94620",
+   "first_seen": "2026-07-17T02:04:04Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
    "company": "TRC Companies",
    "title": "GIS Intern",
    "location": "Seattle, WA / Houston, TX / Lakewood, CO / Raleigh, NC / Chicago, IL / Phoenix, AZ",
@@ -36550,6 +37198,18 @@
    "track": "swe",
    "company": "Two Sigma",
    "title": "Quantitative Researcher Intern",
+   "location": "New York, NY",
+   "season": "",
+   "sponsorship": "",
+   "source": "sndsh404",
+   "url": "https://careers.twosigma.com/careers/JobDetail/New-York-New-York-United-States-Quantitative-Researcher-Internship-2027-Summer/13945",
+   "first_seen": "2026-07-17T02:04:04Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Two Sigma",
+   "title": "Quantitative Researcher Intern",
    "location": "NYC",
    "season": "Summer 2027",
    "sponsorship": "Other",
@@ -36592,6 +37252,18 @@
    "source": "simplify",
    "url": "https://ats.rippling.com/type-one-energy-group/jobs/ac9de477-1d3e-4581-85cb-6b8188da7554",
    "first_seen": "2026-12-25T00:08:51Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Uber",
+   "title": "Software Engineering Intern (Summer 2027, Uber Career Prep)",
+   "location": "San Francisco, CA / Seattle, WA / Sunnyvale, CA",
+   "season": "",
+   "sponsorship": "",
+   "source": "sndsh404",
+   "url": "https://jobs.uber.com/en/jobs/300697/",
+   "first_seen": "2026-07-21T14:55:28Z"
   },
   {
    "tier": "B",
@@ -37221,6 +37893,18 @@
    "tier": "B",
    "track": "swe",
    "company": "Virtu Financial",
+   "title": "2027 Internship - Quantitative Researcher (Undergrad)",
+   "location": "New York, NY",
+   "season": "Summer 2027",
+   "sponsorship": "unknown",
+   "source": "zshah101",
+   "url": "https://job-boards.greenhouse.io/virtu/jobs/8142539002",
+   "first_seen": "2026-07-17T02:04:04Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Virtu Financial",
    "title": "Quantitative Researcher Internship",
    "location": "NYC",
    "season": "Summer 2027",
@@ -37629,6 +38313,18 @@
    "tier": "B",
    "track": "swe",
    "company": "Western Digital",
+   "title": "Software Engineering Co-op (Winter 2027)",
+   "location": "Milpitas, CA",
+   "season": "",
+   "sponsorship": "",
+   "source": "sndsh404",
+   "url": "https://jobs.smartrecruiters.com/WesternDigital/744000138184309",
+   "first_seen": "2026-07-17T02:04:04Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Western Digital",
    "title": "Recording Electronics Data Analytics & Optimization Co-op",
    "location": "Mississauga, ON",
    "season": "Spring",
@@ -37660,6 +38356,18 @@
    "source": "vanshb03",
    "url": "https://go.vansh.nyc/1s8",
    "first_seen": "2026-11-10T22:45:19Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Western Digital",
+   "title": "Software Engineering Intern (Summer 2027)",
+   "location": "San Jose, CA",
+   "season": "",
+   "sponsorship": "",
+   "source": "sndsh404",
+   "url": "https://jobs.smartrecruiters.com/WesternDigital/744000138727213-summer-2027-software-engineering-internship",
+   "first_seen": "2026-07-21T14:55:28Z"
   },
   {
    "tier": "B",
