@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-26T16:30:27Z",
+ "generated_at": "2026-12-26T16:45:22Z",
  "counts": {
   "target": 566,
-  "relevant": 2910
+  "relevant": 2914
  },
  "roles": [
   {
@@ -36008,6 +36008,18 @@
   {
    "tier": "B",
    "track": "swe",
+   "company": "Simon-Kucher",
+   "title": "Data Science Intern - Elevate",
+   "location": "Toronto, ON, Canada",
+   "season": "Summer 2027",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://simon-kucher.csod.com/ux/ats/careersite/6/requisition/4235/application?c=simon-kucher",
+   "first_seen": "2026-12-26T16:45:22Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
    "company": "Simons Foundation",
    "title": "Software Engineer Intern",
    "location": "New York City, NY",
@@ -36868,6 +36880,42 @@
    "source": "simplify",
    "url": "https://myjobs.adp.com/stellantisexternalcx/cx/job-details?reqId=5001227206500",
    "first_seen": "2026-12-25T19:45:26Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "STMicroelectronics",
+   "title": "Robot Arm Pick-and-Place Methodology Development Including Machine Vision / Triangulation Intern - Techno Character., Modeling",
+   "location": "Edinburgh, UK",
+   "season": "Summer 2027",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://stmicroelectronics.eightfold.ai/careers/job/563637173820832",
+   "first_seen": "2026-12-26T16:45:22Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "STMicroelectronics",
+   "title": "ML&AI for Image Defect search and management Intern - Advanced R&D",
+   "location": "Edinburgh, UK",
+   "season": "",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://stmicroelectronics.eightfold.ai/careers/job/563637173843235",
+   "first_seen": "2026-12-26T16:45:22Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "STMicroelectronics",
+   "title": "Intern - Multiple Teams",
+   "location": "Edinburgh, UK",
+   "season": "",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://stmicroelectronics.eightfold.ai/careers/job/563637173843234",
+   "first_seen": "2026-12-26T16:45:22Z"
   },
   {
    "tier": "B",
