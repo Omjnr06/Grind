@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-26T16:00:44Z",
+ "generated_at": "2026-12-26T16:15:24Z",
  "counts": {
   "target": 566,
-  "relevant": 2902
+  "relevant": 2910
  },
  "roles": [
   {
@@ -7784,6 +7784,18 @@
   {
    "tier": "B",
    "track": "swe",
+   "company": "Allen Institute",
+   "title": "ASPIRE Data Intern - Brain Health: Mapping connections between open science resources and precision medicine programs in brain health",
+   "location": "Seattle, WA",
+   "season": "Summer 2027",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://alleninstitute.clearcompany.com/careers/jobs/0994e5db-cab2-724b-a02c-2889e340abf6/apply",
+   "first_seen": "2026-12-26T16:15:24Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
    "company": "Allstate",
    "title": "Data Analytics Engineer Intern",
    "location": "Palo Alto, CA / Irvine, CA",
@@ -10340,6 +10352,18 @@
   {
    "tier": "B",
    "track": "swe",
+   "company": "Atlas Oil",
+   "title": "AI Projects Intern",
+   "location": "Brooklyn Park, MN",
+   "season": "Summer 2027",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://recruitingbypaycor.com/career/JobIntroduction.action?clientId=8a7883d095e5298a0195e9c0bc660000&id=8a78859ea2397f1201a289c610f81934",
+   "first_seen": "2026-12-26T03:45:24Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
    "company": "Atlassian",
    "title": "Data Scientist Intern",
    "location": "Seattle, WA",
@@ -12532,6 +12556,18 @@
    "source": "simplify",
    "url": "https://wd3.myworkdaysite.com/recruiting/brevanhoward/BH_ExternalCareers/job/New-York/XMLNAME-2027-Summer-Internship-Program---Systematic-Execution-Research--New-York_JR101595",
    "first_seen": "2026-10-26T18:56:03Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Brim Financial",
+   "title": "Engineer Intern",
+   "location": "Remote in Canada",
+   "season": "",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://brim.clearcompany.com/careers/jobs/f0d50b5e-c9ac-6ea3-a8f6-d55672ec547c/apply",
+   "first_seen": "2026-12-26T16:15:24Z"
   },
   {
    "tier": "B",
@@ -24916,6 +24952,18 @@
    "source": "vanshb03",
    "url": "https://go.vansh.nyc/29z",
    "first_seen": "2026-12-25T18:45:21Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Linde",
+   "title": "AI/Digital Intern",
+   "location": "Tonawanda, NY",
+   "season": "Summer 2027",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://linde.csod.com/ux/ats/careersite/23/requisition/33618/application?c=linde",
+   "first_seen": "2026-12-26T16:15:24Z"
   },
   {
    "tier": "B",
@@ -39508,6 +39556,54 @@
    "source": "simplify",
    "url": "https://careers.trccompanies.com/jobs/26961?icims=1",
    "first_seen": "2026-10-26T18:56:03Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Trench Group",
+   "title": "AI & ML Developer Intern",
+   "location": "Scarborough, ON, Canada",
+   "season": "",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://trench.csod.com/ux/ats/careersite/1/requisition/1720/application?c=trench",
+   "first_seen": "2026-12-26T16:15:24Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Trench Group",
+   "title": "Artificial Intelligence & Machine Learning Intern - Applied Sciences",
+   "location": "Scarborough, ON, Canada",
+   "season": "",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://trench.csod.com/ux/ats/careersite/1/requisition/1723/application?c=trench",
+   "first_seen": "2026-12-26T16:15:24Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Trench Group",
+   "title": "AI & Robotics Intern",
+   "location": "Scarborough, ON, Canada",
+   "season": "",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://trench.csod.com/ux/ats/careersite/1/requisition/1722/application?c=trench",
+   "first_seen": "2026-12-26T16:15:24Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Trench Group",
+   "title": "AI & ML Intern",
+   "location": "Scarborough, ON, Canada",
+   "season": "Winter 2027",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://trench.csod.com/ux/ats/careersite/1/requisition/1759/application?c=trench",
+   "first_seen": "2026-12-26T16:15:24Z"
   },
   {
    "tier": "B",
