@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-26T19:54:52Z",
+ "generated_at": "2026-12-26T20:00:47Z",
  "counts": {
   "target": 564,
-  "relevant": 2916
+  "relevant": 2918
  },
  "roles": [
   {
@@ -15692,12 +15692,12 @@
   {
    "tier": "B",
    "track": "swe",
-   "company": "Cypherpunk Technologies",
+   "company": "Cypherpunk",
    "title": "Software Engineering Intern",
    "location": "New York City, NY",
-   "season": "",
-   "sponsorship": "",
-   "source": "speedyapply",
+   "season": "Summer 2027",
+   "sponsorship": "unknown",
+   "source": "zshah101",
    "url": "https://jobs.ashbyhq.com/cypherpunk/79b9582a-87bb-4540-86b9-06d2b4f30df5",
    "first_seen": "2026-12-25T18:45:21Z"
   },
@@ -17205,13 +17205,25 @@
    "tier": "B",
    "track": "swe",
    "company": "Endeavour",
-   "title": "BIM & VDC AI Automation Intern",
-   "location": "Remote in USA",
+   "title": "2027 Summer BIM & VDC AI Automation Intern",
+   "location": "United States (Remote)",
    "season": "Summer 2027",
-   "sponsorship": "Other",
-   "source": "simplify",
+   "sponsorship": "unknown",
+   "source": "zshah101",
    "url": "https://job-boards.greenhouse.io/summer_intern_program/jobs/4505575009",
    "first_seen": "2026-12-26T11:15:36Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Endeavour",
+   "title": "Edged Energy - 2027 Summer Infrastructure Engineering Intern",
+   "location": "United States (Remote)",
+   "season": "Summer 2027",
+   "sponsorship": "unknown",
+   "source": "zshah101",
+   "url": "https://job-boards.greenhouse.io/summer_intern_program/jobs/4534389009",
+   "first_seen": "2026-12-26T20:00:47Z"
   },
   {
    "tier": "B",
@@ -17236,6 +17248,18 @@
    "source": "simplify",
    "url": "https://job-boards.greenhouse.io/energysolutionsinternships/jobs/5229243007",
    "first_seen": "2026-11-24T11:15:17Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "ENFOS",
+   "title": "Software Engineer Intern (Summer 2027)",
+   "location": "Durham, NC / Chicago, IL",
+   "season": "Summer 2027",
+   "sponsorship": "unknown",
+   "source": "zshah101",
+   "url": "https://job-boards.greenhouse.io/enfos/jobs/4547269009",
+   "first_seen": "2026-12-26T10:45:23Z"
   },
   {
    "tier": "B",
@@ -22414,10 +22438,10 @@
    "track": "swe",
    "company": "iManage",
    "title": "Applied AI Intern",
-   "location": "Chicago, IL",
-   "season": "Summer 2027",
-   "sponsorship": "Other",
-   "source": "simplify",
+   "location": "Chicago, United States",
+   "season": "Not stated",
+   "sponsorship": "unknown",
+   "source": "zshah101",
    "url": "https://job-boards.greenhouse.io/imanage/jobs/4551811009",
    "first_seen": "2026-12-26T10:45:23Z"
   },
