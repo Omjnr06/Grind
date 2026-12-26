@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-26T00:00:29Z",
+ "generated_at": "2026-12-26T00:15:21Z",
  "counts": {
   "target": 566,
-  "relevant": 2819
+  "relevant": 2820
  },
  "roles": [
   {
@@ -27076,6 +27076,18 @@
    "source": "simplify",
    "url": "https://jobs.lever.co/multiplylabs/8203fbb3-4d42-4f6a-ae64-f05c3dcf0e9b/apply",
    "first_seen": "2026-10-24T08:23:46Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Municipality of Chatham-Kent",
+   "title": "Student Geographic Information Systems Intern - GIS",
+   "location": "Chatham-Kent, ON, Canada",
+   "season": "Summer 2027",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://recruiting.ultipro.ca/cor5101comch/JobBoard/99e5515b-9ffb-4d3b-a84e-95f953a5c0f2/OpportunityDetail?opportunityId=b3f7e1e1-ecb3-43cc-888f-e745381ea32d",
+   "first_seen": "2026-12-26T00:15:21Z"
   },
   {
    "tier": "B",
