@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-26T09:30:29Z",
+ "generated_at": "2026-12-26T09:45:22Z",
  "counts": {
   "target": 566,
-  "relevant": 2819
+  "relevant": 2817
  },
  "roles": [
   {
@@ -20407,18 +20407,6 @@
   },
   {
    "tier": "B",
-   "track": "swe",
-   "company": "HCompany",
-   "title": "Research Intern",
-   "location": "London, UK",
-   "season": "Winter 2027",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://jobs.ashbyhq.com/hcompany/117be4d8-f8d9-4483-915d-55482f2280f1/application?embed=true",
-   "first_seen": "2026-12-23T15:45:22Z"
-  },
-  {
-   "tier": "B",
    "track": "pm",
    "company": "HCSC",
    "title": "Product Engineer Intern",
@@ -32212,18 +32200,6 @@
    "source": "sndsh404",
    "url": "https://ats.rippling.com/rippling/jobs/00cbc991-d2fb-452c-a8b6-2978f109a484",
    "first_seen": "2026-07-17T02:04:04Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
-   "company": "Rippling",
-   "title": "Machine Learning Software Engineer Intern",
-   "location": "SF",
-   "season": "Winter 2027",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://ats.rippling.com/rippling/jobs/82c13e8f-ae96-4c60-a872-c0ddf9eb0781",
-   "first_seen": "2026-10-26T18:56:03Z"
   },
   {
    "tier": "B",
