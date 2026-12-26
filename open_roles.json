@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-26T11:30:27Z",
+ "generated_at": "2026-12-26T11:45:38Z",
  "counts": {
   "target": 566,
-  "relevant": 2837
+  "relevant": 2852
  },
  "roles": [
   {
@@ -13100,6 +13100,18 @@
   {
    "tier": "B",
    "track": "swe",
+   "company": "Capcom",
+   "title": "Data Science & Business Analytics Intern",
+   "location": "SF",
+   "season": "Summer 2027",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://jobs.jobvite.com/capcomusa/job/o6MaBfwn?nl=1&nl=1&fr=false",
+   "first_seen": "2026-12-26T11:45:38Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
    "company": "Capgemini",
    "title": "Digital and Technology Solutions Degree Apprentice - Engineering",
    "location": "Telford, UK",
@@ -13624,6 +13636,18 @@
    "source": "simplify",
    "url": "https://lthc.wd1.myworkdayjobs.com/CDPHPCareers/job/Rochester/College-Intern---Spring-2027---AI-Engineering--Multiple-Openings-Available-_JR104463",
    "first_seen": "2026-12-11T00:15:17Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "CDPQ",
+   "title": "Quantitative Finance Intern",
+   "location": "Montreal, QC, Canada",
+   "season": "Fall 2027",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://cdpq.wd10.myworkdayjobs.com/CDPQ-recrutement-universitaire/job/Montreal/Bassin-de-stages---Finance-quantitative--ds-septembre-2027-_R05235",
+   "first_seen": "2026-12-26T11:45:38Z"
   },
   {
    "tier": "B",
@@ -16715,10 +16739,10 @@
    "company": "DwyerOmega",
    "title": "Applied AI Intern",
    "location": "Remote in USA",
-   "season": "Spring 2027",
+   "season": "Summer 2027",
    "sponsorship": "Other",
    "source": "simplify",
-   "url": "https://recruiting.paylocity.com/Recruiting/Jobs/Details/4647822",
+   "url": "https://dwyeromega.wd503.myworkdayjobs.com/DwyerOmega/job/Remote---US/Applied-AI-Intern_JR_1030",
    "first_seen": "2026-11-11T00:15:19Z"
   },
   {
@@ -24512,6 +24536,18 @@
   {
    "tier": "B",
    "track": "swe",
+   "company": "Lanteris Space Systems",
+   "title": "Verification and Validation Infrastructure Intern",
+   "location": "San Jose, CA",
+   "season": "Summer 2027",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://intuitivemachines.wd115.myworkdayjobs.com/lanterisspace/job/San-Jose-CA/Intern--V-V-Infrastructure_R24639",
+   "first_seen": "2026-12-26T11:45:38Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
    "company": "Lawrence Berkeley National Laboratory",
    "title": "Environmental Data Management Student Assistant Intern",
    "location": "Berkeley, CA",
@@ -24943,6 +24979,42 @@
   },
   {
    "tier": "B",
+   "track": "pm",
+   "company": "Lloyds Bank",
+   "title": "Product & Partnerships Industrial Placement Intern",
+   "location": "Cardiff, UK",
+   "season": "",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://lbg.wd3.myworkdayjobs.com/Undergraduate_careers/job/Cardiff-John-Street/Product---Partnerships-Industrial-Placement---Cardiff-_163479-1",
+   "first_seen": "2026-12-26T11:45:38Z"
+  },
+  {
+   "tier": "B",
+   "track": "pm",
+   "company": "Lloyds Bank",
+   "title": "Product and Partnerships Industrial Placement Intern",
+   "location": "Cardiff, UK / Leeds, UK / Chester, UK / Manchester, UK / Watford, UK",
+   "season": "",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://lbg.wd3.myworkdayjobs.com/Undergraduate_careers/job/Leeds-Wellington-Place/Product---Partnerships-Industrial-Placement---Leeds-_163483-1",
+   "first_seen": "2026-12-26T11:45:38Z"
+  },
+  {
+   "tier": "B",
+   "track": "pm",
+   "company": "Lloyds Bank",
+   "title": "Product and Partnerships Intern",
+   "location": "Chester, UK",
+   "season": "",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://lbg.wd3.myworkdayjobs.com/Undergraduate_careers/job/Chester/Product---Partnerships-Industrial-Placement---Chester-_163488-1",
+   "first_seen": "2026-12-26T11:45:38Z"
+  },
+  {
+   "tier": "B",
    "track": "swe",
    "company": "Lloyds Bank",
    "title": "Applied Data and AI Apprentice",
@@ -24964,6 +25036,66 @@
    "source": "simplify",
    "url": "https://lbg.wd3.myworkdayjobs.com/LBG_Careers/job/Edinburgh/Software-Development-Graduate-Apprenticeship---Edinburgh_164882",
    "first_seen": "2026-11-04T01:23:45Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Lloyds Bank",
+   "title": "Software Engineer Intern",
+   "location": "Edinburgh, UK",
+   "season": "",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://lbg.wd3.myworkdayjobs.com/Undergraduate_careers/job/Edinburgh/Software-Engineering-Industrial-Placement---Edinburgh-_163359-1",
+   "first_seen": "2026-12-26T11:45:38Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Lloyds Bank",
+   "title": "Work Placement Intern - Regional",
+   "location": "Edinburgh, UK / Leeds, UK / Bristol, UK / Halifax, UK",
+   "season": "",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://lbg.wd3.myworkdayjobs.com/Undergraduate_careers/job/Leeds-Wellington-Place/Imperial-Work-Placements---Regional_166436",
+   "first_seen": "2026-12-26T11:45:38Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Lloyds Bank",
+   "title": "Software Engineering Industrial Placement Intern",
+   "location": "Edinburgh, UK / Leeds, UK / Bristol, UK / Manchester, UK",
+   "season": "",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://lbg.wd3.myworkdayjobs.com/Undergraduate_careers/job/Bristol/Software-Engineering-Industrial-Placement--Bristol-_163354-1",
+   "first_seen": "2026-12-26T11:45:38Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Lloyds Bank",
+   "title": "Software Engineering Intern",
+   "location": "London, UK",
+   "season": "",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://lbg.wd3.myworkdayjobs.com/Undergraduate_careers/job/London/Imperial-Work-Placements_166432",
+   "first_seen": "2026-12-26T11:45:38Z"
+  },
+  {
+   "tier": "B",
+   "track": "pm",
+   "company": "Lloyds Bank",
+   "title": "Product & Partnerships Industrial Placement Intern",
+   "location": "Manchester, UK",
+   "season": "",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://lbg.wd3.myworkdayjobs.com/Undergraduate_careers/job/Manchester/Product---Partnerships-Industrial-Placement---Manchester-_163467-1",
+   "first_seen": "2026-12-26T11:45:38Z"
   },
   {
    "tier": "B",
@@ -26788,6 +26920,18 @@
    "source": "vanshb03",
    "url": "https://go.vansh.nyc/13e",
    "first_seen": "2026-11-01T06:30:48Z"
+  },
+  {
+   "tier": "B",
+   "track": "pm",
+   "company": "Modine",
+   "title": "Engineering/Program Management Intern",
+   "location": "Remote in USA",
+   "season": "",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://careers.modine.com/job/Remote-EngineeringProgram-Management-Intern/1440080900/?ats=successfactors",
+   "first_seen": "2026-12-26T11:45:38Z"
   },
   {
    "tier": "B",
@@ -35755,6 +35899,18 @@
   },
   {
    "tier": "B",
+   "track": "swe",
+   "company": "Sony",
+   "title": "Research Intern - Generative and Protective AI for Content Creation",
+   "location": "NYC / Tokyo, Japan",
+   "season": "",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://sonyglobal.wd1.myworkdayjobs.com/SonyJapanCareers/job/Tokyo---Osaki/XMLNAME--Sony-Research-Research-Intern-on-Generative-AI-for-Content-Creation_JR-116768",
+   "first_seen": "2026-12-26T11:45:38Z"
+  },
+  {
+   "tier": "B",
    "track": "pm",
    "company": "SOTI",
    "title": "Associate Product Manager Intern",
@@ -39476,6 +39632,18 @@
   {
    "tier": "B",
    "track": "swe",
+   "company": "Veracity Insurance Solutions",
+   "title": "Automation Specialist Intern",
+   "location": "Remote in USA / Pleasant Grove, UT",
+   "season": "",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://ats.rippling.com/veracityinsurance-careers/jobs/e0e9d2a0-6877-4e2b-a8be-cc0f79ceaf7f",
+   "first_seen": "2026-12-26T11:45:38Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
    "company": "Verition Fund Management LLC",
    "title": "Software Engineer Intern",
    "location": "New York, NY / Seattle, WA / Los Angeles, CA / Mountain View, CA / San Francisco, CA",
@@ -39700,6 +39868,18 @@
    "source": "simplify",
    "url": "https://visa.wd5.myworkdayjobs.com/Visa_Early_Careers/job/GB---Belfast-United-Kingdom/Software-Engineer-Placement-Year_REF088379W",
    "first_seen": "2026-10-26T18:56:03Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Visa",
+   "title": "Software Engineer Intern",
+   "location": "Cambridge, UK",
+   "season": "Summer 2027",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://visa.wd5.myworkdayjobs.com/Visa_Talent_Portal/job/GB---Cambridge-United-Kingdom/Software-Engineer-Intern_REF090467W-3",
+   "first_seen": "2026-12-26T11:45:38Z"
   },
   {
    "tier": "B",
