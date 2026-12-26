@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-26T13:15:35Z",
+ "generated_at": "2026-12-26T13:30:27Z",
  "counts": {
   "target": 566,
-  "relevant": 2866
+  "relevant": 2867
  },
  "roles": [
   {
@@ -27835,18 +27835,6 @@
   },
   {
    "tier": "B",
-   "track": "pm",
-   "company": "New York Power Authority",
-   "title": "Product Development Intern",
-   "location": "White Plains, NY",
-   "season": "Summer 2027",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://careers.nypa.gov/job/White-Plains-Product-Development-Intern-NY-10601/1448790900/?ats=successfactors",
-   "first_seen": "2026-12-26T12:15:22Z"
-  },
-  {
-   "tier": "B",
    "track": "swe",
    "company": "New York Power Authority",
    "title": "AI Engineer Intern",
@@ -27867,6 +27855,18 @@
    "sponsorship": "Other",
    "source": "simplify",
    "url": "https://careers.nypa.gov/job/White-Plains-Data-Management-Intern-NY-10601/1448789800/?ats=successfactors",
+   "first_seen": "2026-12-26T12:15:22Z"
+  },
+  {
+   "tier": "B",
+   "track": "pm",
+   "company": "New York Power Authority",
+   "title": "Product Development Intern",
+   "location": "White Plains, NY",
+   "season": "Summer 2027",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://careers.nypa.gov/job/White-Plains-Product-Development-Intern-NY-10601/1448790900/?ats=successfactors",
    "first_seen": "2026-12-26T12:15:22Z"
   },
   {
@@ -36232,6 +36232,18 @@
    "source": "vanshb03",
    "url": "https://go.vansh.nyc/1mf",
    "first_seen": "2026-11-07T19:03:07Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "SPX Technologies",
+   "title": "Embedded Software Engineer Intern",
+   "location": "Fremont, CA",
+   "season": "Summer",
+   "sponsorship": "Other",
+   "source": "vanshb03",
+   "url": "https://go.vansh.nyc/2a5",
+   "first_seen": "2026-12-26T13:30:27Z"
   },
   {
    "tier": "B",
