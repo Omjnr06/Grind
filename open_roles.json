@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-26T22:30:28Z",
+ "generated_at": "2026-12-26T22:45:36Z",
  "counts": {
   "target": 564,
-  "relevant": 2921
+  "relevant": 2920
  },
  "roles": [
   {
@@ -16312,18 +16312,6 @@
    "source": "zshah101",
    "url": "https://job-boards.greenhouse.io/doordashusa/jobs/8204111",
    "first_seen": "2026-09-26T00:42:48Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
-   "company": "DoorDash",
-   "title": "AI Research Fellowship Intern",
-   "location": "SF",
-   "season": "",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://job-boards.greenhouse.io/doordashusa/jobs/7848317",
-   "first_seen": "2026-11-04T15:45:13Z"
   },
   {
    "tier": "B",
