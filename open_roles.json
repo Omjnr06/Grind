@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-26T12:00:31Z",
+ "generated_at": "2026-12-26T12:15:22Z",
  "counts": {
   "target": 566,
-  "relevant": 2852
+  "relevant": 2866
  },
  "roles": [
   {
@@ -18596,6 +18596,18 @@
   {
    "tier": "B",
    "track": "swe",
+   "company": "Fund for Public Health in New York City",
+   "title": "Food Access Data Intern",
+   "location": "Brooklyn, NY",
+   "season": "",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://jobs.dayforcehcm.com/en-US/fphny/candidateportal/jobs/3882",
+   "first_seen": "2026-12-26T12:15:22Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
    "company": "FUTO",
    "title": "Software Engineer - Internship 2027",
    "location": "Austin, TX",
@@ -27823,6 +27835,42 @@
   },
   {
    "tier": "B",
+   "track": "pm",
+   "company": "New York Power Authority",
+   "title": "Product Development Intern",
+   "location": "White Plains, NY",
+   "season": "Summer 2027",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://careers.nypa.gov/job/White-Plains-Product-Development-Intern-NY-10601/1448790900/?ats=successfactors",
+   "first_seen": "2026-12-26T12:15:22Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "New York Power Authority",
+   "title": "AI Engineer Intern",
+   "location": "White Plains, NY",
+   "season": "Summer 2027",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://careers.nypa.gov/job/White-Plains-AI-Engineer-Intern-NY-10601/1448789900/?ats=successfactors",
+   "first_seen": "2026-12-26T12:15:22Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "New York Power Authority",
+   "title": "Data Management Intern",
+   "location": "White Plains, NY",
+   "season": "Summer 2027",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://careers.nypa.gov/job/White-Plains-Data-Management-Intern-NY-10601/1448789800/?ats=successfactors",
+   "first_seen": "2026-12-26T12:15:22Z"
+  },
+  {
+   "tier": "B",
    "track": "swe",
    "company": "Newmark Group",
    "title": "Real Estate Data Analyst Intern",
@@ -31316,6 +31364,90 @@
   {
    "tier": "B",
    "track": "swe",
+   "company": "QinetiQ",
+   "title": "Software Engineering 6 Apprentice",
+   "location": "Bristol, UK",
+   "season": "Spring 2027",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://careers.qinetiq.com/job/Bristol-Software-Engineering-Apprenticeship-Level-6-UKI-2027-Engl/1467742733/?ats=successfactors",
+   "first_seen": "2026-12-26T12:15:22Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "QinetiQ",
+   "title": "Software Engineering Year In Industry Placement Intern",
+   "location": "Farnborough, UK",
+   "season": "Summer 2027",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://careers.qinetiq.com/job/Farnborough-Software-Engineering-Year-In-Industry-UKI-2027-Engl/1466750133/?ats=successfactors",
+   "first_seen": "2026-12-26T12:15:22Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "QinetiQ",
+   "title": "Data Scientist Apprentice",
+   "location": "Farnborough, UK",
+   "season": "",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://careers.qinetiq.com/job/Farnborough-Data-Scientist-Apprentice-Level-6-UKI-2027-Engl/1464555433/?ats=successfactors",
+   "first_seen": "2026-12-26T12:15:22Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "QinetiQ",
+   "title": "Software Engineer Apprentice - Level 6",
+   "location": "Malvern, UK",
+   "season": "Winter 2027",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://careers.qinetiq.com/job/Malvern-Software-Engineering-Apprentice-(Level-6)-Malvern-UKI-2027-Engl/1466758433/?ats=successfactors",
+   "first_seen": "2026-12-26T12:15:22Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "QinetiQ",
+   "title": "Data Scientist Year in Industry Placement Intern",
+   "location": "Malvern, UK",
+   "season": "Winter 2027",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://careers.qinetiq.com/job/Malvern-Data-Scientist-Year-in-Industry-Placement-Malvern-UKI-2027-Engl/1466766633/?ats=successfactors",
+   "first_seen": "2026-12-26T12:15:22Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "QinetiQ",
+   "title": "Software Engineering Intern",
+   "location": "Malvern, UK",
+   "season": "",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://careers.qinetiq.com/job/Malvern-Sofware-Engineering-Year-In-Industry-Malvern-UKI-2027-Engl/1466759933/?ats=successfactors",
+   "first_seen": "2026-12-26T12:15:22Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "QinetiQ",
+   "title": "Software Engineering Apprentice",
+   "location": "Portsmouth, UK",
+   "season": "Fall 2027",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://careers.qinetiq.com/job/Portsmouth-Software-Engineering-Apprenticeship-Level-6-UKI-2027-Engl/1466767833/?ats=successfactors",
+   "first_seen": "2026-12-26T12:15:22Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
    "company": "Quadric",
    "title": "RTL Intern",
    "location": "San Francisco, CA",
@@ -34456,6 +34588,30 @@
    "source": "vanshb03",
    "url": "https://go.vansh.nyc/hz",
    "first_seen": "2026-10-25T11:51:52Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Sargent & Lundy",
+   "title": "Software Engineer Intern - Summer 2027",
+   "location": "Chicago, IL",
+   "season": "Summer 2027",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://sargentlundy.wd503.myworkdayjobs.com/SargentLundyCareers/job/Chicago-IL/Software-Engineer-Intern--Summer-2027-_JR-2026-25889",
+   "first_seen": "2026-12-26T12:15:22Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Sargent & Lundy",
+   "title": "AI & Automation Intern",
+   "location": "Chicago, IL",
+   "season": "Summer 2027",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://sargentlundy.wd503.myworkdayjobs.com/SargentLundyCareers/job/Chicago-IL/AI---Automation-Intern--Summer-2027-_JR-2026-25986",
+   "first_seen": "2026-12-26T12:15:22Z"
   },
   {
    "tier": "B",
@@ -39976,6 +40132,18 @@
    "source": "simplify",
    "url": "https://jobs.ashbyhq.com/vmax/7344d5fd-6fa3-4bce-b7bd-e73aa4dd568b/application?embed=true",
    "first_seen": "2026-10-26T18:56:03Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Voith",
+   "title": "Software Development & Digital Transformation Intern",
+   "location": "Hawkesbury, ON, Canada",
+   "season": "Winter 2027",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://jobs.voith.com/job/Hawkesbury,-Ontario-(CA)-Software-Development-&-Digital-Transformation-InternStudent-ON/1468359133/?ats=successfactors",
+   "first_seen": "2026-12-26T12:15:22Z"
   },
   {
    "tier": "B",
