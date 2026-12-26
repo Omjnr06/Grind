@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-26T19:30:32Z",
+ "generated_at": "2026-12-26T19:45:22Z",
  "counts": {
   "target": 564,
-  "relevant": 2915
+  "relevant": 2916
  },
  "roles": [
   {
@@ -31720,6 +31720,18 @@
    "source": "simplify",
    "url": "https://careers.publicisgroupe.com/jobs/182970?icims=1&lang=en-us",
    "first_seen": "2026-11-19T23:45:22Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Publishers Circulation Fulfillment",
+   "title": "IT Intern - Software Development",
+   "location": "Remote in USA",
+   "season": "Summer 2027",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://www.paycomonline.net/v4/ats/web.php/portal/e8325f5d37d043c6762058039b63b706/jobs/196470",
+   "first_seen": "2026-12-26T19:45:22Z"
   },
   {
    "tier": "B",
