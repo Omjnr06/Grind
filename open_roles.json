@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-26T03:15:23Z",
+ "generated_at": "2026-12-26T03:30:28Z",
  "counts": {
   "target": 566,
   "relevant": 2818
@@ -38985,6 +38985,18 @@
    "tier": "B",
    "track": "swe",
    "company": "University of Texas at Austin",
+   "title": "Analytics Intern",
+   "location": "Austin, TX",
+   "season": "Summer",
+   "sponsorship": "Other",
+   "source": "vanshb03",
+   "url": "https://go.vansh.nyc/2a3",
+   "first_seen": "2026-11-28T02:15:16Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "University of Texas at Austin",
    "title": "Graduate Assistant - Data - Dell Medical School",
    "location": "Austin, TX",
    "season": "",
@@ -39064,18 +39076,6 @@
    "source": "simplify",
    "url": "https://utaustin.wd1.myworkdayjobs.com/utstudent/job/AUSTIN-TX/Undergraduate-Research-Assistant_R_00044725",
    "first_seen": "2026-10-26T18:56:03Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
-   "company": "University of Texas at Austin",
-   "title": "Analytics Intern",
-   "location": "Austin, TX",
-   "season": "",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://utaustin.wd1.myworkdayjobs.com/utstudent/job/AUSTIN-TX/Analytics-Intern--Texas-Institute-for-Electronics_R_00050136",
-   "first_seen": "2026-11-28T02:15:16Z"
   },
   {
    "tier": "B",
