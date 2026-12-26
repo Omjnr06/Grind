@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-26T20:00:47Z",
+ "generated_at": "2026-12-26T20:15:22Z",
  "counts": {
   "target": 564,
   "relevant": 2918
@@ -27488,6 +27488,18 @@
   {
    "tier": "B",
    "track": "swe",
+   "company": "MonoSol",
+   "title": "Application Development Intern",
+   "location": "Chicago, IL",
+   "season": "",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://monosol.rec.pro.ukg.net/MON1507MOLC/JobBoard/6e10b0b1-af98-47be-b3b1-35217fd176e7/OpportunityDetail?opportunityId=a3dacd16-48b5-43f0-b3c3-657cc0fd449e",
+   "first_seen": "2026-12-26T20:15:22Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
    "company": "Moog",
    "title": "Intern, Artificial Intelligence",
    "location": "Buffalo, NY",
@@ -40132,18 +40144,6 @@
    "source": "vanshb03",
    "url": "https://go.vansh.nyc/23p",
    "first_seen": "2026-12-17T01:15:24Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
-   "company": "University of Phoenix",
-   "title": "Data Engineer Intern",
-   "location": "Remote in USA",
-   "season": "Summer 2027",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://uop.avature.net/careers/JobDetail/26122",
-   "first_seen": "2026-12-17T00:45:18Z"
   },
   {
    "tier": "B",
