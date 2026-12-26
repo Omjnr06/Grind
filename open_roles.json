@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-26T11:00:32Z",
+ "generated_at": "2026-12-26T11:15:36Z",
  "counts": {
   "target": 566,
-  "relevant": 2824
+  "relevant": 2837
  },
  "roles": [
   {
@@ -7408,6 +7408,18 @@
    "source": "zshah101",
    "url": "https://jobs.smartrecruiters.com/AECOM2/744000152725659",
    "first_seen": "2026-09-30T19:15:02Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Aecon Group",
+   "title": "GIS Analyst Co-op",
+   "location": "Toronto, ON, Canada",
+   "season": "Summer 2027",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://jobs.aecon.com/job/Toronto-GIS-Analyst-Co-op-ON/609253917/?ats=successfactors",
+   "first_seen": "2026-12-26T11:15:36Z"
   },
   {
    "tier": "B",
@@ -14936,6 +14948,18 @@
   {
    "tier": "B",
    "track": "swe",
+   "company": "Constellis",
+   "title": "AI Engineering Intern",
+   "location": "Remote in USA / Herndon, VA",
+   "season": "",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://myjobs.adp.com/constelliscareers/cx/job-details?reqId=5001225003506",
+   "first_seen": "2026-12-26T11:15:36Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
    "company": "Contoro",
    "title": "Robotics Software Engineer Intern, Autonomy [Automation]",
    "location": "Austin, TX",
@@ -17116,6 +17140,18 @@
    "source": "simplify",
    "url": "https://encepta.bamboohr.com/careers/190/",
    "first_seen": "2026-12-22T23:45:25Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Endeavour",
+   "title": "BIM & VDC AI Automation Intern",
+   "location": "Remote in USA",
+   "season": "Summer 2027",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://job-boards.greenhouse.io/summer_intern_program/jobs/4505575009",
+   "first_seen": "2026-12-26T11:15:36Z"
   },
   {
    "tier": "B",
@@ -22196,18 +22232,6 @@
   {
    "tier": "B",
    "track": "swe",
-   "company": "Illinois Housing Development Authority",
-   "title": "Software Engineer Intern",
-   "location": "Chicago, IL",
-   "season": "Summer 2027",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://workforcenow.adp.com/job?cid=ee890b7a-c9a4-4880-b61b-79abf60f096e&jobId=9200948422178_23",
-   "first_seen": "2026-11-20T08:15:18Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
    "company": "Illinois Tool Works",
    "title": "Software Development Intern",
    "location": "Pennsylvania / Delaware / Washington, DC / Vermont / Connecticut / Florida / New Hampshire / South Carolina / Georgia / Virginia / Rhode Island / NYC / Maryland / Massachusetts / North Carolina / New Jersey / Louisiana",
@@ -24800,6 +24824,18 @@
   {
    "tier": "B",
    "track": "swe",
+   "company": "Lincoln Electric",
+   "title": "Software Engineer Intern",
+   "location": "Hamilton, ON, Canada",
+   "season": "Spring 2027",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://jobs.lincolnelectric.com/job/Hamilton-Software-Engineering-Spring-2027-Internship-(Remote-Canada)-ON-L9H-7L8/1458131633/?ats=successfactors",
+   "first_seen": "2026-12-26T11:15:36Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
    "company": "Linde",
    "title": "Generative Artificial Intelligence & Machine Learning Intern",
    "location": "Tonawanda, NY",
@@ -24976,6 +25012,18 @@
    "source": "zshah101",
    "url": "https://lseg.wd3.myworkdayjobs.com/Graduate_Careers/job/New-York-City-United-States/Intern---Software-Engineer_R0124266-1",
    "first_seen": "2026-10-14T21:40:34Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Lubrizol",
+   "title": "Data Scientist/Statistician Intern",
+   "location": "Hazelwood, Belper, UK",
+   "season": "",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://jobs.lubrizol.com/job/Hazelwood-Data-Scientist-Intern-(PhD-level)-DER-DE56-4AN/1354874200/?ats=successfactors",
+   "first_seen": "2026-12-26T11:15:36Z"
   },
   {
    "tier": "B",
@@ -31797,6 +31845,18 @@
    "tier": "B",
    "track": "swe",
    "company": "Regeneron Pharmaceuticals",
+   "title": "Precision Medicine Operations Co-op",
+   "location": "Armonk, NY",
+   "season": "Summer 2027, Fall 2027",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://regeneron.wd1.myworkdayjobs.com/us_only_university_relations_career/job/Armonk/XMLNAME-2027-Co-op-Precision-Medicine-Operations_R51082",
+   "first_seen": "2026-12-26T11:15:36Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Regeneron Pharmaceuticals",
    "title": "Data Analytics Intern, Dashboards & Business Process Automation",
    "location": "Armonk, NY / Warren, NJ / Tarrytown, NY",
    "season": "Summer",
@@ -31833,6 +31893,42 @@
    "tier": "B",
    "track": "swe",
    "company": "Regeneron Pharmaceuticals",
+   "title": "Data Science & Digital Innovation Intern, Industrial Operations and Product Supply",
+   "location": "Rensselaer, NY",
+   "season": "Summer",
+   "sponsorship": "Other",
+   "source": "vanshb03",
+   "url": "https://go.vansh.nyc/Yq",
+   "first_seen": "2026-10-28T23:30:45Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Regeneron Pharmaceuticals",
+   "title": "Data Analytics & Digital Tools Co-op",
+   "location": "Rensselaer, NY",
+   "season": "Spring 2027, Summer 2027, Fall 2027",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://regeneron.wd1.myworkdayjobs.com/us_only_university_relations_career/job/RENSSELAER/XMLNAME-2027-Co-op-Data-Analytics---Digital-Tools--IOPS-_R50983",
+   "first_seen": "2026-12-26T11:15:36Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Regeneron Pharmaceuticals",
+   "title": "IT & Systems Intern - IOPS",
+   "location": "Rensselaer, NY",
+   "season": "Summer 2027",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://regeneron.wd1.myworkdayjobs.com/us_only_university_relations_career/job/RENSSELAER/XMLNAME-2027-Summer-Intern-IT---Systems--IOPS-_R51822-1",
+   "first_seen": "2026-12-26T11:15:36Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Regeneron Pharmaceuticals",
    "title": "Environment Intern - Health & Safety Training & Analytics",
    "location": "Tarrytown, NY",
    "season": "Summer 2027",
@@ -31840,6 +31936,30 @@
    "source": "simplify",
    "url": "https://regeneron.wd1.myworkdayjobs.com/en-US/Careers/job/TARRYTOWN/XMLNAME-2027-Summer-Intern-Environment--Health---Safety-Training---Analytics_R53151-2",
    "first_seen": "2026-11-28T02:15:16Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Regeneron Pharmaceuticals",
+   "title": "Data Science & Digital Innovation Co-op - Preclinical Manufacturing & Research IT",
+   "location": "Tarrytown, NY",
+   "season": "Spring 2027, Summer 2027, Fall 2027",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://regeneron.wd1.myworkdayjobs.com/us_only_university_relations_career/job/TARRYTOWN/XMLNAME-2027-Co-op-Data-Science---Digital-Innovation--Preclinical-Manufacturing---Research-IT-_R51031",
+   "first_seen": "2026-12-26T11:15:36Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Regeneron Pharmaceuticals",
+   "title": "Workplace Strategy & Planning Analytics Intern",
+   "location": "Tarrytown, NY",
+   "season": "Summer 2027",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://regeneron.wd1.myworkdayjobs.com/us_only_university_relations_career/job/TARRYTOWN/XMLNAME-2027-Summer-Intern-Workplace-Strategy---Planning-Analytics_R53154",
+   "first_seen": "2026-12-26T11:15:36Z"
   },
   {
    "tier": "B",
@@ -34636,6 +34756,42 @@
    "source": "vanshb03",
    "url": "https://go.vansh.nyc/250",
    "first_seen": "2026-12-18T19:00:31Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Sephora",
+   "title": "Ecommerce Engineer Intern",
+   "location": "SF",
+   "season": "Summer 2027",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://jobs.sephora.com/USA/job/San-Francisco-Intern,-eCommerce-Engineering-CA-USA_520580/1374302455/?ats=successfactors",
+   "first_seen": "2026-12-26T11:15:36Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Sephora",
+   "title": "AI Analyst Intern - Merchandising",
+   "location": "SF",
+   "season": "Summer 2027",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://jobs.sephora.com/USA/job/San-Francisco-Intern-AI-Analyst,-Merchandising-CA-USA_522762/1374302355/?ats=successfactors",
+   "first_seen": "2026-12-26T11:15:36Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Sephora",
+   "title": "Applied AI & Automation Intern",
+   "location": "SF",
+   "season": "Summer 2027",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://jobs.sephora.com/USA/job/San-Francisco-Intern,-Applied-AI-&-Automation-CA-USA_519957/1371172855/?ats=successfactors",
+   "first_seen": "2026-12-26T11:15:36Z"
   },
   {
    "tier": "B",
@@ -39236,6 +39392,18 @@
   {
    "tier": "B",
    "track": "swe",
+   "company": "Valley National Bank",
+   "title": "Consumer Data Analytics Intern",
+   "location": "Morristown, NJ / NYC",
+   "season": "",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://myjobs.adp.com/vnbcareers/cx/job-details?reqId=5001244242606",
+   "first_seen": "2026-12-26T11:15:36Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
    "company": "Valmont",
    "title": "Embedded Systems Engineer Intern",
    "location": "South San Francisco, CA",
@@ -39688,18 +39856,6 @@
    "source": "simplify",
    "url": "https://jobs.lever.co/waabi/480d9d41-33d0-429a-8883-7f9ec305a30f/apply",
    "first_seen": "2026-10-19T01:11:35Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
-   "company": "Wabtec",
-   "title": "Software Engineering Co-op",
-   "location": "Schenectady, NY",
-   "season": "Spring",
-   "sponsorship": "Other",
-   "source": "vanshb03",
-   "url": "https://go.vansh.nyc/X9",
-   "first_seen": "2026-10-28T07:24:11Z"
   },
   {
    "tier": "B",
