@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-26T08:45:33Z",
+ "generated_at": "2026-12-26T09:00:30Z",
  "counts": {
   "target": 566,
-  "relevant": 2818
+  "relevant": 2819
  },
  "roles": [
   {
@@ -19780,6 +19780,18 @@
    "source": "zshah101",
    "url": "https://job-boards.greenhouse.io/gofundme/jobs/8380488",
    "first_seen": "2026-12-01T07:45:23Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "GoFundMe",
+   "title": "Infrastructure Security Intern (2027)",
+   "location": "San Francisco, CA",
+   "season": "Summer 2027",
+   "sponsorship": "unknown",
+   "source": "zshah101",
+   "url": "https://job-boards.greenhouse.io/gofundme/jobs/8380612",
+   "first_seen": "2026-12-18T18:15:24Z"
   },
   {
    "tier": "B",
