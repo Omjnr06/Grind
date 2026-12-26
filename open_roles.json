@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-26T04:15:24Z",
+ "generated_at": "2026-12-26T04:30:27Z",
  "counts": {
-  "target": 552,
-  "relevant": 2701
+  "target": 566,
+  "relevant": 2818
  },
  "roles": [
   {
@@ -225,6 +225,18 @@
    "tier": "A",
    "track": "swe",
    "company": "Amazon",
+   "title": "2027 Software Dev Engineer Intern - Edinburgh",
+   "location": "Edinburgh, United Kingdom",
+   "season": "",
+   "sponsorship": "",
+   "source": "speedyapply_intl",
+   "url": "https://www.amazon.jobs/jobs/10626930/apply",
+   "first_seen": "2026-12-13T04:15:17Z"
+  },
+  {
+   "tier": "A",
+   "track": "swe",
+   "company": "Amazon",
    "title": "Data Engineer Intern",
    "location": "London, UK",
    "season": "",
@@ -256,6 +268,42 @@
    "source": "simplify",
    "url": "https://amazon.jobs/en/jobs/10554586/2027-software-dev-engineer-intern-united-kingdom",
    "first_seen": "2026-10-26T18:56:03Z"
+  },
+  {
+   "tier": "A",
+   "track": "swe",
+   "company": "Amazon",
+   "title": "2027 Software Dev Engineer Intern - Machine Learning - UK",
+   "location": "London, United Kingdom",
+   "season": "",
+   "sponsorship": "",
+   "source": "speedyapply_intl",
+   "url": "https://www.amazon.jobs/jobs/10588762/apply",
+   "first_seen": "2026-10-27T18:40:07Z"
+  },
+  {
+   "tier": "A",
+   "track": "swe",
+   "company": "Amazon",
+   "title": "2027 Software Dev Engineer Intern - Embedded Systems - UK",
+   "location": "London, United Kingdom",
+   "season": "",
+   "sponsorship": "",
+   "source": "speedyapply_intl",
+   "url": "https://www.amazon.jobs/jobs/10588998/apply",
+   "first_seen": "2026-10-27T18:40:07Z"
+  },
+  {
+   "tier": "A",
+   "track": "swe",
+   "company": "Amazon",
+   "title": "2027 Software Dev Engineer Intern - United Kingdom",
+   "location": "London, United Kingdom",
+   "season": "",
+   "sponsorship": "",
+   "source": "speedyapply_intl",
+   "url": "https://www.amazon.jobs/jobs/10554586/apply",
+   "first_seen": "2026-09-22T19:09:07Z"
   },
   {
    "tier": "A",
@@ -825,6 +873,30 @@
    "tier": "A",
    "track": "swe",
    "company": "Amazon",
+   "title": "ML Systems Software Development Engineer Intern - Annapurna Labs - 2027",
+   "location": "Toronto, Canada",
+   "season": "",
+   "sponsorship": "",
+   "source": "speedyapply_intl",
+   "url": "https://www.amazon.jobs/jobs/10538066/apply",
+   "first_seen": "2026-11-11T19:30:23Z"
+  },
+  {
+   "tier": "A",
+   "track": "swe",
+   "company": "Amazon",
+   "title": "Software Development Engineer Intern - ROBOTICS - 2027",
+   "location": "Toronto, Canada",
+   "season": "",
+   "sponsorship": "",
+   "source": "speedyapply_intl",
+   "url": "https://www.amazon.jobs/jobs/10535280/apply",
+   "first_seen": "2026-09-10T17:26:26Z"
+  },
+  {
+   "tier": "A",
+   "track": "swe",
+   "company": "Amazon",
    "title": "Machine Learning Systems Software Development Engineer Intern - Annapurna Labs",
    "location": "Toronto, ON, Canada",
    "season": "Summer 2027, Winter 2027, Fall 2027",
@@ -904,6 +976,18 @@
    "source": "vanshb03",
    "url": "https://go.vansh.nyc/25w",
    "first_seen": "2026-12-19T00:30:47Z"
+  },
+  {
+   "tier": "A",
+   "track": "swe",
+   "company": "Amazon",
+   "title": "Software Development Engineer Intern - Summer 2027 - CAN",
+   "location": "Vancouver, Canada",
+   "season": "",
+   "sponsorship": "",
+   "source": "speedyapply_intl",
+   "url": "https://www.amazon.jobs/jobs/10553947/apply",
+   "first_seen": "2026-11-11T19:30:23Z"
   },
   {
    "tier": "A",
@@ -1012,6 +1096,30 @@
    "source": "simplify",
    "url": "https://jobs.apple.com/en-us/details/200701681",
    "first_seen": "2026-12-18T20:15:36Z"
+  },
+  {
+   "tier": "A",
+   "track": "swe",
+   "company": "Apple",
+   "title": "Software Engineering Intern - App Intelligence Experience",
+   "location": "Cambridge, United Kingdom",
+   "season": "",
+   "sponsorship": "",
+   "source": "speedyapply_intl",
+   "url": "https://jobs.apple.com/en-us/details/200696199-1251",
+   "first_seen": "2026-11-22T19:30:18Z"
+  },
+  {
+   "tier": "A",
+   "track": "swe",
+   "company": "Apple",
+   "title": "Camera Software - Intern",
+   "location": "Cambridge, United Kingdom",
+   "season": "",
+   "sponsorship": "",
+   "source": "speedyapply_intl",
+   "url": "https://jobs.apple.com/en-us/details/200694477-1251",
+   "first_seen": "2026-11-13T19:30:21Z"
   },
   {
    "tier": "A",
@@ -1144,6 +1252,42 @@
    "source": "simplify",
    "url": "https://jobs.apple.com/en-us/details/200699899",
    "first_seen": "2026-12-18T16:45:37Z"
+  },
+  {
+   "tier": "A",
+   "track": "swe",
+   "company": "Apple",
+   "title": "Software Engineer Intern - AI & Data Platforms - AiDP - London",
+   "location": "London, United Kingdom",
+   "season": "",
+   "sponsorship": "",
+   "source": "speedyapply_intl",
+   "url": "https://jobs.apple.com/en-us/details/200699899-2114",
+   "first_seen": "2026-12-19T17:00:27Z"
+  },
+  {
+   "tier": "A",
+   "track": "swe",
+   "company": "Apple",
+   "title": "Internship - Applied Machine Learning - Developer Publications Intelligence",
+   "location": "London, United Kingdom",
+   "season": "",
+   "sponsorship": "",
+   "source": "speedyapply_intl",
+   "url": "https://jobs.apple.com/en-us/details/200698078-2114",
+   "first_seen": "2026-12-08T23:30:20Z"
+  },
+  {
+   "tier": "A",
+   "track": "swe",
+   "company": "Apple",
+   "title": "Virtualisation Software Engineering Internship - CoreOS",
+   "location": "London, United Kingdom",
+   "season": "",
+   "sponsorship": "",
+   "source": "speedyapply_intl",
+   "url": "https://jobs.apple.com/en-us/details/200694316-2114",
+   "first_seen": "2026-11-11T19:30:23Z"
   },
   {
    "tier": "A",
@@ -2215,18 +2359,6 @@
   },
   {
    "tier": "A",
-   "track": "swe",
-   "company": "Cloudflare",
-   "title": "Software Engineer Intern",
-   "location": "London, UK",
-   "season": "Winter 2027, Spring 2027, Summer 2027",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://boards.greenhouse.io/cloudflare/jobs/8245211",
-   "first_seen": "2026-10-07T19:00:10Z"
-  },
-  {
-   "tier": "A",
    "track": "pm",
    "company": "Cloudflare",
    "title": "Product Manager Intern",
@@ -2236,6 +2368,18 @@
    "source": "simplify",
    "url": "https://boards.greenhouse.io/cloudflare/jobs/8328914",
    "first_seen": "2026-10-30T00:55:22Z"
+  },
+  {
+   "tier": "A",
+   "track": "swe",
+   "company": "Cloudflare",
+   "title": "Software Engineer Intern",
+   "location": "London, United Kingdom",
+   "season": "Winter 2027, Spring 2027, Summer 2027",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://boards.greenhouse.io/cloudflare/jobs/8245211",
+   "first_seen": "2026-10-07T19:00:10Z"
   },
   {
    "tier": "A",
@@ -4048,6 +4192,30 @@
    "source": "simplify",
    "url": "https://jobs.lever.co/palantir/40840cef-bbd7-4557-bb21-cbdcf4be616e/apply",
    "first_seen": "2026-11-06T02:41:14Z"
+  },
+  {
+   "tier": "A",
+   "track": "swe",
+   "company": "Palantir",
+   "title": "Software Engineer - Internship - Sovereign AI Systems",
+   "location": "London, United Kingdom",
+   "season": "",
+   "sponsorship": "",
+   "source": "speedyapply_intl",
+   "url": "https://jobs.lever.co/palantir/40840cef-bbd7-4557-bb21-cbdcf4be616e",
+   "first_seen": "2026-11-06T22:04:04Z"
+  },
+  {
+   "tier": "A",
+   "track": "swe",
+   "company": "Palantir",
+   "title": "Software Engineer - Internship - Query Engines",
+   "location": "London, United Kingdom",
+   "season": "",
+   "sponsorship": "",
+   "source": "speedyapply_intl",
+   "url": "https://jobs.lever.co/palantir/3e59369e-1392-42f2-8d03-86648e87e963",
+   "first_seen": "2026-10-20T16:57:30Z"
   },
   {
    "tier": "A",
@@ -6969,24 +7137,24 @@
    "tier": "B",
    "track": "swe",
    "company": "Addepar",
-   "title": "Software Engineer Intern",
-   "location": "Edinburgh, UK",
-   "season": "Summer 2027",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://job-boards.greenhouse.io/addepar1/jobs/8927507002",
-   "first_seen": "2026-11-10T23:45:16Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
-   "company": "Addepar",
    "title": "Portfolio Data Analyst Intern",
    "location": "Edinburgh, UK",
    "season": "Summer 2027",
    "sponsorship": "Other",
    "source": "simplify",
    "url": "https://job-boards.greenhouse.io/addepar1/jobs/8910310002",
+   "first_seen": "2026-11-10T23:45:16Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Addepar",
+   "title": "Software Engineer Intern",
+   "location": "Edinburgh, United Kingdom",
+   "season": "Summer 2027",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://job-boards.greenhouse.io/addepar1/jobs/8927507002",
    "first_seen": "2026-11-10T23:45:16Z"
   },
   {
@@ -7400,6 +7568,18 @@
   {
    "tier": "B",
    "track": "swe",
+   "company": "Aggreko",
+   "title": "Software Engineering Intern- Summer 2027",
+   "location": "Glasgow, United Kingdom",
+   "season": "",
+   "sponsorship": "",
+   "source": "speedyapply_intl",
+   "url": "https://aggreko.wd3.myworkdayjobs.com/en-US/aggreko_careers_1/job/Glasgow/Software-Engineering-Intern--Summer-2027_JR22790",
+   "first_seen": "2026-12-19T17:00:27Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
    "company": "AiDASH",
    "title": "Software Engineering Intern, Backend",
    "location": "North Reading, MA / Westborough, MA",
@@ -7737,6 +7917,18 @@
    "tier": "B",
    "track": "swe",
    "company": "Amazon",
+   "title": "2027 Software Dev Engineer Intern - Netherlands",
+   "location": "Amsterdam, The Netherlands",
+   "season": "",
+   "sponsorship": "",
+   "source": "speedyapply_intl",
+   "url": "https://www.amazon.jobs/jobs/10568017/apply",
+   "first_seen": "2026-10-08T21:45:53Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Amazon",
    "title": "Junior Software Development Engineer Intern - Jr. Developer Program",
    "location": "Arlington County, Arlington, VA / Herndon, VA",
    "season": "Summer 2027",
@@ -7744,6 +7936,54 @@
    "source": "simplify",
    "url": "https://amazon.jobs/en/jobs/10629606/jr-software-development-engineer-arlington-herndon-va-jr-developer-program",
    "first_seen": "2026-12-19T00:15:23Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Amazon",
+   "title": "Software Development Engineer Intern - 2027 - Beijing",
+   "location": "Beijing, China",
+   "season": "",
+   "sponsorship": "",
+   "source": "speedyapply_intl",
+   "url": "https://www.amazon.jobs/jobs/10612415/apply",
+   "first_seen": "2026-11-24T22:15:17Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Amazon",
+   "title": "Software Dev Engineer Internship - Database - DBS Redshift",
+   "location": "Berlin, Germany",
+   "season": "",
+   "sponsorship": "",
+   "source": "speedyapply_intl",
+   "url": "https://www.amazon.jobs/jobs/10631867/apply",
+   "first_seen": "2026-12-18T17:45:23Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Amazon",
+   "title": "2027 Software Dev Engineer Internship - AWS EC2",
+   "location": "Berlin, Germany",
+   "season": "",
+   "sponsorship": "",
+   "source": "speedyapply_intl",
+   "url": "https://www.amazon.jobs/jobs/10615428/apply",
+   "first_seen": "2026-11-27T21:00:32Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Amazon",
+   "title": "2027 Software Dev Engineer Intern - Germany",
+   "location": "Berlin, Germany",
+   "season": "",
+   "sponsorship": "",
+   "source": "speedyapply_intl",
+   "url": "https://www.amazon.jobs/jobs/10554701/apply",
+   "first_seen": "2026-10-07T19:00:10Z"
   },
   {
    "tier": "B",
@@ -7761,6 +8001,54 @@
    "tier": "B",
    "track": "swe",
    "company": "Amazon",
+   "title": "Tech Business Dev Intern - GES Ops Construction-Site",
+   "location": "Buenos Aires, Argentina",
+   "season": "",
+   "sponsorship": "",
+   "source": "speedyapply_intl",
+   "url": "https://www.amazon.jobs/jobs/10615991/apply",
+   "first_seen": "2026-11-28T20:00:23Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Amazon",
+   "title": "2027 Software Dev Engineer Intern - Cairo - Egypt",
+   "location": "Cairo, Egypt",
+   "season": "",
+   "sponsorship": "",
+   "source": "speedyapply_intl",
+   "url": "https://www.amazon.jobs/jobs/10631742/apply",
+   "first_seen": "2026-12-17T18:00:25Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Amazon",
+   "title": "2027 Software Dev Engineer Intern - ZAF",
+   "location": "Cape Town, South Africa",
+   "season": "",
+   "sponsorship": "",
+   "source": "speedyapply_intl",
+   "url": "https://www.amazon.jobs/jobs/10576864/apply",
+   "first_seen": "2026-10-14T18:13:19Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Amazon",
+   "title": "Cloud Support Associate Internship - April 2027 start - Support Engineering",
+   "location": "Cape Town, South Africa",
+   "season": "",
+   "sponsorship": "",
+   "source": "speedyapply_intl",
+   "url": "https://www.amazon.jobs/jobs/10567708/apply",
+   "first_seen": "2026-11-11T19:30:23Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Amazon",
    "title": "Junior Software Development Engineer Intern - Junior Developer Program",
    "location": "Detroit, MI",
    "season": "Summer 2027",
@@ -7773,6 +8061,30 @@
    "tier": "B",
    "track": "swe",
    "company": "Amazon",
+   "title": "Software Dev Engineer Internship - Amazon Linux",
+   "location": "Dresden, Germany",
+   "season": "",
+   "sponsorship": "",
+   "source": "speedyapply_intl",
+   "url": "https://www.amazon.jobs/jobs/10631868/apply",
+   "first_seen": "2026-12-19T17:00:27Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Amazon",
+   "title": "Cloud Support Associate Internship - April 2027 start - Support Engineering",
+   "location": "Dublin, Ireland",
+   "season": "",
+   "sponsorship": "",
+   "source": "speedyapply_intl",
+   "url": "https://www.amazon.jobs/jobs/10567711/apply",
+   "first_seen": "2026-11-11T19:30:23Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Amazon",
    "title": "Software Development Engineer Intern, Embedded Systems",
    "location": "Escondido, CA",
    "season": "Summer",
@@ -7780,6 +8092,30 @@
    "source": "vanshb03",
    "url": "https://go.vansh.nyc/g0",
    "first_seen": "2026-10-25T11:51:52Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Amazon",
+   "title": "2027 Software Dev Engineer Intern - Poland",
+   "location": "Gda\u0144sk, Poland",
+   "season": "",
+   "sponsorship": "",
+   "source": "speedyapply_intl",
+   "url": "https://www.amazon.jobs/jobs/10555873/apply",
+   "first_seen": "2026-09-23T18:36:47Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Amazon",
+   "title": "2027 Software Dev Engineer Intern - Haifa - Israel",
+   "location": "Haifa, Israel",
+   "season": "",
+   "sponsorship": "",
+   "source": "speedyapply_intl",
+   "url": "https://www.amazon.jobs/jobs/10592105/apply",
+   "first_seen": "2026-10-30T18:50:46Z"
   },
   {
    "tier": "B",
@@ -7809,6 +8145,42 @@
    "tier": "B",
    "track": "swe",
    "company": "Amazon",
+   "title": "2027 Software Dev Engineer Intern - Luxembourg",
+   "location": "Luxembourg, Luxembourg",
+   "season": "",
+   "sponsorship": "",
+   "source": "speedyapply_intl",
+   "url": "https://www.amazon.jobs/jobs/10554706/apply",
+   "first_seen": "2026-09-23T18:36:47Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Amazon",
+   "title": "2027 Software Dev Engineer Intern - Spain",
+   "location": "Madrid, Spain",
+   "season": "",
+   "sponsorship": "",
+   "source": "speedyapply_intl",
+   "url": "https://www.amazon.jobs/jobs/10555855/apply",
+   "first_seen": "2026-09-23T18:36:47Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Amazon",
+   "title": "Software Development Engineer Intern - Amazon University Talent Acquisition",
+   "location": "Mexico City, Mexico",
+   "season": "",
+   "sponsorship": "",
+   "source": "speedyapply_intl",
+   "url": "https://www.amazon.jobs/jobs/10574925/apply",
+   "first_seen": "2026-11-11T19:30:23Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Amazon",
    "title": "Junior Software Development Engineer Intern",
    "location": "Morrisville, NC",
    "season": "Summer",
@@ -7816,6 +8188,18 @@
    "source": "vanshb03",
    "url": "https://go.vansh.nyc/25v",
    "first_seen": "2026-12-19T00:15:23Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Amazon",
+   "title": "Cloud Support Associate Internship - April 2027 start - Support Engineering - Support Engineering",
+   "location": "Nairobi, Kenya",
+   "season": "",
+   "sponsorship": "",
+   "source": "speedyapply_intl",
+   "url": "https://www.amazon.jobs/jobs/10567710/apply",
+   "first_seen": "2026-11-11T19:30:23Z"
   },
   {
    "tier": "B",
@@ -7857,6 +8241,18 @@
    "tier": "B",
    "track": "swe",
    "company": "Amazon",
+   "title": "Software Dev Engineer Intern",
+   "location": "San Jos\u00e9, Costa Rica",
+   "season": "",
+   "sponsorship": "",
+   "source": "speedyapply_intl",
+   "url": "https://www.amazon.jobs/jobs/10617199/apply",
+   "first_seen": "2026-12-02T10:45:17Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Amazon",
    "title": "Junior Software Development Engineer Intern",
    "location": "San Luis Obispo, CA",
    "season": "Summer 2027",
@@ -7881,6 +8277,102 @@
    "tier": "B",
    "track": "swe",
    "company": "Amazon",
+   "title": "Software Development Engineer Intern - 2027 - Shanghai",
+   "location": "Shanghai, China",
+   "season": "",
+   "sponsorship": "",
+   "source": "speedyapply_intl",
+   "url": "https://www.amazon.jobs/jobs/10621714/apply",
+   "first_seen": "2026-12-08T23:30:20Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Amazon",
+   "title": "Software Dev Engineer Intern - Devices Team Shenzhen - Failure Analysis Team",
+   "location": "Shenzhen, China",
+   "season": "",
+   "sponsorship": "",
+   "source": "speedyapply_intl",
+   "url": "https://www.amazon.jobs/jobs/10636370/apply",
+   "first_seen": "2026-12-23T19:00:53Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Amazon",
+   "title": "Software Development Engineer Intern - 2027 - Shenzhen",
+   "location": "Shenzhen, China",
+   "season": "",
+   "sponsorship": "",
+   "source": "speedyapply_intl",
+   "url": "https://www.amazon.jobs/jobs/10621716/apply",
+   "first_seen": "2026-12-08T23:30:20Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Amazon",
+   "title": "Transportation Management Intern - AWS Cloud Logistics",
+   "location": "Singapore",
+   "season": "",
+   "sponsorship": "",
+   "source": "speedyapply_intl",
+   "url": "https://www.amazon.jobs/jobs/10555877/apply",
+   "first_seen": "2026-11-11T19:30:23Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Amazon",
+   "title": "Software Development Engineer Intern - Amazon University Talent Acquisition",
+   "location": "S\u00e3o Paulo, Brazil",
+   "season": "",
+   "sponsorship": "",
+   "source": "speedyapply_intl",
+   "url": "https://www.amazon.jobs/jobs/10590270/apply",
+   "first_seen": "2026-11-11T19:30:23Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Amazon",
+   "title": "Software Dev Engineer Intern - AI - Summer 2027 - Amazon Devices & Services",
+   "location": "Taiwan",
+   "season": "",
+   "sponsorship": "",
+   "source": "speedyapply_intl",
+   "url": "https://www.amazon.jobs/jobs/10632879/apply",
+   "first_seen": "2026-12-18T17:45:23Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Amazon",
+   "title": "Cloud Hardware Dev Engineer Intern",
+   "location": "Taiwan",
+   "season": "",
+   "sponsorship": "",
+   "source": "speedyapply_intl",
+   "url": "https://www.amazon.jobs/jobs/10598501/apply",
+   "first_seen": "2026-11-11T19:30:23Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Amazon",
+   "title": "2027 Software Dev Engineer Intern - Tel-Aviv - Israel",
+   "location": "Tel Aviv, Israel",
+   "season": "",
+   "sponsorship": "",
+   "source": "speedyapply_intl",
+   "url": "https://www.amazon.jobs/jobs/10592104/apply",
+   "first_seen": "2026-10-30T18:50:46Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Amazon",
    "title": "Junior Software Development Engineer Intern",
    "location": "Tempe, AZ",
    "season": "Summer 2027",
@@ -7900,6 +8392,18 @@
    "source": "zshah101",
    "url": "https://www.amazon.jobs/en/jobs/10605132/data-center-infrastructure-engineer-intern-summer-2027-west-coast",
    "first_seen": "2026-11-14T17:15:16Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Amazon",
+   "title": "Software Development Engineer Intern - Amazon University Talent Acquisition",
+   "location": "Zapopan, Mexico",
+   "season": "",
+   "sponsorship": "",
+   "source": "speedyapply_intl",
+   "url": "https://www.amazon.jobs/jobs/10574927/apply",
+   "first_seen": "2026-11-11T19:30:23Z"
   },
   {
    "tier": "B",
@@ -8361,6 +8865,18 @@
    "tier": "B",
    "track": "swe",
    "company": "Analog Devices",
+   "title": "Software Tools Engineering Intern",
+   "location": "Edinburgh, United Kingdom",
+   "season": "",
+   "sponsorship": "",
+   "source": "speedyapply_intl",
+   "url": "https://analogdevices.wd1.myworkdayjobs.com/en-US/external/job/United-Kingdom-Edinburgh-SC-Freer/Software-Tools-Engineering-Intern_R267128",
+   "first_seen": "2026-10-21T17:26:19Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Analog Devices",
    "title": "AI and Agentic Engineering Intern",
    "location": "San Jose, CA / Canada / United States",
    "season": "",
@@ -8613,6 +9129,18 @@
    "tier": "B",
    "track": "swe",
    "company": "Apple",
+   "title": "Software Development/iOS Accessibility QA Engineer Intern",
+   "location": "Beijing, China",
+   "season": "",
+   "sponsorship": "",
+   "source": "speedyapply_intl",
+   "url": "https://jobs.apple.com/en-us/details/200702468-0351",
+   "first_seen": "2026-12-23T19:00:53Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Apple",
    "title": "Hardware Engineering Intern",
    "location": "Findlay, OH / San Antonio, TX",
    "season": "Summer",
@@ -8708,6 +9236,42 @@
   {
    "tier": "B",
    "track": "swe",
+   "company": "Apple",
+   "title": "Internship - Software Engineering - AI-Assisted Baseband Debugging Evaluation - WTE",
+   "location": "Munich, Germany",
+   "season": "",
+   "sponsorship": "",
+   "source": "speedyapply_intl",
+   "url": "https://jobs.apple.com/en-us/details/200689711-1731",
+   "first_seen": "2026-11-11T19:30:23Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Apple",
+   "title": "Modeling Software Intern",
+   "location": "Munich, Germany",
+   "season": "",
+   "sponsorship": "",
+   "source": "speedyapply_intl",
+   "url": "https://jobs.apple.com/en-us/details/200690119-1731",
+   "first_seen": "2026-11-11T19:30:23Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Apple",
+   "title": "Software Engineering Intern - File Previewing & Editing - Quick Look and Preview",
+   "location": "Paris, France",
+   "season": "",
+   "sponsorship": "",
+   "source": "speedyapply_intl",
+   "url": "https://jobs.apple.com/en-us/details/200695428-2911",
+   "first_seen": "2026-11-19T20:30:20Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
    "company": "apple",
    "title": "ai/ml internship: self-improving ai agents for cybersecurity, sear",
    "location": "paris, \u00eele-de-france, france",
@@ -8745,6 +9309,114 @@
    "tier": "B",
    "track": "swe",
    "company": "Apple",
+   "title": "Internship - Software Development Intern - Core OS",
+   "location": "Prague, Czechia",
+   "season": "",
+   "sponsorship": "",
+   "source": "speedyapply_intl",
+   "url": "https://jobs.apple.com/en-us/details/200694476-2611",
+   "first_seen": "2026-11-13T19:30:21Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Apple",
+   "title": "Intern - Full Stack Engineer",
+   "location": "Prague, Czechia",
+   "season": "",
+   "sponsorship": "",
+   "source": "speedyapply_intl",
+   "url": "https://jobs.apple.com/en-us/details/200688776-2611",
+   "first_seen": "2026-11-11T19:30:23Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Apple",
+   "title": "Software Engineer Intern - Core OS",
+   "location": "Shanghai, China",
+   "season": "",
+   "sponsorship": "",
+   "source": "speedyapply_intl",
+   "url": "https://jobs.apple.com/en-us/details/200702434-3715",
+   "first_seen": "2026-12-24T18:45:25Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Apple",
+   "title": "Software Engineering Intern - AI Tools for Hardware Engineering PM",
+   "location": "Shanghai, China",
+   "season": "",
+   "sponsorship": "",
+   "source": "speedyapply_intl",
+   "url": "https://jobs.apple.com/en-us/details/200695874-3715",
+   "first_seen": "2026-11-13T19:30:21Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Apple",
+   "title": "Software Engineering Intern - Full-Stack & AI Integration - Shanghai",
+   "location": "Shanghai, China",
+   "season": "",
+   "sponsorship": "",
+   "source": "speedyapply_intl",
+   "url": "https://jobs.apple.com/en-us/details/200695373-3715",
+   "first_seen": "2026-11-19T20:30:20Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Apple",
+   "title": "Apple Applied AI & Software Engineering Intern - Finance GBS - Shanghai",
+   "location": "Shanghai, China",
+   "season": "",
+   "sponsorship": "",
+   "source": "speedyapply_intl",
+   "url": "https://jobs.apple.com/en-us/details/200691508-3715",
+   "first_seen": "2026-11-27T21:00:32Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Apple",
+   "title": "Software Engineer Intern - Full-Stack & AI Agents - Shanghai",
+   "location": "Shanghai, China",
+   "season": "",
+   "sponsorship": "",
+   "source": "speedyapply_intl",
+   "url": "https://jobs.apple.com/en-us/details/200690042-3715",
+   "first_seen": "2026-11-11T19:30:23Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Apple",
+   "title": "Software Engineering Intern - AI Tools for Hardware Engineering",
+   "location": "Shanghai, China",
+   "season": "",
+   "sponsorship": "",
+   "source": "speedyapply_intl",
+   "url": "https://jobs.apple.com/en-us/details/200688946-3715",
+   "first_seen": "2026-11-11T19:30:23Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Apple",
+   "title": "Software Engineering Intern - AI Tools for Hardware Engineering",
+   "location": "Shenzhen, China",
+   "season": "",
+   "sponsorship": "",
+   "source": "speedyapply_intl",
+   "url": "https://jobs.apple.com/en-us/details/200688942-3435",
+   "first_seen": "2026-11-11T19:30:23Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Apple",
    "title": "Software Undergrad Engineering Internship",
    "location": "SWE intern (undergrad)",
    "season": "",
@@ -8752,6 +9424,18 @@
    "source": "sndsh404",
    "url": "https://jobs.apple.com/en-us/details/200664785-3810/software-undergrad-engineering-internships",
    "first_seen": "2026-07-17T02:04:04Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Apple",
+   "title": "Software Engineer Intern - Core OS",
+   "location": "Taipei, Taiwan",
+   "season": "",
+   "sponsorship": "",
+   "source": "speedyapply_intl",
+   "url": "https://jobs.apple.com/en-us/details/200683709-3950",
+   "first_seen": "2026-11-11T19:30:23Z"
   },
   {
    "tier": "B",
@@ -9208,6 +9892,18 @@
    "source": "simplify",
    "url": "https://jobs.ashbyhq.com/ariesglobal/f5f204ad-8b51-4aee-a269-9a5d2ee7e3b8/application?embed=true",
    "first_seen": "2026-11-03T01:14:25Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Aries Global",
+   "title": "Software Engineer Intern",
+   "location": "London, United Kingdom",
+   "season": "",
+   "sponsorship": "",
+   "source": "speedyapply_intl",
+   "url": "https://jobs.ashbyhq.com/ariesglobal/f5f204ad-8b51-4aee-a269-9a5d2ee7e3b8",
+   "first_seen": "2026-11-14T18:00:23Z"
   },
   {
    "tier": "B",
@@ -9898,7 +10594,7 @@
    "track": "swe",
    "company": "AVEVA",
    "title": "Software Developer Intern",
-   "location": "Cambridge, UK",
+   "location": "Cambridge, United Kingdom",
    "season": "Summer 2027",
    "sponsorship": "Other",
    "source": "simplify",
@@ -10132,6 +10828,18 @@
    "source": "simplify",
    "url": "https://barclays.wd3.myworkdayjobs.com/External_Career_Site_Barclays/job/Glasgow-Campus/XMLNAME-2027-Customer-and-Digital---Data-Science-Summer-Internship-Programme-Glasgow_JR-0000129291",
    "first_seen": "2026-12-08T23:45:16Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Barclays",
+   "title": "2027 Technology Developer Summer Internship Programme Knutsford",
+   "location": "Knutsford, United Kingdom",
+   "season": "",
+   "sponsorship": "",
+   "source": "speedyapply_intl",
+   "url": "https://barclays.wd3.myworkdayjobs.com/en-US/external_career_site_barclays/job/Knutsford-Radbroke-Hall/XMLNAME-2027-Technology-Developer-Summer-Internship-Programme-Knutsford_JR-0000129381",
+   "first_seen": "2026-09-10T17:26:26Z"
   },
   {
    "tier": "B",
@@ -10564,6 +11272,18 @@
    "source": "simplify",
    "url": "https://jobs.ashbyhq.com/bayesianhealth/4fc0701b-2fd3-4ee0-b39a-04c15e93b269/application?embed=true",
    "first_seen": "2026-12-10T00:15:17Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "BDO",
+   "title": "Co-op or Intern - Technical Consulting - Data Engineering - DevOps Engineering - Full Stack Development - May 2027",
+   "location": "Toronto, Canada +3",
+   "season": "",
+   "sponsorship": "",
+   "source": "speedyapply_intl",
+   "url": "https://bdo.wd3.myworkdayjobs.com/en-US/bdo/job/Toronto---Bay-St/Co-op-or-Intern--Technical-Consulting--Data-Engineering--DevOps-Engineering--Full-Stack-Development----May-2027_JR7558",
+   "first_seen": "2026-12-24T18:45:25Z"
   },
   {
    "tier": "B",
@@ -12105,6 +12825,18 @@
    "tier": "B",
    "track": "swe",
    "company": "Cadence",
+   "title": "Intern Software Engineer - Summer 2027 - Three Month Duration",
+   "location": "Edinburgh, United Kingdom",
+   "season": "",
+   "sponsorship": "",
+   "source": "speedyapply_intl",
+   "url": "https://cadence.wd1.myworkdayjobs.com/en-US/external_careers/job/EDINBURGH-01/Intern-Software-Engineer--Summer-2027--Three-Month-Duration----_R57170",
+   "first_seen": "2026-11-20T20:00:23Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Cadence",
    "title": "CST Application Engineer Intern, Silicon",
    "location": "San Jose, CA",
    "season": "Summer",
@@ -12244,6 +12976,42 @@
    "source": "simplify",
    "url": "https://job-boards.eu.greenhouse.io/cambridgeconsultantslimited/jobs/4995820101",
    "first_seen": "2026-11-03T01:14:25Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Cambridge Consultants",
+   "title": "Software Engineering Internship - Healthcare - 2027 start",
+   "location": "United Kingdom",
+   "season": "",
+   "sponsorship": "",
+   "source": "speedyapply_intl",
+   "url": "https://job-boards.eu.greenhouse.io/cambridgeconsultantslimited/jobs/4971704101",
+   "first_seen": "2026-10-09T20:05:16Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Cambridge Consultants",
+   "title": "Software Test Engineering Internship - 2027 start",
+   "location": "United Kingdom",
+   "season": "",
+   "sponsorship": "",
+   "source": "speedyapply_intl",
+   "url": "https://job-boards.eu.greenhouse.io/cambridgeconsultantslimited/jobs/4995787101",
+   "first_seen": "2026-10-02T20:59:14Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Cambridge Consultants",
+   "title": "Software Engineering Internship - 2027 start",
+   "location": "United Kingdom",
+   "season": "",
+   "sponsorship": "",
+   "source": "speedyapply_intl",
+   "url": "https://job-boards.eu.greenhouse.io/cambridgeconsultantslimited/jobs/4995733101",
+   "first_seen": "2026-10-02T20:59:14Z"
   },
   {
    "tier": "B",
@@ -12448,6 +13216,66 @@
    "source": "vanshb03",
    "url": "https://go.vansh.nyc/205",
    "first_seen": "2026-12-14T21:15:19Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Capital One",
+   "title": "Intern - Full Stack Software Engineer - Team Tachyon One - Summer 2027",
+   "location": "Toronto, Canada",
+   "season": "",
+   "sponsorship": "",
+   "source": "speedyapply_intl",
+   "url": "https://capitalone.wd12.myworkdayjobs.com/en-US/capital_one/job/Toronto-ON/Intern--Full-Stack-Software-Engineer---Team-Tachyon-One---Summer-2027_R1007273",
+   "first_seen": "2026-12-15T10:00:26Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Capital One",
+   "title": "Intern - Backend Software Engineer - Team BackToTheCRedit - Summer 2027",
+   "location": "Toronto, Canada",
+   "season": "",
+   "sponsorship": "",
+   "source": "speedyapply_intl",
+   "url": "https://capitalone.wd12.myworkdayjobs.com/en-US/capital_one/job/Toronto-ON/Intern--Backend-Software-Engineer---Team-BackToTheCRedit---Summer-2027_R1007271",
+   "first_seen": "2026-12-15T10:00:26Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Capital One",
+   "title": "Intern - Full Stack Software Engineer - Team Pickle - Summer 2027",
+   "location": "Toronto, Canada",
+   "season": "",
+   "sponsorship": "",
+   "source": "speedyapply_intl",
+   "url": "https://capitalone.wd12.myworkdayjobs.com/en-US/capital_one/job/Toronto-ON/Intern--Full-Stack-Software-Engineer---Team-Pickle---Summer-2027_R1007269",
+   "first_seen": "2026-12-15T10:00:26Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Capital One",
+   "title": "Intern - Full Stack Software Engineer - Team Sprout - Summer 2027",
+   "location": "Toronto, Canada",
+   "season": "",
+   "sponsorship": "",
+   "source": "speedyapply_intl",
+   "url": "https://capitalone.wd12.myworkdayjobs.com/en-US/capital_one/job/Toronto-ON/Intern--Full-Stack-Software-Engineer---Team-Sprout---Summer-2027_R1007268",
+   "first_seen": "2026-12-15T10:00:26Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Capital One",
+   "title": "Intern - Full Stack Software Engineer - Team Integrated Storefront - Summer 2027",
+   "location": "Toronto, Canada",
+   "season": "",
+   "sponsorship": "",
+   "source": "speedyapply_intl",
+   "url": "https://capitalone.wd12.myworkdayjobs.com/en-US/capital_one/job/Toronto-ON/Intern--Full-Stack-Software-Engineer---Team-Integrated-Storefront---Summer-2027_R1007266",
+   "first_seen": "2026-12-15T10:00:26Z"
   },
   {
    "tier": "B",
@@ -12968,6 +13796,18 @@
   {
    "tier": "B",
    "track": "swe",
+   "company": "Certara",
+   "title": "Junior Software Engineer- Student Intern",
+   "location": "Sheffield, United Kingdom",
+   "season": "",
+   "sponsorship": "",
+   "source": "speedyapply_intl",
+   "url": "https://emeacareers-certara.icims.com/jobs/2608/job",
+   "first_seen": "2026-11-24T22:15:17Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
    "company": "Charles River Associates (CRA)",
    "title": "(2028 Bachelor's/Master's graduates) Cyber and Forensic Technology Consulting Analyst/Associate Intern (Summer 2027)",
    "location": "Boston, MA, United States; Chicago, IL, United States; Dallas, Texas, United States; Washington, DC, United States",
@@ -13120,6 +13960,18 @@
    "source": "vanshb03",
    "url": "https://go.vansh.nyc/c2",
    "first_seen": "2026-10-20T23:14:58Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Ciena",
+   "title": "Software Engineering Internship - Summer 2027",
+   "location": "Edinburgh, United Kingdom",
+   "season": "",
+   "sponsorship": "",
+   "source": "speedyapply_intl",
+   "url": "https://ciena.wd5.myworkdayjobs.com/en-US/careers/job/UK--Edinburgh---19A-Canning-St/Software-Engineering-Internship--Summer-2027-_R032286",
+   "first_seen": "2026-12-11T05:45:17Z"
   },
   {
    "tier": "B",
@@ -13540,6 +14392,18 @@
    "source": "speedyapply",
    "url": "https://clearwateranalytics.wd1.myworkdayjobs.com/en-US/clearwater_analytics_careers/job/Office---Chicago/Software-Development-Intern_R12187",
    "first_seen": "2026-09-06T16:13:17Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Clearwater Analytics",
+   "title": "Software Development Intern",
+   "location": "London, United Kingdom",
+   "season": "",
+   "sponsorship": "",
+   "source": "speedyapply_intl",
+   "url": "https://clearwateranalytics.wd1.myworkdayjobs.com/en-US/clearwater_analytics_careers/job/Office---London/Software-Development-Intern_R12097",
+   "first_seen": "2026-09-17T17:21:53Z"
   },
   {
    "tier": "B",
@@ -14804,6 +15668,30 @@
   {
    "tier": "B",
    "track": "swe",
+   "company": "Datadog",
+   "title": "Software Engineering Intern",
+   "location": "Madrid, Spain",
+   "season": "",
+   "sponsorship": "",
+   "source": "speedyapply_intl",
+   "url": "https://careers.datadoghq.com/detail/8114161/?gh_jid=8114161",
+   "first_seen": "2026-09-09T17:48:15Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Datadog",
+   "title": "Software Engineering Intern",
+   "location": "Paris, France",
+   "season": "",
+   "sponsorship": "",
+   "source": "speedyapply_intl",
+   "url": "https://careers.datadoghq.com/detail/8114186/?gh_jid=8114186",
+   "first_seen": "2026-09-09T17:48:15Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
    "company": "DataVisor",
    "title": "Software Engineer Intern",
    "location": "Remote in Canada",
@@ -14812,6 +15700,18 @@
    "source": "simplify",
    "url": "https://apply.workable.com/datavisor-jobs/j/2FB6A93BF6/apply",
    "first_seen": "2026-11-05T08:43:29Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "DataVisor",
+   "title": "Software Engineer Internship - Winter 2027",
+   "location": "Vancouver, Canada",
+   "season": "",
+   "sponsorship": "",
+   "source": "speedyapply_intl",
+   "url": "https://apply.workable.com/datavisor-jobs/j/2FB6A93BF6/",
+   "first_seen": "2026-11-05T22:27:01Z"
   },
   {
    "tier": "B",
@@ -15104,6 +16004,18 @@
   {
    "tier": "B",
    "track": "swe",
+   "company": "Diverse Health",
+   "title": "Software and Product Development Engineer Intern",
+   "location": "Remote",
+   "season": "",
+   "sponsorship": "",
+   "source": "speedyapply_intl",
+   "url": "https://jobs.gusto.com/postings/diverse-health-software-and-product-development-engineer-intern-9c12f3ae-1d49-4a51-99d7-d88d0a6cb820",
+   "first_seen": "2026-10-14T18:13:19Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
    "company": "Diversified Energy",
    "title": "Information Technology Intern",
    "location": "Birmingham, AL",
@@ -15316,6 +16228,18 @@
    "source": "simplify",
    "url": "https://job-boards.greenhouse.io/doordashcanada/jobs/8170944",
    "first_seen": "2026-09-15T16:54:43Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Dotdash Meredith",
+   "title": "Cloud Platform Engineering Intern",
+   "location": "Remote - Edmonton, Canada",
+   "season": "",
+   "sponsorship": "",
+   "source": "speedyapply_intl",
+   "url": "https://meredith.wd5.myworkdayjobs.com/en-US/ext/job/Edmonton-AB---10160-103-St-NW/Cloud-Platform-Engineering-Intern_JR15684",
+   "first_seen": "2026-09-30T19:15:02Z"
   },
   {
    "tier": "B",
@@ -17060,6 +17984,18 @@
   {
    "tier": "B",
    "track": "swe",
+   "company": "Fanvue",
+   "title": "Software Engineer - Intern",
+   "location": "London, United Kingdom",
+   "season": "",
+   "sponsorship": "",
+   "source": "speedyapply_intl",
+   "url": "https://jobs.ashbyhq.com/fanvue.com/9ba53c5b-dcc7-4e6c-8ecc-0647a62761ce",
+   "first_seen": "2026-09-15T16:54:43Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
    "company": "Farm Credit Bank of Texas",
    "title": "Data Engineer Intern - Cloud Data Platform, ML & AI",
    "location": "Austin, TX",
@@ -17122,7 +18058,7 @@
    "track": "swe",
    "company": "Figma",
    "title": "Software Engineer Intern - Multiple Teams",
-   "location": "London, UK",
+   "location": "London, United Kingdom",
    "season": "Summer 2027",
    "sponsorship": "Other",
    "source": "simplify",
@@ -17668,6 +18604,42 @@
    "source": "simplify",
    "url": "https://gresearch.wd103.myworkdayjobs.com/G-Research/job/London-UK/Architecture-and-Innovation-Software-Engineering-Internship_R3891",
    "first_seen": "2026-12-17T16:45:17Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "G-Research",
+   "title": "Architecture and Innovation Software Engineering Internship",
+   "location": "London, United Kingdom",
+   "season": "",
+   "sponsorship": "",
+   "source": "speedyapply_intl",
+   "url": "https://gresearch.wd103.myworkdayjobs.com/en-US/g-research/job/London-UK/Architecture-and-Innovation-Software-Engineering-Internship_R3891",
+   "first_seen": "2026-12-17T18:00:25Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "G-Research",
+   "title": "Infrastructure Software Engineering Internship",
+   "location": "London, United Kingdom",
+   "season": "",
+   "sponsorship": "",
+   "source": "speedyapply_intl",
+   "url": "https://gresearch.wd103.myworkdayjobs.com/en-US/g-research/job/London-UK/Infrastructure-Software-Engineering-Internship_R3883",
+   "first_seen": "2026-11-24T22:15:17Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "G-Research",
+   "title": "Software Engineering Internship",
+   "location": "London, United Kingdom",
+   "season": "",
+   "sponsorship": "",
+   "source": "speedyapply_intl",
+   "url": "https://gresearch.wd103.myworkdayjobs.com/en-US/g-research/job/London-UK/Software-Engineering-Intern_R3746",
+   "first_seen": "2026-09-24T18:30:14Z"
   },
   {
    "tier": "B",
@@ -18500,6 +19472,18 @@
   {
    "tier": "B",
    "track": "swe",
+   "company": "Gesture",
+   "title": "AI Full Stack Engineer Intern",
+   "location": "Remote",
+   "season": "",
+   "sponsorship": "",
+   "source": "speedyapply_intl",
+   "url": "https://jobs.gusto.com/postings/gesture-us-inc-ai-full-stack-engineer-intern-e6b31003-155a-48dd-a442-a664809ff969",
+   "first_seen": "2026-10-13T20:44:34Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
    "company": "getIntro",
    "title": "Software Engineering Intern",
    "location": "Remote / United States / Canada",
@@ -18580,6 +19564,18 @@
    "source": "simplify",
    "url": "https://giro.wd10.myworkdayjobs.com/GIRO/job/Montreal-Rosemont/Hiver-2027---Stagiaire-en-dveloppement-logiciel--Algorithmes-et-recherche-oprationnelle-_R-100000314",
    "first_seen": "2026-11-18T16:45:18Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "GIRO",
+   "title": "Winter 2027 - Software Development Intern - Algorithms and Operations Research",
+   "location": "Montr\u00e9al, Canada",
+   "season": "",
+   "sponsorship": "",
+   "source": "speedyapply_intl",
+   "url": "https://giro.wd10.myworkdayjobs.com/en-US/giro/job/Montreal-Rosemont/Hiver-2027---Stagiaire-en-dveloppement-logiciel--Algorithmes-et-recherche-oprationnelle-_R-100000314",
+   "first_seen": "2026-10-16T16:49:19Z"
   },
   {
    "tier": "B",
@@ -19964,6 +20960,18 @@
   {
    "tier": "B",
    "track": "swe",
+   "company": "Hitachi",
+   "title": "Internship - Software Asset Management",
+   "location": "Remote - Lesser Poland, Poland",
+   "season": "",
+   "sponsorship": "",
+   "source": "speedyapply_intl",
+   "url": "https://hitachi.wd1.myworkdayjobs.com/en-US/hitachi/job/Remote---Lesser-Poland-Poland/Internship---Software-Asset-Management_R0139768-1",
+   "first_seen": "2026-09-04T16:18:12Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
    "company": "Hitachi Energy",
    "title": "Research Intern, Knowledge Engineering & Generative AI",
    "location": "Santa Clara, California, United States",
@@ -20020,6 +21028,18 @@
    "source": "vanshb03",
    "url": "https://go.vansh.nyc/1rb",
    "first_seen": "2026-11-10T18:50:36Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Honeywell",
+   "title": "Embedded Software Intern - m/f/d",
+   "location": "Horsham, United Kingdom",
+   "season": "",
+   "sponsorship": "",
+   "source": "speedyapply_intl",
+   "url": "https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/158937",
+   "first_seen": "2026-11-28T20:00:23Z"
   },
   {
    "tier": "B",
@@ -22196,6 +23216,18 @@
   {
    "tier": "B",
    "track": "swe",
+   "company": "Javelin Global Commodities",
+   "title": "Summer Intern: Software Engineering",
+   "location": "London, United Kingdom",
+   "season": "",
+   "sponsorship": "",
+   "source": "speedyapply_intl",
+   "url": "https://apply.workable.com/javelin-global-commodities/j/CAF64E75BF/",
+   "first_seen": "2026-10-29T21:04:34Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
    "company": "John Deere",
    "title": "Data Science and Analytics Part-Time Student - Data and Analytics",
    "location": "Austin, TX",
@@ -22257,6 +23289,18 @@
    "tier": "B",
    "track": "swe",
    "company": "Jonas Software",
+   "title": "AI Software Engineering Intern",
+   "location": "Markham, Canada",
+   "season": "",
+   "sponsorship": "",
+   "source": "speedyapply_intl",
+   "url": "https://talentmanagementsolution.wd3.myworkdayjobs.com/en-US/jonassoftwarecanada/job/Canada---Markham---Ontario/AI-Software-Engineering-Intern_R55999-1",
+   "first_seen": "2026-12-22T19:15:21Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Jonas Software",
    "title": "AI Software Engineer Intern",
    "location": "Markham, ON, Canada",
    "season": "Winter 2027",
@@ -22264,6 +23308,18 @@
    "source": "simplify",
    "url": "https://talentmanagementsolution.wd3.myworkdayjobs.com/JonasSoftwareCanada/job/Canada---Markham---Ontario/AI-Software-Engineering-Intern_R55999-1",
    "first_seen": "2026-12-21T20:15:44Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Jonas Software",
+   "title": "DevOps Winter Intern",
+   "location": "Toronto, Canada",
+   "season": "",
+   "sponsorship": "",
+   "source": "speedyapply_intl",
+   "url": "https://talentmanagementsolution.wd3.myworkdayjobs.com/en-US/jonassoftwarecanada/job/Canada---Toronto---Ontario/DevOps-Winter-Intern_R55074",
+   "first_seen": "2026-11-24T22:15:17Z"
   },
   {
    "tier": "B",
@@ -22604,6 +23660,18 @@
   {
    "tier": "B",
    "track": "swe",
+   "company": "Kepler Communications",
+   "title": "Guidance - Navigation and Control - GNC Software Intern - May 2027 - 8 months",
+   "location": "Toronto, Canada",
+   "season": "",
+   "sponsorship": "",
+   "source": "speedyapply_intl",
+   "url": "https://jobs.lever.co/kepler/0cfe3ce0-5f42-4e77-9c3f-c51146628307",
+   "first_seen": "2026-12-24T18:45:25Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
    "company": "Kepler Communications Inc.",
    "title": "Flight Software Engineer Intern",
    "location": "Toronto, Canada",
@@ -22720,6 +23788,18 @@
    "source": "simplify",
    "url": "https://jobs.ashbyhq.com/keyrock/c29f8615-0846-4a81-83eb-56dc46522dd1/application?embed=true",
    "first_seen": "2026-12-06T02:45:16Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Keyrock",
+   "title": "Innovation Quant Developer Intern - DeFi/Corporate Development - London",
+   "location": "London, United Kingdom",
+   "season": "",
+   "sponsorship": "",
+   "source": "speedyapply_intl",
+   "url": "https://jobs.ashbyhq.com/Keyrock/99a38fdd-4250-42b9-a92b-5c0f48d563fd",
+   "first_seen": "2026-11-17T20:45:15Z"
   },
   {
    "tier": "B",
@@ -24117,6 +25197,18 @@
    "tier": "B",
    "track": "swe",
    "company": "Mackenzie Investments",
+   "title": "Summer Intern 2027 - Platform Developer - Toronto Office",
+   "location": "Toronto, Canada",
+   "season": "",
+   "sponsorship": "",
+   "source": "speedyapply_intl",
+   "url": "https://careersen-mackenzieinvestments.icims.com/jobs/6809/summer-intern-2027---platform-developer-%28toronto-office%29/job",
+   "first_seen": "2026-12-15T10:00:26Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Mackenzie Investments",
    "title": "Data Science Intern",
    "location": "Toronto, ON, Canada",
    "season": "Summer 2027",
@@ -24340,6 +25432,18 @@
    "source": "vanshb03",
    "url": "https://go.vansh.nyc/1bh",
    "first_seen": "2026-11-03T01:14:25Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "MaRS Discovery District",
+   "title": "Intern - IT & Software Engineering - Summer 2027",
+   "location": "Toronto, Canada",
+   "season": "",
+   "sponsorship": "",
+   "source": "speedyapply_intl",
+   "url": "https://marsdd.bamboohr.com/careers/138",
+   "first_seen": "2026-12-25T18:45:21Z"
   },
   {
    "tier": "B",
@@ -25292,6 +26396,30 @@
   {
    "tier": "B",
    "track": "swe",
+   "company": "Microsoft",
+   "title": "Software Engineering INTERN",
+   "location": "Barcelona, Spain",
+   "season": "",
+   "sponsorship": "",
+   "source": "speedyapply_intl",
+   "url": "https://apply.careers.microsoft.com/careers/job/1970393557138795",
+   "first_seen": "2026-12-17T18:00:25Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Microsoft",
+   "title": "Software Engineer: Internship Opportunities - Ignite Program for People with Disabilities",
+   "location": "Cairo, Egypt",
+   "season": "",
+   "sponsorship": "",
+   "source": "speedyapply_intl",
+   "url": "https://apply.careers.microsoft.com/careers/job/1970393557073162",
+   "first_seen": "2026-11-27T21:00:32Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
    "company": "microsoft",
    "title": "software engineering internship opportunities - coreai",
    "location": "prague, prague, worldwide",
@@ -25844,6 +26972,42 @@
   {
    "tier": "B",
    "track": "swe",
+   "company": "Motorola Solutions",
+   "title": "Front End Software Engineer - Intern Placement 12 Months - Summer 27",
+   "location": "Glasgow, United Kingdom",
+   "season": "",
+   "sponsorship": "",
+   "source": "speedyapply_intl",
+   "url": "https://motorolasolutions.wd5.myworkdayjobs.com/en-US/careers/job/Glasgow-UK-ZUK118/Intern-Front-End-Software-Engineer_R70544",
+   "first_seen": "2026-12-22T19:15:21Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Motorola Solutions",
+   "title": "Intern C# Developer",
+   "location": "Glasgow, United Kingdom",
+   "season": "",
+   "sponsorship": "",
+   "source": "speedyapply_intl",
+   "url": "https://motorolasolutions.wd5.myworkdayjobs.com/en-US/careers/job/Glasgow-UK-ZUK118/Intern-C--Developer_R70541",
+   "first_seen": "2026-12-19T17:00:27Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Motorola Solutions",
+   "title": "Firmware Validation - Co-Op",
+   "location": "Vancouver, Canada",
+   "season": "",
+   "sponsorship": "",
+   "source": "speedyapply_intl",
+   "url": "https://motorolasolutions.wd5.myworkdayjobs.com/en-US/careers/job/Vancouver-Canada/Firmware-Validation--Co-Op_R71836",
+   "first_seen": "2026-12-19T17:00:27Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
    "company": "MS Transverse Insurance Group",
    "title": "Data Engineer Intern",
    "location": "NYC",
@@ -26107,6 +27271,18 @@
   },
   {
    "tier": "B",
+   "track": "swe",
+   "company": "NCR",
+   "title": "Software Engineer Intern",
+   "location": "Bath, United Kingdom",
+   "season": "",
+   "sponsorship": "",
+   "source": "speedyapply_intl",
+   "url": "https://ncr.wd1.myworkdayjobs.com/en-US/ext_non_us/job/BATH-GBR/Software-Engineer-Intern-_R0159242",
+   "first_seen": "2026-12-22T19:15:21Z"
+  },
+  {
+   "tier": "B",
    "track": "pm",
    "company": "NCR Atleos",
    "title": "Product Management Intern",
@@ -26140,6 +27316,30 @@
    "source": "simplify",
    "url": "https://ncratleos.wd1.myworkdayjobs.com/ext_non_usalteos/job/DUNDEE-GBR/Robotics---Automation-Internship_R1155213",
    "first_seen": "2026-12-01T11:45:16Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "NCR Atleos",
+   "title": "Software Engineering Internship",
+   "location": "Dundee, United Kingdom",
+   "season": "",
+   "sponsorship": "",
+   "source": "speedyapply_intl",
+   "url": "https://ncratleos.wd1.myworkdayjobs.com/en-US/ext_intern_emea/job/DUNDEE-GBR/Software-Engineering-Internship_R1154942-1",
+   "first_seen": "2026-10-13T20:44:34Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "NCR Atleos",
+   "title": "Software Support Internship",
+   "location": "Dundee, United Kingdom",
+   "season": "",
+   "sponsorship": "",
+   "source": "speedyapply_intl",
+   "url": "https://ncratleos.wd1.myworkdayjobs.com/en-US/ext_intern_emea/job/DUNDEE-GBR/Software-Support-Internship_R1154944-1",
+   "first_seen": "2026-10-13T20:44:34Z"
   },
   {
    "tier": "B",
@@ -27045,6 +28245,42 @@
    "tier": "B",
    "track": "swe",
    "company": "NVIDIA",
+   "title": "Software Engineering Intern - AI Inference Systems - Summer 2027",
+   "location": "Remote - Toronto, Canada",
+   "season": "",
+   "sponsorship": "",
+   "source": "speedyapply_intl",
+   "url": "https://nvidia.wd5.myworkdayjobs.com/en-US/nvidiaexternalcareersite/job/Canada-Toronto/Software-Engineering-Intern--AI-Inference-Systems---Summer-2027_JR2030447",
+   "first_seen": "2026-12-04T20:45:15Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "NVIDIA",
+   "title": "Deep Learning Software Engineering Intern - Summer 2027",
+   "location": "Remote - Toronto, Canada",
+   "season": "",
+   "sponsorship": "",
+   "source": "speedyapply_intl",
+   "url": "https://nvidia.wd5.myworkdayjobs.com/en-US/nvidiaexternalcareersite/job/Canada-Toronto/Deep-Learning-Software-Engineering-Intern---Summer-2027_JR2028999-1",
+   "first_seen": "2026-12-02T10:45:17Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "NVIDIA",
+   "title": "Software Engineering Intern",
+   "location": "Remote - Yerevan, Armenia",
+   "season": "",
+   "sponsorship": "",
+   "source": "speedyapply_intl",
+   "url": "https://nvidia.wd5.myworkdayjobs.com/en-US/nvidiaexternalcareersite/job/Armenia-Yerevan/Software-Engineering-Intern_JR2030226",
+   "first_seen": "2026-11-24T22:15:17Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "NVIDIA",
    "title": "Performance Engineering Intern, Platform Performance and Power",
    "location": "Remote / United States",
    "season": "Spring",
@@ -27932,6 +29168,18 @@
   {
    "tier": "B",
    "track": "swe",
+   "company": "Oracle",
+   "title": "Cloud Service Centre Site Reliability Developer Intern",
+   "location": "Reading, United Kingdom",
+   "season": "",
+   "sponsorship": "",
+   "source": "speedyapply_intl",
+   "url": "https://careers.oracle.com/jobs/#en/sites/jobsearch/job/354954",
+   "first_seen": "2026-08-13T13:43:09Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
    "company": "Origin Bank",
    "title": "Cybersecurity Intern",
    "location": "Chicago, IL",
@@ -28760,6 +30008,42 @@
   {
    "tier": "B",
    "track": "swe",
+   "company": "Peripheral",
+   "title": "I Software Engineering Intern - Viewer - May 2027",
+   "location": "Toronto, Canada",
+   "season": "",
+   "sponsorship": "",
+   "source": "speedyapply_intl",
+   "url": "https://app.dover.io/apply/job/1ef74a94-ed4a-44b8-a08a-cc662066cf0c/",
+   "first_seen": "2026-11-20T20:00:23Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Peripheral",
+   "title": "I Software Engineer Intern - Infrastructure - May 2027",
+   "location": "Toronto, Canada",
+   "season": "",
+   "sponsorship": "",
+   "source": "speedyapply_intl",
+   "url": "https://app.dover.io/apply/job/4f4baf30-f659-4172-881e-4497b3808ad0/",
+   "first_seen": "2026-11-20T20:00:23Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Peripheral",
+   "title": "I Embedded Systems Engineering Intern - Capture Systems - May 2027",
+   "location": "Toronto, Canada",
+   "season": "",
+   "sponsorship": "",
+   "source": "speedyapply_intl",
+   "url": "https://app.dover.io/apply/job/7682c7e9-33ad-4975-8c29-a21e0cb62693/",
+   "first_seen": "2026-11-18T20:30:22Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
    "company": "Pfizer",
    "title": "AI Application Developer Undergraduate Intern",
    "location": "Tadworth, UK",
@@ -29056,6 +30340,18 @@
    "source": "vanshb03",
    "url": "https://go.vansh.nyc/1hk",
    "first_seen": "2026-11-05T08:43:29Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Plexus",
+   "title": "Intern - Embedded Software Engineering",
+   "location": "Livingston, United Kingdom",
+   "season": "",
+   "sponsorship": "",
+   "source": "speedyapply_intl",
+   "url": "https://plexus.wd504.myworkdayjobs.com/en-US/plexus_careers/job/Livingston-United-Kingdom/Intern---Embedded-Software-Engineering_R042838-1",
+   "first_seen": "2026-10-22T18:03:53Z"
   },
   {
    "tier": "B",
@@ -29422,7 +30718,7 @@
    "track": "swe",
    "company": "PQShield",
    "title": "Software Engineer Intern",
-   "location": "Oxford, UK",
+   "location": "Remote - United Kingdom",
    "season": "Summer 2027",
    "sponsorship": "Other",
    "source": "simplify",
@@ -29829,6 +31125,18 @@
    "tier": "B",
    "track": "swe",
    "company": "Qualcomm",
+   "title": "FY27 Intern - RF Systems / Software Engineering - 6 months - Farnborough",
+   "location": "Farnborough, United Kingdom",
+   "season": "",
+   "sponsorship": "",
+   "source": "speedyapply_intl",
+   "url": "https://careers.qualcomm.com/careers/job/446722197636",
+   "first_seen": "2026-11-27T21:00:32Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Qualcomm",
    "title": "Sensors Subsystem Engineering Intern, Multiple Teams",
    "location": "Hudson Valley, NY / Austin, TX / Irvine, CA / Santa Clara, CA / Boise, ID",
    "season": "Summer",
@@ -29920,6 +31228,18 @@
    "source": "vanshb03",
    "url": "https://go.vansh.nyc/1hp",
    "first_seen": "2026-11-05T08:43:29Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Qualcomm",
+   "title": "FY27 Intern - Embedded Software Engineering Intern - Canada - 16 months",
+   "location": "Markham, Canada",
+   "season": "",
+   "sponsorship": "",
+   "source": "speedyapply_intl",
+   "url": "https://careers.qualcomm.com/careers/job/446722433802",
+   "first_seen": "2026-12-02T10:45:17Z"
   },
   {
    "tier": "B",
@@ -31124,6 +32444,54 @@
   {
    "tier": "B",
    "track": "swe",
+   "company": "Rivian",
+   "title": "Software Engineering Intern - Embedded Platforms - May - December 2027",
+   "location": "Vancouver, Canada",
+   "season": "",
+   "sponsorship": "",
+   "source": "speedyapply_intl",
+   "url": "https://jobs.ashbyhq.com/rivianvw.tech/c6ae5fc4-ac16-450c-ac07-3efd6f0411a1",
+   "first_seen": "2026-10-23T18:32:26Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Rivian",
+   "title": "Software Engineering Intern - Vehicle Controls - May - December 2027",
+   "location": "Vancouver, Canada",
+   "season": "",
+   "sponsorship": "",
+   "source": "speedyapply_intl",
+   "url": "https://jobs.ashbyhq.com/rivianvw.tech/a4e49f0a-7e3c-40b1-95a1-28fd907526d0",
+   "first_seen": "2026-10-23T18:32:26Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Rivian",
+   "title": "Software Engineering Intern - Connected Systems - May - December 2027",
+   "location": "Vancouver, Canada",
+   "season": "",
+   "sponsorship": "",
+   "source": "speedyapply_intl",
+   "url": "https://jobs.ashbyhq.com/rivianvw.tech/eebfb0d2-b4d7-407b-941e-51f53f5412ec",
+   "first_seen": "2026-10-23T18:32:26Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Rivian",
+   "title": "Software Engineering Intern - Applications - Infotainment & Mobile - May - December 2027",
+   "location": "Vancouver, Canada +1",
+   "season": "",
+   "sponsorship": "",
+   "source": "speedyapply_intl",
+   "url": "https://jobs.ashbyhq.com/rivianvw.tech/b142f138-e300-4e84-8aa5-50ed506d288b",
+   "first_seen": "2026-10-23T18:32:26Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
    "company": "Rivian and Volkswagen Group Technologies",
    "title": "Software Engineering Intern, Vehicle Controls",
    "location": "Edmonton, Canada / Remote / Canada",
@@ -31426,7 +32794,7 @@
    "track": "swe",
    "company": "Roku",
    "title": "Software Engineer Intern",
-   "location": "Cambridge, UK",
+   "location": "Cambridge, United Kingdom",
    "season": "Summer 2027",
    "sponsorship": "Other",
    "source": "simplify",
@@ -31450,7 +32818,7 @@
    "track": "swe",
    "company": "Roku",
    "title": "Software Engineer Intern",
-   "location": "Manchester, UK",
+   "location": "Manchester, United Kingdom",
    "season": "Summer 2027",
    "sponsorship": "Other",
    "source": "simplify",
@@ -31564,6 +32932,18 @@
    "source": "vanshb03",
    "url": "https://go.vansh.nyc/1fV",
    "first_seen": "2026-11-04T07:40:10Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Royal Bank of Canada",
+   "title": "2027 Summer - CDO - Business Intelligence Developer/Engineer Intern - 4 Months",
+   "location": "Toronto, Canada",
+   "season": "",
+   "sponsorship": "",
+   "source": "speedyapply_intl",
+   "url": "https://rbc.wd3.myworkdayjobs.com/en-US/rbcearlytalent1/job/TORONTO-Ontario-Canada/XMLNAME-2027-Summer---CDO--Business-Intelligence-Developer-Engineer-Intern--4-Months-_R-0000194089-1",
+   "first_seen": "2026-12-15T10:00:26Z"
   },
   {
    "tier": "B",
@@ -32816,6 +34196,18 @@
   {
    "tier": "B",
    "track": "swe",
+   "company": "SAS",
+   "title": "Cloud Architecture Intern - CareerStart Internship Program 2027",
+   "location": "Marlow, United Kingdom +1",
+   "season": "",
+   "sponsorship": "",
+   "source": "speedyapply_intl",
+   "url": "https://global-sas.icims.com/jobs/43368/cloud-architecture-intern-%7c-careerstart-internship-program-2027/job",
+   "first_seen": "2026-12-01T01:45:24Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
    "company": "Scale AI",
    "title": "Machine Learning Research Intern",
    "location": "New York, NY / San Francisco, CA",
@@ -33544,6 +34936,18 @@
    "source": "simplify",
    "url": "https://jobs.ashbyhq.com/sierra/7af8aa4e-ba84-49ba-bc53-19358f4564ff/application?embed=true",
    "first_seen": "2026-10-26T18:56:03Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Sierra",
+   "title": "Software Engineer Intern - Agent - London 2027",
+   "location": "London, United Kingdom",
+   "season": "",
+   "sponsorship": "",
+   "source": "speedyapply_intl",
+   "url": "https://jobs.ashbyhq.com/Sierra/7af8aa4e-ba84-49ba-bc53-19358f4564ff",
+   "first_seen": "2026-10-21T17:26:19Z"
   },
   {
    "tier": "B",
@@ -34449,6 +35853,18 @@
    "tier": "B",
    "track": "swe",
    "company": "Steel",
+   "title": "Software Engineer Intern - Summer 2027",
+   "location": "Toronto, Canada",
+   "season": "",
+   "sponsorship": "",
+   "source": "speedyapply_intl",
+   "url": "https://jobs.ashbyhq.com/steel/5fbdbebf-ddb2-4264-a941-3ab6d475208c",
+   "first_seen": "2026-10-21T17:26:19Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Steel",
    "title": "Software Engineer Intern",
    "location": "Toronto, ON, Canada",
    "season": "Summer",
@@ -35073,6 +36489,30 @@
    "tier": "B",
    "track": "swe",
    "company": "Talos",
+   "title": "Software Engineer Intern - Trading",
+   "location": "London, United Kingdom",
+   "season": "",
+   "sponsorship": "",
+   "source": "speedyapply_intl",
+   "url": "https://jobs.ashbyhq.com/Talos-Trading/42cad756-c312-4142-a9b7-18ed76f61c5d",
+   "first_seen": "2026-09-17T17:21:53Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Talos",
+   "title": "Software Engineer Intern - Infrastructure",
+   "location": "London, United Kingdom",
+   "season": "",
+   "sponsorship": "",
+   "source": "speedyapply_intl",
+   "url": "https://jobs.ashbyhq.com/Talos-Trading/f2a0aaa2-af88-4715-9f2d-8f61bd5e2935",
+   "first_seen": "2026-09-17T17:21:53Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Talos",
    "title": "Software Engineer Intern, RFQ",
    "location": "New York City, NY",
    "season": "Summer 2027",
@@ -35308,6 +36748,18 @@
    "source": "simplify",
    "url": "https://jobs.ashbyhq.com/telus-digital/63b0654a-9849-4d74-bc3f-94b2ccceb2c2/application?embed=true",
    "first_seen": "2026-10-24T08:23:46Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "TELUS Digital",
+   "title": "Software Engineering Intern/Co-op - Canada - Summer 2027",
+   "location": "Vancouver, Canada",
+   "season": "",
+   "sponsorship": "",
+   "source": "speedyapply_intl",
+   "url": "https://jobs.ashbyhq.com/telus-digital/63b0654a-9849-4d74-bc3f-94b2ccceb2c2",
+   "first_seen": "2026-10-25T18:29:33Z"
   },
   {
    "tier": "B",
@@ -36465,6 +37917,66 @@
    "tier": "B",
    "track": "swe",
    "company": "TikTok",
+   "title": "Software Engineer - Project Intern - Global Monetization Product and Technology - 2027 Start",
+   "location": "Singapore",
+   "season": "",
+   "sponsorship": "",
+   "source": "speedyapply_intl",
+   "url": "https://lifeattiktok.com/search/7722019718339266821",
+   "first_seen": "2026-12-22T19:15:21Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "TikTok",
+   "title": "Backend Software Engineer - Intern - TikTok Privacy and Security - 2027 Start",
+   "location": "Singapore",
+   "season": "",
+   "sponsorship": "",
+   "source": "speedyapply_intl",
+   "url": "https://lifeattiktok.com/search/7711598958485408053",
+   "first_seen": "2026-11-26T21:30:20Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "TikTok",
+   "title": "Data R&D Full-Stack / AI Agent Project Intern - Data Product - 2027 Start",
+   "location": "Singapore",
+   "season": "",
+   "sponsorship": "",
+   "source": "speedyapply_intl",
+   "url": "https://lifeattiktok.com/search/7709338932793919797",
+   "first_seen": "2026-11-19T20:30:20Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "TikTok",
+   "title": "Backend Software Engineer - Intern - Global E-Commerce - 2027 Start",
+   "location": "Singapore",
+   "season": "",
+   "sponsorship": "",
+   "source": "speedyapply_intl",
+   "url": "https://lifeattiktok.com/search/7700820444199225653",
+   "first_seen": "2026-10-27T18:40:07Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "TikTok",
+   "title": "Frontend Software Engineer - Intern - TikTok Global LIVE - 2027 Start",
+   "location": "Singapore",
+   "season": "",
+   "sponsorship": "",
+   "source": "speedyapply_intl",
+   "url": "https://lifeattiktok.com/search/7699479125563738373",
+   "first_seen": "2026-10-23T18:32:26Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "TikTok",
    "title": "Software Engineer Intern, Data Arch - E-commerce",
    "location": "Washington, DC",
    "season": "Summer",
@@ -36844,6 +38356,18 @@
    "source": "vanshb03",
    "url": "https://go.vansh.nyc/hp",
    "first_seen": "2026-10-25T11:51:52Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Trace3",
+   "title": "Cloud FinOps Consulting Intern",
+   "location": "Remote",
+   "season": "",
+   "sponsorship": "",
+   "source": "speedyapply_intl",
+   "url": "https://job-boards.greenhouse.io/trace3/jobs/8329225?gh_jid=8329225",
+   "first_seen": "2026-10-28T19:32:41Z"
   },
   {
    "tier": "B",
@@ -37940,6 +39464,42 @@
   {
    "tier": "B",
    "track": "swe",
+   "company": "Visa",
+   "title": "Software Engineer Intern",
+   "location": "Cambridge, United Kingdom",
+   "season": "",
+   "sponsorship": "",
+   "source": "speedyapply_intl",
+   "url": "https://visa.wd5.myworkdayjobs.com/en-US/visa_talent_portal/job/GB---Cambridge-United-Kingdom/Software-Engineer-Intern_REF090467W-3",
+   "first_seen": "2026-11-28T20:00:23Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Visa",
+   "title": "Software Engineering Internship",
+   "location": "Singapore, Singapore",
+   "season": "",
+   "sponsorship": "",
+   "source": "speedyapply_intl",
+   "url": "https://visa.wd5.myworkdayjobs.com/en-US/visa_early_careers/job/SG---Singapore/Software-Engineering-Internship_REF089737W",
+   "first_seen": "2026-10-23T18:32:26Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Visa",
+   "title": "Software Engineer Intern",
+   "location": "Warsaw, Poland",
+   "season": "",
+   "sponsorship": "",
+   "source": "speedyapply_intl",
+   "url": "https://visa.wd5.myworkdayjobs.com/en-US/visa/job/PL---Warsaw-Poland/Software-Engineer-Intern_REF089675W-2",
+   "first_seen": "2026-11-17T20:45:15Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
    "company": "Vizient",
    "title": "Intern Revenue Intelligence - Revenue Intelligence",
    "location": "Centennial, CO / Chicago, IL / Irving, TX",
@@ -38632,6 +40192,18 @@
    "source": "simplify",
    "url": "https://jobs.lever.co/woven-by-toyota/11749443-9b77-4ab9-8f88-3a60a73fcbcd/apply",
    "first_seen": "2026-12-08T02:45:23Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Woven by Toyota",
+   "title": "Software Engineer - Data Search - Internship",
+   "location": "London, United Kingdom",
+   "season": "",
+   "sponsorship": "",
+   "source": "speedyapply_intl",
+   "url": "https://jobs.lever.co/woven-by-toyota/3d09d6b6-e9b8-44ae-a59e-d3aba1b8e587",
+   "first_seen": "2026-12-08T23:30:20Z"
   },
   {
    "tier": "B",
