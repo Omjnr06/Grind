@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-27T17:15:40Z",
+ "generated_at": "2026-12-27T17:30:25Z",
  "counts": {
   "target": 564,
-  "relevant": 2915
+  "relevant": 2914
  },
  "roles": [
   {
@@ -11344,18 +11344,6 @@
    "source": "zshah101",
    "url": "https://beli.breezy.hr/p/2fc40eefdc15-software-engineer-intern-summer-2027",
    "first_seen": "2026-12-13T04:15:17Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
-   "company": "Beli",
-   "title": "Data Science Intern - Summer 2027",
-   "location": "New York, NY",
-   "season": "Summer 2027",
-   "sponsorship": "unknown",
-   "source": "zshah101",
-   "url": "https://beli.breezy.hr/p/7faefc00059e-data-science-intern-summer-2027",
-   "first_seen": "2026-12-14T09:15:19Z"
   },
   {
    "tier": "B",
