@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-27T08:00:30Z",
+ "generated_at": "2026-12-27T08:15:23Z",
  "counts": {
   "target": 564,
-  "relevant": 2909
+  "relevant": 2907
  },
  "roles": [
   {
@@ -10653,18 +10653,6 @@
    "tier": "B",
    "track": "swe",
    "company": "Bank of Montreal",
-   "title": "Regulatory Data Analyst Co-op Intern",
-   "location": "Chicago, IL",
-   "season": "Summer 2027",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://bmo.wd3.myworkdayjobs.com/Privileged/job/Chicago-IL-USA/Regulatory-Data-Analyst---Summer-2027--Co-op-Internship----10-Weeks_R260032860",
-   "first_seen": "2026-11-30T16:15:21Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
-   "company": "Bank of Montreal",
    "title": "Global Markets Technical Summer Analyst Intern",
    "location": "NYC",
    "season": "Summer 2028",
@@ -10696,18 +10684,6 @@
    "source": "vanshb03",
    "url": "https://go.vansh.nyc/1S4",
    "first_seen": "2026-12-04T01:15:16Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
-   "company": "Bank of Montreal",
-   "title": "Agile Center of Excellence Co-op Intern - 4 Months",
-   "location": "Toronto, ON, Canada",
-   "season": "Summer 2027",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://bmo.wd3.myworkdayjobs.com/Privileged/job/Toronto-ON-CAN/Agile-Center-of-Excellence--Summer-2027--Co-op-Internship----4-Months_R260031148-3",
-   "first_seen": "2026-11-28T03:15:17Z"
   },
   {
    "tier": "B",
