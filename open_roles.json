@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-27T23:30:26Z",
+ "generated_at": "2026-12-27T23:45:32Z",
  "counts": {
   "target": 564,
-  "relevant": 2919
+  "relevant": 2920
  },
  "roles": [
   {
@@ -24796,6 +24796,18 @@
    "source": "simplify",
    "url": "https://relx.wd3.myworkdayjobs.com/en-US/RiskSolutions/job/London-Wall/Intern_R119888",
    "first_seen": "2026-10-26T18:56:03Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "LG Energy Solution Vertech",
+   "title": "Data Science Co-op",
+   "location": "New Jersey / Amsterdam, NY",
+   "season": "Summer 2027",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=3e0b4a5d-028d-41c6-be9e-a5b222313f88&jobId=9201855999810_1&requisitionId=9201855999810_1",
+   "first_seen": "2026-07-23T15:23:45Z"
   },
   {
    "tier": "B",
