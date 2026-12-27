@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-27T09:15:22Z",
+ "generated_at": "2026-12-27T09:25:50Z",
  "counts": {
   "target": 564,
-  "relevant": 2907
+  "relevant": 2908
  },
  "roles": [
   {
@@ -14356,6 +14356,18 @@
    "source": "zshah101",
    "url": "https://job-boards.greenhouse.io/clear/jobs/8507036",
    "first_seen": "2026-12-27T03:15:24Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "CLEAR",
+   "title": "Conversational AI & Member Experience Intern",
+   "location": "New York, NY",
+   "season": "Summer",
+   "sponsorship": "Other",
+   "source": "vanshb03",
+   "url": "https://go.vansh.nyc/2b7",
+   "first_seen": "2026-12-27T09:25:50Z"
   },
   {
    "tier": "B",
