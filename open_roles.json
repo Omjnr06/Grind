@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-27T21:00:31Z",
+ "generated_at": "2026-12-27T21:15:24Z",
  "counts": {
   "target": 564,
-  "relevant": 2921
+  "relevant": 2920
  },
  "roles": [
   {
@@ -25312,18 +25312,6 @@
    "source": "vanshb03",
    "url": "https://go.vansh.nyc/Qm",
    "first_seen": "2026-09-11T19:41:29Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
-   "company": "Lyft",
-   "title": "Applied Scientist Intern (Summer 2027)",
-   "location": "San Francisco, CA",
-   "season": "Summer 2027",
-   "sponsorship": "unknown",
-   "source": "zshah101",
-   "url": "https://app.careerpuck.com/job-board/lyft/job/8843341002?gh_jid=8843341002",
-   "first_seen": "2026-09-29T01:14:48Z"
   },
   {
    "tier": "B",
