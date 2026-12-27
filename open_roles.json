@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-27T11:00:29Z",
+ "generated_at": "2026-12-27T11:15:21Z",
  "counts": {
   "target": 564,
-  "relevant": 2911
+  "relevant": 2914
  },
  "roles": [
   {
@@ -14368,6 +14368,42 @@
    "source": "vanshb03",
    "url": "https://go.vansh.nyc/2b7",
    "first_seen": "2026-12-27T09:25:50Z"
+  },
+  {
+   "tier": "B",
+   "track": "pm",
+   "company": "CLEAR",
+   "title": "Product Intern - Travel",
+   "location": "NYC",
+   "season": "Summer 2027",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://job-boards.greenhouse.io/clear/jobs/8507148",
+   "first_seen": "2026-12-27T11:15:21Z"
+  },
+  {
+   "tier": "B",
+   "track": "pm",
+   "company": "CLEAR",
+   "title": "Product Intern",
+   "location": "NYC",
+   "season": "Summer 2027",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://job-boards.greenhouse.io/clear/jobs/8507034",
+   "first_seen": "2026-12-27T11:15:21Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "CLEAR",
+   "title": "Engineering Intern",
+   "location": "NYC",
+   "season": "Summer 2027",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://job-boards.greenhouse.io/clear/jobs/8501848",
+   "first_seen": "2026-12-27T11:15:21Z"
   },
   {
    "tier": "B",
