@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-28T15:00:50Z",
+ "generated_at": "2026-12-28T15:15:22Z",
  "counts": {
   "target": 563,
-  "relevant": 2925
+  "relevant": 2924
  },
  "roles": [
   {
@@ -19036,18 +19036,6 @@
    "source": "simplify",
    "url": "https://roche.wd3.myworkdayjobs.com/ROG-A2O-GENE/job/South-San-Francisco/XMLNAME-2027-Summer-Intern---Genentech-gRED-Computational-Sciences---Center-of-Excellence_202612-131742",
    "first_seen": "2026-12-14T16:15:29Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
-   "company": "Genentech",
-   "title": "Machine Learning Scientist Intern - AI for Drug Discovery - AIDD",
-   "location": "South SF",
-   "season": "Summer 2027",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://roche.wd3.myworkdayjobs.com/ROG-A2O-GENE/job/South-San-Francisco/XMLNAME-2027-Summer-Machine-Learning-Scientist-Intern---AI-for-Drug-Discovery--AIDD-_202612-130852",
-   "first_seen": "2026-12-14T23:45:21Z"
   },
   {
    "tier": "B",
