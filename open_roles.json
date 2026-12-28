@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-28T14:30:28Z",
+ "generated_at": "2026-12-28T14:45:22Z",
  "counts": {
   "target": 563,
-  "relevant": 2926
+  "relevant": 2925
  },
  "roles": [
   {
@@ -36616,18 +36616,6 @@
    "source": "zshah101",
    "url": "https://jobs.smartrecruiters.com/Solidigm/744000164417609",
    "first_seen": "2026-12-01T03:15:16Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
-   "company": "Sompo International Holdings",
-   "title": "Data Governance Intern - Insurance Operations Team",
-   "location": "NYC",
-   "season": "",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://endurance.wd103.myworkdayjobs.com/SompoInternational/job/New-York-City-New-York/Data-Governance-Intern_R4820",
-   "first_seen": "2026-12-18T16:15:24Z"
   },
   {
    "tier": "B",
