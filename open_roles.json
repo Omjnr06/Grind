@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-28T22:30:40Z",
+ "generated_at": "2026-12-28T22:45:23Z",
  "counts": {
   "target": 565,
-  "relevant": 2949
+  "relevant": 2950
  },
  "roles": [
   {
@@ -14800,6 +14800,18 @@
    "source": "vanshb03",
    "url": "https://go.vansh.nyc/229",
    "first_seen": "2026-12-16T01:15:19Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Codal",
+   "title": "Full Stack Software Engineer Intern",
+   "location": "Chicago, IL",
+   "season": "Summer",
+   "sponsorship": "Other",
+   "source": "vanshb03",
+   "url": "https://go.vansh.nyc/2c4",
+   "first_seen": "2026-12-28T22:45:23Z"
   },
   {
    "tier": "B",
