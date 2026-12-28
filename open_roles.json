@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-28T17:41:46Z",
+ "generated_at": "2026-12-28T17:45:33Z",
  "counts": {
   "target": 563,
-  "relevant": 2927
+  "relevant": 2929
  },
  "roles": [
   {
@@ -11608,6 +11608,18 @@
    "source": "simplify",
    "url": "https://blackstone.wd1.myworkdayjobs.com/zh-CN/Blackstone_Campus_Careers/job/London/XMLNAME-2027-Blackstone-Technology---Innovations---Software-Engineer-Summer-Analyst_45358",
    "first_seen": "2026-10-26T18:56:03Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Blackstone",
+   "title": "Investment Data Science Analyst Intern",
+   "location": "New York, NY",
+   "season": "Summer",
+   "sponsorship": "Other",
+   "source": "vanshb03",
+   "url": "https://go.vansh.nyc/2bq",
+   "first_seen": "2026-12-28T17:45:33Z"
   },
   {
    "tier": "B",
@@ -23848,6 +23860,18 @@
    "source": "simplify",
    "url": "https://kawartha.bamboohr.com/careers/694/",
    "first_seen": "2026-12-05T00:15:17Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "KBR Wyle Services",
+   "title": "Software Application Developer Intern for GOES-R Series Satellites",
+   "location": "Remote / United States / Silver Spring, MD",
+   "season": "Winter",
+   "sponsorship": "Other",
+   "source": "vanshb03",
+   "url": "https://go.vansh.nyc/2br",
+   "first_seen": "2026-12-28T17:45:33Z"
   },
   {
    "tier": "B",
