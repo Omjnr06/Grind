@@ -1,7 +1,7 @@
 {
- "generated_at": "2026-12-28T05:30:26Z",
+ "generated_at": "2026-12-28T05:45:23Z",
  "counts": {
-  "target": 564,
+  "target": 563,
   "relevant": 2920
  },
  "roles": [
@@ -3484,18 +3484,6 @@
    "source": "simplify",
    "url": "https://apply.careers.microsoft.com/careers/job/1970393557109739",
    "first_seen": "2026-12-02T00:15:25Z"
-  },
-  {
-   "tier": "A",
-   "track": "swe",
-   "company": "Microsoft",
-   "title": "Research Intern - Distributed AI systems for agentic workflows",
-   "location": "Cambridge, UK",
-   "season": "",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://apply.careers.microsoft.com/careers/job/1970393557106762",
-   "first_seen": "2026-11-28T00:15:15Z"
   },
   {
    "tier": "A",
