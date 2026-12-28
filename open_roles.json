@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-28T19:45:23Z",
+ "generated_at": "2026-12-28T20:00:31Z",
  "counts": {
   "target": 563,
-  "relevant": 2933
+  "relevant": 2934
  },
  "roles": [
   {
@@ -31473,6 +31473,18 @@
    "tier": "B",
    "track": "swe",
    "company": "Port Authority NY NJ",
+   "title": "Technology & Data Analytics Intern",
+   "location": "New York, NY",
+   "season": "Summer",
+   "sponsorship": "Other",
+   "source": "vanshb03",
+   "url": "https://go.vansh.nyc/2bz",
+   "first_seen": "2026-12-28T20:00:31Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Port Authority NY NJ",
    "title": "Summer Intern - Regional Planning",
    "location": "NYC",
    "season": "Summer 2027",
@@ -34643,10 +34655,10 @@
    "company": "RWE",
    "title": "AI Engineer Intern",
    "location": "Austin, TX / Chicago, IL",
-   "season": "Summer 2027",
+   "season": "Summer",
    "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://jobs.rwe.com/RWE/job/Austin-AI-Engineer-Intern,-Summer-2027-TX-78702/1462720233/?ats=successfactors",
+   "source": "vanshb03",
+   "url": "https://go.vansh.nyc/2bw",
    "first_seen": "2026-12-28T19:45:23Z"
   },
   {
