@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-28T15:30:27Z",
+ "generated_at": "2026-12-28T15:45:22Z",
  "counts": {
   "target": 563,
-  "relevant": 2924
+  "relevant": 2925
  },
  "roles": [
   {
@@ -11600,6 +11600,30 @@
   {
    "tier": "B",
    "track": "swe",
+   "company": "Blackstone",
+   "title": "Data Science Summer Analyst",
+   "location": "NYC",
+   "season": "Summer 2027",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://blackstone.wd1.myworkdayjobs.com/zh-CN/Blackstone_Campus_Careers/job/New-York/XMLNAME-2027-Data-Science-Summer-Analyst_44862",
+   "first_seen": "2026-12-28T15:45:22Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Blackstone",
+   "title": "Investment Data Science Summer Analyst Intern",
+   "location": "NYC",
+   "season": "Summer 2028",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://blackstone.wd1.myworkdayjobs.com/Blackstone_Campus_Careers/job/New-York/XMLNAME-2028-Blackstone-Investment-Data-Science-Summer-Analyst_46788",
+   "first_seen": "2026-12-28T15:45:22Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
    "company": "BlinqLABS",
    "title": "Java Web Development Intern",
    "location": "Remote / United States",
@@ -19024,18 +19048,6 @@
    "source": "simplify",
    "url": "https://roche.wd3.myworkdayjobs.com/ROG-A2O-GENE/job/South-San-Francisco/XMLNAME-2027-Summer-Intern---AI-for-Biology-and-Translation--AIBT-_202612-132770",
    "first_seen": "2026-12-18T20:45:21Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
-   "company": "Genentech",
-   "title": "Computational Sciences Intern - Center of Excellence",
-   "location": "South SF",
-   "season": "Summer 2027",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://roche.wd3.myworkdayjobs.com/ROG-A2O-GENE/job/South-San-Francisco/XMLNAME-2027-Summer-Intern---Genentech-gRED-Computational-Sciences---Center-of-Excellence_202612-131742",
-   "first_seen": "2026-12-14T16:15:29Z"
   },
   {
    "tier": "B",
