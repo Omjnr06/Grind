@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-28T11:00:47Z",
+ "generated_at": "2026-12-28T11:15:24Z",
  "counts": {
   "target": 563,
-  "relevant": 2924
+  "relevant": 2925
  },
  "roles": [
   {
@@ -7084,6 +7084,18 @@
    "source": "simplify",
    "url": "https://recruiting2.ultipro.com/her1001acfin/JobBoard/ab33798a-3521-417b-8db8-a8e435c475fa/OpportunityDetail?opportunityId=57946ef1-ca27-4ef4-b48d-829da2dfd217",
    "first_seen": "2026-11-21T00:45:20Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Adaption Labs",
+   "title": "Modelling Resident",
+   "location": "Remote in USA",
+   "season": "",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://jobs.ashbyhq.com/adaption/3acd56ba-3085-441e-ba75-e6252ce3d566/application",
+   "first_seen": "2026-12-28T11:15:24Z"
   },
   {
    "tier": "B",
