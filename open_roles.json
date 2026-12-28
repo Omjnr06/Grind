@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-28T11:30:28Z",
+ "generated_at": "2026-12-28T11:45:22Z",
  "counts": {
   "target": 563,
-  "relevant": 2925
+  "relevant": 2926
  },
  "roles": [
   {
@@ -13000,6 +13000,18 @@
    "source": "vanshb03",
    "url": "https://go.vansh.nyc/2al",
    "first_seen": "2026-12-26T11:15:36Z"
+  },
+  {
+   "tier": "B",
+   "track": "pm",
+   "company": "Canadian Tire",
+   "title": "Digital Customer Experience Student Intern",
+   "location": "Oakville, ON, Canada",
+   "season": "Summer 2027",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://canadiantirecorporation.wd3.myworkdayjobs.com/Enterprise_External_Careers_Site/job/Oakville-ON/Digital-Customer-Experience-Student---Summer-2027--4-months-_JR168644",
+   "first_seen": "2026-12-28T11:45:22Z"
   },
   {
    "tier": "B",
