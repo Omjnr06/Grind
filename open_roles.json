@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-28T20:45:27Z",
+ "generated_at": "2026-12-28T21:00:32Z",
  "counts": {
   "target": 565,
   "relevant": 2943
@@ -9872,6 +9872,18 @@
   {
    "tier": "B",
    "track": "swe",
+   "company": "ARC Resources",
+   "title": "Enablement and Reporting Intern",
+   "location": "Remote / United States / Silver Spring, MD",
+   "season": "Summer",
+   "sponsorship": "Other",
+   "source": "vanshb03",
+   "url": "https://go.vansh.nyc/2bt",
+   "first_seen": "2026-12-28T20:00:31Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
    "company": "Arcesium",
    "title": "AI Transformation Intern",
    "location": "New York",
@@ -11668,18 +11680,6 @@
    "source": "simplify",
    "url": "https://blackstone.wd1.myworkdayjobs.com/zh-CN/Blackstone_Campus_Careers/job/London/XMLNAME-2027-Blackstone-Technology---Innovations---Software-Engineer-Summer-Analyst_45358",
    "first_seen": "2026-10-26T18:56:03Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
-   "company": "Blackstone",
-   "title": "Investment Data Science Analyst Intern",
-   "location": "New York, NY",
-   "season": "Summer",
-   "sponsorship": "Other",
-   "source": "vanshb03",
-   "url": "https://go.vansh.nyc/2bq",
-   "first_seen": "2026-12-28T17:45:33Z"
   },
   {
    "tier": "B",
