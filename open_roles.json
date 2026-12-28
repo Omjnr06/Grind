@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-28T07:15:21Z",
+ "generated_at": "2026-12-28T07:30:25Z",
  "counts": {
   "target": 563,
-  "relevant": 2917
+  "relevant": 2918
  },
  "roles": [
   {
@@ -35068,6 +35068,18 @@
    "source": "vanshb03",
    "url": "https://go.vansh.nyc/hz",
    "first_seen": "2026-10-25T11:51:52Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Sargent & Lundy",
+   "title": "Cyber Security Intern",
+   "location": "Chicago, IL",
+   "season": "Summer",
+   "sponsorship": "Does Not Offer Sponsorship",
+   "source": "vanshb03",
+   "url": "https://go.vansh.nyc/2bn",
+   "first_seen": "2026-12-28T07:30:25Z"
   },
   {
    "tier": "B",
