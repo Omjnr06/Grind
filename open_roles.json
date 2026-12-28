@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-28T19:00:39Z",
+ "generated_at": "2026-12-28T19:15:23Z",
  "counts": {
   "target": 563,
-  "relevant": 2928
+  "relevant": 2926
  },
  "roles": [
   {
@@ -27741,18 +27741,6 @@
    "tier": "B",
    "track": "swe",
    "company": "Motorola Solutions",
-   "title": "Systems Engineering Intern",
-   "location": "Chicago, IL",
-   "season": "",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Chicago-IL/North-America--NA--Systems-Engineering-Operations-Internship----2027_R70657",
-   "first_seen": "2026-11-12T23:45:16Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
-   "company": "Motorola Solutions",
    "title": "Software System Technologist Intern - Summer 2027 Internship",
    "location": "Chicago, IL",
    "season": "",
@@ -40180,18 +40168,6 @@
    "source": "simplify",
    "url": "https://fa-eups-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/ULSolutionsCareers/job/10629",
    "first_seen": "2026-10-26T18:56:03Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
-   "company": "Underwriters Laboratories",
-   "title": "Data Science Intern",
-   "location": "Remote in USA",
-   "season": "Summer 2027",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://ulse.wd5.myworkdayjobs.com/ulricareers/job/Remote/Summer-2027-Data-Science-Intern---Fire-Safety-Research-Institute_JR1642-1",
-   "first_seen": "2026-12-08T00:45:17Z"
   },
   {
    "tier": "B",
