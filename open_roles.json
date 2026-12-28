@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-28T20:30:27Z",
+ "generated_at": "2026-12-28T20:45:27Z",
  "counts": {
   "target": 565,
-  "relevant": 2939
+  "relevant": 2943
  },
  "roles": [
   {
@@ -11432,6 +11432,30 @@
   {
    "tier": "B",
    "track": "swe",
+   "company": "Beli",
+   "title": "Data Science Intern",
+   "location": "NYC",
+   "season": "Summer 2027",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://jobs.ashbyhq.com/beli/25876312-d48f-4464-bf22-3080b0ed9187/application?embed=true",
+   "first_seen": "2026-12-28T20:45:27Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Beli",
+   "title": "Software Engineer Intern",
+   "location": "NYC",
+   "season": "Summer 2027",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://jobs.ashbyhq.com/beli/6650a9e5-30e8-4742-979c-7bc3efe0845b/application?embed=true",
+   "first_seen": "2026-12-28T20:45:27Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
    "company": "Benchling",
    "title": "Software Engineer, Intern (Summer 2027)",
    "location": "San Francisco, CA",
@@ -15772,6 +15796,18 @@
    "source": "zshah101",
    "url": "https://jobs.ashbyhq.com/cypherpunk/79b9582a-87bb-4540-86b9-06d2b4f30df5",
    "first_seen": "2026-12-25T18:45:21Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Cypherpunk",
+   "title": "Software Engineer Intern",
+   "location": "NYC",
+   "season": "Summer 2027",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://jobs.ashbyhq.com/cypherpunk/79b9582a-87bb-4540-86b9-06d2b4f30df5/application?embed=true",
+   "first_seen": "2026-12-28T20:45:27Z"
   },
   {
    "tier": "B",
@@ -22996,6 +23032,18 @@
    "source": "speedyapply",
    "url": "https://jobs.smartrecruiters.com/Intuitive/744000167342199-manufacturing-software-engineering-intern?oga=true",
    "first_seen": "2026-10-29T21:04:34Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Intuitive Surgical",
+   "title": "Reinforcement Learning Engineer Intern",
+   "location": "Sunnyvale, CA",
+   "season": "Summer 2027",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://jobs.smartrecruiters.com/Intuitive/744000169163197",
+   "first_seen": "2026-12-28T20:45:27Z"
   },
   {
    "tier": "B",
