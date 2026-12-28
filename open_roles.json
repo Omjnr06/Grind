@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-28T18:15:21Z",
+ "generated_at": "2026-12-28T18:30:29Z",
  "counts": {
   "target": 563,
-  "relevant": 2929
+  "relevant": 2930
  },
  "roles": [
   {
@@ -13444,6 +13444,18 @@
    "source": "vanshb03",
    "url": "https://go.vansh.nyc/1wz",
    "first_seen": "2026-11-12T15:45:18Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "CareSource",
+   "title": "IT Encounter Modernization and Automation Intern",
+   "location": "Remote / United States",
+   "season": "Summer",
+   "sponsorship": "Other",
+   "source": "vanshb03",
+   "url": "https://go.vansh.nyc/2bs",
+   "first_seen": "2026-12-28T18:30:29Z"
   },
   {
    "tier": "B",
