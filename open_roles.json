@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-28T16:00:33Z",
+ "generated_at": "2026-12-28T16:15:22Z",
  "counts": {
   "target": 563,
-  "relevant": 2925
+  "relevant": 2927
  },
  "roles": [
   {
@@ -10660,6 +10660,18 @@
    "source": "simplify",
    "url": "https://jobs.babcockinternational.com/Babcock/job/Rosyth,-Dunfermline,-Kirkcaldy-AI-and-Data-Science-Graduate-Apprenticeship-Data-Analytics-KY11-2YD/1443026933/?ats=successfactors",
    "first_seen": "2026-12-26T10:45:23Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Baker Hughes",
+   "title": "Modelling and Data Analytics Intern",
+   "location": "Farnborough, UK",
+   "season": "Summer 2027",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://bakerhughes.wd5.myworkdayjobs.com/BakerHughes/job/GB-HA-FARNBOROUGH-107-RANGE-ROAD/Intern---Modelling-and-Data-Analytics---2027_R173444",
+   "first_seen": "2026-11-28T01:45:15Z"
   },
   {
    "tier": "B",
@@ -38140,6 +38152,18 @@
    "source": "vanshb03",
    "url": "https://go.vansh.nyc/1ry",
    "first_seen": "2026-11-10T18:50:36Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "TerraForm Power",
+   "title": "Performance Engineering Intern",
+   "location": "NYC",
+   "season": "Summer 2027",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://recruiting.ultipro.com/BRO5000/JobBoard/8a85f2ba-487c-4082-bfb9-ef9393d416f4/OpportunityDetail?opportunityId=5a95900a-03d5-4572-8cd8-3d0e14eae5f8",
+   "first_seen": "2026-12-28T16:15:22Z"
   },
   {
    "tier": "B",
