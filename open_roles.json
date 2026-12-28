@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-28T20:00:31Z",
+ "generated_at": "2026-12-28T20:15:23Z",
  "counts": {
-  "target": 563,
-  "relevant": 2934
+  "target": 565,
+  "relevant": 2938
  },
  "roles": [
   {
@@ -532,6 +532,18 @@
    "source": "simplify",
    "url": "https://amazon.jobs/en/jobs/10491935/2027-amazon-leadership-accelerator-ala-product-manager-internship",
    "first_seen": "2026-10-26T18:56:03Z"
+  },
+  {
+   "tier": "A",
+   "track": "swe",
+   "company": "Amazon",
+   "title": "Economics Apprentice - Amazon Economics",
+   "location": "Seattle, WA",
+   "season": "Summer 2027",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://amazon.jobs/en/jobs/10637940/economics-apprentice-amazon-economics",
+   "first_seen": "2026-12-28T20:15:23Z"
   },
   {
    "tier": "A",
@@ -4012,6 +4024,18 @@
    "source": "simplify",
    "url": "https://apply.careers.microsoft.com/careers/job/1970393557139312",
    "first_seen": "2026-12-16T20:15:21Z"
+  },
+  {
+   "tier": "A",
+   "track": "swe",
+   "company": "Microsoft",
+   "title": "Research Intern - AI Frameworks",
+   "location": "Redmond, WA",
+   "season": "",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://apply.careers.microsoft.com/careers/job/1970393557167996",
+   "first_seen": "2026-12-28T20:15:23Z"
   },
   {
    "tier": "A",
@@ -7732,6 +7756,18 @@
    "source": "simplify",
    "url": "https://alloptions.bamboohr.com/careers/85/",
    "first_seen": "2026-11-17T07:45:18Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "All Purpose",
+   "title": "Student Researcher Application Intern",
+   "location": "SF / NYC",
+   "season": "Spring 2027, Summer 2027",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://jobs.ashbyhq.com/allpurpose/e345d985-1d90-481b-a0c2-71bca08796fe/application?embed=true",
+   "first_seen": "2026-12-28T20:15:23Z"
   },
   {
    "tier": "B",
@@ -12592,18 +12628,6 @@
    "source": "vanshb03",
    "url": "https://go.vansh.nyc/21z",
    "first_seen": "2026-12-15T20:15:18Z"
-  },
-  {
-   "tier": "B",
-   "track": "pm",
-   "company": "Businessolver",
-   "title": "Product Manager Intern - Accounting Majors",
-   "location": "Remote in USA",
-   "season": "",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://www.businessolver.com/careers/openings/?gh_jid=8360510",
-   "first_seen": "2026-10-26T18:56:03Z"
   },
   {
    "tier": "B",
@@ -24808,6 +24832,18 @@
    "source": "vanshb03",
    "url": "https://go.vansh.nyc/27Q",
    "first_seen": "2026-12-23T00:30:31Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Lendable",
+   "title": "Intern",
+   "location": "London, UK",
+   "season": "Summer 2027",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://jobs.ashbyhq.com/zable/e001dc0b-6e0f-46a7-95ba-38a3733db2f4/application?embed=true",
+   "first_seen": "2026-12-28T20:15:23Z"
   },
   {
    "tier": "B",
@@ -39980,6 +40016,54 @@
   {
    "tier": "B",
    "track": "swe",
+   "company": "Trinzic",
+   "title": "Software Application Developer Intern",
+   "location": "Remote in USA / Silver Spring, MD",
+   "season": "",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://trinzic.wd115.myworkdayjobs.com/Trinzic_Careers/job/Silver-Spring-Maryland/Software-Application-Developer-Intern-for-GOES-R-Series-Satellites_R3002570",
+   "first_seen": "2026-12-28T20:15:23Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Trinzic",
+   "title": "Software Application Developer Intern - GOES-R Series Satellites",
+   "location": "Remote in USA / Silver Spring, MD",
+   "season": "",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://trinzic.wd115.myworkdayjobs.com/Trinzic_Careers/job/Remote---US/Software-Application-Developer-Intern-for-GOES-R-Series-Satellites_R3002568",
+   "first_seen": "2026-12-28T20:15:23Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Trinzic",
+   "title": "Software Application Developer Intern - GOES-R Series Satellites, Total Operational Weather Readiness-Satellites (TOWR-S)",
+   "location": "Remote in USA / Silver Spring, MD",
+   "season": "",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://trinzic.wd115.myworkdayjobs.com/Trinzic_Careers/job/Silver-Spring-Maryland/Software-Application-Developer-Intern-for-GOES-R-Series-Satellites_R3002571",
+   "first_seen": "2026-12-28T20:15:23Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Trinzic",
+   "title": "Software Application Developer Intern - Total Operational Weather Readiness-Satellites (TOWR-S)",
+   "location": "Remote in USA / Silver Spring, MD",
+   "season": "",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://trinzic.wd115.myworkdayjobs.com/Trinzic_Careers/job/Silver-Spring-Maryland/Software-Application-Developer-Intern-for-GOES-R-Series-Satellites_R3002572",
+   "first_seen": "2026-12-28T20:15:23Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
    "company": "TruStage",
    "title": "Information Technology - Development and Infrastructure Internship (hybrid)",
    "location": "Wisconsin - Remote",
@@ -40024,18 +40108,6 @@
    "source": "speedyapply",
    "url": "https://ttmtech.wd5.myworkdayjobs.com/en-US/jobs/job/Farmingdale-NY/Software-Engineering-Internship_R17948",
    "first_seen": "2026-09-10T17:26:26Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
-   "company": "TTM Technologies",
-   "title": "Software Engineer Intern",
-   "location": "Syracuse, NY",
-   "season": "Summer 2027",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://ttmtech.wd5.myworkdayjobs.com/jobs/job/Syracuse-NY/Software-Engineering-Intern---Summer-2027_R18253",
-   "first_seen": "2026-11-29T03:45:24Z"
   },
   {
    "tier": "B",
