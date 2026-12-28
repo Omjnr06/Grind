@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-28T19:30:31Z",
+ "generated_at": "2026-12-28T19:45:23Z",
  "counts": {
   "target": 563,
-  "relevant": 2926
+  "relevant": 2933
  },
  "roles": [
   {
@@ -19208,6 +19208,18 @@
   {
    "tier": "B",
    "track": "swe",
+   "company": "Genentech",
+   "title": "Applied AI for In Vivo Scientific Workflows Intern",
+   "location": "South SF",
+   "season": "Summer 2027",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://roche.wd3.myworkdayjobs.com/ROG-A2O-GENE/job/South-San-Francisco/XMLNAME-2027-Summer-Intern---Applied-AI-for-In-Vivo-Scientific-Workflows_202612-133248",
+   "first_seen": "2026-12-28T19:45:23Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
    "company": "General Dynamics Information Technology",
    "title": "Systems Engineer Intern",
    "location": "Redmond, WA",
@@ -25844,6 +25856,18 @@
   {
    "tier": "B",
    "track": "swe",
+   "company": "MaRS Discovery District",
+   "title": "Content Intern",
+   "location": "Toronto, ON, Canada",
+   "season": "Summer 2027",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://marsdd.bamboohr.com/careers/141/",
+   "first_seen": "2026-12-28T19:45:23Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
    "company": "Marsh",
    "title": "Data & Analytics Research Fellow - Data & Analytics Research Fellowship",
    "location": "Newcastle upon Tyne, UK",
@@ -31533,6 +31557,30 @@
    "tier": "B",
    "track": "swe",
    "company": "Port Authority NY NJ",
+   "title": "Technology & Data Analytics Intern",
+   "location": "NYC",
+   "season": "Summer 2027",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://jobs.jobvite.com/panynj/job/ocNeBfwy?nl=1&nl=1&fr=false",
+   "first_seen": "2026-12-28T19:45:23Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Port Authority NY NJ",
+   "title": "Revenue & Recovery Intern",
+   "location": "NYC",
+   "season": "Summer 2027",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://jobs.jobvite.com/panynj/job/ohOeBfwE?nl=1&nl=1&fr=false",
+   "first_seen": "2026-12-28T19:45:23Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Port Authority NY NJ",
    "title": "Strategic Analysis & Forecasting Intern",
    "location": "San Francisco, CA",
    "season": "Summer",
@@ -34588,6 +34636,18 @@
    "source": "vanshb03",
    "url": "https://go.vansh.nyc/25c",
    "first_seen": "2026-12-18T21:30:26Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "RWE",
+   "title": "AI Engineer Intern",
+   "location": "Austin, TX / Chicago, IL",
+   "season": "Summer 2027",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://jobs.rwe.com/RWE/job/Austin-AI-Engineer-Intern,-Summer-2027-TX-78702/1462720233/?ats=successfactors",
+   "first_seen": "2026-12-28T19:45:23Z"
   },
   {
    "tier": "B",
@@ -40840,6 +40900,30 @@
    "source": "simplify",
    "url": "https://jobs.ashbyhq.com/vmax/7344d5fd-6fa3-4bce-b7bd-e73aa4dd568b/application?embed=true",
    "first_seen": "2026-10-26T18:56:03Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Vodafone",
+   "title": "AI Machine Learning Apprentice",
+   "location": "Newbury, UK",
+   "season": "",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://vodafone.eightfold.ai/careers/job/563018698590021",
+   "first_seen": "2026-12-28T19:45:23Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Vodafone",
+   "title": "Level 6 Data Scientist Apprentice",
+   "location": "Newbury, UK",
+   "season": "Fall 2027",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://vodafone.eightfold.ai/careers/job/563018698590887",
+   "first_seen": "2026-12-28T19:45:23Z"
   },
   {
    "tier": "B",
