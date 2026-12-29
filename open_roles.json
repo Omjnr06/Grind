@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-29T23:30:30Z",
+ "generated_at": "2026-12-29T23:45:22Z",
  "counts": {
-  "target": 603,
-  "relevant": 3025
+  "target": 602,
+  "relevant": 3028
  },
  "roles": [
   {
@@ -2259,18 +2259,6 @@
    "sponsorship": "Other",
    "source": "simplify",
    "url": "https://jobs.bytedance.com/en/position/7668802153418475829/detail",
-   "first_seen": "2026-10-26T18:56:03Z"
-  },
-  {
-   "tier": "A",
-   "track": "swe",
-   "company": "ByteDance",
-   "title": "Student Researcher - AI Foundation Models Infrastructure - Seed Infra",
-   "location": "Seattle, WA",
-   "season": "",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://jobs.bytedance.com/en/position/7670329439609850165/detail",
    "first_seen": "2026-10-26T18:56:03Z"
   },
   {
@@ -8236,18 +8224,6 @@
    "source": "zshah101",
    "url": "https://jobs.ashbyhq.com/allen-control-systems/a7831fef-7125-4c03-b828-5f0472989037",
    "first_seen": "2026-09-09T00:36:31Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
-   "company": "Allen Control Systems",
-   "title": "Computer Vision Intern - Machine Learning",
-   "location": "Austin, TX",
-   "season": "Summer 2027",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://jobs.ashbyhq.com/allen-control-systems/a7831fef-7125-4c03-b828-5f0472989037/application?embed=true",
-   "first_seen": "2026-10-26T18:56:03Z"
   },
   {
    "tier": "B",
@@ -26407,6 +26383,42 @@
   },
   {
    "tier": "B",
+   "track": "swe",
+   "company": "Loop",
+   "title": "AI Software Engineer Intern",
+   "location": "Chicago, IL",
+   "season": "Summer 2027",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://ats.rippling.com/loop/jobs/0919abc2-5aad-45ef-8139-da04aea0d0b1",
+   "first_seen": "2026-12-29T23:45:22Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Loop",
+   "title": "AI Software Engineer Intern",
+   "location": "NYC",
+   "season": "Summer 2027",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://ats.rippling.com/loop/jobs/7acccfe9-1876-46a5-b8d3-c83fd0451cbe",
+   "first_seen": "2026-12-29T23:45:22Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Loop",
+   "title": "AI Software Engineer Intern",
+   "location": "SF",
+   "season": "Summer 2027",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://ats.rippling.com/loop/jobs/16667b24-c2c9-4d08-813c-00a8339ae706",
+   "first_seen": "2026-12-29T23:45:22Z"
+  },
+  {
+   "tier": "B",
    "track": "pm",
    "company": "LPL Financial Holdings",
    "title": "Product Intern - Product",
@@ -39712,6 +39724,18 @@
    "source": "simplify",
    "url": "https://jobs.teradyne.com/Teradyne/job/North-Reading-AI-Engineering-Intern,-Spring-2027,-(Teradyne,-North-Reading,-MA)-MA/1455140800/?ats=successfactors",
    "first_seen": "2026-12-26T15:45:22Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Teradyne",
+   "title": "Software Engineering Co-op",
+   "location": "North Reading, MA",
+   "season": "Spring 2027",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://jobs.teradyne.com/Teradyne/job/North-Reading-Software-Engineering-Co-Op,-Spring-2027,-(Teradyne,-North-Reading,-MA)-MA/1461696400/?ats=successfactors",
+   "first_seen": "2026-12-29T23:45:22Z"
   },
   {
    "tier": "B",
