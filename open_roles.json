@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-29T03:45:26Z",
+ "generated_at": "2026-12-29T04:00:30Z",
  "counts": {
   "target": 564,
-  "relevant": 2963
+  "relevant": 2961
  },
  "roles": [
   {
@@ -9993,18 +9993,6 @@
    "tier": "B",
    "track": "swe",
    "company": "ASML",
-   "title": "Internship - EUV Data Science and Analytics",
-   "location": "Austin, TX, USA",
-   "season": "Not stated",
-   "sponsorship": "unknown",
-   "source": "zshah101",
-   "url": "https://asml.wd3.myworkdayjobs.com/asmlext1/job/Austin-TX-USA/Internship---EUV-Data-Science-and-Analytics_J-00357717",
-   "first_seen": "2026-11-13T22:30:22Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
-   "company": "ASML",
    "title": "AI Engineer Co-op",
    "location": "Irvine, CA / Palo Alto, CA",
    "season": "Winter",
@@ -14831,10 +14819,22 @@
    "company": "Codal",
    "title": "Full Stack Software Engineer Intern",
    "location": "Chicago, IL",
-   "season": "Summer 2027",
+   "season": "Summer",
    "sponsorship": "Other",
-   "source": "simplify",
-   "url": "http://codal.jobs/?gh_jid=5520773008",
+   "source": "vanshb03",
+   "url": "https://go.vansh.nyc/2c4",
+   "first_seen": "2026-12-28T23:45:24Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Codal",
+   "title": "Full Stack Software Engineer Intern - Summer 2027 Internship",
+   "location": "Chicago, IL",
+   "season": "Summer 2027",
+   "sponsorship": "unknown",
+   "source": "zshah101",
+   "url": "http://codal.jobs?gh_jid=5520773008",
    "first_seen": "2026-12-28T23:45:24Z"
   },
   {
@@ -22895,10 +22895,10 @@
    "company": "Institute of Foundation Models",
    "title": "AI Research Intern - Product",
    "location": "Sunnyvale, CA",
-   "season": "",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://jobs.lever.co/ifm-us/4438cd6d-44cd-4945-a861-311c0b4015b8/apply",
+   "season": "Not stated",
+   "sponsorship": "unknown",
+   "source": "zshah101",
+   "url": "https://jobs.lever.co/ifm-us/4438cd6d-44cd-4945-a861-311c0b4015b8",
    "first_seen": "2026-12-29T02:15:23Z"
   },
   {
@@ -24040,6 +24040,18 @@
    "source": "zshah101",
    "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/210774074",
    "first_seen": "2026-08-07T03:37:21Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "JPMorganChase",
+   "title": "2027 AI Research Associate Program - Internship",
+   "location": "New York, NY, United States",
+   "season": "Summer 2027",
+   "sponsorship": "unknown",
+   "source": "zshah101",
+   "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/210800354",
+   "first_seen": "2026-10-14T18:13:19Z"
   },
   {
    "tier": "B",
@@ -35349,18 +35361,6 @@
    "tier": "B",
    "track": "swe",
    "company": "Samsung",
-   "title": "Intern, ML Compiler (Kernel Auto-Tuning)",
-   "location": "San Jose, California, United States",
-   "season": "Not stated",
-   "sponsorship": "unknown",
-   "source": "zshah101",
-   "url": "https://job-boards.greenhouse.io/samsungsemiconductor/jobs/8203052003",
-   "first_seen": "2026-11-13T22:30:22Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
-   "company": "Samsung",
    "title": "Intern, SSD Firmware Development",
    "location": "San Jose, California, United States",
    "season": "Not stated",
@@ -35752,18 +35752,6 @@
    "source": "simplify",
    "url": "https://job-boards.greenhouse.io/scaleai/jobs/4744402005",
    "first_seen": "2026-10-30T00:55:22Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
-   "company": "Schonfeld",
-   "title": "2027 Cybersecurity Operations Intern",
-   "location": "New York, New York, United States",
-   "season": "Summer 2027",
-   "sponsorship": "unknown",
-   "source": "zshah101",
-   "url": "https://job-boards.greenhouse.io/schonfeld/jobs/8171696",
-   "first_seen": "2026-09-04T19:01:45Z"
   },
   {
    "tier": "B",
@@ -41968,18 +41956,6 @@
    "source": "simplify",
    "url": "https://eedu.fa.em3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1003/job/202605997",
    "first_seen": "2026-10-26T18:56:03Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
-   "company": "WTW",
-   "title": "Early Careers: Data Analyst Internship",
-   "location": "New York, NY, United States",
-   "season": "Not stated",
-   "sponsorship": "no-sponsorship",
-   "source": "zshah101",
-   "url": "https://eedu.fa.em3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1003/job/202607277",
-   "first_seen": "2026-11-13T16:15:17Z"
   },
   {
    "tier": "B",
