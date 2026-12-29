@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-29T02:15:23Z",
+ "generated_at": "2026-12-29T02:30:30Z",
  "counts": {
   "target": 564,
-  "relevant": 2961
+  "relevant": 2963
  },
  "roles": [
   {
@@ -11644,6 +11644,18 @@
    "source": "simplify",
    "url": "https://birdseyeaccount.bamboohr.com/careers/286/",
    "first_seen": "2026-11-17T07:45:18Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Bitdeer",
+   "title": "Research Engineer Intern, Model Efficiency",
+   "location": "Austin, TX",
+   "season": "Summer",
+   "sponsorship": "Other",
+   "source": "vanshb03",
+   "url": "https://go.vansh.nyc/2cd",
+   "first_seen": "2026-12-29T02:30:30Z"
   },
   {
    "tier": "B",
@@ -31756,6 +31768,18 @@
    "source": "vanshb03",
    "url": "https://go.vansh.nyc/2bz",
    "first_seen": "2026-12-28T20:00:31Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Port Authority NY NJ",
+   "title": "Customer Service & Data Analytics Intern, E-ZPass",
+   "location": "New York, NY",
+   "season": "Summer",
+   "sponsorship": "Other",
+   "source": "vanshb03",
+   "url": "https://go.vansh.nyc/2cg",
+   "first_seen": "2026-12-29T02:30:30Z"
   },
   {
    "tier": "B",
