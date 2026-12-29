@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-29T16:00:33Z",
+ "generated_at": "2026-12-29T16:15:25Z",
  "counts": {
   "target": 608,
   "relevant": 3020
@@ -32973,18 +32973,6 @@
    "tier": "B",
    "track": "swe",
    "company": "Port Authority NY NJ",
-   "title": "Revenue & Recovery Intern",
-   "location": "NYC",
-   "season": "Summer 2027",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://jobs.jobvite.com/panynj/job/ohOeBfwE?nl=1&nl=1&fr=false",
-   "first_seen": "2026-12-28T19:45:23Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
-   "company": "Port Authority NY NJ",
    "title": "Summer Intern - E-ZPass Customer Service & Data Analytics",
    "location": "NYC",
    "season": "Summer 2027",
@@ -43144,6 +43132,18 @@
    "source": "vanshb03",
    "url": "https://go.vansh.nyc/21t",
    "first_seen": "2026-12-15T17:45:17Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Woven by Toyota",
+   "title": "Software Engineer Intern, Embedded",
+   "location": "Palo Alto, CA / Ann Arbor, MI",
+   "season": "Summer",
+   "sponsorship": "Other",
+   "source": "vanshb03",
+   "url": "https://go.vansh.nyc/2cr",
+   "first_seen": "2026-12-29T16:15:25Z"
   },
   {
    "tier": "B",
