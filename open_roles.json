@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-29T12:30:28Z",
+ "generated_at": "2026-12-29T12:45:22Z",
  "counts": {
   "target": 608,
-  "relevant": 3018
+  "relevant": 3016
  },
  "roles": [
   {
@@ -14596,18 +14596,6 @@
    "source": "simplify",
    "url": "https://cerence.wd5.myworkdayjobs.com/Cerence/job/Remote---Great-Britain/Student-Worker_R0006047",
    "first_seen": "2026-11-18T15:45:20Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
-   "company": "Certa",
-   "title": "Frontend Engineer Intern",
-   "location": "London, UK / Remote in India / SF / Jaipur, Rajasthan, India",
-   "season": "",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://jobs.ashbyhq.com/certa/9f7caf0b-46ff-49ab-ae78-62deadec106e/application?embed=true",
-   "first_seen": "2026-10-28T07:24:11Z"
   },
   {
    "tier": "B",
@@ -36801,6 +36789,18 @@
    "tier": "B",
    "track": "swe",
    "company": "Schonfeld",
+   "title": "2027 Cybersecurity Operations Intern",
+   "location": "New York, New York, United States",
+   "season": "Summer 2027",
+   "sponsorship": "unknown",
+   "source": "zshah101",
+   "url": "https://job-boards.greenhouse.io/schonfeld/jobs/8171696",
+   "first_seen": "2026-09-04T19:01:45Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Schonfeld",
    "title": "Business Analytics Intern",
    "location": "New York, NY",
    "season": "Summer",
@@ -36904,18 +36904,6 @@
    "source": "zshah101",
    "url": "https://jobs.ashbyhq.com/scout-ai/3b639e39-abd7-4a0c-9bea-e1cd0a72db99",
    "first_seen": "2026-10-24T08:23:46Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
-   "company": "Scout AI",
-   "title": "Embedded Software Engineer Intern (Summer 2027)",
-   "location": "Sunnyvale, CA",
-   "season": "Summer 2027",
-   "sponsorship": "citizens-only",
-   "source": "zshah101",
-   "url": "https://jobs.ashbyhq.com/scout-ai/58cb9e6d-c026-4318-8f0f-4f34ca159292",
-   "first_seen": "2026-12-09T00:00:33Z"
   },
   {
    "tier": "B",
@@ -39028,18 +39016,6 @@
    "source": "vanshb03",
    "url": "https://go.vansh.nyc/20c",
    "first_seen": "2026-12-14T17:15:20Z"
-  },
-  {
-   "tier": "B",
-   "track": "pm",
-   "company": "T-Mobile",
-   "title": "Product Manager Intern - AI Consumer Services",
-   "location": "Bellevue, WA",
-   "season": "Summer 2027",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://tmobile.wd1.myworkdayjobs.com/External/job/Bellevue-Washington/Summer-2027-Product-Manager--AI-Consumer-Services-Internship_REQ385137",
-   "first_seen": "2026-12-21T20:45:22Z"
   },
   {
    "tier": "B",
