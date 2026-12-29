@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-29T18:00:32Z",
+ "generated_at": "2026-12-29T18:15:25Z",
  "counts": {
   "target": 608,
-  "relevant": 3026
+  "relevant": 3025
  },
  "roles": [
   {
@@ -33868,18 +33868,6 @@
    "source": "vanshb03",
    "url": "https://go.vansh.nyc/Rq",
    "first_seen": "2026-10-26T18:56:03Z"
-  },
-  {
-   "tier": "B",
-   "track": "pm",
-   "company": "Qualcomm",
-   "title": "Product Management Intern",
-   "location": "Seattle, WA / Louisville, KY / Austin, TX / Irvine, CA / Raleigh, NC / Santa Clara, CA / Bridgewater, NJ / Boxborough, MA / NYC / Chandler, AZ / Boulder, CO / San Diego, CA",
-   "season": "Summer 2027",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://qualcomm.eightfold.ai/careers/job/446720741706",
-   "first_seen": "2026-12-17T08:15:17Z"
   },
   {
    "tier": "B",
