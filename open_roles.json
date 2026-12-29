@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-29T18:30:29Z",
+ "generated_at": "2026-12-29T18:45:21Z",
  "counts": {
   "target": 608,
-  "relevant": 3025
+  "relevant": 3024
  },
  "roles": [
   {
@@ -41548,18 +41548,6 @@
    "source": "vanshb03",
    "url": "https://go.vansh.nyc/1wF",
    "first_seen": "2026-11-12T16:45:17Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
-   "company": "Trinzic",
-   "title": "Planetary Sampling Automation Development Intern",
-   "location": "Mountain View, CA",
-   "season": "",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://trinzic.wd115.myworkdayjobs.com/Trinzic_Careers/job/Moffett-Field-California/Planetary-Sampling-Automation-Development-Internship_R3002285-1",
-   "first_seen": "2026-12-16T00:45:18Z"
   },
   {
    "tier": "B",
