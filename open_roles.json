@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-29T10:30:41Z",
+ "generated_at": "2026-12-29T10:45:50Z",
  "counts": {
   "target": 564,
-  "relevant": 2959
+  "relevant": 2958
  },
  "roles": [
   {
@@ -11644,18 +11644,6 @@
    "source": "vanshb03",
    "url": "https://go.vansh.nyc/2cd",
    "first_seen": "2026-12-29T02:30:30Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
-   "company": "Bitdeer",
-   "title": "Research Engineer Model Efficiency Intern",
-   "location": "Austin, TX / Singapore",
-   "season": "",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://bitdeer.breezy.hr/p/c45e44fa50c6/apply",
-   "first_seen": "2026-12-29T02:15:23Z"
   },
   {
    "tier": "B",
