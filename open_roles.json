@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-29T23:00:51Z",
+ "generated_at": "2026-12-29T23:15:23Z",
  "counts": {
   "target": 603,
-  "relevant": 3026
+  "relevant": 3025
  },
  "roles": [
   {
@@ -37300,18 +37300,6 @@
    "source": "simplify",
    "url": "https://jobs.ashbyhq.com/shield/35c4e10c-ec77-46dd-b587-e847c9618a29/application?embed=true",
    "first_seen": "2026-12-02T00:15:25Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
-   "company": "Shield AI",
-   "title": "Software Engineer Co-op - Hardware Test",
-   "location": "Seattle, WA",
-   "season": "Summer 2027",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://jobs.ashbyhq.com/shield/489116f1-7611-4c12-949e-b03bfc36b333/application?embed=true",
-   "first_seen": "2026-12-15T20:15:18Z"
   },
   {
    "tier": "B",
