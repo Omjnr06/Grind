@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-29T21:30:29Z",
+ "generated_at": "2026-12-29T21:45:25Z",
  "counts": {
-  "target": 607,
-  "relevant": 3029
+  "target": 606,
+  "relevant": 3028
  },
  "roles": [
   {
@@ -1389,18 +1389,6 @@
    "tier": "A",
    "track": "swe",
    "company": "ByteDance",
-   "title": "Student Researcher Intern, Seed Model - Infra - Compiler",
-   "location": "San Jose, CA",
-   "season": "Summer",
-   "sponsorship": "Other",
-   "source": "vanshb03",
-   "url": "https://go.vansh.nyc/148",
-   "first_seen": "2026-11-01T13:46:06Z"
-  },
-  {
-   "tier": "A",
-   "track": "swe",
-   "company": "ByteDance",
    "title": "Software Engineer Project Intern, Developer Infrastructure",
    "location": "San Jose, CA",
    "season": "Summer",
@@ -1766,7 +1754,7 @@
    "season": "",
    "sponsorship": "Other",
    "source": "simplify",
-   "url": "https://jobs.bytedance.com/en/position/7670316084662339845/detail",
+   "url": "https://jobs.bytedance.com/en/position/7670317975513794869/detail",
    "first_seen": "2026-10-26T18:56:03Z"
   },
   {
@@ -36412,18 +36400,6 @@
    "source": "simplify",
    "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/California---San-Francisco/Summer-2027-Intern---Software-Engineer--Security-Government-_JR364911-1",
    "first_seen": "2026-10-20T23:14:58Z"
-  },
-  {
-   "tier": "B",
-   "track": "pm",
-   "company": "Salesforce",
-   "title": "Product Management Intern - Product Management",
-   "location": "SF / NYC",
-   "season": "Summer 2027",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/California---San-Francisco/Summer-2027-Intern---Product-Management_JR367659-1",
-   "first_seen": "2026-11-07T01:52:47Z"
   },
   {
    "tier": "B",
