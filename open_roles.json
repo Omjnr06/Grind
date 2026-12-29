@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-29T20:45:22Z",
+ "generated_at": "2026-12-29T21:00:34Z",
  "counts": {
   "target": 607,
-  "relevant": 3028
+  "relevant": 3029
  },
  "roles": [
   {
@@ -12129,6 +12129,30 @@
    "tier": "B",
    "track": "swe",
    "company": "Beli",
+   "title": "Data Science Intern - Summer 2027",
+   "location": "New York City",
+   "season": "Summer 2027",
+   "sponsorship": "unknown",
+   "source": "zshah101",
+   "url": "https://jobs.ashbyhq.com/Beli/25876312-d48f-4464-bf22-3080b0ed9187",
+   "first_seen": "2026-12-29T21:00:34Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Beli",
+   "title": "Software Engineer Intern - Summer 2027",
+   "location": "New York City",
+   "season": "Summer 2027",
+   "sponsorship": "unknown",
+   "source": "zshah101",
+   "url": "https://jobs.ashbyhq.com/Beli/6650a9e5-30e8-4742-979c-7bc3efe0845b",
+   "first_seen": "2026-12-29T21:00:34Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Beli",
    "title": "Data Science Intern",
    "location": "NYC",
    "season": "Summer 2027",
@@ -18202,10 +18226,10 @@
    "track": "swe",
    "company": "Engineers Gate",
    "title": "Quantitative Researcher Intern",
-   "location": "NYC",
-   "season": "",
-   "sponsorship": "Other",
-   "source": "simplify",
+   "location": "New York",
+   "season": "Not stated",
+   "sponsorship": "unknown",
+   "source": "zshah101",
    "url": "https://job-boards.greenhouse.io/engineersgate/jobs/8521152",
    "first_seen": "2026-12-29T20:45:22Z"
   },
@@ -21496,18 +21520,6 @@
    "source": "simplify",
    "url": "https://jobs.ashbyhq.com/hcompany/117be4d8-f8d9-4483-915d-55482f2280f1/application?embed=true",
    "first_seen": "2026-12-23T15:45:22Z"
-  },
-  {
-   "tier": "B",
-   "track": "pm",
-   "company": "HCSC",
-   "title": "Product Engineer Intern",
-   "location": "Chicago, IL / Richardson, TX",
-   "season": "Summer",
-   "sponsorship": "Other",
-   "source": "vanshb03",
-   "url": "https://go.vansh.nyc/T7",
-   "first_seen": "2026-10-26T22:57:43Z"
   },
   {
    "tier": "B",
@@ -31456,6 +31468,18 @@
    "source": "simplify",
    "url": "https://oscarhealth.com/careers/jobs?gh_jid=8484122",
    "first_seen": "2026-11-24T00:15:19Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Our National Conversation",
+   "title": "Software Development Intern",
+   "location": "Los Angeles, CA, United States (Remote)",
+   "season": "Not stated",
+   "sponsorship": "unknown",
+   "source": "zshah101",
+   "url": "https://jobs.smartrecruiters.com/OurNationalConversation/744000169149440",
+   "first_seen": "2026-12-28T20:45:27Z"
   },
   {
    "tier": "B",
@@ -42243,18 +42267,6 @@
    "sponsorship": "offers",
    "source": "zshah101",
    "url": "https://job-boards.greenhouse.io/verkada/jobs/5210942007",
-   "first_seen": "2026-08-25T18:55:13Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
-   "company": "Verkada",
-   "title": "Embedded Software Engineering Intern 2027",
-   "location": "San Mateo, CA United States",
-   "season": "Summer 2027",
-   "sponsorship": "offers",
-   "source": "zshah101",
-   "url": "https://job-boards.greenhouse.io/verkada/jobs/5211595007",
    "first_seen": "2026-08-25T18:55:13Z"
   },
   {
