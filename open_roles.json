@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-29T22:31:11Z",
+ "generated_at": "2026-12-29T22:45:24Z",
  "counts": {
-  "target": 605,
-  "relevant": 3027
+  "target": 603,
+  "relevant": 3026
  },
  "roles": [
   {
@@ -1923,30 +1923,6 @@
    "sponsorship": "Other",
    "source": "simplify",
    "url": "https://jobs.bytedance.com/en/position/7668489218234157365/detail",
-   "first_seen": "2026-10-26T18:56:03Z"
-  },
-  {
-   "tier": "A",
-   "track": "swe",
-   "company": "ByteDance",
-   "title": "Infrastructure Intern - AI Foundation Models Infrastructure - Seed Infra",
-   "location": "San Jose, CA",
-   "season": "",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://jobs.bytedance.com/en/position/7670314064148810037/detail",
-   "first_seen": "2026-10-26T18:56:03Z"
-  },
-  {
-   "tier": "A",
-   "track": "swe",
-   "company": "ByteDance",
-   "title": "Student Researcher - AI Foundation Models Infrastructure - Seed Infra",
-   "location": "San Jose, CA",
-   "season": "",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://jobs.bytedance.com/en/position/7669973602626308357/detail",
    "first_seen": "2026-10-26T18:56:03Z"
   },
   {
@@ -6573,18 +6549,6 @@
    "tier": "A",
    "track": "swe",
    "company": "TikTok",
-   "title": "Software Engineer Intern - TikTok Search",
-   "location": "San Jose, CA",
-   "season": "Summer 2027",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://lifeattiktok.com/search/7704696088079010053",
-   "first_seen": "2026-11-12T08:15:19Z"
-  },
-  {
-   "tier": "A",
-   "track": "swe",
-   "company": "TikTok",
    "title": "Client Security & Data Foundation Machine Learning Engineer Intern",
    "location": "San Jose, CA",
    "season": "Summer 2027",
@@ -6688,6 +6652,18 @@
    "source": "simplify",
    "url": "https://lifeattiktok.com/search/7717548092419442949",
    "first_seen": "2026-12-11T23:45:18Z"
+  },
+  {
+   "tier": "A",
+   "track": "swe",
+   "company": "TikTok",
+   "title": "Software Engineer - Intern - TikTok Search - 2027 Start",
+   "location": "San Jose, CA",
+   "season": "",
+   "sponsorship": "",
+   "source": "speedyapply",
+   "url": "https://lifeattiktok.com/search/7704696088079010053",
+   "first_seen": "2026-11-12T08:15:19Z"
   },
   {
    "tier": "A",
@@ -24147,18 +24123,6 @@
    "sponsorship": "Other",
    "source": "simplify",
    "url": "https://invenergyllc.wd1.myworkdayjobs.com/en-US/invenergycareers/job/Chicago-IL/Intern--Data-Engineering--Operations-Engineering-_R11546-1",
-   "first_seen": "2026-12-14T08:15:19Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
-   "company": "Invenergy",
-   "title": "Applied AI Intern - Enterprise Analytics & AI",
-   "location": "Chicago, IL",
-   "season": "Summer 2027",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://invenergyllc.wd1.myworkdayjobs.com/en-US/invenergycareers/job/Chicago-IL/Intern--Applied-AI--Enterprise-Analytics---AI-_R11904-1",
    "first_seen": "2026-12-14T08:15:19Z"
   },
   {
