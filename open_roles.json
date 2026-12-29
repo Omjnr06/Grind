@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-29T19:30:26Z",
+ "generated_at": "2026-12-29T19:45:35Z",
  "counts": {
   "target": 608,
-  "relevant": 3025
+  "relevant": 3024
  },
  "roles": [
   {
@@ -8468,6 +8468,18 @@
   {
    "tier": "B",
    "track": "swe",
+   "company": "Altis",
+   "title": "Software Engineering Intern",
+   "location": "NYC",
+   "season": "Summer 2027",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://jobs.ashbyhq.com/altis/f791ece4-24ba-4c08-bdad-6f2e5a6c90d7/application?embed=true",
+   "first_seen": "2026-12-29T19:45:35Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
    "company": "ALTREN AI",
    "title": "AI Data Science Intern",
    "location": "London, UK",
@@ -13749,18 +13761,6 @@
    "tier": "B",
    "track": "swe",
    "company": "Camping World",
-   "title": "Data Analyst Intern - AI & Machine Learning Focus",
-   "location": "Chicago, IL / Lincolnshire, IL",
-   "season": "Summer 2027",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://campingworld.wd5.myworkdayjobs.com/en-US/Jobs/job/Chicago-IL/Data-Analyst-Intern_26_09300",
-   "first_seen": "2026-11-14T16:15:17Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
-   "company": "Camping World",
    "title": "AI Intern",
    "location": "Chicago, IL / Lincolnshire, IL",
    "season": "Summer 2027",
@@ -14212,18 +14212,6 @@
    "source": "vanshb03",
    "url": "https://go.vansh.nyc/2bs",
    "first_seen": "2026-12-28T18:30:29Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
-   "company": "CareSource",
-   "title": "2027 Summer Internship - IT Encounter modernization and Automation",
-   "location": "Remote in USA",
-   "season": "Summer 2027",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://caresource.wd1.myworkdayjobs.com/caresource/job/Remote/XMLNAME-2027-Summer-Internship-Program---IT-Encounter-modernization-and-Automation_R14786",
-   "first_seen": "2026-12-28T16:45:23Z"
   },
   {
    "tier": "B",
@@ -37244,18 +37232,6 @@
   {
    "tier": "B",
    "track": "swe",
-   "company": "Sephora",
-   "title": "Applied AI & Automation Intern",
-   "location": "SF",
-   "season": "Summer 2027",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://jobs.sephora.com/USA/job/San-Francisco-Intern,-Applied-AI-&-Automation-CA-USA_519957/1371172855/?ats=successfactors",
-   "first_seen": "2026-12-26T11:15:36Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
    "company": "Serval",
    "title": "Software Engineer Intern",
    "location": "SF",
@@ -41668,6 +41644,18 @@
    "source": "vanshb03",
    "url": "https://go.vansh.nyc/2cw",
    "first_seen": "2026-12-29T19:00:33Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Turner & Townsend",
+   "title": "Digital Intern Co-op",
+   "location": "Toronto, ON, Canada",
+   "season": "",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://jobs.smartrecruiters.com/TurnerTownsend/744000169267954",
+   "first_seen": "2026-12-29T19:45:35Z"
   },
   {
    "tier": "B",
