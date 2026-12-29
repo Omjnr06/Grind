@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-29T10:00:32Z",
+ "generated_at": "2026-12-29T10:15:25Z",
  "counts": {
   "target": 564,
-  "relevant": 2960
+  "relevant": 2959
  },
  "roles": [
   {
@@ -31864,18 +31864,6 @@
    "source": "simplify",
    "url": "https://jobs.jobvite.com/panynj/job/otOeBfwQ?nl=1&nl=1&fr=false",
    "first_seen": "2026-12-22T23:45:25Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
-   "company": "Port Authority NY NJ",
-   "title": "Roadside Tolling and Data Analytics Intern",
-   "location": "NYC",
-   "season": "Summer 2027",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://jobs.jobvite.com/panynj/job/oaMeBfwv?nl=1&nl=1&fr=false",
-   "first_seen": "2026-12-23T20:15:25Z"
   },
   {
    "tier": "B",
