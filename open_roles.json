@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-29T22:00:51Z",
+ "generated_at": "2026-12-29T22:15:24Z",
  "counts": {
-  "target": 606,
-  "relevant": 3028
+  "target": 605,
+  "relevant": 3027
  },
  "roles": [
   {
@@ -2151,18 +2151,6 @@
    "sponsorship": "Other",
    "source": "vanshb03",
    "url": "https://go.vansh.nyc/14s",
-   "first_seen": "2026-11-01T13:46:06Z"
-  },
-  {
-   "tier": "A",
-   "track": "swe",
-   "company": "ByteDance",
-   "title": "Student Researcher Intern, Seed Model - AI Foundation Models Infrastructure",
-   "location": "Seattle, WA",
-   "season": "Winter",
-   "sponsorship": "Other",
-   "source": "vanshb03",
-   "url": "https://go.vansh.nyc/15E",
    "first_seen": "2026-11-01T13:46:06Z"
   },
   {
@@ -36760,18 +36748,6 @@
    "source": "simplify",
    "url": "https://saputo.wd5.myworkdayjobs.com/saputo_external_careers/job/Montral-QC/Intern--Business-Intelligence-Analyst-Finance---HR-Solutions_JR68380",
    "first_seen": "2026-12-07T16:15:19Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
-   "company": "Sardine",
-   "title": "Engineering Intern",
-   "location": "Remote / United States / Canada",
-   "season": "Summer",
-   "sponsorship": "Other",
-   "source": "vanshb03",
-   "url": "https://go.vansh.nyc/hz",
-   "first_seen": "2026-10-25T11:51:52Z"
   },
   {
    "tier": "B",
