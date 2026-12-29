@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-29T20:15:25Z",
+ "generated_at": "2026-12-29T20:30:27Z",
  "counts": {
   "target": 607,
-  "relevant": 3027
+  "relevant": 3025
  },
  "roles": [
   {
@@ -12297,18 +12297,6 @@
    "tier": "B",
    "track": "swe",
    "company": "Bitdeer",
-   "title": "Research Engineer Intern, Model Efficiency",
-   "location": "Austin, TX",
-   "season": "Summer",
-   "sponsorship": "Other",
-   "source": "vanshb03",
-   "url": "https://go.vansh.nyc/2cd",
-   "first_seen": "2026-12-29T02:30:30Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
-   "company": "Bitdeer",
    "title": "Research Engineer Model Efficiency Intern",
    "location": "Austin, TX / Singapore",
    "season": "",
@@ -19084,18 +19072,6 @@
    "source": "speedyapply",
    "url": "https://rb.wd5.myworkdayjobs.com/en-US/frs/job/Chicago-IL/Summer-2027-Intern-Cloud-Engineering_R-0000033614",
    "first_seen": "2026-10-02T20:59:14Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
-   "company": "FedEx Freight",
-   "title": "Data Scientist Intern",
-   "location": "San Jose, CA",
-   "season": "Summer",
-   "sponsorship": "Other",
-   "source": "vanshb03",
-   "url": "https://go.vansh.nyc/f6",
-   "first_seen": "2026-10-25T11:51:52Z"
   },
   {
    "tier": "B",
