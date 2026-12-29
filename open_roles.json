@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-29T00:00:29Z",
+ "generated_at": "2026-12-29T00:15:23Z",
  "counts": {
   "target": 564,
-  "relevant": 2952
+  "relevant": 2951
  },
  "roles": [
   {
@@ -8656,18 +8656,6 @@
    "source": "simplify",
    "url": "https://jobs.ametek.com/job/Leicester-Student-Placement-Software-Engineer-LEC-LE49JD/1457508400/?ats=successfactors",
    "first_seen": "2026-12-15T03:15:17Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
-   "company": "AMETEK",
-   "title": "Artificial Intelligence Co-op",
-   "location": "Rochester, NY",
-   "season": "",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://jobs.ametek.com/job/Rochester-Artificial-Intelligence-(AI)-Co-Op-NY-14605/1460518300/?ats=successfactors",
-   "first_seen": "2026-12-22T00:15:22Z"
   },
   {
    "tier": "B",
