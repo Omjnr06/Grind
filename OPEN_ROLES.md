@@ -1,6 +1,6 @@
-# Open roles board — 2026-12-28
+# Open roles board — 2026-12-29
 
-**565 target-company roles open.** Real-time pings cover new drops; this board is the full standing list so nothing gets lost.
+**608 target-company roles open.** Real-time pings cover new drops; this board is the full standing list so nothing gets lost.
 
 ## UK Programs & Visa
 - **UK Youth Mobility Scheme (visa)** — Apply yourself — 2yr UK work visa, no employer sponsorship (Canadian, 18-35).  
@@ -27,12 +27,12 @@
 - **[UK] Amazon** — Data Engineer Intern  
   London, UK · term n/a · [simplify]  
   https://amazon.jobs/en/jobs/10602219/data-engineer-internship
-- **[UK] Amazon** — 2027 Software Dev Engineer Intern - Embedded Systems - UK  
-  London, United Kingdom · term n/a · [speedyapply_intl]  
-  https://www.amazon.jobs/jobs/10588998/apply
 - **[UK] Amazon** — 2027 Software Dev Engineer Intern - Machine Learning - UK  
   London, United Kingdom · term n/a · [speedyapply_intl]  
   https://www.amazon.jobs/jobs/10588762/apply
+- **[UK] Amazon** — 2027 Software Dev Engineer Intern - Embedded Systems - UK  
+  London, United Kingdom · term n/a · [speedyapply_intl]  
+  https://www.amazon.jobs/jobs/10588998/apply
 - **[UK] Amazon** — 2027 Software Dev Engineer Intern - United Kingdom  
   London, United Kingdom · term n/a · [speedyapply_intl]  
   https://www.amazon.jobs/jobs/10554586/apply
@@ -162,9 +162,6 @@
 - **[UK] Amazon** — Software Development Engineer Intern/Co-Op, ROBOTICS -  2027  
   North Reading, Massachusetts, USA · Summer 2027 · [zshah101]  
   https://www.amazon.jobs/en/jobs/10529525/software-development-engineer-intern-co-op-robotics-2027
-- **Amazon** — Junior Software Development Engineer Intern - Jr. Developer Program  
-  NYC · Summer 2027 · [simplify]  
-  https://amazon.jobs/en/jobs/10628296/jr-software-development-engineer-new-york-ny-jr-developer-program
 - **Amazon** — Applied Scientist Intern - Reinforcement Learning & Optimization - Machine Learning  
   Palo Alto, CA / Boston, MA / Seattle, WA / Santa Clara, CA / Arlington County, Arlington, VA / NYC / Bellevue, WA / San Diego, CA · Summer 2027 · [simplify]  
   https://amazon.jobs/en/jobs/10564597/2027-applied-science-internship-reinforcement-learning-optimization-machine-learning-united-states-phd-student-science-recruiting
@@ -600,12 +597,27 @@
 - **[UK] Cloudflare** — Software Engineer Intern  
   London, United Kingdom · Winter 2027, Spring 2027, Summer 2027 · [simplify]  
   https://boards.greenhouse.io/cloudflare/jobs/8245211
+- **[UK] Databricks** — Software Engineering Intern - 2027 Start - London  
+  London, United Kingdom · term n/a · [speedyapply_intl]  
+  https://databricks.com/company/careers/open-positions/job?gh_jid=8847738002
 - **[PM] Databricks** — Product Management Intern (Summer 2027)  
   San Francisco, CA · term n/a · [sndsh404]  
   https://job-boards.greenhouse.io/databricks/jobs/6883068002
+- **Databricks** — Data Science Intern  
+  SF / Mountain View, CA · term n/a · [simplify]  
+  https://boards.greenhouse.io/embed/job_app?token=6866538002
 - **Databricks** — Software Engineering Intern (2027)  
   Bellevue, Washington; Mountain View, California; San Francisco, California; Vancouver, Canada · Summer 2027 · [zshah101]  
   https://databricks.com/company/careers/open-positions/job?gh_jid=6865687002
+- **[UK] Databricks** — Software Engineer Intern  
+  London, UK · Summer 2027 · [simplify]  
+  https://boards.greenhouse.io/embed/job_app?token=8847738002
+- **Databricks** — Data Science Intern (2027 Start)  
+  Mountain View, California; San Francisco, California · Summer 2027 · [zshah101]  
+  https://databricks.com/company/careers/open-positions/job?gh_jid=6866538002
+- **Databricks** — Software Engineer Intern  
+  SF / Bellevue, WA / Mountain View, CA / Vancouver, BC, Canada · Summer 2027 · [simplify]  
+  https://boards.greenhouse.io/embed/job_app?token=6865687002
 - **Datadog** — Research Science Intern  
   NYC · term n/a · [simplify]  
   https://careers.datadoghq.com/detail/8288916/?gh_jid=8288916
@@ -636,9 +648,69 @@
 - **Google** — Student Researcher Intern  
   Waterloo, Canada / Toronto, Canada · Winter · [vanshb03]  
   https://go.vansh.nyc/15I
-- **IBM** — Applied AI Specialist Intern - Front-End Development  
-  Austin, TX / San Jose, CA / Durham, NC / Lowell, MA · Winter 2027 · [simplify]  
-  https://careers.ibm.com/en_US/careers/JobDetail?jobId=148056
+- **IBM** — Back End Developer Intern  
+  Poughkeepsie, NY · term n/a · [simplify]  
+  https://careers.ibm.com/en_US/careers/JobDetail?jobId=137086
+- **IBM** — AI Foundations Research Co-op  
+  Yorktown Heights, NY · term n/a · [simplify]  
+  https://careers.ibm.com/en_US/careers/JobDetail?jobId=138632
+- **[PM] IBM** — Product Management Intern  
+  Yorktown Heights, NY · term n/a · [simplify]  
+  https://careers.ibm.com/en_US/careers/JobDetail?jobId=136426
+- **[PM] IBM** — Product Manager Co-op  
+  Austin, TX / San Jose, CA / Durham, NC / Lowell, MA · Spring 2027 · [simplify]  
+  https://careers.ibm.com/en_US/careers/JobDetail?jobId=128508
+- **IBM** — Data Services Developer Intern  
+  Toronto, ON, Canada · Spring 2027 · [simplify]  
+  https://careers.ibm.com/en_US/careers/JobDetail?jobId=148465
+- **[PM] IBM** — Product Manager Intern  
+  Austin, TX / San Jose, CA / Durham, NC / Lowell, MA · Summer 2027 · [simplify]  
+  https://careers.ibm.com/en_US/careers/JobDetail?jobId=128509
+- **IBM** — Software Developer Intern  
+  Austin, TX / San Jose, CA / Durham, NC / Lowell, MA · Summer 2027 · [simplify]  
+  https://careers.ibm.com/en_US/careers/JobDetail?jobId=128497
+- **IBM** — Application Developer Intern  
+  Buffalo, NY · Summer 2027 · [simplify]  
+  https://careers.ibm.com/en_US/careers/JobDetail?jobId=128797
+- **IBM** — Quantum Algorithms and Quantum Machine Learning Intern  
+  Chicago, IL · Summer 2027 · [simplify]  
+  https://careers.ibm.com/en_US/careers/JobDetail?jobId=132433
+- **IBM** — Application Modernization Developer Intern  
+  Montreal, QC, Canada / Toronto, ON, Canada · Summer 2027 · [simplify]  
+  https://careers.ibm.com/en_US/careers/JobDetail?jobId=148769
+- **IBM** — Federal Software Engineer Intern - Software Engineering  
+  Ottawa, ON, Canada · Summer 2027 · [simplify]  
+  https://careers.ibm.com/en_US/careers/JobDetail?jobId=148558
+- **IBM** — AI Software Engineer Intern  
+  San Jose, CA / Durham, NC / NYC / Poughkeepsie, NY · Summer 2027 · [simplify]  
+  https://careers.ibm.com/en_US/careers/JobDetail?jobId=137214
+- **IBM** — AI-Native Hardware-Software Co-design Research Intern  
+  San Jose, CA / Yorktown Heights, NY · Summer 2027 · [simplify]  
+  https://careers.ibm.com/en_US/careers/JobDetail?jobId=132725
+- **[PM] IBM** — Digital Product and Delivery Consultant Intern  
+  Toronto, ON, Canada · Summer 2027 · [simplify]  
+  https://careers.ibm.com/en_US/careers/JobDetail?jobId=149361
+- **IBM** — Microsoft Agentic AI Engineer Intern  
+  Toronto, ON, Canada · Summer 2027 · [simplify]  
+  https://careers.ibm.com/en_US/careers/JobDetail?jobId=148595
+- **IBM** — Data Services Consultant Intern  
+  Toronto, ON, Canada · Summer 2027 · [simplify]  
+  https://careers.ibm.com/en_US/careers/JobDetail?jobId=148574
+- **IBM** — Customer Experience Developer Intern  
+  Toronto, ON, Canada · Summer 2027 · [simplify]  
+  https://careers.ibm.com/en_US/careers/JobDetail?jobId=149047
+- **IBM** — AI & Automation Data Scientist Intern  
+  Toronto, ON, Canada · Summer 2027 · [simplify]  
+  https://careers.ibm.com/en_US/careers/JobDetail?jobId=149509
+- **IBM** — Quantum Data Scientist Intern  
+  Yorktown Heights, NY · Summer 2027 · [simplify]  
+  https://careers.ibm.com/en_US/careers/JobDetail?jobId=132776
+- **IBM** — Quantum Error Correction Theory Intern  
+  Yorktown Heights, NY · Summer 2027 · [simplify]  
+  https://careers.ibm.com/en_US/careers/JobDetail?jobId=131910
+- **IBM** — Research Intern - AI and Quantum Algorithms for Optimization  
+  Yorktown Heights, NY · Winter 2027 · [simplify]  
+  https://careers.ibm.com/en_US/careers/JobDetail?jobId=132434
 - **Intuit** — Software Engineer Intern - Full Stack  
   Charlotte, NC / NYC / Mountain View, CA / Atlanta, GA / San Diego, CA · Summer 2027 · [simplify]  
   https://jobs.intuit.com/job/mountain-view/summer-2027-software-engineering-intern-full-stack/27595/99856180864
@@ -1701,11 +1773,68 @@
 - **Waymo** — Software Engineer Intern, Multiverse  
   Remote / United States / Canada · Summer · [vanshb03]  
   https://go.vansh.nyc/1qh
-- **Waymo** — 2027 Summer Intern, BS, SysEng Software Engineer  
-  Mountain View, California, United States; San Francisco, California, United States · Summer 2027 · [zshah101]  
-  https://careers.withwaymo.com/jobs?gh_jid=8174099
+- **Waymo** — Human Behavior Analytics Intern - Safety Research  
+  Mountain View, CA · Summer 2027 · [simplify]  
+  https://careers.withwaymo.com/jobs?gh_jid=8197899
+- **Waymo** — Intern - Multiple Teams  
+  Mountain View, CA · Summer 2027 · [simplify]  
+  https://careers.withwaymo.com/jobs?gh_jid=8227640
+- **Waymo** — Machine Learning Research Intern - Planning/Prediction  
+  Mountain View, CA · Summer 2027 · [simplify]  
+  https://careers.withwaymo.com/jobs?gh_jid=8237997
+- **Waymo** — Research Intern - Perception Foundation Models  
+  Mountain View, CA · Summer 2027 · [simplify]  
+  https://careers.withwaymo.com/jobs?gh_jid=8257801
+- **Waymo** — Summer Intern - Machine Learning - Planning/Prediction  
+  Mountain View, CA · Summer 2027 · [simplify]  
+  https://careers.withwaymo.com/jobs?gh_jid=8262154
+- **Waymo** — Machine Learning Intern - Planning/Prediction  
+  Mountain View, CA · Summer 2027 · [simplify]  
+  https://careers.withwaymo.com/jobs?gh_jid=8279620
+- **Waymo** — Semantics Intern  
+  Mountain View, CA · Summer 2027 · [simplify]  
+  https://careers.withwaymo.com/jobs?gh_jid=8244128
+- **Waymo** — 2027 Summer Intern - Multiple Teams  
+  Mountain View, CA · Summer 2027 · [simplify]  
+  https://careers.withwaymo.com/jobs?gh_jid=8301854
+- **Waymo** — Machine Learning Intern - Simulation & Closed-Loop Training  
+  Mountain View, CA · Summer 2027 · [simplify]  
+  https://careers.withwaymo.com/jobs?gh_jid=8283558
+- **Waymo** — 2027 Summer Intern - AI Foundations - Recipes  
+  Mountain View, CA · Summer 2027 · [simplify]  
+  https://careers.withwaymo.com/jobs?gh_jid=8306841
+- **Waymo** — Research Intern - Multimodal Foundation Models  
+  Mountain View, CA · Summer 2027 · [simplify]  
+  https://careers.withwaymo.com/jobs?gh_jid=8306867
+- **Waymo** — Research Scientist Intern  
+  Mountain View, CA · Summer 2027 · [simplify]  
+  https://careers.withwaymo.com/jobs?gh_jid=8337719
+- **Waymo** — Machine Learning Intern - Generative World Models & Controllable Simulation  
+  Mountain View, CA · Summer 2027 · [simplify]  
+  https://careers.withwaymo.com/jobs?gh_jid=8351210
+- **Waymo** — Summer Intern - Driver Understanding and Evaluation - Large Model Evaluation  
+  Mountain View, CA · Summer 2027 · [simplify]  
+  https://careers.withwaymo.com/jobs?gh_jid=8415223
+- **Waymo** — Machine Learning Intern  
+  Mountain View, CA · Summer 2027 · [simplify]  
+  https://careers.withwaymo.com/jobs?gh_jid=8508232
+- **Waymo** — 2027 Summer Intern, BS/MS, Machine Learning Engineer  
+  Mountain View, California · Summer 2027 · [zshah101]  
+  https://careers.withwaymo.com/jobs?gh_jid=8464008
+- **Waymo** — 2027 Summer Intern, BS/MS, Software Engineer  
+  San Francisco, California · Summer 2027 · [zshah101]  
+  https://careers.withwaymo.com/jobs?gh_jid=8193731
+- **Waymo** — 2027 Summer Intern, BS/MS, Software Engineer, Multiverse  
+  San Francisco, California, USA · Summer 2027 · [zshah101]  
+  https://careers.withwaymo.com/jobs?gh_jid=8350832
+- **Waymo** — Summer Intern - Multiple Teams  
+  SF · Summer 2027 · [simplify]  
+  https://careers.withwaymo.com/jobs?gh_jid=8304574
+- **Waymo** — Summer Intern - Multiple Teams  
+  SF / Mountain View, CA · Summer 2027 · [simplify]  
+  https://careers.withwaymo.com/jobs?gh_jid=8289816
 
-## Other relevant (2943)
+## Other relevant (3025)
 - 1Password — Developer Intern, Vault Team — Remote / United States / Canada · Winter  
   https://go.vansh.nyc/f0
 - 42dot — Foundation Models Intern — SF / Sunnyvale, CA · term n/a  
@@ -1782,7 +1911,7 @@
   https://job-boards.greenhouse.io/addepar1/jobs/8910324002
 - [UK] Adobe — Applied and Research Scientist/Engineer Intern — Cambridge, MA / Seattle, WA / College Park, MD / SF / San Jose, CA / NYC · term n/a  
   https://adobe.wd5.myworkdayjobs.com/external_experienced/job/San-Jose/XMLNAME-2027-Intern---Applied-and-Research-Scientist-Engineer_R172064
-- Adobe — 2027 Intern - Software Engineer — San Francisco, CA +4 · term n/a  
+- Adobe — 2027 Intern - Software Engineer — San Jose, CA +5 · term n/a  
   https://adobe.wd5.myworkdayjobs.com/en-US/external_experienced/job/San-Jose/XMLNAME-2027-Intern---Software-Engineer_R171666
 - Adobe — AI & Architecture Intern — San Francisco, CA · Summer  
   https://go.vansh.nyc/bu
@@ -1900,6 +2029,8 @@
   https://go.vansh.nyc/1wy
 - Alterra Labs — Research Fellow — NYC · term n/a  
   https://jobs.ashbyhq.com/alterra-labs/2e1bc073-1526-4ed5-813d-7c961240c18c/application?embed=true
+- [UK] ALTREN AI — AI Data Science Intern — London, UK · term n/a  
+  https://apply.workable.com/altrenai/j/1206BF981C/apply
 - Amazon — 2027 Software Dev Engineer Intern - Netherlands — Amsterdam, The Netherlands · term n/a  
   https://www.amazon.jobs/jobs/10568017/apply
 - Amazon — Software Development Engineer Intern - 2027 - Beijing — Beijing, China · term n/a  
@@ -2020,8 +2151,6 @@
   https://go.vansh.nyc/Qh
 - [UK] AMETEK — Software Engineer Intern — Leicester, UK · term n/a  
   https://jobs.ametek.com/job/Leicester-Student-Placement-Software-Engineer-LEC-LE49JD/1457508400/?ats=successfactors
-- AMETEK — Artificial Intelligence Co-op — Rochester, NY · term n/a  
-  https://jobs.ametek.com/job/Rochester-Artificial-Intelligence-(AI)-Co-Op-NY-14605/1460518300/?ats=successfactors
 - Amgen — Graduate Intern — Remote in USA · Summer 2027  
   https://amgen.wd1.myworkdayjobs.com/careers/job/United-States---Remote/Grad-Intern---R-D-TSRS-Data-Sciences-Operations---Analytic--Summer-2027-_R-260585
 - Amgen — Grad Intern – Data Engineer – Amgen’s Technology & Medical Organizations (Summer 2027) — United States - Remote · Summer 2027  
@@ -2250,8 +2379,6 @@
   https://asml.wd3.myworkdayjobs.com/asmlext1/job/San-Jose-CA-USA/Internship-Algoritm-Apps-Engineer_J-00361586
 - ASML — Internship-Firmware Engineer — San Jose, CA · term n/a  
   https://asml.wd3.myworkdayjobs.com/en-US/asmlext1/job/San-Jose-CA-USA/Internship-Firmware-Engineer_J-00357390
-- ASML — Internship - EUV Data Science and Analytics — Austin, TX, USA · Not stated  
-  https://asml.wd3.myworkdayjobs.com/asmlext1/job/Austin-TX-USA/Internship---EUV-Data-Science-and-Analytics_J-00357717
 - ASML — EUV Data Science and Analytics Intern — Jersey City, NJ · Summer  
   https://go.vansh.nyc/1yZ
 - ASML — Diagnostics and Data Intelligence Intern - Diagnostics and Data Intelligence — Austin, TX · Summer 2027  
@@ -2290,10 +2417,10 @@
   https://job-boards.greenhouse.io/astranis/jobs/4704569006
 - Astranis Space Technologies — Embedded Software Developer - Network/Payload Intern - Winter 2027 — San Francisco, CA · term n/a  
   https://job-boards.greenhouse.io/astranis/jobs/4704571006
-- Astranis Space Technologies — Flight Software Intern - Summer 2027 — San Francisco, CA · term n/a  
-  https://job-boards.greenhouse.io/astranis/jobs/4704598006
 - Astranis Space Technologies — Flight Software Intern - Winter 2027 — San Francisco, CA · term n/a  
   https://job-boards.greenhouse.io/astranis/jobs/4704595006
+- Astranis Space Technologies — Flight Software Intern - Summer 2027 — San Francisco, CA · term n/a  
+  https://job-boards.greenhouse.io/astranis/jobs/4704598006
 - Astreya — AI Infrastructure DC Design Intern — Remote (US) · Summer  
   https://go.vansh.nyc/90
 - Astro Mechanica — Software Engineering Intern — San Francisco, CA · term n/a  
@@ -2360,18 +2487,34 @@
   https://jobs.babcockinternational.com/Babcock/job/Devonport,-Plymouth-Data-Analytics-Apprenticeship-PL2-2BG/1457295433/?ats=successfactors
 - [UK] Babcock International Group — AI and Data Science Graduate Apprenticeship - Data Analytics — Rosyth, Dunfermline, UK · Fall 2027  
   https://jobs.babcockinternational.com/Babcock/job/Rosyth,-Dunfermline,-Kirkcaldy-AI-and-Data-Science-Graduate-Apprenticeship-Data-Analytics-KY11-2YD/1443026933/?ats=successfactors
+- [UK] BAE Systems — Technical Intern 3 — Manchester, NH / Nashua, NH / Hudson, NH / Merrimack, NH · Summer 2027  
+  https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25771&siteid=5403&PageType=JobDetails&jobid=301154
+- [UK] BAE Systems — Technical Intern 4 — Manchester, NH / Nashua, NH / Hudson, NH / Merrimack, NH · Summer 2027  
+  https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25771&siteid=5403&PageType=JobDetails&jobid=302043
+- [UK] BAE Systems — Software Intern 2 — Manchester, NH / Nashua, NH / Hudson, NH / Merrimack, NH · Summer 2027  
+  https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25771&siteid=5403&PageType=JobDetails&jobid=302042
 - [UK] Baker Hughes — Modelling and Data Analytics Intern — Farnborough, UK · Summer 2027  
   https://bakerhughes.wd5.myworkdayjobs.com/BakerHughes/job/GB-HA-FARNBOROUGH-107-RANGE-ROAD/Intern---Modelling-and-Data-Analytics---2027_R173444
+- Bank of Montreal — Software Developer - Summer 2027 - Co-op/Internship - 12 Months — Toronto, Canada · term n/a  
+  https://bmo.wd3.myworkdayjobs.com/en-US/external/job/Toronto-ON-CAN/Software-Developer--Summer-2027--Co-op-Internship----12-Months_R260031602-1
+- Bank of Montreal — Software Developer - Summer 2027 - Co-op/Internship - 4 Months — Toronto, Canada · term n/a  
+  https://bmo.wd3.myworkdayjobs.com/en-US/external/job/Toronto-ON-CAN/Software-Developer--Summer-2027--Co-op-Internship----4-Months_R260031568-1
+- Bank of Montreal — Software Developer - Summer 2027 - Co-op/Internship - 8 Months — Toronto, Canada · term n/a  
+  https://bmo.wd3.myworkdayjobs.com/en-US/external/job/Toronto-ON-CAN/Software-Developer--Summer-2027--Co-op-Internship----8-Months_R260031597-1
+- Bank of Montreal — Junior Software Developer - Summer 2027 - Co-op/Internship - 4 Months — Toronto, Canada · term n/a  
+  https://bmo.wd3.myworkdayjobs.com/en-US/external/job/Toronto-ON-CAN/Junior-Software-Developer--Summer-2027--Co-op-Internship----4-Months_R260031562-1
+- Bank of Montreal — Cloud Business & Strategy Analytics Analyst - Summer 2027 - Co-op/Internship - 4 Months — Toronto, Canada · term n/a  
+  https://bmo.wd3.myworkdayjobs.com/en-US/external/job/Toronto-ON-CAN/Cloud-Business---Strategy-Analytics-Analyst--Summer-2027--Co-op-Internship----4-Months_R260031621-1
 - Bank of Montreal — Junior Software Developer Co-op Intern — Toronto, ON, Canada · Summer 2027  
   https://bmo.wd3.myworkdayjobs.com/Campus/job/Toronto-ON-CAN/Junior-Software-Developer--Summer-2027--Co-op-Internship----4-Months_R260031562-2
-- Bank of Montreal — Software Developer Co-op Intern — Toronto, ON, Canada · Summer 2027  
-  https://bmo.wd3.myworkdayjobs.com/Campus/job/Toronto-ON-CAN/Software-Developer--Summer-2027--Co-op-Internship----12-Months_R260031602-2
 - [PM] Bank of Montreal — Product Associate Co-op Intern — Toronto, ON, Canada · Summer 2027  
   https://bmo.wd3.myworkdayjobs.com/Campus/job/Toronto-ON-CAN/Product-Associate--Summer-2027--Co-op-Internship----4-Months_R260031145
 - Bank of Montreal — Data Analyst Co-op Intern — Toronto, ON, Canada · Summer 2027  
   https://bmo.wd3.myworkdayjobs.com/Campus/job/Toronto-ON-CAN/Data-Analyst-Intern--Summer-2027--Co-op-Internship----4-months_R260032707-2
 - Bank of Montreal — Agile Center of Excellence Co-op Intern — Toronto, ON, Canada · Summer 2027  
   https://bmo.wd3.myworkdayjobs.com/Campus/job/Toronto-ON-CAN/Agile-Center-of-Excellence--Summer-2027--Co-op-Internship----4-Months_R260031148-1
+- Bank of Montreal — Software Developer Co-op Intern — Toronto, ON, Canada · Summer 2027  
+  https://bmo.wd3.myworkdayjobs.com/Campus/job/Toronto-ON-CAN/Software-Developer--Summer-2027--Co-op-Internship----12-Months_R260031602-2
 - Bank of Montreal — Business Analyst Co-op Intern - Summer 2027, 4 Months — Toronto, ON, Canada · Summer 2027  
   https://bmo.wd3.myworkdayjobs.com/Campus/job/Toronto-ON-CAN/Business-Analyst--Summer-2027--Co-op-Internship----4-Months_R260031168-1
 - Bank of Montreal — Cloud Business & Strategy Analytics Analyst Co-op Intern — Toronto, ON, Canada · Summer 2027  
@@ -2382,6 +2525,8 @@
   https://bmo.wd3.myworkdayjobs.com/Campus/job/Toronto-ON-CAN/Junior-Mainframe-Developer--Summer-2027--Co-op-Internship----4-Months_R260031620-2
 - Bank of Montreal — Data Scientist Intern Co-op — Toronto, ON, Canada · Summer 2027  
   https://bmo.wd3.myworkdayjobs.com/Campus/job/Toronto-ON-CAN/Data-Scientist-Intern--Summer-2027--Co-op-Internship----4-months_R260032703-2
+- [PM] Bank of Montreal — Valuation Product Controls Analyst Co-op Intern - Summer 2027, 8 Months — Toronto, ON, Canada · Summer 2027  
+  https://bmo.wd3.myworkdayjobs.com/External/job/Toronto-ON-CAN/Valuation-Product-Controls-Analyst--Summer-2027--Co-op-Internship----8-Months_R260032874-2
 - Bank of Montreal — Global Markets Technical Summer Analyst Intern — NYC · Summer 2028  
   https://bmo.wd3.myworkdayjobs.com/Campus/job/New-York-NY-USA/Global-Markets-Technical-Summer-Analyst-2028-Internship---New-York_R260032926
 - Bank of Montreal — AI Developer Co-op — Toronto, Canada · Winter  
@@ -2460,7 +2605,7 @@
   https://go.vansh.nyc/1W6
 - Bayesian Health — Data Science Intern — Remote in USA · Summer 2027  
   https://jobs.ashbyhq.com/bayesianhealth/4fc0701b-2fd3-4ee0-b39a-04c15e93b269/application?embed=true
-- BDO — Co-op or Intern - Technical Consulting - Data Engineering - DevOps Engineering - Full Stack Development - May 2027 — Toronto, Canada +3 · term n/a  
+- BDO — Co-op or Intern - Technical Consulting - Data Engineering - DevOps Engineering - Full Stack Development - May 2027 — Toronto, Canada +4 · term n/a  
   https://bdo.wd3.myworkdayjobs.com/en-US/bdo/job/Toronto---Bay-St/Co-op-or-Intern--Technical-Consulting--Data-Engineering--DevOps-Engineering--Full-Stack-Development----May-2027_JR7558
 - BDO Canada — Technical Consulting Co-op Intern - Multiple Teams — Toronto, ON, Canada / Calgary, AB, Canada / Oakville, ON, Canada / Ottawa, ON, Canada / Vancouver, BC, Canada / Halifax Regional Municipality, NS, Canada · Summer 2027  
   https://bdo.wd3.myworkdayjobs.com/BDO/job/Toronto---Bay-St/Co-op-or-Intern--Technical-Consulting--Data-Engineering--DevOps-Engineering--Full-Stack-Development----May-2027_JR7558
@@ -2482,6 +2627,10 @@
   https://jobs.ashbyhq.com/bedrock-robotics/8c7bad61-50e3-4702-be36-72e9b72a9760/application?embed=true
 - [PM] Bedrock Robotics — Product Intern — SF · Summer 2027  
   https://jobs.ashbyhq.com/bedrock-robotics/e199e72a-0361-40dc-8fd3-e02e534af85a/application?embed=true
+- Beech-Nut Nutrition Company — Category and Business Analytics Intern - Sales — New Jersey / Amsterdam, NY · Summer 2027  
+  https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=06472eab-d22b-49e9-a347-2042e7031d01&jobId=9201194343403_1&requisitionId=9201194343403_1
+- Beech-Nut Nutrition Company — Engineering Co-op — Amsterdam, NY · Summer 2027, Fall 2027  
+  https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=06472eab-d22b-49e9-a347-2042e7031d01&jobId=9201209978359_8&requisitionId=9201209978359_8
 - Beli — Data Science Intern — NYC · Summer 2027  
   https://jobs.ashbyhq.com/beli/25876312-d48f-4464-bf22-3080b0ed9187/application?embed=true
 - Beli — Software Engineer Intern — NYC · Summer 2027  
@@ -2492,6 +2641,8 @@
   https://jobs.ashbyhq.com/benchling/96370d1b-d35e-446b-8e26-dce088860099/application?embed=true
 - Bertelsmann — Data Science Intern — New York, New York (NY), United States · Not stated  
   https://jobs.smartrecruiters.com/Bertelsmann-Jobs/744000157546634
+- [PM] BetaNXT — Product Management Intern — NYC · Summer 2027  
+  https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=21b5e71b-5e64-4d33-b8de-26ea145e664a&jobId=9200856169709_105&requisitionId=9200856169709_105
 - BEUMER Group — AI Development Intern — Toronto, Canada · Winter  
   https://go.vansh.nyc/27o
 - Biogen — Co-op, Data Science — Remote, USA · Fall 2026  
@@ -2508,6 +2659,10 @@
   https://jobs.jobvite.com/biomarin/job/oPHcBfw3?nl=1&nl=1&fr=false
 - Birdseye Security Solutions — Software Developer Intern — Mississauga, ON, Canada · term n/a  
   https://birdseyeaccount.bamboohr.com/careers/286/
+- Bitdeer — Research Engineer Model Efficiency Intern — Austin, TX / Singapore · term n/a  
+  https://bitdeer.breezy.hr/p/c45e44fa50c6/apply
+- Bitdeer — Research Engineer Intern, Model Efficiency — Austin, TX · Summer  
+  https://go.vansh.nyc/2cd
 - Blackhawk Network — Technology Intern — Remote / Canada · Summer  
   https://go.vansh.nyc/1m8
 - BlackRock — Summer Internship Program, AMERS (all tracks) — New York, NY (multiple US) · term n/a  
@@ -2556,10 +2711,10 @@
   https://blueorigin.wd5.myworkdayjobs.com/en-US/blueorigin/job/Greater-Seattle-Area/Summer-2027-Avionics-Software-Internship---Graduate_R71423
 - Blue Origin — Summer 2027 Software Developer Internship - Undergraduate — Seattle, WA +2 · term n/a  
   https://blueorigin.wd5.myworkdayjobs.com/en-US/blueorigin/job/Greater-Seattle-Area/Summer-2027-Software-Developer-Internship---Undergraduate_R71425
-- Blue Origin — Summer 2027 Software Developer Internship - Graduate — Seattle, WA +3 · term n/a  
-  https://blueorigin.wd5.myworkdayjobs.com/en-US/blueorigin/job/Greater-Seattle-Area/Summer-2027-Software-Developer-Internship---Graduate_R71434
 - Blue Origin — Summer 2027 Avionics Software Internship - Undergraduate — Seattle, WA +3 · term n/a  
   https://blueorigin.wd5.myworkdayjobs.com/en-US/blueorigin/job/Greater-Seattle-Area/Summer-2027-Avionics-Software-Internship---Undergraduate_R71424
+- Blue Origin — Summer 2027 Software Developer Internship - Graduate — Seattle, WA +3 · term n/a  
+  https://blueorigin.wd5.myworkdayjobs.com/en-US/blueorigin/job/Greater-Seattle-Area/Summer-2027-Software-Developer-Internship---Graduate_R71434
 - [PM] Blueprint AI (Mental Health) — Product Engineering Intern — Remote in USA · term n/a  
   https://apply.workable.com/blueprint-health/j/6C902886A5/apply
 - [PM] Blueprint AI (Mental Health) — Product Engineering Intern — Remote / United States · Summer  
@@ -2734,10 +2889,14 @@
   https://go.vansh.nyc/1cd
 - CAI — GIS Software Developer Intern — Vancouver, Canada · Summer  
   https://go.vansh.nyc/1ce
-- Calamos Investments — Information Technology Research Development Intern — Naperville, IL / Chicago, IL · term n/a  
-  https://recruiting2.ultipro.com/cal1001cala/JobBoard/46b96419-fba6-4dd0-a5fa-715bdfcf845b/OpportunityDetail?opportunityId=8ba1e4ff-1ee1-46ab-b93f-9a4e4b6eb487
+- Calamos Investments — Data Science Intern — Naperville, IL / Chicago, IL · term n/a  
+  https://recruiting2.ultipro.com/cal1001cala/JobBoard/46b96419-fba6-4dd0-a5fa-715bdfcf845b/OpportunityDetail?opportunityId=eb5cd89f-4e14-4b46-ab4d-f68f12bf61af
 - Calico Labs — Machine Learning for Molecule Design Intern — South SF · Summer 2027  
   https://www.calicolabs.com/careers/?gh_jid=8967962002
+- Calico Labs — Machine Learning for Medical Imaging and Genetics in Human Cohorts Intern — South SF · Summer 2027  
+  https://www.calicolabs.com/careers/?gh_jid=8967959002
+- Calico Labs — Machine Learning and Genomics Intern — South SF · Summer 2027  
+  https://www.calicolabs.com/careers/?gh_jid=8967953002
 - [UK] Cambridge Consultants — Software Engineering Internship - Healthcare - 2027 start — United Kingdom · term n/a  
   https://job-boards.eu.greenhouse.io/cambridgeconsultantslimited/jobs/4971704101
 - [UK] Cambridge Consultants — Software Test Engineering Internship - 2027 start — United Kingdom · term n/a  
@@ -2766,22 +2925,24 @@
   https://jobs.jobvite.com/capcomusa/job/o6MaBfwn?nl=1&nl=1&fr=false
 - [UK] Capgemini — Digital and Technology Solutions Degree Apprentice - Engineering — Telford, UK · Fall 2027  
   https://careers.capgemini.com/job/Telford-Engineering-Digital-and-Technology-Solutions-Degree-Apprenticeship-2027/1447967833/?ats=successfactors
+- Capital de Recherche Tower — Machine Learning Intern — Montreal, QC, Canada · term n/a  
+  https://www.tower-research.ca/postes-vacants/?gh_jid=8286965
 - Capital de Recherche Tower — Software Developer Intern — Montreal, Canada · Summer  
   https://go.vansh.nyc/1t0
 - Capital de Recherche Tower — Machine Learning Intern — Montreal, Canada · Summer  
   https://go.vansh.nyc/1te
-- Capital de Recherche Tower — Machine Learning Intern — Montreal, QC, Canada · Summer 2027  
-  https://www.tower-research.ca/postes-vacants/?gh_jid=8286965
-- Capital One — Intern - Backend Software Engineer - Team BackToTheCRedit - Summer 2027 — Toronto, Canada · term n/a  
-  https://capitalone.wd12.myworkdayjobs.com/en-US/capital_one/job/Toronto-ON/Intern--Backend-Software-Engineer---Team-BackToTheCRedit---Summer-2027_R1007271
-- Capital One — Intern - Full Stack Software Engineer - Team Pickle - Summer 2027 — Toronto, Canada · term n/a  
-  https://capitalone.wd12.myworkdayjobs.com/en-US/capital_one/job/Toronto-ON/Intern--Full-Stack-Software-Engineer---Team-Pickle---Summer-2027_R1007269
-- Capital One — Intern - Backend Software Engineer - Team Customer Acquisitions App Experience - Summer 2027 — Toronto, Canada · term n/a  
-  https://capitalone.wd12.myworkdayjobs.com/en-US/capital_one/job/Toronto-ON/Intern--Backend-Software-Engineer---Team-Customer-Acquisitions-App-Experience---Summer-2027_R1007201
+- Capital de Recherche Tower — Software Developer Intern — Montreal, QC, Canada · Summer 2027  
+  https://www.tower-research.ca/postes-vacants/?gh_jid=8212194
+- Capital One — Intern - Full Stack Software Engineer - Team Tachyon One - Summer 2027 — Toronto, Canada · term n/a  
+  https://capitalone.wd12.myworkdayjobs.com/en-US/capital_one/job/Toronto-ON/Intern--Full-Stack-Software-Engineer---Team-Tachyon-One---Summer-2027_R1007273
 - Capital One — Intern - Full Stack Software Engineer - Team Integrated Storefront - Summer 2027 — Toronto, Canada · term n/a  
   https://capitalone.wd12.myworkdayjobs.com/en-US/capital_one/job/Toronto-ON/Intern--Full-Stack-Software-Engineer---Team-Integrated-Storefront---Summer-2027_R1007266
-- Capital One — Intern - Full Stack Software Engineer - Team Sprout - Summer 2027 — Toronto, Canada · term n/a  
-  https://capitalone.wd12.myworkdayjobs.com/en-US/capital_one/job/Toronto-ON/Intern--Full-Stack-Software-Engineer---Team-Sprout---Summer-2027_R1007268
+- Capital One — Intern - Backend Software Engineer - Team BackToTheCRedit - Summer 2027 — Toronto, Canada · term n/a  
+  https://capitalone.wd12.myworkdayjobs.com/en-US/capital_one/job/Toronto-ON/Intern--Backend-Software-Engineer---Team-BackToTheCRedit---Summer-2027_R1007271
+- Capital One — Intern - Backend Software Engineer - Team Customer Acquisitions App Experience - Summer 2027 — Toronto, Canada · term n/a  
+  https://capitalone.wd12.myworkdayjobs.com/en-US/capital_one/job/Toronto-ON/Intern--Backend-Software-Engineer---Team-Customer-Acquisitions-App-Experience---Summer-2027_R1007201
+- Capital One — Intern - Full Stack Software Engineer - Team Pickle - Summer 2027 — Toronto, Canada · term n/a  
+  https://capitalone.wd12.myworkdayjobs.com/en-US/capital_one/job/Toronto-ON/Intern--Full-Stack-Software-Engineer---Team-Pickle---Summer-2027_R1007269
 - Capital One — Backend Software Engineer Intern, Customer Acquisitions App Experience — Toronto, Canada · Summer  
   https://go.vansh.nyc/201
 - Capital One — Full Stack Software Engineer Intern, Integrated Storefront — Toronto, Canada · Summer  
@@ -2826,8 +2987,6 @@
   https://go.vansh.nyc/1wz
 - CareSource — IT Encounter Modernization and Automation Intern — Remote / United States · Summer  
   https://go.vansh.nyc/2bs
-- CareSource — AI Healthcare Operations Intern — Remote in USA · Summer 2027  
-  https://caresource.wd1.myworkdayjobs.com/caresource/job/Remote/XMLNAME-2027-Summer-Internship-Program---AI-Healthcare-Operations_R14126
 - CareSource — 2027 Summer Internship - IT Encounter modernization and Automation — Remote in USA · Summer 2027  
   https://caresource.wd1.myworkdayjobs.com/caresource/job/Remote/XMLNAME-2027-Summer-Internship-Program---IT-Encounter-modernization-and-Automation_R14786
 - CarGurus — Data Platform Engineer Intern — New York, NY · Summer  
@@ -2852,8 +3011,12 @@
   https://cboe.wd1.myworkdayjobs.com/en-US/external_career_cboe/job/Chicago-IL/Software-Engineer-Intern_R-4654
 - Cboe Global Markets — Linux Engineer Intern — Chicago, IL / Kansas City, MO / New York, NY · Summer  
   https://go.vansh.nyc/W4
+- Cboe Global Markets — Data Analyst Co-op, Equities Execution Consulting — Toronto, Canada · Winter  
+  https://go.vansh.nyc/2cm
 - CCLIM - Quantitative Equity — Quantitative Equity Analyst Intern — Vancouver, BC, Canada · term n/a  
   https://cclim.cclgroup.com/q/current-openings/posting/?gh_jid=4383968009
+- CCLIM - Quantitative Equity — Quantitative Equity Developer Intern — Vancouver, BC, Canada · term n/a  
+  https://cclim.cclgroup.com/q/current-openings/posting/?gh_jid=4383943009
 - CDPHP — College Intern - AI Engineering — Rochester, NY / De Witt, NY / Utica, NY / Albany, NY / Binghamton, NY / Buffalo, NY · Spring 2027  
   https://lthc.wd1.myworkdayjobs.com/CDPHPCareers/job/Rochester/College-Intern---Spring-2027---AI-Engineering--Multiple-Openings-Available-_JR104463
 - CDPQ — Quantitative Finance Intern — Montreal, QC, Canada · Fall 2027  
@@ -2888,10 +3051,6 @@
   https://centrica.wd3.myworkdayjobs.com/Centrica/job/Reading/Commercial-Analyst-Summer-Intern_R0093720
 - [UK] Cerence — Student Worker Intern — Remote in UK · term n/a  
   https://cerence.wd5.myworkdayjobs.com/Cerence/job/Remote---Great-Britain/Student-Worker_R0006047
-- [UK] Certa — Frontend Engineer Intern — London, UK / Remote in India / SF / Jaipur, Rajasthan, India · term n/a  
-  https://jobs.ashbyhq.com/certa/9f7caf0b-46ff-49ab-ae78-62deadec106e/application?embed=true
-- Certa — Frontend Engineer Intern — San Francisco, CA · Summer  
-  https://go.vansh.nyc/Xa
 - [UK] Certara — Junior Software Engineer- Student Intern — Sheffield, United Kingdom · term n/a  
   https://emeacareers-certara.icims.com/jobs/2608/job
 - Charles River Associates (CRA) — (2028 Bachelor's/Master's graduates) Cyber and Forensic Technology Consulting Analyst/Associate Intern (Summer 2027) — Boston, MA, United States; Chicago, IL, United States; Dallas, Texas, United States; Washington, DC, United States · Summer 2027  
@@ -3003,11 +3162,11 @@
 - CLEAR — Engineering Intern — NYC · Summer 2027  
   https://job-boards.greenhouse.io/clear/jobs/8501848
 - Clearwater Analytics — Software Development Intern — Chicago, IL · term n/a  
-  https://clearwateranalytics.wd1.myworkdayjobs.com/en-US/clearwater_analytics_careers/job/Office---Chicago/Software-Development-Intern_R12186
+  https://clearwateranalytics.wd1.myworkdayjobs.com/en-US/clearwater_analytics_careers/job/Office---Chicago/Software-Development-Intern_R12187
 - [UK] Clearwater Analytics — Software Development Intern — London, United Kingdom · term n/a  
   https://clearwateranalytics.wd1.myworkdayjobs.com/en-US/clearwater_analytics_careers/job/Office---London/Software-Development-Intern_R12097
 - Clearwater Analytics — Quant Developer Intern — New York City, NY · term n/a  
-  https://clearwateranalytics.wd1.myworkdayjobs.com/en-US/clearwater_analytics_careers/job/Office---New-York/Quant-Developer-Intern_R12185
+  https://clearwateranalytics.wd1.myworkdayjobs.com/en-US/clearwater_analytics_careers/job/Office---New-York/Quant-Developer-Intern_R12182
 - Clio — Software Developer Co-op — Toronto, ON, Canada / Calgary, AB, Canada / Vancouver, BC, Canada · Fall 2026, Winter 2026, Spring 2027  
   https://clio.wd3.myworkdayjobs.com/en-US/ClioCareerSite/job/Toronto/Software-Developer--Co-op_REQ-1577
 - Clio — Software Developer Co-op — Toronto, Canada / Vancouver, Canada / Calgary, Canada · Winter  
@@ -3024,6 +3183,8 @@
   https://cmegroup.wd1.myworkdayjobs.com/en-US/cme_careers/job/Chicago---20-S-Wacker/Applied-AI-Research-Internship---Year-Round_35121
 - CNA Insurance — Software Engineering Intern, Technology — Chicago, IL · Summer  
   https://go.vansh.nyc/1c9
+- Co-operators — Systems Developer Intern - Digital Technology — Guelph, ON, Canada · term n/a  
+  https://recruiting.ultipro.com/COO5000COOP/JobBoard/89716f3e-90b1-4ae2-addd-f7e3010fabcd/OpportunityDetail?opportunityId=6e3c5421-f00c-4f8e-b09f-46426928bfeb
 - Co-operators — Full-Stack Developer Co-op — Kitchener, ON, Canada · term n/a  
   https://recruiting.ultipro.com/COO5000COOP/JobBoard/89716f3e-90b1-4ae2-addd-f7e3010fabcd/OpportunityDetail?opportunityId=51db86b9-3b5d-429b-be8e-5c87dc1af94e
 - CoBot — SWE Intern, Platform — Santa Clara, CA · Summer  
@@ -3032,6 +3193,10 @@
   https://go.vansh.nyc/228
 - CoBot — AI Research Engineer Intern — Santa Clara, CA · Summer  
   https://go.vansh.nyc/229
+- Codal — Full Stack Software Engineer Intern — Chicago, IL · Summer  
+  https://go.vansh.nyc/2c4
+- Codal — Full Stack Software Engineer Intern - Summer 2027 Internship — Chicago, IL · Summer 2027  
+  http://codal.jobs?gh_jid=5520773008
 - Code Metal — Research Intern - Formal Methods — Boston, MA / SF · term n/a  
   https://jobs.ashbyhq.com/code-metal/11142e81-d4ef-47cd-a1e7-70e650c68fad/application?embed=true
 - CodeRabbit — Software Engineer - Intern — San Francisco, CA · term n/a  
@@ -3052,7 +3217,9 @@
   https://www.coinbase.com/careers/positions/8415869?gh_jid=8415869
 - Coinbase — Machine Learning Engineer Intern — Hybrid - San Francisco, CA · Summer 2027  
   https://www.coinbase.com/careers/positions/8175441?gh_jid=8175441
-- Coinbase — Machine Learning Engineer Intern — SF / Bellevue, WA / Mountain View, CA / Vancouver, BC, Canada · Summer 2027  
+- Coinbase — Forward Deployed Engineer Intern - HR Technology — NYC · Summer 2027  
+  https://boards.greenhouse.io/embed/job_app?token=8175510
+- Coinbase — Machine Learning Engineer Intern — SF · Summer 2027  
   https://boards.greenhouse.io/embed/job_app?token=8175441
 - [UK] Colgate-Palmolive — Key Account Intern — Woking, UK · term n/a  
   https://jobs.colgate.com/job/Surrey-Key-Account-Intern-(fmd)-ENG/1455945700/?ats=successfactors
@@ -3100,6 +3267,8 @@
   https://go.vansh.nyc/1n1
 - Corcept Therapeutics — Data Science & Engineering Intern (Market Planning & Operations) — Redwood City, California, United States · Not stated  
   https://www.corcept.com/careers/current-opportunities/?gh_jid=6290310004
+- Corcept Therapeutics — Oncology Data Strategy, Digital & Infrastructure Intern — Redwood City, California, United States · Not stated  
+  https://www.corcept.com/careers/current-opportunities/?gh_jid=6290315004
 - Corcept Therapeutics — Biostatistics Intern — Redwood City, CA · Summer  
   https://go.vansh.nyc/22v
 - [UK] Cornerstone — AI and Automation Intern — United Kingdom · term n/a  
@@ -3260,6 +3429,8 @@
   https://go.vansh.nyc/25u
 - [UK] DEPT — AI Engineer Trainee - AI Engineer Traineeship — Netherlands / United Kingdom · Winter 2027  
   https://job-boards.greenhouse.io/dept/jobs/8414501
+- Design Ready Controls — Software Developer Intern — Brooklyn Park, MN · term n/a  
+  https://recruitingbypaycor.com/career/JobIntroduction.action?clientId=8a7883c67036b68d0170796f73392245&id=8a78859fa2397f4601a2898623013715
 - DFX5 — AI Engineer Intern — Toronto, ON, Canada · term n/a  
   https://dfx5hq.bamboohr.com/careers/67/
 - DFX5 — AWS Developer Intern — Toronto, ON, Canada · term n/a  
@@ -3474,10 +3645,10 @@
   https://job-boards.greenhouse.io/enfos/jobs/4469165009
 - ENGIE — Application Integration Intern — Remote / United States / Silver Spring, MD · Winter  
   https://go.vansh.nyc/2bc
-- Engramme — Full-Stack Software Engineer - Co-op / extended internship — San Francisco, CA · term n/a  
-  https://jobs.ashbyhq.com/engramme/06517730-61e8-4e73-bd95-2816b391a9d2
 - Engramme — Back-End Software Engineer - Co-op / extended internship — San Francisco, CA · term n/a  
   https://jobs.ashbyhq.com/engramme/9233d3f9-83d2-4967-ad97-176c11e16696
+- Engramme — Full-Stack Software Engineer - Co-op / extended internship — San Francisco, CA · term n/a  
+  https://jobs.ashbyhq.com/engramme/06517730-61e8-4e73-bd95-2816b391a9d2
 - Engramme — Full-Stack Software Engineer Co-op Intern — SF · term n/a  
   https://jobs.ashbyhq.com/engramme/06517730-61e8-4e73-bd95-2816b391a9d2/application?embed=true
 - Engramme — Back-End Software Engineer Co-op Intern — SF · term n/a  
@@ -3552,8 +3723,8 @@
   https://eyglobal.yello.co/jobs/KBPFL_z8cg9IBGsgb2xYYA?job_board_id=c1riT--B2O-KySgYWsZO1Q
 - [UK] Esri — Software Engineer Intern — Cardiff, UK · term n/a  
   https://job-boards.greenhouse.io/studentprogram/jobs/5246038007
-- Etched — Chip Simulation Software Intern — San Jose, CA · term n/a  
-  https://jobs.ashbyhq.com/Etched/27e5bd6b-9357-45f0-9e79-cfa2bf4eeba8
+- Etched — Chip Simulation Software Intern — San Jose, CA · Fall 2026, Spring 2027, Summer 2027  
+  https://jobs.ashbyhq.com/Etched/27e5bd6b-9357-45f0-9e79-cfa2bf4eeba8/application?embed=true
 - Etched — IA Research Engineer Intern - Kernels — San Jose, CA · Fall 2027  
   https://jobs.ashbyhq.com/etched/05d67dff-a7a4-4ece-a809-3200d95e7440/application?embed=true
 - Eulerity — Finance Data Analyst Intern - Finance — NYC · term n/a  
@@ -3584,6 +3755,8 @@
   https://fa-ewjt-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/22509
 - Exowatt — Physical Systems & AI Intern - Austin — Austin, TX / Miami, FL · Spring 2027  
   https://jobs.lever.co/exowatt/dd76f84c-43c2-457b-b0ed-71ca14481d3e/apply
+- Expedia Group — Software Development Engineering Intern - 2027 - Austin - San Jose - Seattle — Seattle, WA +2 · term n/a  
+  https://expedia.wd108.myworkdayjobs.com/en-US/private/job/Washington---Seattle-Campus/Software-Development-Engineering-Intern---2027---Austin--San-Jose--Seattle_R-110311
 - Expedia Group — Software Developer 1 Intern — Northbrook, IL / Chicago, IL · Summer  
   https://go.vansh.nyc/do
 - [UK] Expedia Group — Applied Science Intern — London, UK · Summer 2027  
@@ -3884,6 +4057,10 @@
   https://job-boards.eu.greenhouse.io/glencoreuk/jobs/5058411101
 - Global Relay — Java Developer Co-op — Vancouver, Canada · Winter  
   https://go.vansh.nyc/1ej
+- GlobalFoundries — AI Software Intern - Summer 2027 — Santa Clara, CA +1 · term n/a  
+  https://globalfoundries.wd1.myworkdayjobs.com/en-US/external/job/USA---California---Santa-Clara/AI-Software-Intern--Summer-2027-_JR-2604029
+- GlobalFoundries — Design Engineer Intern, CPU IP Engineering — Santa Clara, CA · Summer  
+  https://go.vansh.nyc/2cv
 - GlobalFoundries — Tapeout Engineering Business Products & Engineer Intern — Austin, TX · Summer 2027  
   https://globalfoundries.wd1.myworkdayjobs.com/External/job/USA---Texas---Austin/Tapeout-Engineering-Business-Products---Engineering-Intern--Summer-2027-_JR-2604926
 - GlobalFoundries — AI-Enabled Device Modeling Intern — Malta, NY · Summer 2027  
@@ -3944,10 +4121,10 @@
   https://go.vansh.nyc/1cv
 - Gordon Food Service — Data Science Engineer Intern — Reston, VA / Remote / United States · Summer  
   https://go.vansh.nyc/1cu
-- [UK] GPC — Web Developer Intern — Birmingham, AL · term n/a  
-  https://genpt.wd1.myworkdayjobs.com/en-US/careers/job/Birmingham-AL-USA/Web-Developer-Intern_R26_0000029238
 - [UK] GPC — Software Engineer - QA Analyst Intern — Birmingham, AL · term n/a  
   https://genpt.wd1.myworkdayjobs.com/en-US/careers/job/Birmingham-AL-USA/Software-Engineer---QA-Analyst-Intern_R26_0000029235
+- [UK] GPC — Web Developer Intern — Birmingham, AL · term n/a  
+  https://genpt.wd1.myworkdayjobs.com/en-US/careers/job/Birmingham-AL-USA/Web-Developer-Intern_R26_0000029238
 - [UK] GPC — Cloud Developer Intern — Birmingham, AL · term n/a  
   https://genpt.wd1.myworkdayjobs.com/en-US/careers/job/Birmingham-AL-USA/Cloud-Developer-Intern_R26_0000029133
 - [UK] GPC — Software Developer Intern — Birmingham, AL · term n/a  
@@ -4100,6 +4277,12 @@
   https://hpe.wd5.myworkdayjobs.com/jobsathpe/job/Winnersh-Berkshire-United-Kingdom/Enterprise-Architect-Intern_1216773
 - HeyGen — Software Engineer Intern — Toronto, ON, Canada / SF / LA / Singapore · Winter  
   https://go.vansh.nyc/bb
+- Hidden Level — Embedded Software Engineering Intern - Summer 2027 — Syracuse, NY · term n/a  
+  https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=cbabd1ae-568b-4f70-933b-3f462f76c1b5&jobId=618480
+- Hidden Level — Full Stack Software Engineering Intern - Summer 2027 — Syracuse, NY · term n/a  
+  https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=cbabd1ae-568b-4f70-933b-3f462f76c1b5&jobId=618478
+- Hidden Level — Full Stack Software Engineer Intern - Summer 2027 — Syracuse, NY · Summer 2027  
+  https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=cbabd1ae-568b-4f70-933b-3f462f76c1b5&jobId=9201494937563_1&requisitionId=9201494937563_1
 - Highgate — Data Services Intern — Toronto, Canada · Summer  
   https://go.vansh.nyc/1m0
 - Highmark Health — Vulnerability Management Analyst Undergraduate Intern — Remote / United States · Summer  
@@ -4163,7 +4346,7 @@
 - HP — Software Engineering Intern - Product & Developer Productivity - HP IQ — San Francisco, CA · term n/a  
   https://hp.wd5.myworkdayjobs.com/en-US/externalcareersite/job/San-Francisco-California-United-States-of-America/Software-Quality-Assurance-Intern_UNI4803-1
 - HP — Software Product Security Intern - HP IQ — San Francisco, CA · term n/a  
-  https://hp.wd5.myworkdayjobs.com/en-US/exteu-ac-careersite/job/San-Francisco-California-United-States-of-America/Software-Product-Security-Intern---HP-IQ_UNI4810-1
+  https://hp.wd5.myworkdayjobs.com/en-US/externalcareersite/job/San-Francisco-California-United-States-of-America/Software-Product-Security-Intern---HP-IQ_UNI4810-2
 - HP Inc. — Software Intern — Austin, TX / Spring, TX / Fort Collins, CO · Summer 2027  
   https://hp.wd5.myworkdayjobs.com/EXTEU-AC-CareerSite/job/Spring-Texas-United-States-of-America/Software-Internship-Roles---HP-Solutions--HPS-_3167906
 - HP Inc. — Software Engineer Intern - AIML Platform - HP IQ — SF · Summer 2027  
@@ -4234,10 +4417,16 @@
   https://go.vansh.nyc/22y
 - HUD — Research Engineer Intern — SF / Singapore · Summer 2027  
   https://jobs.ashbyhq.com/hud/5e86e5e2-6b0a-41fd-b186-631b267a9cb6/application?embed=true
+- [UK] Hudson River Trading — Algorithm Developer Intern - Quant Research & Trading — London, UK / NYC / Singapore · term n/a  
+  https://www.hudsonrivertrading.com/careers/job/?gh_jid=8059845
 - Hudson River Trading — Software Engineering Intern (Summer 2027, C++ / Python) — New York, NY (multiple) · term n/a  
   https://www.hudsonrivertrading.com/hrt-job/software-engineering-internship-c-or-python-summer-2027/
-- [UK] Hudson River Trading — Algorithm Development (Quant Research & Trading) Internship – Summer 2027 — Austin, TX, United States; Chicago, Illinois, United States; London, United Kingdom; New York, NY, United States; Singapore · Summer 2027  
+- [UK] Hudson River Trading — Software Engineering Internship (C++ or Python) – Summer 2027 — Austin, TX, United States; Chicago, Illinois, United States; London, United Kingdom; New York, NY, United States; Singapore · Summer 2027  
+  https://www.hudsonrivertrading.com/careers/job/?gh_jid=8052083
+- [UK] Hudson River Trading — Algorithm Development (Quant Research & Trading) Internship – Summer 2027 — London, United Kingdom; New York, NY, United States; Singapore · Summer 2027  
   https://www.hudsonrivertrading.com/careers/job/?gh_jid=7964062
+- Hudson River Trading — Data Scientist Intern - 2027 — New York, NY, United States · Summer 2027  
+  https://www.hudsonrivertrading.com/careers/job/?gh_jid=8222414
 - Humble Robotics — Embedded Software Engineer - 2027 Internship — San Francisco, CA · term n/a  
   https://jobs.lever.co/humble-robotics/8d1fb5d7-9b07-4fac-8c39-e395dca7f2b3
 - Humble Robotics — Autonomy Engineer Intern - Data — SF · Summer 2027  
@@ -4254,10 +4443,38 @@
   https://jobs.ashbyhq.com/hypercubic/3eccd189-8e95-4279-abf5-b790534fca2f/application?embed=true
 - Hyphenate — Software Engineering Intern — New York, NY · Summer  
   https://go.vansh.nyc/17t
+- iA — Software Development Engineer Intern — Binghamton, NY · Summer 2027  
+  https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=93fdfc70-37a2-4cde-ba86-0da4925db4c8&jobId=9200936414429_1&requisitionId=9200936414429_1
+- [PM] iA — Product Management Intern — Binghamton, NY · Summer 2027  
+  https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=93fdfc70-37a2-4cde-ba86-0da4925db4c8&jobId=9200936048414_1&requisitionId=9200936048414_1
+- iA — Data Analyst Intern — Binghamton, NY · Summer 2027  
+  https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=93fdfc70-37a2-4cde-ba86-0da4925db4c8&jobId=9200936379928_1&requisitionId=9200936379928_1
 - iA Financial Group — Investment Data Management and Governance Analyst Student Intern — Montreal, QC, Canada / Québec City, QC, Canada · term n/a  
   https://ia.wd3.myworkdayjobs.com/Professional/job/Quebec-Quebec/tudiant-e--Analyste--Gestion-et-Gouvernance-de-donnes-d-investissement_JR10028509
 - IAT Insurance Group — Data & Integration Intern — San Jose, CA / Santa Clara, CA · Summer  
   https://go.vansh.nyc/Lt
+- [UK] IBM — Digital & Technology Solutions Apprentice — Leicester, UK · term n/a  
+  https://careers.ibm.com/en_US/careers/JobDetail?jobId=140065
+- IBM — Data Engineer Intern - Data Services — Baton Rouge, LA · Summer 2027  
+  https://careers.ibm.com/en_US/careers/JobDetail?jobId=128824
+- IBM — Application Developer Intern - Oracle — Baton Rouge, LA · Summer 2027  
+  https://careers.ibm.com/en_US/careers/JobDetail?jobId=128790
+- IBM — Data Engineer Intern - AI & Analytics — Baton Rouge, LA · Summer 2027  
+  https://careers.ibm.com/en_US/careers/JobDetail?jobId=128818
+- IBM — Application Developer Intern - Contact Centre Solutions — Bedford, NS, Canada · Summer 2027  
+  https://careers.ibm.com/en_US/careers/JobDetail?jobId=149354
+- IBM — Intern Applied AI Specialist - Cloud Full Stack Development — Bedford, NS, Canada · Summer 2027  
+  https://careers.ibm.com/en_US/careers/JobDetail?jobId=146960
+- [UK] IBM — AI Foundations Research Intern - Software Engineer — Cambridge, MA / San Jose, CA / Yorktown Heights, NY · Summer 2027  
+  https://careers.ibm.com/en_US/careers/JobDetail?jobId=131307
+- [UK] IBM — AI Foundations Research Intern - Research Scientist — Cambridge, MA / San Jose, CA / Yorktown Heights, NY · Summer 2027  
+  https://careers.ibm.com/en_US/careers/JobDetail?jobId=131827
+- [UK] IBM — Quantum Performance and Demonstrations Intern — Cambridge, MA / San Jose, CA / Yorktown Heights, NY · Summer 2027  
+  https://careers.ibm.com/en_US/careers/JobDetail?jobId=133798
+- IBM — Data Engineer Intern - AI & Analytics — Monroe, LA · Summer 2027  
+  https://careers.ibm.com/en_US/careers/JobDetail?jobId=129628
+- IBM — Applied AI Specialist Intern - Front-End Development — Bedford, NS, Canada · Winter 2027  
+  https://careers.ibm.com/en_US/careers/JobDetail?jobId=148056
 - iCapital Network — Data Governance, Engineering and Analytics Intern — New York, NY · Summer  
   https://go.vansh.nyc/1U3
 - iCapital Network — Platform Infrastructure Intern — New York, NY · Summer  
@@ -4312,6 +4529,8 @@
   https://iheartmedia.wd5.myworkdayjobs.com/External_iHM/job/New-York-NY-55th-St/Sales-Research-Insights-Intern_Req39769-3
 - [PM] iHeartMedia — Digital Product Management Intern — NYC · Summer 2027  
   https://iheartmedia.wd5.myworkdayjobs.com/External_iHM/job/New-York-NY-55th-St/Digital-Product-Management-Intern_Req39758-3
+- Illinois Housing Development Authority — Software Engineer Intern — Chicago, IL · Summer 2027  
+  https://workforcenow.adp.com/job?cid=ee890b7a-c9a4-4880-b61b-79abf60f096e&jobId=9200948422178_23
 - Illinois Tool Works — Software Engineer Intern — San Francisco, CA · Summer  
   https://go.vansh.nyc/1wD
 - Illinois Tool Works — Software Development Intern — Pennsylvania / Delaware / Washington, DC / Vermont / Connecticut / Florida / New Hampshire / South Carolina / Georgia / Virginia / Rhode Island / NYC / Maryland / Massachusetts / North Carolina / New Jersey / Louisiana · Summer 2027  
@@ -4370,6 +4589,8 @@
   https://ing.wd3.myworkdayjobs.com/icsgblcor/job/New-York/Summer-2027-Internship---Tech--Information-Security-_REQ-10119620
 - ING — Summer 2027 Internship - Tech (Infrastructure) — New York · Summer 2027  
   https://ing.wd3.myworkdayjobs.com/icsgblcor/job/New-York/Summer-2027-Internship---Tech--Infrastructure-_REQ-10119621
+- Institute of Foundation Models — AI Research Intern - Product — Sunnyvale, CA · Not stated  
+  https://jobs.lever.co/ifm-us/4438cd6d-44cd-4945-a861-311c0b4015b8
 - [UK] [PM] Insulet — Product Analytics Intern — Texas / Florida / Remote in UK / Remote in Mexico / Lisbon, Portugal / Guadalajara, Jalisco, Mexico / Massachusetts / Remote in Spain · Summer 2027  
   https://insulet.wd5.myworkdayjobs.com/insuletcareers/job/US---Massachusetts/Intern--Product-Analytics--June-August-2027--Hybrid-_REQ-2026-18171
 - Insulet Corporation — Embedded Software Test Engineering Co-op — Menlo Park, CA / Bellevue, WA · Winter  
@@ -4432,7 +4653,7 @@
   https://go.vansh.nyc/K0
 - ITW — DevOps Summer Intern 2027 — Remote - Florida, USA · term n/a  
   https://itw.wd5.myworkdayjobs.com/en-US/external/job/Remote-FL---Job-Posting-Location-Only/DevOps-Summer-Intern-2027_JR11780
-- ITW — Software Development Intern- Summer 2027 — Remote - Florida, USA +8 · term n/a  
+- ITW — Software Development Intern- Summer 2027 — Remote - Florida, USA +16 · term n/a  
   https://itw.wd5.myworkdayjobs.com/en-US/external/job/Remote-FL---Job-Posting-Location-Only/Software-Development-Intern--Summer-2027_JR11781
 - ITW — Software Consultant- Summer 2027 Intern — Remote - Texas, USA · term n/a  
   https://itw.wd5.myworkdayjobs.com/en-US/external/job/Remote-TX---Job-Posting-Location-Only/Software-Consultant--Summer-2027-Intern_JR11778
@@ -4560,6 +4781,8 @@
   https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/210774061
 - JPMorganChase — 2027 Quantitative Research – Asset Management – Summer Internship – Analyst - United States — New York, NY, United States · Summer 2027  
   https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/210774074
+- JPMorganChase — 2027 AI Research Associate Program - Internship — New York, NY, United States · Summer 2027  
+  https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/210800354
 - JPMorganChase — 2027 Quantitative Research - Risk and Treasury - Summer Internship - Associate - United States — New York, NY, United States; Plano, TX, United States; Chicago, IL, United States · Summer 2027  
   https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/210773978
 - Judi Health — AI Solutions Intern — New York, New York, United States · Not stated  
@@ -4628,8 +4851,6 @@
   https://jobs.ashbyhq.com/kira/9d275e39-e62b-4ee6-9625-97a3ca6b88fe/application?embed=true
 - KLA — PROLITH Applications Intern — Austin, TX · term n/a  
   https://kla.wd1.myworkdayjobs.com/Search/job/Austin-TX/PROLITH-Applications-Intern_2643111-2
-- KLA — Software Intern — Milpitas, CA · term n/a  
-  https://kla.wd1.myworkdayjobs.com/en-US/ur/job/Milpitas-CA/Software-Intern_2642700
 - KLA — Algorithm Engineer Intern - GPU/CUDA — Milpitas, CA · term n/a  
   https://kla.wd1.myworkdayjobs.com/search/job/Milpitas-CA/Algorithm-Engineering-Intern--GPU-CUDA-_2642044
 - KLA — Image Processing Intern — Milpitas, CA · term n/a  
@@ -4740,12 +4961,10 @@
   https://leonardocompany.wd3.myworkdayjobs.com/LeonardoCareerSite/job/GB---Basildon/Summer-Placement-Software-Engineer_R0034282
 - [UK] LexisNexis Risk Solutions — Data Science & Fraud Analytics Placement Intern — London, UK · Summer 2027  
   https://relx.wd3.myworkdayjobs.com/en-US/RiskSolutions/job/London-Wall/Intern_R119888
-- LG Energy Solution Vertech — Data Science Co-op — New Jersey / Amsterdam, NY · Summer 2027  
-  https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=3e0b4a5d-028d-41c6-be9e-a5b222313f88&jobId=9201855999810_1&requisitionId=9201855999810_1
-- Lifeway — Summer Internship - Software Engineer Full Stack - Back-End — Remote - USA · term n/a  
-  https://hq-lifeway.icims.com/jobs/27217/summer-internship-%7c-software-engineer-full-stack-%7c-back-end/job
 - Lifeway — Summer Internship - Front-End Engineer — Remote - USA · term n/a  
   https://hq-lifeway.icims.com/jobs/27216/summer-internship-%7c-front-end-engineer/job
+- Lifeway — Summer Internship - Software Engineer Full Stack - Back-End — Remote - USA · term n/a  
+  https://hq-lifeway.icims.com/jobs/27217/summer-internship-%7c-software-engineer-full-stack-%7c-back-end/job
 - Lifeway — Front-End Engineer Intern — Nashville, TN / Remote in USA · Summer 2027  
   https://hq-lifeway.icims.com/jobs/27216/job?mobile=true&needsRedirect=false
 - Lifeway — Summer Internship - Business Intelligence — Remote in USA · Summer 2027  
@@ -4816,6 +5035,8 @@
   https://lumentum.wd5.myworkdayjobs.com/LITE/job/USA---CA---San-Jose-Ridder/Internship---SW-Developer-Support---Program-Management-Office_20261729
 - Lumentum — Data Science & Analytics Intern — San Jose, CA · term n/a  
   https://lumentum.wd5.myworkdayjobs.com/LITE/job/USA---CA---San-Jose-Ridder/Internship---Data-Science---Analytics_20261771
+- [PM] Lumentum — Internship - SW Developer Support - Program Management Office — San Jose, CA · term n/a  
+  https://lumentum.wd5.myworkdayjobs.com/en-US/lite/job/USA---CA---San-Jose-Ridder/Internship---SW-Developer-Support---Program-Management-Office_20261729
 - Lumentum — Optical Algorithms and Analytics Engineering Co-op — Markham, ON, Canada · Summer  
   https://go.vansh.nyc/dy
 - Lunar Outpost — Embedded Software Engineer Intern — Rochester, NY · Summer  
@@ -5168,6 +5389,10 @@
   https://merl.clearcompany.com/careers/jobs/9923d124-595e-12fb-1beb-c553ed993857/apply
 - [UK] Mitsubishi UFG — Summer Analyst Programme: Global Markets Intern - Markets Engineering — London, UK · Summer 2027  
   https://mufgub.wd3.myworkdayjobs.com/mufg-careers/job/London/XMLNAME-2027-MUFG-UK-Summer-Analyst-Programme--Global-Markets---Markets-Engineering_10080069-WD-1
+- Mobius Logic — Computational Research & Autonomous Systems Intern — Remote / United States · Summer  
+  https://go.vansh.nyc/2c8
+- Mobius Logic — Computational Research & Autonomous Systems Intern — Remote in USA · Summer 2027  
+  https://recruiting.paylocity.com/Recruiting/Jobs/Details/4755845
 - [UK] Moderna — Biometrics Co-op — Cambridge, MA · Spring  
   https://go.vansh.nyc/1o2
 - [UK] Moderna — Biometrics Intern — Cambridge, MA · Summer 2027  
@@ -5184,8 +5409,6 @@
   https://job-boards.greenhouse.io/moloco/jobs/8220103003
 - Momentive — Summer 2027 Intern - Enterprise Reporting & Analytics - Data Science — US NY Niskayuna · Summer 2027  
   https://momentive.wd1.myworkdayjobs.com/MC/job/US-NY-Niskayuna/Summer-2027-Intern---Enterprise-Reporting---Analytics---Data-Science_R9807-1
-- MongoDB — 2027 - Software Engineering Intern, AMER — Austin; New York City; San Francisco · Summer 2027  
-  https://www.mongodb.com/careers/job/?gh_jid=8209134
 - Monolithic Power Systems — iOS / iPadOS Engineer Intern — San Jose, CA · term n/a  
   https://monolithicpower.wd12.myworkdayjobs.com/MPS_Careers/job/San-Jose---California/iOS---iPadOS-Engineering-Intern_R-2190
 - MonoSol — Application Development Intern — Chicago, IL · term n/a  
@@ -5256,6 +5479,10 @@
   https://go.vansh.nyc/1wb
 - Nash — Full Stack Engineering Intern ⏳ — San Francisco, CA · term n/a  
   https://www.workatastartup.com/jobs/94993
+- National Basketball Players Association — Data & Analytics Intern — NYC · Summer 2027  
+  https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=d6e4c144-c430-43ec-afea-c5b61d6b649d&jobId=9200917714848_157&requisitionId=9200917714848_157
+- National Basketball Players Association — Player Operations, Research & Analytics Intern — NYC · Summer 2027  
+  https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=d6e4c144-c430-43ec-afea-c5b61d6b649d&jobId=9200918090081_12&requisitionId=9200918090081_12
 - National Interstate Insurance — Claims Lab Developer Intern — San Francisco, CA / Sunnyvale, CA · Summer  
   https://go.vansh.nyc/Wm
 - National Interstate Insurance — Claims Technical Intern — Vancouver, Canada · Summer  
@@ -5350,18 +5577,26 @@
   https://ninjaholdings.breezy.hr/p/85be8c78a2ba-data-science-intern
 - Nintendo — Software Engineer Intern, DevOps — Mountain View, CA · Summer  
   https://go.vansh.nyc/12m
-- Nintendo — Software Engineer Intern, Graphics — Redmond, WA · Summer  
-  https://go.vansh.nyc/121
 - Nintendo — Software Engineer Intern, CPU Debugger — Redmond, WA · Summer  
   https://go.vansh.nyc/12k
-- Nintendo — Software Engineer Intern, Connectivity — Redmond, WA · Summer  
-  https://go.vansh.nyc/12p
 - Nintendo — Software Engineer Intern, Audio — Remote / United States · Summer  
   https://go.vansh.nyc/12n
 - Nintendo — Software Engineer Intern, Performance Tools — San Francisco, CA · Summer  
   https://go.vansh.nyc/12q
+- Nintendo — Software Engineer Intern - Graphics — Redmond, WA · Summer 2027  
+  https://careers.nintendo.com/?gh_jid=4473550009
 - Nintendo — Software Engineer Intern - Platform Security — Redmond, WA · Summer 2027  
   https://careers.nintendo.com/?gh_jid=4469778009
+- Nintendo — Software Engineer Intern - Connectivity — Redmond, WA · Summer 2027  
+  https://careers.nintendo.com/?gh_jid=4472147009
+- Nintendo — Software Engineer Intern - CPU Profiler — Redmond, WA · Summer 2027  
+  https://careers.nintendo.com/?gh_jid=4469762009
+- Nintendo — Software Engineer Intern - Performance Tools — Redmond, WA · Summer 2027  
+  https://careers.nintendo.com/?gh_jid=4473568009
+- Nintendo — Software Engineer Intern - Audio — Redmond, WA · Summer 2027  
+  https://careers.nintendo.com/?gh_jid=4470048009
+- Nintendo — Software Engineer Intern - CPU Debugger - NTD — Redmond, WA · Summer 2027  
+  https://careers.nintendo.com/?gh_jid=4471972009
 - Nissan — Applied AI & Business Innovation Intern — Toronto, ON, Canada · Summer  
   https://go.vansh.nyc/bs
 - Nissan — AI Autonomous Driving Verification & Validation Intern - Summer 2027 - Santa Clara, CA — Santa Clara, California - United States of America · Summer 2027  
@@ -5544,6 +5779,16 @@
   https://go.vansh.nyc/11s
 - OLG — Analytics Engineering & Measurement Intern — Toronto, Canada / Sault Ste. Marie, Canada · Winter  
   https://go.vansh.nyc/1ld
+- OMERS — Data Analyst Intern - Capital Market Finance — Toronto, ON, Canada · Summer 2027  
+  https://omers.wd3.myworkdayjobs.com/omers_external/job/Toronto-Ontario/Student--Data-Analyst---Capital-Market-Finance--Summer-2027--8-Months-_JR-8648
+- OMERS — Full-Stack Developer Intern — Toronto, ON, Canada · Summer 2027  
+  https://omers.wd3.myworkdayjobs.com/omers_external/job/Head-Office-Toronto/Student--Full-Stack-Developer--Summer-2027--4-Months-_JR-8654
+- OMERS — Investment Data Operations Analyst Intern — Toronto, ON, Canada · Summer 2027  
+  https://omers.wd3.myworkdayjobs.com/omers_external/job/Toronto-Ontario/Student-Analyst--Investment-Data-Operations--Summer-2027--4-Months-_JR-8649
+- OMERS — Data Engineering Student Intern - Analytics & AI, 8 Months — Toronto, ON, Canada · Summer 2027  
+  https://omers.wd3.myworkdayjobs.com/omers_external/job/Toronto-Ontario/Student--Data-Engineering--Analytics---AI--Summer-2027--8-Months-_JR-8653
+- OMERS — Software Engineer Co-op — Toronto, ON, Canada · Summer 2027  
+  https://omers.wd3.myworkdayjobs.com/omers_external/job/Toronto-Ontario/Student--Software-Engineer--Summer-2027--4-Months-_JR-8655
 - One Robot — Machine Learning Intern — SF · term n/a  
   https://jobs.ashbyhq.com/onerobot/12fc1098-421d-4068-9879-e1737fb91571/application?embed=true
 - One Robot — Machine Learning Intern — San Francisco, CA · Summer  
@@ -5604,6 +5849,8 @@
   https://careers.oracle.com/jobs/#en/sites/jobsearch/job/354955
 - Origin Bank — Cybersecurity Intern — Chicago, IL · Summer  
   https://go.vansh.nyc/1yr
+- [PM] Oscar Health — Technical Product Manager Intern — NYC · term n/a  
+  https://oscarhealth.com/careers/jobs?gh_jid=8484122
 - Oscar Health — Software Engineering Intern — New York, New York, United States · Not stated  
   https://oscarhealth.com/careers/jobs?gh_jid=8407472
 - Oscar Health — Software Engineering Intern — New York, NY · Summer  
@@ -5698,6 +5945,12 @@
   https://go.vansh.nyc/fu
 - Pattern — AI Automation Engineer Intern — New York, NY / Denver, CO · Summer  
   https://go.vansh.nyc/fw
+- Paylocity — Machine Learning Engineer Intern — Rochester, NY · term n/a  
+  https://2000recruiting.paylocity.com/Recruiting/Jobs/Details/47853
+- Paylocity — Implementation Software Engineer Intern — Pittsford, NY · Summer 2027  
+  https://2000recruiting.paylocity.com/Recruiting/Jobs/Details/49634
+- Paylocity — Software Engineer Intern - AI Labs — Pittsford, NY · Summer 2027  
+  https://2000recruiting.paylocity.com/Recruiting/Jobs/Details/48121
 - PayPal — Software Engineer Intern — Austin, TX / San Jose, CA / Chicago, IL / Omaha, NE / Scottsdale, AZ · Summer  
   https://go.vansh.nyc/1hw
 - PayPal — Mobile Engineer Intern — Austin, TX / San Jose, CA / Chicago, IL / Omaha, NE / Scottsdale, AZ · Summer  
@@ -5730,10 +5983,10 @@
   https://go.vansh.nyc/1o9
 - Peraton — Software Development Intern — San Francisco, CA · Summer  
   https://go.vansh.nyc/1nx
-- Peripheral — I Software Engineer Intern - Infrastructure - May 2027 — Toronto, Canada · term n/a  
-  https://app.dover.io/apply/job/4f4baf30-f659-4172-881e-4497b3808ad0/
 - Peripheral — I Software Engineering Intern - Viewer - May 2027 — Toronto, Canada · term n/a  
   https://app.dover.io/apply/job/1ef74a94-ed4a-44b8-a08a-cc662066cf0c/
+- Peripheral — I Software Engineer Intern - Infrastructure - May 2027 — Toronto, Canada · term n/a  
+  https://app.dover.io/apply/job/4f4baf30-f659-4172-881e-4497b3808ad0/
 - Peripheral — I Embedded Systems Engineering Intern - Capture Systems - May 2027 — Toronto, Canada · term n/a  
   https://app.dover.io/apply/job/7682c7e9-33ad-4975-8c29-a21e0cb62693/
 - Peripheral — ML Research Intern, Reconstruction — Toronto, Canada · Spring  
@@ -5770,12 +6023,24 @@
   https://go.vansh.nyc/24l
 - PIMCO — 2027 Summer Intern - Technology Analyst, Software Engineering — Austin, TX USA · Summer 2027  
   https://pimco.wd1.myworkdayjobs.com/pimco-careers/job/Austin-TX-USA/XMLNAME-2027-Summer-Intern---Technology-Analyst--Software-Engineering_R106745
+- Pinterest — Software Engineering Intern 2027 - Toronto — Toronto, Canada · term n/a  
+  https://www.pinterestcareers.com/jobs/?gh_jid=8138039
 - Pinterest — Software Engineer Intern — Toronto, Canada · Fall  
   https://go.vansh.nyc/1s
 - Pinterest — Software Engineer Intern, AI Enablement — San Francisco, CA / Seattle, WA · Summer  
   https://go.vansh.nyc/1U7
-- Pinterest — Software Engineer Intern 2027 (USA) — San Francisco, CA, US; Palo Alto, CA, US; Seattle, WA, US; New York, NY, US · Summer 2027  
-  https://www.pinterestcareers.com/jobs/?gh_jid=7838577
+- Pinterest — Data Science Intern — Palo Alto, CA / Seattle, WA / SF / NYC · Summer 2027  
+  https://www.pinterestcareers.com/jobs/?gh_jid=8140169
+- Pinterest — Machine Learning Intern — Palo Alto, CA / Seattle, WA / SF / NYC · Summer 2027  
+  https://www.pinterestcareers.com/jobs/?gh_jid=8140140
+- Pinterest — Master's Machine Learning Internship 2027 (USA) — San Francisco, CA, US; Palo Alto, CA, US; Seattle, WA, US; New York, NY, US · Summer 2027  
+  https://www.pinterestcareers.com/jobs/?gh_jid=8138090
+- Pinterest — Master's Data Science Internship 2027 (USA) — San Francisco, CA, US; Palo Alto, CA, US; Seattle, WA, US; New York, NY, US · Summer 2027  
+  https://www.pinterestcareers.com/jobs/?gh_jid=8138097
+- Pinterest — Software Engineer Intern, AI Enablement (USA) — San Francisco, CA, US; Seattle, WA, US · Summer 2027  
+  https://www.pinterestcareers.com/jobs/?gh_jid=8443043
+- [PM] Pinterest — Product Manager Intern — SF · Summer 2027  
+  https://www.pinterestcareers.com/jobs/?gh_jid=8443069
 - [UK] Pirelli — Software Development Assistant Intern - Undergraduate Placement — Carlisle, UK · term n/a  
   https://jobs.pirelli.com/job/Carlisle-Software-Development-Assistant-(Undergraduate-Placement)-Carlisle,-UK/1458347933/?ats=successfactors
 - Pivotal Aero — Software Engineering Intern — Palo Alto, CA · Summer  
@@ -5836,6 +6101,8 @@
   https://go.vansh.nyc/28q
 - Port Authority NY NJ — Technology & Data Analytics Intern — New York, NY · Summer  
   https://go.vansh.nyc/2bz
+- Port Authority NY NJ — Customer Service & Data Analytics Intern, E-ZPass — New York, NY · Summer  
+  https://go.vansh.nyc/2cg
 - Port Authority NY NJ — Strategic Analysis & Forecasting Intern — San Francisco, CA · Summer  
   https://go.vansh.nyc/23m
 - Port Authority NY NJ — Summer Intern - Data Analysis & Performance Reporting — Jersey City, NJ · Summer 2027  
@@ -5852,12 +6119,10 @@
   https://jobs.jobvite.com/panynj/job/on9dBfw4?nl=1&nl=1&fr=false
 - Port Authority NY NJ — Summer Intern - Tunnel, Bridges, And Terminals, Revenue and Recovery — NYC · Summer 2027  
   https://jobs.jobvite.com/panynj/job/otOeBfwQ?nl=1&nl=1&fr=false
-- Port Authority NY NJ — Roadside Tolling and Data Analytics Intern — NYC · Summer 2027  
-  https://jobs.jobvite.com/panynj/job/oaMeBfwv?nl=1&nl=1&fr=false
 - Port Authority NY NJ — Technology & Data Analytics Intern — NYC · Summer 2027  
   https://jobs.jobvite.com/panynj/job/ocNeBfwy?nl=1&nl=1&fr=false
-- Port Authority NY NJ — Revenue & Recovery Intern — NYC · Summer 2027  
-  https://jobs.jobvite.com/panynj/job/ohOeBfwE?nl=1&nl=1&fr=false
+- Port Authority NY NJ — Summer Intern - E-ZPass Customer Service & Data Analytics — NYC · Summer 2027  
+  https://jobs.jobvite.com/panynj/job/oYNeBfwk?nl=1&nl=1&fr=false
 - Postman — AI Engineer Intern — Berkeley, CA · Fall  
   https://go.vansh.nyc/5z
 - Powertown — Machine Learning Engineer Intern — Remote / Canada · Summer  
@@ -5870,10 +6135,10 @@
   https://jobs.ashbyhq.com/pramaana-labs/83f179da-9bc8-4146-b217-817b79e78fa0/application?embed=true
 - Preference Model — Research Fellow - Alignment & Safety — SF · Winter 2027, Summer 2027  
   https://jobs.ashbyhq.com/Preference-Model/07bb70fd-6851-4991-9f09-266a4eb44fa4/application?embed=true
-- Priceline — Software Engineering - Web/Javascript - Northeastern Co-op — New York City, NY · term n/a  
-  https://priceline.wd1.myworkdayjobs.com/en-US/priceline-collegehiring/job/New-York/Software-Engineering---Web-Javascript--Northeastern-Co-op-_R5818
 - Priceline — Software Engineering - Full Stack - Northeastern Co-op — New York City, NY · term n/a  
   https://priceline.wd1.myworkdayjobs.com/en-US/priceline-collegehiring/job/New-York/Software-Engineering---Full-Stack--Northeastern-Co-op-_R5822
+- Priceline — Software Engineering - Web/Javascript - Northeastern Co-op — New York City, NY · term n/a  
+  https://priceline.wd1.myworkdayjobs.com/en-US/priceline-collegehiring/job/New-York/Software-Engineering---Web-Javascript--Northeastern-Co-op-_R5818
 - PricewaterhouseCoopers (PwC) — Tax Technology Enabled Delivery Co-op - Non-Cpa — Toronto, ON, Canada · Summer 2027  
   https://pwc.wd3.myworkdayjobs.com/Global_Campus_Careers/job/Toronto/May-2027---Tax-Technology-Enabled-Delivery--Non-CPA----4-month-Co-op---Toronto_778447WD
 - Primordiant — Robot Software Intern — Menlo Park, CA · Summer  
@@ -6016,8 +6281,6 @@
   https://qualcomm.eightfold.ai/careers/job/446722433802
 - Qualcomm — AI/ML Research Intern - Autonomous Agents — Markham, ON, Canada · Summer 2027  
   https://qualcomm.eightfold.ai/careers/job/446722470696
-- [PM] Qualcomm — Product Management Intern — Seattle, WA / Louisville, KY / Austin, TX / Irvine, CA / Raleigh, NC / Santa Clara, CA / Bridgewater, NJ / Boxborough, MA / NYC / Chandler, AZ / Boulder, CO / San Diego, CA · Summer 2027  
-  https://qualcomm.eightfold.ai/careers/job/446720741706
 - [UK] Qube Research & Technologies — Data Engineering Intern — London, UK / Paris, France · term n/a  
   https://job-boards.greenhouse.io/quberesearchandtechnologies/jobs/8623972002
 - [UK] Qube Research & Technologies — Software Engineering Intern - Quantitative Development — Aarhus, Denmark / London, UK / Wrocław, Poland / Paris, France / Amsterdam, Netherlands / Dubai - United Arab Emirates / Zürich, Switzerland · Summer 2027  
@@ -6134,6 +6397,10 @@
   https://go.vansh.nyc/dj
 - Rhoda AI — Software Engineer Intern, Rhoda Platform — Mountain View, CA · Summer  
   https://go.vansh.nyc/13n
+- [UK] RidgeTech Automation — Integrated Software Co-op — Cambridge, Canada · Spring  
+  https://go.vansh.nyc/2ct
+- [UK] RidgeTech Automation — Integrated Software Co-op — Cambridge, ON, Canada · Spring 2027  
+  https://ridgetech.bamboohr.com/careers/112/
 - Rilla — Software Engineering Intern - 2028 Grads — Brooklyn, NY · term n/a  
   https://jobs.ashbyhq.com/rilla/0e111ca4-3837-43d2-8507-6030a0dc32d9
 - Rio Tinto — Data Engineer Intern — Montreal, QC, Canada / Labrador City, NL, Canada / Sept-Iles, QC, Canada · Summer 2027  
@@ -6158,20 +6425,20 @@
   https://us-careers-rivian.icims.com/jobs/37339/job
 - Rivian — Software Engineering Intern - Machine Learning Research - Perception - Spring 2027 Co-Op — Palo Alto, CA · term n/a  
   https://us-careers-rivian.icims.com/jobs/33801/job
-- Rivian — Electrical & Software Systems - Summer 2027 Internships — Palo Alto, CA · term n/a  
-  https://us-careers-rivian.icims.com/jobs/34308/job
 - Rivian — Computer Vision Software - Summer 2027 Internships — Palo Alto, CA · term n/a  
   https://us-careers-rivian.icims.com/jobs/34315/job
 - Rivian — Software Engineering - Summer 2027 Internships — Palo Alto, CA · term n/a  
   https://us-careers-rivian.icims.com/jobs/34303/job
 - Rivian — Controls - Automation & Embedded Software - Summer 2027 Internships — Palo Alto, CA · term n/a  
   https://us-careers-rivian.icims.com/jobs/34310/job
+- Rivian — Electrical & Software Systems - Summer 2027 Internships — Palo Alto, CA · term n/a  
+  https://us-careers-rivian.icims.com/jobs/34308/job
 - Rivian — Software Engineering Intern - Product Lifecycle Management - Spring 2027 Co-Op — Palo Alto, CA · term n/a  
   https://us-careers-rivian.icims.com/jobs/33746/job
-- Rivian — Software Engineering Intern - Connected Systems - Summer 2027 — Palo Alto, CA +1 · term n/a  
-  https://jobs.ashbyhq.com/rivianvw.tech/62e45b20-cbdc-4d16-9466-00bc158b7a7f
 - Rivian — Software Engineering Intern - Vehicle Controls - Summer 2027 — Palo Alto, CA +1 · term n/a  
   https://jobs.ashbyhq.com/rivianvw.tech/cb3559f0-2514-45f1-8d36-a11fa1dded0c
+- Rivian — Software Engineering Intern - Connected Systems - Summer 2027 — Palo Alto, CA +1 · term n/a  
+  https://jobs.ashbyhq.com/rivianvw.tech/62e45b20-cbdc-4d16-9466-00bc158b7a7f
 - Rivian — Software Engineering Intern - Applications - Infotainment & Mobile - Summer 2027 — Palo Alto, CA +1 · term n/a  
   https://jobs.ashbyhq.com/rivianvw.tech/7cc3dd48-631f-45ec-ae95-46c7cf05b160
 - Rivian — Software Engineering Intern - Embedded Platforms - Summer 2027 — Palo Alto, CA +2 · term n/a  
@@ -6372,8 +6639,12 @@
   https://ryan.wd1.myworkdayjobs.com/RyanCareers/job/Summer-2027-Intern--Software-Engineering_R0020806-1
 - Ryder System — AI Intern — Remote / United States · Summer  
   https://go.vansh.nyc/27a
+- [UK] S&P Global — Upstream Intern - Impact — Houston, TX / Washington, DC / Gurugram, Haryana, India / Spain / United Kingdom / Kuala Lumpur, Federal Territory of Kuala Lumpur, Malaysia · Summer 2027  
+  https://spgi.wd5.myworkdayjobs.com/en-US/SPGI_Careers/job/US---TX---HOUSTON/XMLNAME-2027-Summer-Intern---Upstream--IMPACT-_333563-1
 - [UK] S&P Global — Client Analytics and Insights Intern - Client Analytics and Insights, Totem — London, UK · Summer 2027  
   https://spgi.wd5.myworkdayjobs.com/en-US/SPGI_Careers/job/London-UK/Summer-Intern---Client-Analytics-and-Insights---Totem_333901-1
+- [UK] S&P Global — Etss Intern - Impact — London, UK / Houston, TX / Washington, DC / Gurugram, Haryana, India / Spain / Kuala Lumpur, Federal Territory of Kuala Lumpur, Malaysia · Summer 2027  
+  https://spgi.wd5.myworkdayjobs.com/en-US/SPGI_Careers/job/US---TX---HOUSTON/XMLNAME-2027-Summer-Intern---ETSS--IMPACT-_333569
 - Saab — Co-Op, Information Security (Spring - Summer 2027) — East Syracuse, NY (Collamer) · Summer 2027  
   https://saabusa.wd1.myworkdayjobs.com/saab_careers/job/East-Syracuse-NY-Collamer/Co-Op--Information-Security--Spring---Summer-2027-_R-03409-1
 - [PM] SageSure — Software Product Management Intern — Chicago, IL / Jersey City, NJ / Mountain View, CA · term n/a  
@@ -6388,6 +6659,10 @@
   https://go.vansh.nyc/1oj
 - [PM] Salesforce — Associate Product Manager Intern (APM) — San Francisco, CA · term n/a  
   https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/California---San-Francisco/Summer-2027-Intern---Associate-Product-Manager--APM-_JR348039-1
+- Salesforce — Summer 2027 Intern - DevOps Engineer - Security & Government — San Francisco, CA +1 · term n/a  
+  https://salesforce.wd12.myworkdayjobs.com/en-US/external_career_site/job/California---San-Francisco/Summer-2027-Intern---DevOps-Engineer---Security---Government_JR364927-2
+- Salesforce — Summer 2027 Intern - Software Engineer - Security/Government — San Francisco, CA +1 · term n/a  
+  https://salesforce.wd12.myworkdayjobs.com/en-US/external_career_site/job/California---San-Francisco/Summer-2027-Intern---Software-Engineer--Security-Government-_JR364911-1
 - Salesforce — AI Builder Intern — New York, NY · Summer  
   https://go.vansh.nyc/209
 - Salesforce — AI Labs Intern, Emerging Talent — San Francisco, CA / Seattle, WA · Summer  
@@ -6404,10 +6679,14 @@
   https://salesforce.wd12.myworkdayjobs.com/Futureforce_Internships/job/California---San-Francisco/Summer-2027-Intern---Software-Engineer_JR340771
 - Salesforce — Software Engineer Intern — SF / Bellevue, WA · Summer 2027  
   https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/California---San-Francisco/Summer-2027-Intern---Software-Engineer--Security-Government-_JR364911-1
+- [PM] Salesforce — Product Management Intern - Product Management — SF / NYC · Summer 2027  
+  https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/California---San-Francisco/Summer-2027-Intern---Product-Management_JR367659-1
 - [PM] Salesforce — Product & Program Management Intern — SF / NYC · Summer 2027  
   https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/California---San-Francisco/Summer-2027-Intern---Product---Program-Management_JR372808-1
 - Sallie Mae — Analytics Intern — New York, NY · Summer  
   https://go.vansh.nyc/1Mi
+- SambaNova Systems — Cloud Platform Engineer Intern - San Jose — San Jose, CA · term n/a  
+  https://sambanova.ai/sambanova-available-positions/?gh_jid=6271352004
 - SambaNova Systems — Runtime Engineer Intern — Austin, TX / San Jose, CA · Summer 2027  
   https://sambanova.ai/sambanova-available-positions/?gh_jid=6270727004
 - [UK] Samsara — Software Engineering Intern — London, UK · Summer 2028  
@@ -6422,8 +6701,6 @@
   https://job-boards.greenhouse.io/samsungsemiconductor/jobs/8197305003
 - Samsung — Intern, Compiler Engineer — San Jose, California, United States · Not stated  
   https://job-boards.greenhouse.io/samsungsemiconductor/jobs/8202902003
-- Samsung — Intern, ML Compiler (Kernel Auto-Tuning) — San Jose, California, United States · Not stated  
-  https://job-boards.greenhouse.io/samsungsemiconductor/jobs/8203052003
 - Samsung — Intern, SSD Firmware Development — San Jose, California, United States · Not stated  
   https://job-boards.greenhouse.io/samsungsemiconductor/jobs/8203058003
 - Samsung — Intern, Architecture Research Engineer (MoE Placement for Serving at Scale) — San Jose, California, United States · Not stated  
@@ -6462,8 +6739,6 @@
   https://go.vansh.nyc/1V8
 - San Francisco Data — Engineer Intern — SF · term n/a  
   https://jobs.ashbyhq.com/sfdata/20f37c79-b892-46d9-98d9-3588ab45542c/application?embed=true
-- [PM] Santander — Digital Product Management & Transformation Intern — Miami, FL / NYC · Summer 2027  
-  https://santander.wd3.myworkdayjobs.com/SantanderCareers/job/New-York/XMLNAME-2027-Digital-Product-Management---Transformation-Intern_Req1642856
 - Saputo — Business Intelligence Analyst Intern - Finance & HR Solutions — Montreal, QC, Canada · term n/a  
   https://saputo.wd5.myworkdayjobs.com/saputo_external_careers/job/Montral-QC/Intern--Business-Intelligence-Analyst-Finance---HR-Solutions_JR68380
 - Sardine — Engineering Intern — Remote / United States / Canada · Summer  
@@ -6510,8 +6785,6 @@
   https://jobs.scotiabank.com/job/Toronto-GBM-Trade-Floor-Technology-Consultant-InternshipCo-op-Summer-2027-(12-16-Months)-ON/605898017/?ats=successfactors
 - Scout AI — AI Engineer Intern - Fury Team (Summer 2027) — Sunnyvale, CA · Summer 2027  
   https://jobs.ashbyhq.com/scout-ai/3b639e39-abd7-4a0c-9bea-e1cd0a72db99
-- Scout AI — Embedded Software Engineer Intern (Summer 2027) — Sunnyvale, CA · Summer 2027  
-  https://jobs.ashbyhq.com/scout-ai/58cb9e6d-c026-4318-8f0f-4f34ca159292
 - Scout AI — AI Engineer Intern - Fury Team — Sunnyvale, CA · Summer 2027  
   https://jobs.ashbyhq.com/scout-ai/3b639e39-abd7-4a0c-9bea-e1cd0a72db99/application?embed=true
 - SDSU Research Foundation — Undergraduate Student Intern, Port Contamination Project — Chicago, IL / New York, NY · Summer  
@@ -6774,6 +7047,10 @@
   https://go.vansh.nyc/ct
 - [PM] Stellantis — Brands Student Program Intern - Jeep — Auburn Hills, MI / Remote in USA · Winter 2027, Spring 2027, Summer 2027, Fall 2027  
   https://myjobs.adp.com/stellantisexternalcx/cx/job-details?reqId=5001227206500
+- Stellantis — Planning Student Program Intern - Data Analytics — Auburn Hills, MI / Remote in USA · Winter 2027, Spring 2027, Summer 2027, Fall 2027  
+  https://myjobs.adp.com/stellantisexternalcx/cx/job-details?reqId=5001227195300
+- [PM] Stellantis — North America Planning Student Program Intern - Feature Planning — Auburn Hills, MI / Remote in USA · Winter 2027, Spring 2027, Summer 2027, Fall 2027  
+  https://myjobs.adp.com/stellantisexternalcx/cx/job-details?reqId=5001227188200
 - [UK] STMicroelectronics — ML&AI for Image Defect search and management Intern - Advanced R&D — Edinburgh, UK · term n/a  
   https://stmicroelectronics.eightfold.ai/careers/job/563637173843235
 - [UK] STMicroelectronics — Intern - Multiple Teams — Edinburgh, UK · term n/a  
@@ -6784,18 +7061,28 @@
   https://go.vansh.nyc/1Hd
 - Strava — Software Engineering Intern, Android, Subscriptions — San Francisco, CA · Summer  
   https://go.vansh.nyc/1He
-- Stripe — Software Engineer, Intern (Summer or Winter) — New York, Seattle, South San Francisco HQ · Not stated  
+- [UK] Stripe — Software Engineer - Intern — London, United Kingdom · term n/a  
+  https://stripe.com/jobs/search?gh_jid=8130867
+- Stripe — Software Engineer, Intern (Summer or Winter) — San Francisco, Seattle, New York City · Not stated  
   https://stripe.com/jobs/search?gh_jid=8128745
 - Stripe — Data Analyst Intern — Toronto, Canada · Spring  
   https://go.vansh.nyc/1nJ
+- Stripe — Software Engineer Intern - Summer or Winter — Toronto, ON, Canada · Summer 2026, Winter 2027  
+  https://stripe.com/jobs/search?gh_jid=8130805
+- Stripe — Master's Machine Learning Engineer, Intern — San Francisco, New York City, Seattle · Summer 2027  
+  https://stripe.com/jobs/search?gh_jid=8333074
+- Stripe — Software Engineer Intern — Seattle, WA / SF · Summer 2027  
+  https://stripe.com/jobs/search?gh_jid=8241260
+- Stripe — Machine Learning Engineer Intern — Seattle, WA / SF / NYC · Summer 2027  
+  https://stripe.com/jobs/search?gh_jid=8328662
+- Stripe — Machine Learning Engineer Intern — Toronto, ON, Canada · Summer 2027  
+  https://stripe.com/jobs/search?gh_jid=8333122
 - Substrate — Systems Software Engineer Intern — San Francisco, CA · Summer  
   https://go.vansh.nyc/1rx
 - Subtotal — Software Engineer Intern — Remote in USA · term n/a  
   https://jobs.ashbyhq.com/subtotal/3891929c-0ee6-46ea-a833-4efba2862801/application?embed=true
 - Subtotal — Software Engineer Intern — Remote / United States · Summer  
   https://go.vansh.nyc/Yc
-- Sun Life — Associate Software Engineer — Waterloo, ON, Canada · term n/a  
-  https://sunlife.wd3.myworkdayjobs.com/en-US/Campus/job/Waterloo-Ontario/Student--Associate-Software-Engineer--Winter-2027-_JR00127614
 - Sun Life — Data Analyst Intern — Montreal, QC, Canada / Toronto, ON, Canada / Waterloo, ON, Canada · Summer 2027  
   https://sunlife.wd3.myworkdayjobs.com/en-US/Campus/job/Waterloo-Ontario/Student--Data-Analyst--Summer-Fall-2027-_JR00130313
 - Sun Life — Associate DevOps Engineer Intern — Mountain View, CA · Winter  
@@ -6854,8 +7141,6 @@
   https://go.vansh.nyc/27m
 - T-Mobile — Software Engineer Intern, T-Ads — Remote / United States / Canada · Summer  
   https://go.vansh.nyc/1qz
-- [PM] T-Mobile — Product Manager Intern - AI Consumer Services — Bellevue, WA · Summer 2027  
-  https://tmobile.wd1.myworkdayjobs.com/External/job/Bellevue-Washington/Summer-2027-Product-Manager--AI-Consumer-Services-Internship_REQ385137
 - T-Mobile — Summer 2027 AI Engineering Internship — Bellevue, Washington · Summer 2027  
   https://tmobile.wd1.myworkdayjobs.com/External/job/Bellevue-Washington/Summer-2027-AI-Engineering-Internship_REQ380765
 - T-Mobile — Summer 2027 AI Strategist Internship — Bellevue, Washington · Summer 2027  
@@ -6940,8 +7225,6 @@
   https://tencent.wd1.myworkdayjobs.com/OA_Huoshui_Platform/job/United-Kingdom-London/LLM-Agent-Research-Intern_R108250
 - Tencent — Cloud Media Services Intern — Palo Alto, CA · term n/a  
   https://tencent.wd1.myworkdayjobs.com/en-US/tencent_careers/job/US-California-Palo-Alto/Cloud-Media-Services-Intern_R108186
-- Tencent — Cloud Media Services Intern — Palo Alto, CA +1 · term n/a  
-  https://tencent.wd1.myworkdayjobs.com/en-US/tencent_careers/job/US-California-Palo-Alto/Cloud-Media-Services-Intern_R107794
 - Tencent — Data Science Intern — US-California-Palo Alto · Not stated  
   https://tencent.wd1.myworkdayjobs.com/Tencent_Careers/job/US-California-Palo-Alto/Data-Science-Intern_R108213
 - Tenet Healthcare — Data Engineer Intern — Toronto, Canada · Summer  
@@ -6970,8 +7253,6 @@
   https://recruiting.ultipro.com/BRO5000/JobBoard/8a85f2ba-487c-4082-bfb9-ef9393d416f4/OpportunityDetail?opportunityId=5a95900a-03d5-4572-8cd8-3d0e14eae5f8
 - Terranova — Embedded Systems Intern - Summer 2027 — Berkeley, CA · term n/a  
   https://jobs.ashbyhq.com/Terranova/8d28627e-0828-4acc-833d-cf53c4cce31f
-- Terranova — Embedded Systems Intern — Berkeley, CA · term n/a  
-  https://jobs.ashbyhq.com/Terranova/8fdce1f7-a1df-4e64-8f10-c78771a399da
 - Terranova — Software Engineering Intern — Berkeley, CA · Spring  
   https://go.vansh.nyc/1lv
 - Terranova — Controls/Robotics Intern — Berkeley, CA · Summer 2027  
@@ -7052,6 +7333,8 @@
   https://theclearinghouse.wd108.myworkdayjobs.com/TheClearingHouse/job/North-Carolina---Winston-Salem-Office/Intern--RTP-Tech_JR100259
 - The Clearing House — Chips Tech Intern — Winston-Salem, NC / NYC · Summer 2027  
   https://theclearinghouse.wd108.myworkdayjobs.com/TheClearingHouse/job/New-York---Lower-Manhattan/Intern--CHIPs-Tech_JR100252
+- The Energy Authority — Energy Market Analytics Intern — Bellevue, WA · term n/a  
+  https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=09dede8a-c0c9-4db8-a7e5-418d9ef9deb1&jobId=9202977653249_1&requisitionId=9202977653249_1
 - The Federal Reserve System — Summer 2027 Intern-Cloud Engineering — Chicago, IL · Summer 2027  
   https://rb.wd5.myworkdayjobs.com/FRS/job/Chicago-IL/Summer-2027-Intern-Cloud-Engineering_R-0000033614
 - The Federal Reserve System — Summer 2027 Intern-Computer Science and Software Engineering — Chicago, IL · Summer 2027  
@@ -7082,6 +7365,8 @@
   https://go.vansh.nyc/1pn
 - The New York Times — Backend Engineering Intern — Santa Clara, CA / Canada / United States · Summer  
   https://go.vansh.nyc/1lg
+- The Opportunity Network — Graduate Intern - Partnerships Data and Evaluation — Remote in USA · Winter 2027  
+  https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=025dc5a3-14a8-4dfe-8735-f62ee396f689&jobId=9201943919422_3&requisitionId=9201943919422_3
 - The State Bar of California — Office of Research & Statistics Intern — San Francisco, CA · Summer  
   https://go.vansh.nyc/20r
 - The State Bar of California — Office of Research & Statistics Intern — SF · Summer 2027  
@@ -7164,14 +7449,20 @@
   https://tcuscareers-touro.icims.com/jobs/14159/job?mobile=true&needsRedirect=false
 - Tower Research — Quantitative Developer Intern — Chicago, IL / New York, NY · Summer  
   https://go.vansh.nyc/38
+- Tower Research Capital — Machine Learning Intern — Montreal, QC, Canada · term n/a  
+  https://www.tower-research.com/open-positions/?gh_jid=7077280
 - Tower Research Capital — Quantitative Trader Intern (Summer 2027) — New York, NY / Chicago, IL · term n/a  
   https://job-boards.greenhouse.io/towerresearchcapital/jobs/8024128
 - Tower Research Capital — Quantitative Developer Intern (Summer 2027) — New York, NY / Chicago, IL · term n/a  
   https://job-boards.greenhouse.io/towerresearchcapital/jobs/8044334
 - Tower Research Capital — Software Developer Intern — Montreal, Canada · Summer  
   https://go.vansh.nyc/IJ
-- Tower Research Capital — Quantitative Trader/Researcher Intern - Summer 2027 — Montreal, QC, Canada · Summer 2027  
+- Tower Research Capital — Software Developer Intern — Montreal, QC, Canada · Summer 2027  
+  https://www.tower-research.com/open-positions/?gh_jid=8212179
+- Tower Research Capital — Quantitative Trader/Researcher Intern - Summer 2027 — New York, Chicago · Summer 2027  
   https://www.tower-research.com/open-positions/?gh_jid=8024128
+- Tower Research Capital — Quantitative Developer Intern - Summer 2027 — New York, Chicago · Summer 2027  
+  https://www.tower-research.com/open-positions/?gh_jid=8044334
 - Township of Springwater — Student – Information Technology/GIS Intern — Minesing, ON, Canada · Summer 2027  
   https://recruiting.ultipro.ca/COR5005CTOS/JobBoard/0978b5bd-56c3-4da2-b794-f846e3f339a3/OpportunityDetail?opportunityId=319d0e0f-6ca8-4703-b4fb-0eae8917a4ad
 - [UK] Toyota Research Institute — Human Aware Interactions and Learning Intern — Cambridge, MA · term n/a  
@@ -7252,8 +7543,6 @@
   https://go.vansh.nyc/1lh
 - Trinity Life Sciences — Data Science Intern — Waltham, MA / New York, NY · Summer  
   https://go.vansh.nyc/1wF
-- Trinzic — Planetary Sampling Automation Development Intern — Mountain View, CA · term n/a  
-  https://trinzic.wd115.myworkdayjobs.com/Trinzic_Careers/job/Moffett-Field-California/Planetary-Sampling-Automation-Development-Internship_R3002285-1
 - Trinzic — Software Application Developer Intern — Remote in USA / Silver Spring, MD · term n/a  
   https://trinzic.wd115.myworkdayjobs.com/Trinzic_Careers/job/Silver-Spring-Maryland/Software-Application-Developer-Intern-for-GOES-R-Series-Satellites_R3002570
 - Trinzic — Software Application Developer Intern - GOES-R Series Satellites — Remote in USA / Silver Spring, MD · term n/a  
@@ -7272,6 +7561,8 @@
   https://ttmtech.wd5.myworkdayjobs.com/en-US/jobs/job/Syracuse-NY/Software-Engineering-Intern---Summer-2027_R18253
 - TTM Technologies — Software Engineer Intern — Farmingdale, NY · Summer 2027  
   https://ttmtech.wd5.myworkdayjobs.com/jobs/job/Farmingdale-NY/Software-Engineering-Internship_R17948
+- Turner & Townsend — Digital Co-op — Toronto, Canada · Summer  
+  https://go.vansh.nyc/2cw
 - [UK] Twin Labs — Research Engineer Intern - Core Platform — Remote in Finland / Remote in Poland / Remote in Portugal / Remote in Russia / Remote in Czechia / Remote in Slovenia / Remote in Germany / Remote in Belgium / Remote in North Macedonia / Paris, France / Remote in Norway / Remote in Slovakia / Remote in Belarus / Remote in Iceland / Remote in Monaco / Remote in Guernsey / Remote in Jersey / Remote in UK / Remote in Ireland / Remote in Ukraine / Remote in Greece / Remote in Faroe Islands / Remote in Andorra / Remote in Netherlands / Remote in Svalbard and Jan Mayen / Remote in Liechtenstein / Remote in Hungary / Remote in San Marino / Remote in Holy See (Vatican City State) / Remote in Bulgaria / Remote in Denmark / Remote in Malta / Remote in Albania / Remote in Serbia / Remote in Moldova / Remote in Isle of Man / Remote in Spain / Remote in Luxembourg / Remote in Sweden / Remote in Switzerland / Remote in Åland Islands / Remote in Gibraltar / Remote in Croatia / Remote in Montenegro / Remote in Romania / Remote in Latvia / Remote in Bosnia and Herzegovina / Remote in Austria / Remote in Italy / Remote in Lithuania / Remote in Estonia / Remote in France · term n/a  
   https://jobs.ashbyhq.com/twin-so/84c83c66-3683-4afd-abd5-afb12ec232c4/application?embed=true
 - Twitch — Undergrad Software Engineer Intern — San Francisco, CA · term n/a  
@@ -7344,8 +7635,8 @@
   https://go.vansh.nyc/13s
 - Validus Risk Management — Macro Strategies Intern Co-op — Toronto, ON, Canada · Winter 2027  
   https://apply.workable.com/validus-risk-management/j/61D0F5E0CF/apply
-- Valley National Bank — Consumer Data Analytics Intern — Morristown, NJ / NYC · term n/a  
-  https://myjobs.adp.com/vnbcareers/cx/job-details?reqId=5001244242606
+- Valley National Bank — Data Engineering Intern — Morristown, NJ / NYC · term n/a  
+  https://myjobs.adp.com/vnbcareers/cx/job-details?reqId=5001239933000
 - Valmont — Embedded Systems Engineer Intern — South San Francisco, CA · Summer  
   https://go.vansh.nyc/1br
 - Vantor — AI Engineer Intern — Remote / United States · Summer  
@@ -7492,10 +7783,12 @@
   https://go.vansh.nyc/21j
 - [PM] White Cap Supply Holdings — Product Data Management Intern — Remote in USA · term n/a  
   https://whitecap.wd1.myworkdayjobs.com/careers/job/Corporate-Intern---Product-Data-Management_WCJR-036650
+- William Blair — Software Engineering Intern - Wit — Chicago, IL · term n/a  
+  https://www.williamblair.com/Careers/job-description?gh_jid=5242287007
 - William Blair — Agentic AI Development Intern — New York, NY · Summer  
   https://go.vansh.nyc/1t8
-- William Blair — Software Engineering Intern - Wit — Chicago, IL · Summer 2027  
-  https://www.williamblair.com/Careers/job-description?gh_jid=5242287007
+- William Blair — Agentic AI Development Intern — Chicago, IL · Summer 2027  
+  https://www.williamblair.com/Careers/job-description?gh_jid=5242282007
 - Winklevoss Capital — Software Engineering Intern - Winter 2027 — New York City, NY · term n/a  
   https://jobs.ashbyhq.com/winklevosscapital/7f79d424-610f-4948-8582-f4fc353a5b58
 - Winklevoss Capital — Software Engineering Intern — New York City, NY · Summer 2027  
@@ -7522,16 +7815,14 @@
   https://jobs.lever.co/woven-by-toyota/11749443-9b77-4ab9-8f88-3a60a73fcbcd
 - Woven — Machine Learning Platform Engineer (Internship) — Palo Alto, CA · Not stated  
   https://jobs.lever.co/woven-by-toyota/bdfc9bba-b623-4c73-a45e-88341a15bc4c
-- [UK] Woven by Toyota — Software Engineer - Data Search - Internship — London, United Kingdom · term n/a  
-  https://jobs.lever.co/woven-by-toyota/3d09d6b6-e9b8-44ae-a59e-d3aba1b8e587
 - Woven by Toyota — Machine Learning Platform Engineer Intern — Palo Alto, CA · Summer  
   https://go.vansh.nyc/21t
+- Woven by Toyota — Software Engineer Intern, Embedded — Palo Alto, CA / Ann Arbor, MI · Summer  
+  https://go.vansh.nyc/2cr
 - WSP — Advanced Energy Intern — Clifton Park, NY · term n/a  
   https://emit.fa.ca3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/TRCR_2026-29952
 - WSP — Transportation Data Analyst Intern - Summer 2027 — Seattle, WA, United States · Summer 2027  
   https://emit.fa.ca3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/97952
-- WTW — Early Careers: Data Analyst Internship — New York, NY, United States · Not stated  
-  https://eedu.fa.em3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1003/job/202607277
 - [UK] WTW — Data Scientist Intern - P&C Insurance — London, UK / Reigate, UK · Summer 2027  
   https://eedu.fa.em3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1003/job/202605997
 - [UK] WTW — Software Developer Intern — Reigate, UK · Summer 2027  
@@ -7544,6 +7835,8 @@
   https://job-boards.greenhouse.io/xantium/jobs/4360768009
 - [UK] Xantium — Quantitative Researcher Intern — London, England, New York, New York · Summer 2027  
   https://job-boards.greenhouse.io/xantium/jobs/4371217009
+- Xpansiv — DevOps Intern — New York, NY · Winter  
+  https://go.vansh.nyc/2cn
 - XPENG Motors — Research Scientist Intern, Foundation Models, World Models, and Closed-Loop RL — Santa Clara, CA · Summer  
   https://go.vansh.nyc/1Ul
 - Xscape Photonics — Firmware Development Intern — Santa Clara, CA · Summer  
