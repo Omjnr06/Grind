@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-29T08:00:33Z",
+ "generated_at": "2026-12-29T08:15:21Z",
  "counts": {
   "target": 564,
-  "relevant": 2962
+  "relevant": 2960
  },
  "roles": [
   {
@@ -13971,18 +13971,6 @@
    "sponsorship": "Other",
    "source": "simplify",
    "url": "https://jobs.ashbyhq.com/certa/9f7caf0b-46ff-49ab-ae78-62deadec106e/application?embed=true",
-   "first_seen": "2026-10-28T07:24:11Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
-   "company": "Certa",
-   "title": "Frontend Engineer Intern",
-   "location": "San Francisco, CA",
-   "season": "Summer",
-   "sponsorship": "Other",
-   "source": "vanshb03",
-   "url": "https://go.vansh.nyc/Xa",
    "first_seen": "2026-10-28T07:24:11Z"
   },
   {
@@ -35596,18 +35584,6 @@
    "source": "simplify",
    "url": "https://jobs.ashbyhq.com/sfdata/20f37c79-b892-46d9-98d9-3588ab45542c/application?embed=true",
    "first_seen": "2026-11-12T00:15:18Z"
-  },
-  {
-   "tier": "B",
-   "track": "pm",
-   "company": "Santander",
-   "title": "Digital Product Management & Transformation Intern",
-   "location": "Miami, FL / NYC",
-   "season": "Summer 2027",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://santander.wd3.myworkdayjobs.com/SantanderCareers/job/New-York/XMLNAME-2027-Digital-Product-Management---Transformation-Intern_Req1642856",
-   "first_seen": "2026-12-19T00:45:34Z"
   },
   {
    "tier": "B",
