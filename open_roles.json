@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-30T20:30:38Z",
+ "generated_at": "2026-12-30T20:45:21Z",
  "counts": {
   "target": 597,
-  "relevant": 3020
+  "relevant": 3021
  },
  "roles": [
   {
@@ -39532,6 +39532,18 @@
    "source": "simplify",
    "url": "https://jobs.ashbyhq.com/terac/5a7820f1-90f6-4c52-a749-d8b4a8fdf137/application?embed=true",
    "first_seen": "2026-12-30T20:15:23Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Teradyne",
+   "title": "Design and Verification Engineer Co-op",
+   "location": "North Reading, MA",
+   "season": "Spring",
+   "sponsorship": "Other",
+   "source": "vanshb03",
+   "url": "https://go.vansh.nyc/2dk",
+   "first_seen": "2026-12-30T20:45:21Z"
   },
   {
    "tier": "B",
