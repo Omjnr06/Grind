@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-30T20:15:23Z",
+ "generated_at": "2026-12-30T20:30:38Z",
  "counts": {
   "target": 597,
-  "relevant": 3019
+  "relevant": 3020
  },
  "roles": [
   {
@@ -39514,6 +39514,18 @@
    "track": "swe",
    "company": "Terac",
    "title": "Engineering Intern",
+   "location": "San Francisco, CA",
+   "season": "Summer",
+   "sponsorship": "Other",
+   "source": "vanshb03",
+   "url": "https://go.vansh.nyc/2dg",
+   "first_seen": "2026-12-30T20:30:38Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Terac",
+   "title": "Engineering Intern",
    "location": "SF",
    "season": "Summer 2027",
    "sponsorship": "Other",
@@ -41639,10 +41651,10 @@
    "company": "United Airlines",
    "title": "Digital Technology Intern",
    "location": "Houston, TX / Chicago, IL",
-   "season": "Summer 2027",
+   "season": "Summer",
    "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://united.wd108.myworkdayjobs.com/Direct_Apply/job/WHQ---Corporate-Support-Center-Willis-Tower/Intern---Digital-Technology--Summer-2027-_WHQ00026602",
+   "source": "vanshb03",
+   "url": "https://go.vansh.nyc/2dh",
    "first_seen": "2026-12-30T20:15:23Z"
   },
   {
