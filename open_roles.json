@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-30T17:15:22Z",
+ "generated_at": "2026-12-30T17:30:28Z",
  "counts": {
   "target": 599,
-  "relevant": 3027
+  "relevant": 3026
  },
  "roles": [
   {
@@ -26325,11 +26325,11 @@
    "tier": "B",
    "track": "swe",
    "company": "Loop",
-   "title": "AI Software Engineer Intern",
+   "title": "2027 Summer Intern | AI Software Engineer (Chicago)",
    "location": "Chicago, IL",
    "season": "Summer 2027",
-   "sponsorship": "Other",
-   "source": "simplify",
+   "sponsorship": "unknown",
+   "source": "zshah101",
    "url": "https://ats.rippling.com/loop/jobs/0919abc2-5aad-45ef-8139-da04aea0d0b1",
    "first_seen": "2026-12-29T23:45:22Z"
   },
@@ -26337,11 +26337,11 @@
    "tier": "B",
    "track": "swe",
    "company": "Loop",
-   "title": "AI Software Engineer Intern",
-   "location": "NYC",
+   "title": "2027 Summer Intern | AI Software Engineer (NY)",
+   "location": "New York, NY",
    "season": "Summer 2027",
-   "sponsorship": "Other",
-   "source": "simplify",
+   "sponsorship": "unknown",
+   "source": "zshah101",
    "url": "https://ats.rippling.com/loop/jobs/7acccfe9-1876-46a5-b8d3-c83fd0451cbe",
    "first_seen": "2026-12-29T23:45:22Z"
   },
@@ -26349,11 +26349,11 @@
    "tier": "B",
    "track": "swe",
    "company": "Loop",
-   "title": "AI Software Engineer Intern",
-   "location": "SF",
+   "title": "2027 Summer Intern | AI Software Engineer (SF)",
+   "location": "San Francisco, CA",
    "season": "Summer 2027",
-   "sponsorship": "Other",
-   "source": "simplify",
+   "sponsorship": "unknown",
+   "source": "zshah101",
    "url": "https://ats.rippling.com/loop/jobs/16667b24-c2c9-4d08-813c-00a8339ae706",
    "first_seen": "2026-12-29T23:45:22Z"
   },
@@ -42123,18 +42123,6 @@
    "sponsorship": "offers",
    "source": "zshah101",
    "url": "https://job-boards.greenhouse.io/verkada/jobs/5210942007",
-   "first_seen": "2026-08-25T18:55:13Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
-   "company": "Verkada",
-   "title": "Embedded Software Engineering Intern 2027",
-   "location": "San Mateo, CA United States",
-   "season": "Summer 2027",
-   "sponsorship": "offers",
-   "source": "zshah101",
-   "url": "https://job-boards.greenhouse.io/verkada/jobs/5211595007",
    "first_seen": "2026-08-25T18:55:13Z"
   },
   {
