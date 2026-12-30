@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-30T19:00:45Z",
+ "generated_at": "2026-12-30T19:15:23Z",
  "counts": {
   "target": 599,
-  "relevant": 3026
+  "relevant": 3025
  },
  "roles": [
   {
@@ -12892,18 +12892,6 @@
    "source": "zshah101",
    "url": "https://jobs.smartrecruiters.com/BoschGroup/744000168532854",
    "first_seen": "2026-12-22T16:45:24Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
-   "company": "Bosch",
-   "title": "AI Research Intern \u2013 Time Series Foundation Models",
-   "location": "Sunnyvale, California, United States",
-   "season": "Not stated",
-   "sponsorship": "unknown",
-   "source": "zshah101",
-   "url": "https://jobs.smartrecruiters.com/BoschGroup/744000161339309",
-   "first_seen": "2026-11-12T20:15:18Z"
   },
   {
    "tier": "B",
