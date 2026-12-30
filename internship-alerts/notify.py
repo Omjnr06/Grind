@@ -54,8 +54,12 @@ def ntfy_push(posting, tier, topic=None, track=True):
         actions.append(track)
     if actions:
         headers["Actions"] = "; ".join(actions)
+    topic = topic or config.NTFY_TOPIC
+    if not topic:
+        print("  ntfy skipped: NTFY_TOPIC secret not set")
+        return False
     req = urllib.request.Request(
-        f"{config.NTFY_SERVER}/{topic or config.NTFY_TOPIC}",
+        f"{config.NTFY_SERVER}/{topic}",
         data=body.encode("utf-8"), headers=headers, method="POST",
     )
     try:
