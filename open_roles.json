@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-30T20:00:29Z",
+ "generated_at": "2026-12-30T20:15:23Z",
  "counts": {
-  "target": 598,
-  "relevant": 3017
+  "target": 597,
+  "relevant": 3019
  },
  "roles": [
   {
@@ -1755,18 +1755,6 @@
    "sponsorship": "Other",
    "source": "simplify",
    "url": "https://jobs.bytedance.com/en/position/7670325736893565189/detail",
-   "first_seen": "2026-10-26T18:56:03Z"
-  },
-  {
-   "tier": "A",
-   "track": "swe",
-   "company": "ByteDance",
-   "title": "Student Researcher - Seed Vision - Long-Range Video Generation",
-   "location": "San Jose, CA",
-   "season": "",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://jobs.bytedance.com/en/position/7670326702018906421/detail",
    "first_seen": "2026-10-26T18:56:03Z"
   },
   {
@@ -10592,6 +10580,18 @@
   {
    "tier": "B",
    "track": "swe",
+   "company": "Astera Labs",
+   "title": "MRP Data Analyst Intern",
+   "location": "San Jose, CA",
+   "season": "",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://job-boards.greenhouse.io/asteraearlycareer2027/jobs/4767506005",
+   "first_seen": "2026-12-30T20:15:23Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
    "company": "Astranis",
    "title": "Flight Software Intern",
    "location": "San Francisco, CA",
@@ -17632,18 +17632,6 @@
    "source": "vanshb03",
    "url": "https://go.vansh.nyc/1zP",
    "first_seen": "2026-11-15T05:30:21Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
-   "company": "Ekimetrics",
-   "title": "Data Science & Marketing Effectiveness Intern",
-   "location": "London, UK",
-   "season": "Winter 2027",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://jobs.lever.co/ekimetrics/8df1a768-c6b0-4082-9c41-b3171c0fb548/apply",
-   "first_seen": "2026-10-26T18:56:03Z"
   },
   {
    "tier": "B",
@@ -28939,6 +28927,18 @@
   },
   {
    "tier": "B",
+   "track": "pm",
+   "company": "Muon Space",
+   "title": "Product Management Intern - Information Systems",
+   "location": "San Jose, CA",
+   "season": "Summer 2027",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://job-boards.greenhouse.io/muonspace/jobs/5341005007",
+   "first_seen": "2026-12-30T20:15:23Z"
+  },
+  {
+   "tier": "B",
    "track": "swe",
    "company": "Nabors",
    "title": "AI Center of Excellence Intern",
@@ -34616,18 +34616,6 @@
   {
    "tier": "B",
    "track": "swe",
-   "company": "Rippling",
-   "title": "Machine Learning Software Engineer Intern",
-   "location": "SF",
-   "season": "Winter 2027",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://ats.rippling.com/rippling/jobs/82c13e8f-ae96-4c60-a872-c0ddf9eb0781",
-   "first_seen": "2026-10-26T18:56:03Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
    "company": "Risepoint",
    "title": "Marketing & Operations Analytics Co-op - Strategy & Analytics",
    "location": "Remote in USA",
@@ -39524,6 +39512,18 @@
   {
    "tier": "B",
    "track": "swe",
+   "company": "Terac",
+   "title": "Engineering Intern",
+   "location": "SF",
+   "season": "Summer 2027",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://jobs.ashbyhq.com/terac/5a7820f1-90f6-4c52-a749-d8b4a8fdf137/application?embed=true",
+   "first_seen": "2026-12-30T20:15:23Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
    "company": "Teradyne",
    "title": "AI Engineer Intern",
    "location": "North Reading, MA",
@@ -41632,6 +41632,18 @@
    "source": "simplify",
    "url": "https://fa-eups-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/ULSolutionsCareers/job/10629",
    "first_seen": "2026-10-26T18:56:03Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "United Airlines",
+   "title": "Digital Technology Intern",
+   "location": "Houston, TX / Chicago, IL",
+   "season": "Summer 2027",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://united.wd108.myworkdayjobs.com/Direct_Apply/job/WHQ---Corporate-Support-Center-Willis-Tower/Intern---Digital-Technology--Summer-2027-_WHQ00026602",
+   "first_seen": "2026-12-30T20:15:23Z"
   },
   {
    "tier": "B",
