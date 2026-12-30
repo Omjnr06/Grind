@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-30T11:30:40Z",
+ "generated_at": "2026-12-30T11:45:23Z",
  "counts": {
-  "target": 599,
-  "relevant": 3030
+  "target": 598,
+  "relevant": 3028
  },
  "roles": [
   {
@@ -2835,18 +2835,6 @@
    "sponsorship": "Other",
    "source": "simplify",
    "url": "https://www.metacareers.com/jobs/2322361288548512",
-   "first_seen": "2026-10-26T18:56:03Z"
-  },
-  {
-   "tier": "A",
-   "track": "swe",
-   "company": "Meta",
-   "title": "Research Scientist Intern - Smart Glasses in Wearables AI",
-   "location": "Burlingame, CA / Menlo Park, CA",
-   "season": "",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://www.metacareers.com/jobs/1584033410435097",
    "first_seen": "2026-10-26T18:56:03Z"
   },
   {
@@ -31413,18 +31401,6 @@
    "tier": "B",
    "track": "swe",
    "company": "Paccar",
-   "title": "Pricing & Sales Analytics Intern",
-   "location": "Bellevue, WA",
-   "season": "Summer 2027",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://jobs.paccar.com/job/Bellevue-Pricing-&-Sales-Analytics-Intern-Summer-2027-WA-98004/1468318033/?ats=successfactors",
-   "first_seen": "2026-12-21T16:15:23Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
-   "company": "Paccar",
    "title": "Software Developer Intern",
    "location": "Menlo Park, CA / Bellevue, WA",
    "season": "Summer",
@@ -35212,18 +35188,6 @@
    "source": "simplify",
    "url": "https://job-boards.greenhouse.io/roboforce/jobs/5459229008",
    "first_seen": "2026-11-24T09:45:17Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
-   "company": "Roche",
-   "title": "Digital Pathology Intern",
-   "location": "Santa Clara, CA",
-   "season": "Summer 2027",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://roche.wd3.myworkdayjobs.com/roche-ext/job/Santa-Clara/XMLNAME-2027-Summer-Intern--Digital-Pathology_202611-130718",
-   "first_seen": "2026-12-16T20:15:21Z"
   },
   {
    "tier": "B",
