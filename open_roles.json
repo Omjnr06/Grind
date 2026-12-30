@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-30T14:30:31Z",
+ "generated_at": "2026-12-30T14:45:40Z",
  "counts": {
   "target": 599,
-  "relevant": 3027
+  "relevant": 3026
  },
  "roles": [
   {
@@ -19864,18 +19864,6 @@
    "source": "simplify",
    "url": "https://roche.wd3.myworkdayjobs.com/ROG-A2O-GENE/job/South-San-Francisco/XMLNAME-2027-Summer-Intern---AI-for-Biology-and-Translation--AIBT-_202612-132770",
    "first_seen": "2026-12-18T20:45:21Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
-   "company": "Genentech",
-   "title": "Computational Sciences Center of Excellence Intern - Analytics and Workflows",
-   "location": "South SF",
-   "season": "Summer 2027",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://roche.wd3.myworkdayjobs.com/ROG-A2O-GENE/job/South-San-Francisco/XMLNAME-2027-Summer-Intern---Computational-Sciences-Center-of-Excellence--CsCOE----Analytics-and-Workflows--A-W-_202612-132040",
-   "first_seen": "2026-12-17T00:15:17Z"
   },
   {
    "tier": "B",
