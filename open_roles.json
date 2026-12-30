@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-30T23:30:36Z",
+ "generated_at": "2026-12-30T23:45:25Z",
  "counts": {
   "target": 596,
-  "relevant": 3018
+  "relevant": 3022
  },
  "roles": [
   {
@@ -13160,6 +13160,54 @@
   {
    "tier": "B",
    "track": "swe",
+   "company": "Brooks Running",
+   "title": "Run Research Data Science Intern",
+   "location": "Seattle, WA",
+   "season": "Summer 2027",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://careers.brooksrunning.com/us/en/job/P-100095",
+   "first_seen": "2026-12-30T23:45:25Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Brooks Running",
+   "title": "AI & Data Innovation Intern",
+   "location": "Seattle, WA",
+   "season": "Summer 2027",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://careers.brooksrunning.com/us/en/job/P-100099",
+   "first_seen": "2026-12-30T23:45:25Z"
+  },
+  {
+   "tier": "B",
+   "track": "pm",
+   "company": "Brooks Running",
+   "title": "Footwear Product Line Management Intern",
+   "location": "Seattle, WA",
+   "season": "Summer 2027",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://careers.brooksrunning.com/us/en/job/P-100094",
+   "first_seen": "2026-12-30T23:45:25Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Brooks Running",
+   "title": "AI and Data Innovation Intern",
+   "location": "Seattle, WA",
+   "season": "Summer 2027",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://careers.brooksrunning.com/us/en/job/P-100098",
+   "first_seen": "2026-12-30T23:45:25Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
    "company": "Burford Capital",
    "title": "Summer Analyst Intern",
    "location": "London, UK",
@@ -14068,18 +14116,6 @@
    "source": "vanshb03",
    "url": "https://go.vansh.nyc/2bs",
    "first_seen": "2026-12-28T18:30:29Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
-   "company": "CareSource",
-   "title": "Data Science Intern",
-   "location": "Remote in USA",
-   "season": "Summer 2027",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://caresource.wd1.myworkdayjobs.com/caresource/job/Remote/XMLNAME-2027-Summer-Internship-Program---Data-Science-Intern_R14306",
-   "first_seen": "2026-11-04T01:23:45Z"
   },
   {
    "tier": "B",
@@ -41648,6 +41684,30 @@
   {
    "tier": "B",
    "track": "swe",
+   "company": "Univera Healthcare",
+   "title": "AI Engineering Intern",
+   "location": "Rochester, NY / De Witt, NY / Utica, NY / Albany, NY / Binghamton, NY / Buffalo, NY",
+   "season": "Spring",
+   "sponsorship": "Other",
+   "source": "vanshb03",
+   "url": "https://go.vansh.nyc/2dq",
+   "first_seen": "2026-12-30T23:45:25Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Univera Healthcare",
+   "title": "College Intern - AI Engineering",
+   "location": "Rochester, NY / De Witt, NY / Utica, NY / Albany, NY / Binghamton, NY / Buffalo, NY",
+   "season": "Spring 2027",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://careers.univerahealthcare.com/us/en/job/JR104463",
+   "first_seen": "2026-12-30T23:45:25Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
    "company": "University Corporation for Atmospheric Research",
    "title": "Student Intern",
    "location": "Remote in USA / Boulder, CO",
@@ -42820,18 +42880,6 @@
    "source": "vanshb03",
    "url": "https://go.vansh.nyc/239",
    "first_seen": "2026-11-11T23:45:17Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
-   "company": "Workday",
-   "title": "Software Development Engineer Intern",
-   "location": "Vancouver, BC, Canada",
-   "season": "Winter 2027",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://workday.wd5.myworkdayjobs.com/Workday_Early_Career/job/Canada-BC-Vancouver/Software-Development-Engineer-Intern_JR-0110807",
-   "first_seen": "2026-10-26T18:56:03Z"
   },
   {
    "tier": "B",
