@@ -1,7 +1,7 @@
 {
- "generated_at": "2026-12-30T02:30:28Z",
+ "generated_at": "2026-12-30T02:45:22Z",
  "counts": {
-  "target": 601,
+  "target": 599,
   "relevant": 3032
  },
  "roles": [
@@ -2163,18 +2163,6 @@
    "sponsorship": "Other",
    "source": "simplify",
    "url": "https://jobs.bytedance.com/en/position/7668373268886161669/detail",
-   "first_seen": "2026-10-26T18:56:03Z"
-  },
-  {
-   "tier": "A",
-   "track": "swe",
-   "company": "ByteDance",
-   "title": "Student Researcher Intern - AI Foundation Models Infrastructure - Seed Infra",
-   "location": "Seattle, WA",
-   "season": "",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://jobs.bytedance.com/en/position/7670330161462364421/detail",
    "first_seen": "2026-10-26T18:56:03Z"
   },
   {
@@ -5907,18 +5895,6 @@
    "sponsorship": "Other",
    "source": "simplify",
    "url": "https://lifeattiktok.com/search/7665475460339665157",
-   "first_seen": "2026-10-26T18:56:03Z"
-  },
-  {
-   "tier": "A",
-   "track": "swe",
-   "company": "TikTok",
-   "title": "Research Scientist Intern - Neural Graphics and World Models",
-   "location": "San Jose, CA",
-   "season": "Summer 2027",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://lifeattiktok.com/search/7667935738840090933",
    "first_seen": "2026-10-26T18:56:03Z"
   },
   {
