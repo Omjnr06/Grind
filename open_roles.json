@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-30T09:30:29Z",
+ "generated_at": "2026-12-30T09:45:22Z",
  "counts": {
   "target": 599,
-  "relevant": 3032
+  "relevant": 3031
  },
  "roles": [
   {
@@ -19876,18 +19876,6 @@
    "source": "simplify",
    "url": "https://roche.wd3.myworkdayjobs.com/ROG-A2O-GENE/job/South-San-Francisco/XMLNAME-2027-Summer-Intern---AI-for-Biology-and-Translation--AIBT-_202612-132770",
    "first_seen": "2026-12-18T20:45:21Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
-   "company": "Genentech",
-   "title": "2027 Summer Intern - AI Biology & Translation",
-   "location": "South SF",
-   "season": "Summer 2027",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://roche.wd3.myworkdayjobs.com/ROG-A2O-GENE/job/South-San-Francisco/XMLNAME-2027-Summer-Intern---AI-Biology---Translation--AIBT-_202612-130999",
-   "first_seen": "2026-12-16T19:45:18Z"
   },
   {
    "tier": "B",
