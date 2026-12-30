@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-30T15:45:25Z",
+ "generated_at": "2026-12-30T16:00:33Z",
  "counts": {
   "target": 599,
-  "relevant": 3025
+  "relevant": 3024
  },
  "roles": [
   {
@@ -35104,18 +35104,6 @@
    "source": "vanshb03",
    "url": "https://go.vansh.nyc/gv",
    "first_seen": "2026-10-25T11:51:52Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
-   "company": "Robert Bosch LLC",
-   "title": "Software Engineering Intern, Agentic AI Platform",
-   "location": "Sunnyvale, CA",
-   "season": "Summer",
-   "sponsorship": "Other",
-   "source": "vanshb03",
-   "url": "https://go.vansh.nyc/284",
-   "first_seen": "2026-12-23T12:15:23Z"
   },
   {
    "tier": "B",
