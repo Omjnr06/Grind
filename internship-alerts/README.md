@@ -33,7 +33,7 @@ bot-state branch               (created once — holds ONLY the two state files)
 
 1. **Add the files** to your repo in the layout above (the five `.py` files + this README inside `internship-alerts/`, and `intern-alerts.yml` inside `.github/workflows/`). Push to `main`.
 2. **Create the `bot-state` branch once.** On GitHub: the branch dropdown → type `bot-state` → "Create branch bot-state from main". (The bot cleans it down to just `seen.json`/`log.csv` on its first run.)
-3. **Install the ntfy app** (iOS/Android) → Subscribe to topic → `Omjnr-06-internship-grind`.
+3. **Install the ntfy app** (iOS/Android) → Subscribe to your topic: a long random name only you know (see `NTFY_TOPIC` below).
 4. **Turn on write permissions:** repo **Settings → Actions → General → Workflow permissions → Read and write → Save.**
 5. **Add email secrets** (**Settings → Secrets and variables → Actions → New repository secret**), Gmail example:
    | Secret | Value |
@@ -43,9 +43,9 @@ bot-state branch               (created once — holds ONLY the two state files)
    | `SMTP_USER` | your gmail address |
    | `SMTP_PASS` | a Gmail **App Password** (Google Account → Security → 2-Step Verification → App passwords) |
    | `MAIL_TO` | where the digest goes |
-   | `NTFY_TOPIC` | `Omjnr-06-internship-grind` (optional; already the default) |
+   | `NTFY_TOPIC` | your private topic name (**required** for phone alerts; never write it in the repo) |
 
-   Skip these and ntfy still works; email just no-ops.
+   Skip the email ones and ntfy still works; email just no-ops.
 6. **First run = silent seed.** **Actions → intern-alerts → Run workflow.** It records everything currently posted **without pinging** you. Every run after that (automatic, every 15 min) alerts only on genuinely new/reopened postings.
 
 ## Tuning (edit `config.py`)
@@ -58,7 +58,7 @@ bot-state branch               (created once — holds ONLY the two state files)
 
 ## Notes
 
-- ntfy.sh topics are public to anyone who knows the exact string. Yours is obscure; for true privacy later, ntfy supports auth or self-hosting.
+- ntfy.sh topics are public to anyone who knows the exact string, and alerts carry the `TRACK_SECRET` "Applied" link, so the topic lives only in the `NTFY_TOPIC` secret. The friends topics are shared on purpose and carry no link.
 - The bot **never pushes to `main`** — only to `bot-state`. Your LeetCode commits and the watcher can't conflict.
 - GitHub cron can lag a few minutes under load — fine for same-day applying.
 - The `speedyapply` international feed adds some London/Sydney/Bengaluru/Gulf roles, but coverage there is still lighter than US/Canada. A LinkedIn saved-search email alert for London/Dubai fully closes it.
