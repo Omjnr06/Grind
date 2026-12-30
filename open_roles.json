@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-30T23:00:32Z",
+ "generated_at": "2026-12-30T23:05:09Z",
  "counts": {
   "target": 596,
-  "relevant": 3021
+  "relevant": 3019
  },
  "roles": [
   {
@@ -10533,6 +10533,18 @@
    "tier": "B",
    "track": "swe",
    "company": "Astera Labs",
+   "title": "MRP Data Analyst Intern",
+   "location": "San Jose, CA",
+   "season": "Not stated",
+   "sponsorship": "unknown",
+   "source": "zshah101",
+   "url": "https://job-boards.greenhouse.io/asteraearlycareer2027/jobs/4767506005",
+   "first_seen": "2026-12-30T20:15:23Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Astera Labs",
    "title": "Packaging Automation & Data Engineering Intern",
    "location": "San Jose, CA",
    "season": "Spring 2027",
@@ -10564,18 +10576,6 @@
    "source": "simplify",
    "url": "https://job-boards.greenhouse.io/asteraearlycareer2027/jobs/4727602005",
    "first_seen": "2026-10-26T18:56:03Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
-   "company": "Astera Labs",
-   "title": "MRP Data Analyst Intern",
-   "location": "San Jose, CA",
-   "season": "",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://job-boards.greenhouse.io/asteraearlycareer2027/jobs/4767506005",
-   "first_seen": "2026-12-30T20:15:23Z"
   },
   {
    "tier": "B",
@@ -17397,18 +17397,6 @@
    "tier": "B",
    "track": "swe",
    "company": "DV Trading",
-   "title": "Quantitative Trading Intern - Summer 2027 (DV Equities)",
-   "location": "New York",
-   "season": "Summer 2027",
-   "sponsorship": "unknown",
-   "source": "zshah101",
-   "url": "https://job-boards.greenhouse.io/dvtrading/jobs/4702083005",
-   "first_seen": "2026-09-11T17:12:33Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
-   "company": "DV Trading",
    "title": "Software Engineer Intern - Summer 2027 (DV Commodities)",
    "location": "New York",
    "season": "Summer 2027",
@@ -17416,18 +17404,6 @@
    "source": "zshah101",
    "url": "https://job-boards.greenhouse.io/dvtrading/jobs/4719119005",
    "first_seen": "2026-08-10T23:48:45Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
-   "company": "DV Trading",
-   "title": "Quantitative Research Intern - Summer 2027 (DV Equities)",
-   "location": "New York",
-   "season": "Summer 2027",
-   "sponsorship": "unknown",
-   "source": "zshah101",
-   "url": "https://job-boards.greenhouse.io/dvtrading/jobs/4733133005",
-   "first_seen": "2026-09-11T17:12:33Z"
   },
   {
    "tier": "B",
@@ -31952,18 +31928,6 @@
   {
    "tier": "B",
    "track": "swe",
-   "company": "Pebl",
-   "title": "DevSecOps Intern",
-   "location": "Palo Alto, CA",
-   "season": "Summer 2027",
-   "sponsorship": "unknown",
-   "source": "zshah101",
-   "url": "https://jobs.ashbyhq.com/pebl/10c7b7d7-835c-46a9-b107-81577ed3c4a0",
-   "first_seen": "2026-11-22T01:30:19Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
    "company": "Pegasystems",
    "title": "Software Engineer Intern",
    "location": "Waltham, MA / Manchester, NH / United States",
@@ -42027,6 +41991,18 @@
    "sponsorship": "offers",
    "source": "zshah101",
    "url": "https://job-boards.greenhouse.io/verkada/jobs/5210942007",
+   "first_seen": "2026-08-25T18:55:13Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Verkada",
+   "title": "Embedded Software Engineering Intern 2027",
+   "location": "San Mateo, CA United States",
+   "season": "Summer 2027",
+   "sponsorship": "offers",
+   "source": "zshah101",
+   "url": "https://job-boards.greenhouse.io/verkada/jobs/5211595007",
    "first_seen": "2026-08-25T18:55:13Z"
   },
   {
