@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-30T23:05:09Z",
+ "generated_at": "2026-12-30T23:15:22Z",
  "counts": {
   "target": 596,
-  "relevant": 3019
+  "relevant": 3018
  },
  "roles": [
   {
@@ -39280,18 +39280,6 @@
    "source": "vanshb03",
    "url": "https://go.vansh.nyc/19b",
    "first_seen": "2026-11-02T18:36:52Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
-   "company": "TELUS Digital",
-   "title": "Software Engineering Intern Co-op",
-   "location": "Vancouver, BC, Canada",
-   "season": "Summer 2027",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://jobs.ashbyhq.com/telus-digital/63b0654a-9849-4d74-bc3f-94b2ccceb2c2/application?embed=true",
-   "first_seen": "2026-10-24T08:23:46Z"
   },
   {
    "tier": "B",
