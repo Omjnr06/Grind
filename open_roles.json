@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-30T12:30:28Z",
+ "generated_at": "2026-12-30T12:45:23Z",
  "counts": {
   "target": 599,
-  "relevant": 3028
+  "relevant": 3027
  },
  "roles": [
   {
@@ -16540,18 +16540,6 @@
    "source": "vanshb03",
    "url": "https://go.vansh.nyc/1uo",
    "first_seen": "2026-11-11T06:30:21Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
-   "company": "Dare",
-   "title": "Trading Intern",
-   "location": "London, UK",
-   "season": "Summer 2027",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://careers.dare.global/jobs/8862519-trading-summer-internship-2027?ats=teamtailor",
-   "first_seen": "2026-12-27T15:45:38Z"
   },
   {
    "tier": "B",
