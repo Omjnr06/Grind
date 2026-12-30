@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-30T22:30:30Z",
+ "generated_at": "2026-12-30T22:45:21Z",
  "counts": {
   "target": 596,
-  "relevant": 3022
+  "relevant": 3021
  },
  "roles": [
   {
@@ -41896,18 +41896,6 @@
    "source": "zshah101",
    "url": "https://job-boards.greenhouse.io/usafacts/jobs/4532708009",
    "first_seen": "2026-12-04T22:45:14Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
-   "company": "Validus Risk Management",
-   "title": "Macro Strategies Intern Co-op",
-   "location": "Toronto, ON, Canada",
-   "season": "Winter 2027",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://apply.workable.com/validus-risk-management/j/61D0F5E0CF/apply",
-   "first_seen": "2026-12-08T15:45:17Z"
   },
   {
    "tier": "B",
