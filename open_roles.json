@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-30T00:30:26Z",
+ "generated_at": "2026-12-30T00:45:23Z",
  "counts": {
   "target": 601,
-  "relevant": 3032
+  "relevant": 3033
  },
  "roles": [
   {
@@ -20032,6 +20032,18 @@
    "source": "simplify",
    "url": "https://roche.wd3.myworkdayjobs.com/ROG-A2O-GENE/job/South-San-Francisco/XMLNAME-2027-Summer-Intern---Applied-AI-for-In-Vivo-Scientific-Workflows_202612-133248",
    "first_seen": "2026-12-28T19:45:23Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Genentech",
+   "title": "Public Affairs & Access: Evidence for Access Intern - Technical Institute",
+   "location": "South SF",
+   "season": "Summer 2027",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://roche.wd3.myworkdayjobs.com/ROG-A2O-GENE/job/South-San-Francisco/XMLNAME-2027-Summer-Intern---Public-Affairs---Access--Evidence-for-Access--Technical-Institute_202612-131036",
+   "first_seen": "2026-12-30T00:45:23Z"
   },
   {
    "tier": "B",
