@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-30T00:00:32Z",
+ "generated_at": "2026-12-30T00:15:39Z",
  "counts": {
-  "target": 602,
-  "relevant": 3028
+  "target": 601,
+  "relevant": 3032
  },
  "roles": [
   {
@@ -1743,18 +1743,6 @@
    "sponsorship": "Other",
    "source": "simplify",
    "url": "https://jobs.bytedance.com/en/position/7668212952030841093/detail",
-   "first_seen": "2026-10-26T18:56:03Z"
-  },
-  {
-   "tier": "A",
-   "track": "swe",
-   "company": "ByteDance",
-   "title": "Student Researcher - Compiler - Seed Infra",
-   "location": "San Jose, CA",
-   "season": "",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://jobs.bytedance.com/en/position/7670317975513794869/detail",
    "first_seen": "2026-10-26T18:56:03Z"
   },
   {
@@ -16195,18 +16183,6 @@
   },
   {
    "tier": "B",
-   "track": "pm",
-   "company": "CoStar Group",
-   "title": "Associate Product Manager",
-   "location": "Sunnyvale, CA",
-   "season": "",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://costar.wd1.myworkdayjobs.com/Costar_Campus/job/Sunnyvale-US/Associate-Product-Manager---Sunnyvale--CA_R39946",
-   "first_seen": "2026-10-26T18:56:03Z"
-  },
-  {
-   "tier": "B",
    "track": "swe",
    "company": "Cotiviti",
    "title": "Generative AI/Agentic AI/Research Intern",
@@ -26840,6 +26816,18 @@
   {
    "tier": "B",
    "track": "swe",
+   "company": "Magma Space",
+   "title": "Embedded Software Engineering Intern",
+   "location": "Remote / United States",
+   "season": "Summer",
+   "sponsorship": "Other",
+   "source": "vanshb03",
+   "url": "https://go.vansh.nyc/2co",
+   "first_seen": "2026-12-29T13:15:23Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
    "company": "Magna",
    "title": "AI Vision & Machine Learning Co-op",
    "location": "Brampton, ON, Canada",
@@ -33992,6 +33980,30 @@
   {
    "tier": "B",
    "track": "swe",
+   "company": "Qualitest",
+   "title": "Enablement/Center of Excellence Intern",
+   "location": "Remote in USA",
+   "season": "",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://careers.quality-ai.com/job/Santa-Clara-ENABLEMENTCOE-Intern-(DE-CoE)-CA-95054/62724844/?ats=successfactors",
+   "first_seen": "2026-12-30T00:15:39Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Qualitest",
+   "title": "Enablement Intern - AI Center of Excellence",
+   "location": "Remote in USA",
+   "season": "",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://careers.quality-ai.com/job/Santa-Clara-ENABLEMENTCOE-Intern-(AI-CoE)-CA-95054/62724944/?ats=successfactors",
+   "first_seen": "2026-12-30T00:15:39Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
    "company": "Qube Research & Technologies",
    "title": "Quantitative Research and Trading Intern",
    "location": "Aarhus, Denmark / London, UK / Paris, France / Geneva, Switzerland / Dubai - United Arab Emirates / Budapest, Hungary / Z\u00fcrich, Switzerland",
@@ -36352,6 +36364,30 @@
    "source": "vanshb03",
    "url": "https://go.vansh.nyc/10J",
    "first_seen": "2026-10-30T18:50:46Z"
+  },
+  {
+   "tier": "B",
+   "track": "pm",
+   "company": "Salesforce",
+   "title": "Product Management Intern, Enterprise Security",
+   "location": "Seattle, WA / San Francisco, CA / Bellevue, WA",
+   "season": "Summer",
+   "sponsorship": "Other",
+   "source": "vanshb03",
+   "url": "https://go.vansh.nyc/2cL",
+   "first_seen": "2026-12-30T00:15:39Z"
+  },
+  {
+   "tier": "B",
+   "track": "pm",
+   "company": "Salesforce",
+   "title": "Product Management Intern - Enterprise Security",
+   "location": "Seattle, WA / SF / Bellevue, WA",
+   "season": "Summer 2027",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/California---San-Francisco/Summer-2027-Intern---Product-Management--Enterprise-Security_JR353085",
+   "first_seen": "2026-12-30T00:15:39Z"
   },
   {
    "tier": "B",
@@ -38956,18 +38992,6 @@
    "source": "vanshb03",
    "url": "https://go.vansh.nyc/20v",
    "first_seen": "2026-12-15T00:15:18Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
-   "company": "Synopsys",
-   "title": "Technical Engineering Intern",
-   "location": "Sunnyvale, CA",
-   "season": "Summer 2027",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://synopsys.avature.net/careers/JobDetail/19536",
-   "first_seen": "2026-10-31T01:49:57Z"
   },
   {
    "tier": "B",
@@ -43155,6 +43179,18 @@
    "sponsorship": "Other",
    "source": "vanshb03",
    "url": "https://go.vansh.nyc/2cr",
+   "first_seen": "2026-12-29T16:15:25Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Woven by Toyota",
+   "title": "Software Engineer Intern, Tooling",
+   "location": "Remote / United States",
+   "season": "Summer",
+   "sponsorship": "Other",
+   "source": "vanshb03",
+   "url": "https://go.vansh.nyc/2cq",
    "first_seen": "2026-12-29T16:15:25Z"
   },
   {
