@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-31T19:30:22Z",
+ "generated_at": "2026-12-31T19:45:36Z",
  "counts": {
   "target": 595,
   "relevant": 3014
@@ -249,24 +249,24 @@
    "tier": "A",
    "track": "swe",
    "company": "Amazon",
-   "title": "2027 Software Dev Engineer Intern - Machine Learning - UK",
-   "location": "London, United Kingdom",
-   "season": "",
-   "sponsorship": "",
-   "source": "speedyapply_intl",
-   "url": "https://www.amazon.jobs/jobs/10588762/apply",
-   "first_seen": "2026-10-27T18:40:07Z"
-  },
-  {
-   "tier": "A",
-   "track": "swe",
-   "company": "Amazon",
    "title": "2027 Software Dev Engineer Intern - Embedded Systems - UK",
    "location": "London, United Kingdom",
    "season": "",
    "sponsorship": "",
    "source": "speedyapply_intl",
    "url": "https://www.amazon.jobs/jobs/10588998/apply",
+   "first_seen": "2026-10-27T18:40:07Z"
+  },
+  {
+   "tier": "A",
+   "track": "swe",
+   "company": "Amazon",
+   "title": "2027 Software Dev Engineer Intern - Machine Learning - UK",
+   "location": "London, United Kingdom",
+   "season": "",
+   "sponsorship": "",
+   "source": "speedyapply_intl",
+   "url": "https://www.amazon.jobs/jobs/10588762/apply",
    "first_seen": "2026-10-27T18:40:07Z"
   },
   {
@@ -8469,7 +8469,7 @@
    "tier": "B",
    "track": "swe",
    "company": "Amazon",
-   "title": "Tech Business Dev Intern - GES Ops Construction-Site",
+   "title": "Tech Business Dev Intern",
    "location": "Buenos Aires, Argentina",
    "season": "",
    "sponsorship": "",
@@ -9536,6 +9536,18 @@
   {
    "tier": "B",
    "track": "swe",
+   "company": "AON3D",
+   "title": "Software Developer Intern",
+   "location": "Montr\u00e9al, Canada",
+   "season": "",
+   "sponsorship": "",
+   "source": "speedyapply_intl",
+   "url": "https://job-boards.greenhouse.io/aon3d/jobs/4504702009",
+   "first_seen": "2026-12-31T19:45:36Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
    "company": "Apache Industrial",
    "title": "AI Implementation Intern",
    "location": "Toronto, Canada",
@@ -9700,18 +9712,6 @@
    "source": "earlycareers_eu",
    "url": "https://www.linkedin.com/jobs/view/4480463644",
    "first_seen": "2026-10-22T13:18:13Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
-   "company": "Apple",
-   "title": "Internship - Software Engineering - AI-Assisted Baseband Debugging Evaluation - WTE",
-   "location": "Munich, Germany",
-   "season": "",
-   "sponsorship": "",
-   "source": "speedyapply_intl",
-   "url": "https://jobs.apple.com/en-us/details/200689711-1731",
-   "first_seen": "2026-11-11T19:30:23Z"
   },
   {
    "tier": "B",
@@ -11072,18 +11072,6 @@
   {
    "tier": "B",
    "track": "swe",
-   "company": "AVEVA",
-   "title": "Software Developer Intern - UK",
-   "location": "Cambridge, United Kingdom",
-   "season": "",
-   "sponsorship": "",
-   "source": "speedyapply_intl",
-   "url": "https://aveva.wd3.myworkdayjobs.com/en-US/aveva_careers/job/Cambridge-United-Kingdom/Software-Developer-Intern---UK_R015082",
-   "first_seen": "2026-11-18T20:30:22Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
    "company": "Awardco",
    "title": "Back-End Software Engineer Intern",
    "location": "San Francisco, CA",
@@ -11217,6 +11205,30 @@
    "tier": "B",
    "track": "swe",
    "company": "Bank of Montreal",
+   "title": "Junior Software Developer - Summer 2027 - Co-op/Internship - 4 Months",
+   "location": "Toronto, Canada",
+   "season": "",
+   "sponsorship": "",
+   "source": "speedyapply_intl",
+   "url": "https://bmo.wd3.myworkdayjobs.com/en-US/external/job/Toronto-ON-CAN/Junior-Software-Developer--Summer-2027--Co-op-Internship----4-Months_R260031562-1",
+   "first_seen": "2026-12-28T22:15:23Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Bank of Montreal",
+   "title": "Cloud Business & Strategy Analytics Analyst - Summer 2027 - Co-op/Internship - 4 Months",
+   "location": "Toronto, Canada",
+   "season": "",
+   "sponsorship": "",
+   "source": "speedyapply_intl",
+   "url": "https://bmo.wd3.myworkdayjobs.com/en-US/external/job/Toronto-ON-CAN/Cloud-Business---Strategy-Analytics-Analyst--Summer-2027--Co-op-Internship----4-Months_R260031621-1",
+   "first_seen": "2026-12-28T22:15:23Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Bank of Montreal",
    "title": "Junior Software Developer - Summer 2027 - Co-op/Internship - 8 Months",
    "location": "Toronto, Canada",
    "season": "",
@@ -11229,13 +11241,13 @@
    "tier": "B",
    "track": "swe",
    "company": "Bank of Montreal",
-   "title": "Software Developer - Summer 2027 - Co-op/Internship - 8 Months",
+   "title": "Junior Mainframe Developer - Summer 2027 - Co-op/Internship - 4 Months",
    "location": "Toronto, Canada",
    "season": "",
    "sponsorship": "",
    "source": "speedyapply_intl",
-   "url": "https://bmo.wd3.myworkdayjobs.com/en-US/external/job/Toronto-ON-CAN/Software-Developer--Summer-2027--Co-op-Internship----8-Months_R260031597-1",
-   "first_seen": "2026-12-28T22:15:23Z"
+   "url": "https://bmo.wd3.myworkdayjobs.com/en-US/external/job/Toronto-ON-CAN/Junior-Mainframe-Developer--Summer-2027--Co-op-Internship----4-Months_R260031620-1",
+   "first_seen": "2026-12-29T20:00:32Z"
   },
   {
    "tier": "B",
@@ -11248,30 +11260,6 @@
    "source": "speedyapply_intl",
    "url": "https://bmo.wd3.myworkdayjobs.com/en-US/external/job/Toronto-ON-CAN/Software-Developer--Summer-2027--Co-op-Internship----4-Months_R260031568-1",
    "first_seen": "2026-12-28T22:15:23Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
-   "company": "Bank of Montreal",
-   "title": "Software Developer - Summer 2027 - Co-op/Internship - 12 Months",
-   "location": "Toronto, Canada",
-   "season": "",
-   "sponsorship": "",
-   "source": "speedyapply_intl",
-   "url": "https://bmo.wd3.myworkdayjobs.com/en-US/external/job/Toronto-ON-CAN/Software-Developer--Summer-2027--Co-op-Internship----12-Months_R260031602-1",
-   "first_seen": "2026-12-28T22:15:23Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
-   "company": "Bank of Montreal",
-   "title": "Junior Mainframe Developer - Summer 2027 - Co-op/Internship - 4 Months",
-   "location": "Toronto, Canada",
-   "season": "",
-   "sponsorship": "",
-   "source": "speedyapply_intl",
-   "url": "https://bmo.wd3.myworkdayjobs.com/en-US/external/job/Toronto-ON-CAN/Junior-Mainframe-Developer--Summer-2027--Co-op-Internship----4-Months_R260031620-1",
-   "first_seen": "2026-12-29T20:00:32Z"
   },
   {
    "tier": "B",
@@ -13665,24 +13653,24 @@
    "tier": "B",
    "track": "swe",
    "company": "Cambridge Consultants",
-   "title": "Software Engineering Internship - 2027 start",
-   "location": "United Kingdom",
-   "season": "",
-   "sponsorship": "",
-   "source": "speedyapply_intl",
-   "url": "https://job-boards.eu.greenhouse.io/cambridgeconsultantslimited/jobs/4995733101",
-   "first_seen": "2026-10-02T20:59:14Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
-   "company": "Cambridge Consultants",
    "title": "Software Test Engineering Internship - 2027 start",
    "location": "United Kingdom",
    "season": "",
    "sponsorship": "",
    "source": "speedyapply_intl",
    "url": "https://job-boards.eu.greenhouse.io/cambridgeconsultantslimited/jobs/4995787101",
+   "first_seen": "2026-10-02T20:59:14Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Cambridge Consultants",
+   "title": "Software Engineering Internship - 2027 start",
+   "location": "United Kingdom",
+   "season": "",
+   "sponsorship": "",
+   "source": "speedyapply_intl",
+   "url": "https://job-boards.eu.greenhouse.io/cambridgeconsultantslimited/jobs/4995733101",
    "first_seen": "2026-10-02T20:59:14Z"
   },
   {
@@ -13953,12 +13941,24 @@
    "tier": "B",
    "track": "swe",
    "company": "Capital One",
-   "title": "Intern - Full Stack Software Engineer - Team Sprout - Summer 2027",
+   "title": "Intern - Backend Software Engineer - Team Customer Acquisitions App Experience - Summer 2027",
    "location": "Toronto, Canada",
    "season": "",
    "sponsorship": "",
    "source": "speedyapply_intl",
-   "url": "https://capitalone.wd12.myworkdayjobs.com/en-US/capital_one/job/Toronto-ON/Intern--Full-Stack-Software-Engineer---Team-Sprout---Summer-2027_R1007268",
+   "url": "https://capitalone.wd12.myworkdayjobs.com/en-US/capital_one/job/Toronto-ON/Intern--Backend-Software-Engineer---Team-Customer-Acquisitions-App-Experience---Summer-2027_R1007201",
+   "first_seen": "2026-12-16T06:00:28Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Capital One",
+   "title": "Intern - Full Stack Software Engineer - Team Integrated Storefront - Summer 2027",
+   "location": "Toronto, Canada",
+   "season": "",
+   "sponsorship": "",
+   "source": "speedyapply_intl",
+   "url": "https://capitalone.wd12.myworkdayjobs.com/en-US/capital_one/job/Toronto-ON/Intern--Full-Stack-Software-Engineer---Team-Integrated-Storefront---Summer-2027_R1007266",
    "first_seen": "2026-12-15T10:00:26Z"
   },
   {
@@ -13977,25 +13977,13 @@
    "tier": "B",
    "track": "swe",
    "company": "Capital One",
-   "title": "Intern - Full Stack Software Engineer - Team Integrated Storefront - Summer 2027",
+   "title": "Intern - Full Stack Software Engineer - Team Tachyon One - Summer 2027",
    "location": "Toronto, Canada",
    "season": "",
    "sponsorship": "",
    "source": "speedyapply_intl",
-   "url": "https://capitalone.wd12.myworkdayjobs.com/en-US/capital_one/job/Toronto-ON/Intern--Full-Stack-Software-Engineer---Team-Integrated-Storefront---Summer-2027_R1007266",
+   "url": "https://capitalone.wd12.myworkdayjobs.com/en-US/capital_one/job/Toronto-ON/Intern--Full-Stack-Software-Engineer---Team-Tachyon-One---Summer-2027_R1007273",
    "first_seen": "2026-12-15T10:00:26Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
-   "company": "Capital One",
-   "title": "Intern - Backend Software Engineer - Team Customer Acquisitions App Experience - Summer 2027",
-   "location": "Toronto, Canada",
-   "season": "",
-   "sponsorship": "",
-   "source": "speedyapply_intl",
-   "url": "https://capitalone.wd12.myworkdayjobs.com/en-US/capital_one/job/Toronto-ON/Intern--Backend-Software-Engineer---Team-Customer-Acquisitions-App-Experience---Summer-2027_R1007201",
-   "first_seen": "2026-12-16T06:00:28Z"
   },
   {
    "tier": "B",
@@ -22832,6 +22820,18 @@
   {
    "tier": "B",
    "track": "swe",
+   "company": "ICAO",
+   "title": "Internship - AI Developer - 5 positions - IMS/ADB",
+   "location": "Montr\u00e9al, Canada",
+   "season": "",
+   "sponsorship": "",
+   "source": "speedyapply_intl",
+   "url": "https://estm.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_3001/job/37817",
+   "first_seen": "2026-12-31T19:45:36Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
    "company": "iCapital Network",
    "title": "Platform Infrastructure - Summer 2027 Intern",
    "location": "New York, New York, United States",
@@ -28689,7 +28689,7 @@
    "tier": "B",
    "track": "swe",
    "company": "Motorola Solutions",
-   "title": "Intern C# Developer",
+   "title": "C# Developer - Intern Placement 12 Months - Summer 27",
    "location": "Glasgow, United Kingdom",
    "season": "",
    "sponsorship": "",
@@ -31953,24 +31953,24 @@
    "tier": "B",
    "track": "swe",
    "company": "Peripheral",
-   "title": "I Software Engineering Intern - Viewer - May 2027",
-   "location": "Toronto, Canada",
-   "season": "",
-   "sponsorship": "",
-   "source": "speedyapply_intl",
-   "url": "https://app.dover.io/apply/job/1ef74a94-ed4a-44b8-a08a-cc662066cf0c/",
-   "first_seen": "2026-11-20T20:00:23Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
-   "company": "Peripheral",
    "title": "I Software Engineer Intern - Infrastructure - May 2027",
    "location": "Toronto, Canada",
    "season": "",
    "sponsorship": "",
    "source": "speedyapply_intl",
    "url": "https://app.dover.io/apply/job/4f4baf30-f659-4172-881e-4497b3808ad0/",
+   "first_seen": "2026-11-20T20:00:23Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Peripheral",
+   "title": "I Software Engineering Intern - Viewer - May 2027",
+   "location": "Toronto, Canada",
+   "season": "",
+   "sponsorship": "",
+   "source": "speedyapply_intl",
+   "url": "https://app.dover.io/apply/job/1ef74a94-ed4a-44b8-a08a-cc662066cf0c/",
    "first_seen": "2026-11-20T20:00:23Z"
   },
   {
@@ -39176,18 +39176,6 @@
   {
    "tier": "B",
    "track": "swe",
-   "company": "TELUS Digital",
-   "title": "Software Engineering Intern/Co-op - Canada - Summer 2027",
-   "location": "Vancouver, Canada",
-   "season": "",
-   "sponsorship": "",
-   "source": "speedyapply_intl",
-   "url": "https://jobs.ashbyhq.com/telus-digital/63b0654a-9849-4d74-bc3f-94b2ccceb2c2",
-   "first_seen": "2026-10-25T18:29:33Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
    "company": "Tencent",
    "title": "Game Research & Development Intern - Engine Research",
    "location": "Bellevue, WA",
@@ -41848,6 +41836,18 @@
    "source": "simplify",
    "url": "https://job-boards.eu.greenhouse.io/veeamsoftware/jobs/4955482101",
    "first_seen": "2026-10-26T18:56:03Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Veeda AI",
+   "title": "Internship - Software Engineering",
+   "location": "Toronto, Canada",
+   "season": "",
+   "sponsorship": "",
+   "source": "speedyapply_intl",
+   "url": "https://jobs.ashbyhq.com/veeda-ai/84dfad5c-d790-4c4a-9411-40b676b1abbb",
+   "first_seen": "2026-12-31T19:45:36Z"
   },
   {
    "tier": "B",
