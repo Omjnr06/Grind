@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-31T03:30:28Z",
+ "generated_at": "2026-12-31T03:40:33Z",
  "counts": {
   "target": 596,
-  "relevant": 3028
+  "relevant": 3027
  },
  "roles": [
   {
@@ -11092,18 +11092,6 @@
    "source": "speedyapply",
    "url": "https://recruiting.paylocity.com/Recruiting/Jobs/Details/3814718",
    "first_seen": "2026-10-23T18:32:26Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
-   "company": "AVEVA",
-   "title": "Software Developer Intern",
-   "location": "Cambridge, United Kingdom",
-   "season": "Summer 2027",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://aveva.wd3.myworkdayjobs.com/en-US/AVEVA_careers/job/Cambridge-United-Kingdom/Software-Developer-Intern--Core-AI----UK_R015084",
-   "first_seen": "2026-11-18T20:30:22Z"
   },
   {
    "tier": "B",
