@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-31T07:00:28Z",
+ "generated_at": "2026-12-31T07:15:23Z",
  "counts": {
   "target": 596,
-  "relevant": 3023
+  "relevant": 3022
  },
  "roles": [
   {
@@ -22839,18 +22839,6 @@
    "sponsorship": "Other",
    "source": "simplify",
    "url": "https://careers.ibm.com/en_US/careers/JobDetail?jobId=128818",
-   "first_seen": "2026-12-25T16:15:23Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
-   "company": "IBM",
-   "title": "Application Developer Intern - Oracle",
-   "location": "Baton Rouge, LA",
-   "season": "Summer 2027",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://careers.ibm.com/en_US/careers/JobDetail?jobId=128790",
    "first_seen": "2026-12-25T16:15:23Z"
   },
   {
