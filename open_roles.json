@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-31T00:00:31Z",
+ "generated_at": "2026-12-31T00:15:25Z",
  "counts": {
-  "target": 596,
-  "relevant": 3022
+  "target": 595,
+  "relevant": 3027
  },
  "roles": [
   {
@@ -1731,18 +1731,6 @@
    "sponsorship": "Other",
    "source": "simplify",
    "url": "https://jobs.bytedance.com/en/position/7668212952030841093/detail",
-   "first_seen": "2026-10-26T18:56:03Z"
-  },
-  {
-   "tier": "A",
-   "track": "swe",
-   "company": "ByteDance",
-   "title": "Student Researcher - LLM Post Training - Agent & Reinforcement Learning",
-   "location": "San Jose, CA",
-   "season": "",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://jobs.bytedance.com/en/position/7670325736893565189/detail",
    "first_seen": "2026-10-26T18:56:03Z"
   },
   {
@@ -7468,6 +7456,54 @@
    "source": "simplify",
    "url": "https://accenture.pinpointhq.com/en/postings/97c7121d-21cf-4cfc-aed2-5f4b54e81368?ats=pinpointhq",
    "first_seen": "2026-11-14T08:15:17Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Activision-Blizzard",
+   "title": "Gameplay Programmer Intern",
+   "location": "Montreal, QC, Canada",
+   "season": "Summer 2027",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://xboxgaming.wd1.myworkdayjobs.com/External/job/Montreal---Activision--Beenox/Beenox-Stage-t-2027---Programmation-en-Jouabilit_R028424",
+   "first_seen": "2026-12-31T00:15:25Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Activision-Blizzard",
+   "title": "Engine Programming Intern",
+   "location": "Montreal, QC, Canada",
+   "season": "Summer 2027",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://xboxgaming.wd1.myworkdayjobs.com/External/job/Montreal---Activision--Beenox/Beenox-Stage-t-2027---Stagiaire-Programmation-de-Moteur_R028420",
+   "first_seen": "2026-12-31T00:15:25Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Activision-Blizzard",
+   "title": "Data Analytics Co-op - Data Analytics",
+   "location": "Vancouver, BC, Canada",
+   "season": "Summer 2027",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://xboxgaming.wd1.myworkdayjobs.com/External/job/Vancouver/XMLNAME-2027-Summer-Co-Ops---Data-Analytics---Demonware--Vancouver-_R028406",
+   "first_seen": "2026-12-31T00:15:25Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Activision-Blizzard",
+   "title": "Software Engineering Co-op - Software Development",
+   "location": "Vancouver, BC, Canada",
+   "season": "Summer 2027",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://xboxgaming.wd1.myworkdayjobs.com/External/job/Vancouver/XMLNAME-2027-Summer-Co-Ops---Software-Development---Demonware--Vancouver-_R028404",
+   "first_seen": "2026-12-31T00:15:25Z"
   },
   {
    "tier": "B",
@@ -33832,6 +33868,18 @@
    "source": "simplify",
    "url": "https://careers.quality-ai.com/job/Santa-Clara-ENABLEMENTCOE-Intern-(AI-CoE)-CA-95054/62724944/?ats=successfactors",
    "first_seen": "2026-12-30T00:15:39Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Qualitest",
+   "title": "Software Development Intern",
+   "location": "Remote in USA",
+   "season": "",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://careers.quality-ai.com/job/Santa-Clara-Internship-%C2%A0Software-Development-Intern-CA-95054/62740044/?ats=successfactors",
+   "first_seen": "2026-12-31T00:15:25Z"
   },
   {
    "tier": "B",
