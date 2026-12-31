@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-31T16:00:45Z",
+ "generated_at": "2026-12-31T16:15:23Z",
  "counts": {
   "target": 595,
   "relevant": 3014
@@ -16744,18 +16744,6 @@
    "source": "simplify",
    "url": "https://job-boards.greenhouse.io/dept/jobs/8414501",
    "first_seen": "2026-11-26T15:45:23Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
-   "company": "Design Ready Controls",
-   "title": "Software Developer Intern",
-   "location": "Brooklyn Park, MN",
-   "season": "",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://recruitingbypaycor.com/career/JobIntroduction.action?clientId=8a7883c67036b68d0170796f73392245&id=8a78859fa2397f4601a2898623013715",
-   "first_seen": "2026-12-26T03:45:24Z"
   },
   {
    "tier": "B",
@@ -41620,6 +41608,18 @@
    "source": "vanshb03",
    "url": "https://go.vansh.nyc/23p",
    "first_seen": "2026-12-17T01:15:24Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "University of Phoenix",
+   "title": "Data Engineer Intern",
+   "location": "Remote in USA",
+   "season": "Summer 2027",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://uop.avature.net/careers/JobDetail/26122",
+   "first_seen": "2026-12-17T00:45:18Z"
   },
   {
    "tier": "B",
