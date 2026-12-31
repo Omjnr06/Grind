@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-31T12:15:18Z",
+ "generated_at": "2026-12-31T12:30:31Z",
  "counts": {
   "target": 595,
   "relevant": 3019
@@ -24693,18 +24693,6 @@
    "tier": "B",
    "track": "swe",
    "company": "JPMorganChase",
-   "title": "2027 AI Research Associate Program - Internship",
-   "location": "New York, NY, United States",
-   "season": "Summer 2027",
-   "sponsorship": "unknown",
-   "source": "zshah101",
-   "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/210800354",
-   "first_seen": "2026-10-14T18:13:19Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
-   "company": "JPMorganChase",
    "title": "2027 Quantitative Research - Risk and Treasury - Summer Internship - Associate - United States",
    "location": "New York, NY, United States; Plano, TX, United States; Chicago, IL, United States",
    "season": "Summer 2027",
@@ -36664,6 +36652,18 @@
    "source": "simplify",
    "url": "https://job-boards.greenhouse.io/scaleai/jobs/4744402005",
    "first_seen": "2026-10-30T00:55:22Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Schonfeld",
+   "title": "2027 Cybersecurity Operations Intern",
+   "location": "New York, New York, United States",
+   "season": "Summer 2027",
+   "sponsorship": "unknown",
+   "source": "zshah101",
+   "url": "https://job-boards.greenhouse.io/schonfeld/jobs/8171696",
+   "first_seen": "2026-09-04T19:01:45Z"
   },
   {
    "tier": "B",
