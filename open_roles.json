@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-31T09:30:28Z",
+ "generated_at": "2026-12-31T09:45:23Z",
  "counts": {
   "target": 595,
-  "relevant": 3018
+  "relevant": 3019
  },
  "roles": [
   {
@@ -22084,6 +22084,18 @@
    "source": "vanshb03",
    "url": "https://go.vansh.nyc/1zk",
    "first_seen": "2026-11-14T00:00:25Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Houlihan Lokey",
+   "title": "Financial Analyst Intern - Transaction Advisory Services, Digital Value Creation",
+   "location": "Dallas, TX / Chicago, IL",
+   "season": "Summer 2028",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://hl.wd1.myworkdayjobs.com/Campus/job/Dallas-TX-USA/Summer-2028-Financial-Analyst--Class-of-2029----Transaction-Advisory-Services---Digital-Value-Creation----Multiple-Locations_R3821",
+   "first_seen": "2026-12-31T09:45:23Z"
   },
   {
    "tier": "B",
