@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-31T00:30:27Z",
+ "generated_at": "2026-12-31T00:45:21Z",
  "counts": {
   "target": 595,
-  "relevant": 3030
+  "relevant": 3031
  },
  "roles": [
   {
@@ -42628,6 +42628,18 @@
    "source": "simplify",
    "url": "https://jobs.ashbyhq.com/wayve/4647155f-9251-4dd8-90e7-66acf43da25d/application?embed=true",
    "first_seen": "2026-12-01T15:45:17Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "WCIRB California",
+   "title": "Data Research Intern - Data Analytics",
+   "location": "SF",
+   "season": "Winter 2027",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=bb244608-e6f4-40bb-bc83-efdedb8af462&jobId=9201289431485_1&requisitionId=9201289431485_1",
+   "first_seen": "2026-12-31T00:45:21Z"
   },
   {
    "tier": "B",
