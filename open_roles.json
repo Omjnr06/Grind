@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-31T20:30:41Z",
+ "generated_at": "2026-12-31T20:45:18Z",
  "counts": {
   "target": 595,
-  "relevant": 3022
+  "relevant": 3024
  },
  "roles": [
   {
@@ -26108,6 +26108,18 @@
   {
    "tier": "B",
    "track": "swe",
+   "company": "Loblaw Companies",
+   "title": "Master Data Analyst Co-op",
+   "location": "Toronto, ON, Canada",
+   "season": "",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://myview.wd3.myworkdayjobs.com/paradox_careers/job/2-Fraser-Ave-Toronto-ON/Master-Data-Analyst--Co-Op_R2000745437",
+   "first_seen": "2026-12-31T20:45:18Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
    "company": "Loop",
    "title": "2027 Summer Intern | AI Software Engineer (Chicago)",
    "location": "Chicago, IL",
@@ -27760,6 +27772,18 @@
    "source": "simplify",
    "url": "https://apply.careers.microsoft.com/careers/job/1970393557141678",
    "first_seen": "2026-12-21T20:45:22Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Microsoft",
+   "title": "Research Intern - Azure Research, Systems",
+   "location": "United States",
+   "season": "",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://apply.careers.microsoft.com/careers/job/1970393557168499",
+   "first_seen": "2026-12-31T20:45:18Z"
   },
   {
    "tier": "B",
