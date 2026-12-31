@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-31T03:45:20Z",
+ "generated_at": "2026-12-31T04:00:28Z",
  "counts": {
   "target": 596,
-  "relevant": 3027
+  "relevant": 3026
  },
  "roles": [
   {
@@ -19568,18 +19568,6 @@
   {
    "tier": "B",
    "track": "swe",
-   "company": "Galaxy",
-   "title": "2027 Digital Infrastructure Intern - NYC",
-   "location": "New York",
-   "season": "Summer 2027",
-   "sponsorship": "unknown",
-   "source": "zshah101",
-   "url": "https://job-boards.greenhouse.io/galaxydigitalservices/jobs/6250002004",
-   "first_seen": "2026-11-06T22:04:04Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
    "company": "Garmin",
    "title": "IT DevOps Administrator Intern",
    "location": "Austin, TX / San Jose, CA",
@@ -30080,6 +30068,18 @@
   {
    "tier": "B",
    "track": "swe",
+   "company": "Nuro",
+   "title": "2027 Summer Intern, Embedded Software Engineer",
+   "location": "Mountain View, California (HQ)",
+   "season": "Summer 2027",
+   "sponsorship": "unknown",
+   "source": "zshah101",
+   "url": "https://nuro.ai/careersitem?gh_jid=8470421",
+   "first_seen": "2026-12-31T04:00:28Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
    "company": "Nutanix",
    "title": "Software Developer Co-op",
    "location": "Vancouver, BC, Canada",
@@ -36748,18 +36748,6 @@
    "source": "simplify",
    "url": "https://job-boards.greenhouse.io/scaleai/jobs/4744402005",
    "first_seen": "2026-10-30T00:55:22Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
-   "company": "Schonfeld",
-   "title": "2027 Cybersecurity Operations Intern",
-   "location": "New York, New York, United States",
-   "season": "Summer 2027",
-   "sponsorship": "unknown",
-   "source": "zshah101",
-   "url": "https://job-boards.greenhouse.io/schonfeld/jobs/8171696",
-   "first_seen": "2026-09-04T19:01:45Z"
   },
   {
    "tier": "B",
