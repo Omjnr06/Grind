@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-31T19:45:36Z",
+ "generated_at": "2026-12-31T20:00:32Z",
  "counts": {
   "target": 595,
-  "relevant": 3014
+  "relevant": 3020
  },
  "roles": [
   {
@@ -7329,6 +7329,18 @@
    "tier": "B",
    "track": "swe",
    "company": "AbbVie",
+   "title": "2027 Business Technology Solutions Intern - Data & Software Engineering - Undergraduate",
+   "location": "North Chicago, IL",
+   "season": "",
+   "sponsorship": "",
+   "source": "speedyapply",
+   "url": "https://jobs.smartrecruiters.com/AbbVie/3743990017553036-2027-business-technology-solutions-intern-data-software-engineering-undergraduate-?oga=true",
+   "first_seen": "2026-12-31T20:00:32Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "AbbVie",
    "title": "2027 Business Technology Solutions Intern - Data & Software Engineering (Undergraduate)",
    "location": "North Chicago, IL, United States (Hybrid)",
    "season": "Summer 2027",
@@ -10508,18 +10520,6 @@
   {
    "tier": "B",
    "track": "swe",
-   "company": "ASML",
-   "title": "Internship-Firmware Engineer",
-   "location": "San Jose, CA",
-   "season": "",
-   "sponsorship": "",
-   "source": "speedyapply",
-   "url": "https://asml.wd3.myworkdayjobs.com/en-US/asmlext1/job/San-Jose-CA-USA/Internship-Firmware-Engineer_J-00357390",
-   "first_seen": "2026-12-02T10:45:17Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
    "company": "Aspect Capital",
    "title": "Research Intern",
    "location": "London, UK",
@@ -10713,24 +10713,24 @@
    "tier": "B",
    "track": "swe",
    "company": "Astranis Space Technologies",
-   "title": "Flight Software Intern - Winter 2027",
-   "location": "San Francisco, CA",
-   "season": "",
-   "sponsorship": "",
-   "source": "speedyapply",
-   "url": "https://job-boards.greenhouse.io/astranis/jobs/4704595006",
-   "first_seen": "2026-09-23T18:36:47Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
-   "company": "Astranis Space Technologies",
    "title": "Flight Software Intern - Summer 2027",
    "location": "San Francisco, CA",
    "season": "",
    "sponsorship": "",
    "source": "speedyapply",
    "url": "https://job-boards.greenhouse.io/astranis/jobs/4704598006",
+   "first_seen": "2026-09-23T18:36:47Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Astranis Space Technologies",
+   "title": "Flight Software Intern - Winter 2027",
+   "location": "San Francisco, CA",
+   "season": "",
+   "sponsorship": "",
+   "source": "speedyapply",
+   "url": "https://job-boards.greenhouse.io/astranis/jobs/4704595006",
    "first_seen": "2026-09-23T18:36:47Z"
   },
   {
@@ -12034,7 +12034,7 @@
    "track": "swe",
    "company": "Beli",
    "title": "Software Engineer Intern - Summer 2027",
-   "location": "New York City",
+   "location": "New York City, NY",
    "season": "Summer 2027",
    "sponsorship": "unknown",
    "source": "zshah101",
@@ -12772,18 +12772,6 @@
    "source": "vanshb03",
    "url": "https://go.vansh.nyc/27t",
    "first_seen": "2026-12-22T17:00:34Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
-   "company": "Bosch",
-   "title": "Software Engineering Intern - Agentic AI Platform",
-   "location": "Sunnyvale, CA",
-   "season": "",
-   "sponsorship": "",
-   "source": "speedyapply",
-   "url": "https://jobs.smartrecruiters.com/BoschGroup/744000168532854-software-engineering-intern-agentic-ai-platform?oga=true",
-   "first_seen": "2026-12-23T19:00:53Z"
   },
   {
    "tier": "B",
@@ -14553,6 +14541,18 @@
    "tier": "B",
    "track": "swe",
    "company": "Charta Health",
+   "title": "Software Engineer - FDE / Platform - Intern",
+   "location": "San Francisco, CA +1",
+   "season": "",
+   "sponsorship": "",
+   "source": "speedyapply",
+   "url": "https://jobs.ashbyhq.com/chartahealth/0c76d54d-0ca8-4ab6-b360-c2dbae7b17cf",
+   "first_seen": "2026-12-31T20:00:32Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Charta Health",
    "title": "Software Engineer Intern, FDE / Platform",
    "location": "San Francisco, CA / New York, NY",
    "season": "Summer",
@@ -15573,6 +15573,18 @@
    "tier": "B",
    "track": "swe",
    "company": "Collaborative Robotics",
+   "title": "SWE Intern - Autonomy - Rising Freshmen - Sophomores & Juniors",
+   "location": "Santa Clara, CA",
+   "season": "",
+   "sponsorship": "",
+   "source": "speedyapply",
+   "url": "https://jobs.ashbyhq.com/cobot/bd9e3402-4d7f-48ad-8ce8-febb81364b56",
+   "first_seen": "2026-12-16T21:00:29Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Collaborative Robotics",
    "title": "SWE Intern - Platform",
    "location": "Santa Clara, CA",
    "season": "",
@@ -15591,18 +15603,6 @@
    "sponsorship": "",
    "source": "speedyapply",
    "url": "https://jobs.ashbyhq.com/cobot/dccda7eb-ecb0-4b68-ad18-cc974c6904a5",
-   "first_seen": "2026-12-16T21:00:29Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
-   "company": "Collaborative Robotics",
-   "title": "SWE Intern - Autonomy - Rising Freshmen - Sophomores & Juniors",
-   "location": "Santa Clara, CA",
-   "season": "",
-   "sponsorship": "",
-   "source": "speedyapply",
-   "url": "https://jobs.ashbyhq.com/cobot/bd9e3402-4d7f-48ad-8ce8-febb81364b56",
    "first_seen": "2026-12-16T21:00:29Z"
   },
   {
@@ -17445,18 +17445,6 @@
    "tier": "B",
    "track": "swe",
    "company": "DV Trading",
-   "title": "Software Developer Intern - Summer 2027 (DV Equities)",
-   "location": "New York City, NY",
-   "season": "Summer 2027",
-   "sponsorship": "unknown",
-   "source": "zshah101",
-   "url": "https://job-boards.greenhouse.io/dvtrading/jobs/4733138005",
-   "first_seen": "2026-09-11T17:12:33Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
-   "company": "DV Trading",
    "title": "Futures & Options Trading Analyst Intern",
    "location": "New York, NY",
    "season": "Summer",
@@ -18752,6 +18740,54 @@
   {
    "tier": "B",
    "track": "swe",
+   "company": "Fab2",
+   "title": "Automation Software Engineering Intern - Summer",
+   "location": "Austin, TX +1",
+   "season": "",
+   "sponsorship": "",
+   "source": "speedyapply",
+   "url": "https://jobs.ashbyhq.com/Fab2/602d73a8-d190-4fc1-97e9-99b7f5fa7475",
+   "first_seen": "2026-12-31T20:00:32Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Fab2",
+   "title": "Fab Software Engineering Intern - Summer",
+   "location": "Austin, TX +1",
+   "season": "",
+   "sponsorship": "",
+   "source": "speedyapply",
+   "url": "https://jobs.ashbyhq.com/Fab2/36ab33ab-82e7-4cc4-8137-f451fd6036a0",
+   "first_seen": "2026-12-31T20:00:32Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Fab2",
+   "title": "Infrastructure Software Engineering Intern - Summer",
+   "location": "Austin, TX +1",
+   "season": "",
+   "sponsorship": "",
+   "source": "speedyapply",
+   "url": "https://jobs.ashbyhq.com/Fab2/53f3fe23-9d2d-4eef-bd28-968d011f86c7",
+   "first_seen": "2026-12-31T20:00:32Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Fab2",
+   "title": "Rust Software Engineering Intern - Chip Design Tools - Summer",
+   "location": "Austin, TX +1",
+   "season": "",
+   "sponsorship": "",
+   "source": "speedyapply",
+   "url": "https://jobs.ashbyhq.com/Fab2/2b0ab443-c7d8-4547-9766-111747f0b361",
+   "first_seen": "2026-12-31T20:00:32Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
    "company": "fab2",
    "title": "Automation Software Engineering Intern",
    "location": "Austin, TX / San Francisco, CA",
@@ -18808,6 +18844,18 @@
    "source": "vanshb03",
    "url": "https://go.vansh.nyc/1lr",
    "first_seen": "2026-11-07T01:52:47Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Fab2",
+   "title": "Embedded Software Engineering Intern - Summer",
+   "location": "San Francisco, CA",
+   "season": "",
+   "sponsorship": "",
+   "source": "speedyapply",
+   "url": "https://jobs.ashbyhq.com/Fab2/15020e6e-be1c-4455-95a3-aa798474cec4",
+   "first_seen": "2026-12-31T20:00:32Z"
   },
   {
    "tier": "B",
@@ -19096,6 +19144,18 @@
    "source": "zshah101",
    "url": "https://boards.greenhouse.io/flagshippioneeringinc/jobs/8782467002?gh_jid=8782467002",
    "first_seen": "2026-11-03T01:14:25Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Flagship Pioneering",
+   "title": "Pioneering Intelligence: Data Science Co-Op (Embedded Science Team)",
+   "location": "Cambridge, MA USA",
+   "season": "Not stated",
+   "sponsorship": "unknown",
+   "source": "zshah101",
+   "url": "https://job-boards.greenhouse.io/fspco-op012325/jobs/8783960002",
+   "first_seen": "2026-09-08T20:06:29Z"
   },
   {
    "tier": "B",
@@ -20804,30 +20864,6 @@
   {
    "tier": "B",
    "track": "swe",
-   "company": "GPC",
-   "title": "Software Engineer - QA Analyst Intern",
-   "location": "Birmingham, AL",
-   "season": "",
-   "sponsorship": "",
-   "source": "speedyapply",
-   "url": "https://genpt.wd1.myworkdayjobs.com/en-US/careers/job/Birmingham-AL-USA/Software-Engineer---QA-Analyst-Intern_R26_0000029235",
-   "first_seen": "2026-09-03T17:12:09Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
-   "company": "GPC",
-   "title": "Web Developer Intern",
-   "location": "Birmingham, AL",
-   "season": "",
-   "sponsorship": "",
-   "source": "speedyapply",
-   "url": "https://genpt.wd1.myworkdayjobs.com/en-US/careers/job/Birmingham-AL-USA/Web-Developer-Intern_R26_0000029238",
-   "first_seen": "2026-09-03T17:12:09Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
    "company": "Graco",
    "title": "AI Intern",
    "location": "New York, NY / Bethlehem, PA / Holmdel, NJ",
@@ -22065,36 +22101,24 @@
    "tier": "B",
    "track": "swe",
    "company": "HP",
-   "title": "Software Engineering Intern - AIML Platform - HP IQ",
-   "location": "San Francisco, CA",
-   "season": "",
-   "sponsorship": "",
-   "source": "speedyapply",
-   "url": "https://hp.wd5.myworkdayjobs.com/en-US/externalcareersite/job/San-Francisco-California-United-States-of-America/Software-Engineering-Intern--AIML-Platform---HP-IQ_UNI4800-1",
-   "first_seen": "2026-11-04T21:37:26Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
-   "company": "HP",
-   "title": "Software Engineering Intern - Product & Developer Productivity - HP IQ",
-   "location": "San Francisco, CA",
-   "season": "",
-   "sponsorship": "",
-   "source": "speedyapply",
-   "url": "https://hp.wd5.myworkdayjobs.com/en-US/externalcareersite/job/San-Francisco-California-United-States-of-America/Software-Quality-Assurance-Intern_UNI4803-1",
-   "first_seen": "2026-11-04T21:37:26Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
-   "company": "HP",
    "title": "Software Product Security Intern - HP IQ",
    "location": "San Francisco, CA",
    "season": "",
    "sponsorship": "",
    "source": "speedyapply",
    "url": "https://hp.wd5.myworkdayjobs.com/en-US/externalcareersite/job/San-Francisco-California-United-States-of-America/Software-Product-Security-Intern---HP-IQ_UNI4810-2",
+   "first_seen": "2026-10-29T21:04:34Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "HP",
+   "title": "Software Engineering Intern - Connectivity - HP IQ",
+   "location": "San Francisco, CA",
+   "season": "",
+   "sponsorship": "",
+   "source": "speedyapply",
+   "url": "https://hp.wd5.myworkdayjobs.com/en-US/externalcareersite/job/San-Francisco-California-United-States-of-America/Software-Engineering-Intern--Connectivity---HP-IQ_UNI4812-1",
    "first_seen": "2026-10-29T21:04:34Z"
   },
   {
@@ -23452,6 +23476,18 @@
    "source": "simplify",
    "url": "https://apply.workable.com/infleqtion/j/EB77DE8198/apply",
    "first_seen": "2026-12-23T00:15:24Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Infleqtion",
+   "title": "Summer 2027 Internship - Quantum Software - QSW",
+   "location": "Chicago, IL",
+   "season": "",
+   "sponsorship": "",
+   "source": "speedyapply",
+   "url": "https://apply.workable.com/infleqtion/j/EB77DE8198/",
+   "first_seen": "2026-12-31T20:00:32Z"
   },
   {
    "tier": "B",
@@ -30563,11 +30599,23 @@
    "company": "Oceaneering",
    "title": "C++ Robotics Algorithm Developer Intern",
    "location": "Austin, TX",
-   "season": "Summer 2027",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://ebfr.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobs/job/11713",
+   "season": "",
+   "sponsorship": "",
+   "source": "speedyapply",
+   "url": "https://ebfr.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_3001/job/11713",
    "first_seen": "2026-12-25T20:15:23Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Oceaneering",
+   "title": "C++ Software Intern",
+   "location": "Austin, TX +1",
+   "season": "",
+   "sponsorship": "",
+   "source": "speedyapply",
+   "url": "https://ebfr.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_3001/job/11514",
+   "first_seen": "2026-12-31T20:00:32Z"
   },
   {
    "tier": "B",
@@ -32848,6 +32896,18 @@
    "source": "vanshb03",
    "url": "https://go.vansh.nyc/299",
    "first_seen": "2026-12-25T00:45:23Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Primordiant",
+   "title": "Intern - Robot Software",
+   "location": "Menlo Park, CA",
+   "season": "",
+   "sponsorship": "",
+   "source": "speedyapply",
+   "url": "https://jobs.ashbyhq.com/primordiant/947178f1-64d1-461c-a494-92557c7e3538",
+   "first_seen": "2026-12-31T20:00:32Z"
   },
   {
    "tier": "B",
@@ -43108,6 +43168,18 @@
    "source": "vanshb03",
    "url": "https://go.vansh.nyc/1bk",
    "first_seen": "2026-11-03T01:14:25Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Zingage",
+   "title": "Software Engineer - Intern or Co-Op",
+   "location": "New York City, NY",
+   "season": "",
+   "sponsorship": "",
+   "source": "speedyapply",
+   "url": "https://app.dover.io/apply/job/a55e79fc-1450-4b6b-966b-512c65eeaca3/",
+   "first_seen": "2026-12-31T20:00:32Z"
   },
   {
    "tier": "B",
