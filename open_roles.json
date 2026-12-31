@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-31T18:00:28Z",
+ "generated_at": "2026-12-31T18:15:41Z",
  "counts": {
   "target": 595,
-  "relevant": 3015
+  "relevant": 3014
  },
  "roles": [
   {
@@ -23007,18 +23007,6 @@
    "sponsorship": "Other",
    "source": "simplify",
    "url": "https://job-boards.greenhouse.io/iconiqhandshake/jobs/8391973",
-   "first_seen": "2026-11-27T02:45:15Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
-   "company": "ICONIQ Capital",
-   "title": "Engineering Intern",
-   "location": "SF",
-   "season": "Summer 2027",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://job-boards.greenhouse.io/iconiqhandshake/jobs/8394060",
    "first_seen": "2026-11-27T02:45:15Z"
   },
   {
