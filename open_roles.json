@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-31T01:00:32Z",
+ "generated_at": "2026-12-31T01:15:22Z",
  "counts": {
   "target": 595,
-  "relevant": 3030
+  "relevant": 3029
  },
  "roles": [
   {
@@ -27460,18 +27460,6 @@
    "source": "vanshb03",
    "url": "https://go.vansh.nyc/Rl",
    "first_seen": "2026-10-26T18:56:03Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
-   "company": "Mechanize",
-   "title": "Software Engineering Intern",
-   "location": "SF",
-   "season": "",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://www.mechanize.work/apply/software-engineer/?role=intern",
-   "first_seen": "2026-12-30T22:15:40Z"
   },
   {
    "tier": "B",
