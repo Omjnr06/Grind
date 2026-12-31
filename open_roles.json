@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-31T10:15:22Z",
+ "generated_at": "2026-12-31T10:30:27Z",
  "counts": {
   "target": 595,
-  "relevant": 3019
+  "relevant": 3018
  },
  "roles": [
   {
@@ -16204,18 +16204,6 @@
    "source": "vanshb03",
    "url": "https://go.vansh.nyc/2ao",
    "first_seen": "2026-12-26T11:15:36Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
-   "company": "Crowe",
-   "title": "Data Analytics Developer Intern",
-   "location": "Chicago, IL",
-   "season": "Fall",
-   "sponsorship": "Does Not Offer Sponsorship",
-   "source": "vanshb03",
-   "url": "https://go.vansh.nyc/7n",
-   "first_seen": "2026-08-15T13:05:09Z"
   },
   {
    "tier": "B",
