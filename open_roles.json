@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-31T01:30:26Z",
+ "generated_at": "2026-12-31T01:45:21Z",
  "counts": {
   "target": 595,
   "relevant": 3029
@@ -11090,7 +11090,19 @@
    "season": "Summer 2027",
    "sponsorship": "Other",
    "source": "simplify",
-   "url": "https://aveva.wd3.myworkdayjobs.com/en-US/AVEVA_careers/job/Cambridge-United-Kingdom/Software-Developer-Intern---UK_R015082",
+   "url": "https://aveva.wd3.myworkdayjobs.com/en-US/AVEVA_careers/job/Cambridge-United-Kingdom/Software-Developer-Intern--Core-AI----UK_R015084",
+   "first_seen": "2026-11-18T20:30:22Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "AVEVA",
+   "title": "Software Developer Intern - UK",
+   "location": "Cambridge, United Kingdom",
+   "season": "",
+   "sponsorship": "",
+   "source": "speedyapply_intl",
+   "url": "https://aveva.wd3.myworkdayjobs.com/en-US/aveva_careers/job/Cambridge-United-Kingdom/Software-Developer-Intern---UK_R015082",
    "first_seen": "2026-11-18T20:30:22Z"
   },
   {
@@ -11608,18 +11620,6 @@
    "source": "simplify",
    "url": "https://jobs.ashbyhq.com/basis-research/efc50ca5-c190-4ef7-ab8a-6b7310b5dd0c/application?embed=true",
    "first_seen": "2026-11-17T23:45:15Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
-   "company": "Bask",
-   "title": "Software Engineering Intern",
-   "location": "San Jose, CA / Carlsbad, CA / New York, NY",
-   "season": "Summer",
-   "sponsorship": "Other",
-   "source": "vanshb03",
-   "url": "https://go.vansh.nyc/1vj",
-   "first_seen": "2026-11-11T21:45:17Z"
   },
   {
    "tier": "B",
