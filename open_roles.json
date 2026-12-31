@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-31T06:30:25Z",
+ "generated_at": "2026-12-31T06:45:24Z",
  "counts": {
   "target": 596,
-  "relevant": 3024
+  "relevant": 3023
  },
  "roles": [
   {
@@ -24652,18 +24652,6 @@
    "source": "simplify",
    "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210807923",
    "first_seen": "2026-11-16T16:15:18Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
-   "company": "JP Morgan Chase",
-   "title": "Consumer & Community Banking Internship - Risk Modeling Associate Program",
-   "location": "Palo Alto, CA / Plano, TX / Jersey City, NJ / Columbus, OH / Wilmington, DE",
-   "season": "Summer 2027",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210796061",
-   "first_seen": "2026-10-26T18:56:03Z"
   },
   {
    "tier": "B",
