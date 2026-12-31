@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-31T05:00:29Z",
+ "generated_at": "2026-12-31T05:15:21Z",
  "counts": {
   "target": 596,
-  "relevant": 3026
+  "relevant": 3027
  },
  "roles": [
   {
@@ -20295,6 +20295,18 @@
    "sponsorship": "Other",
    "source": "vanshb03",
    "url": "https://go.vansh.nyc/2dl",
+   "first_seen": "2026-12-30T23:45:25Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Genmab",
+   "title": "Data Engineer and Analyst Intern, Databricks",
+   "location": "Santa Clara, CA",
+   "season": "Summer",
+   "sponsorship": "Other",
+   "source": "vanshb03",
+   "url": "https://go.vansh.nyc/2dm",
    "first_seen": "2026-12-30T23:45:25Z"
   },
   {
