@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-31T12:30:31Z",
+ "generated_at": "2026-12-31T12:45:18Z",
  "counts": {
   "target": 595,
-  "relevant": 3019
+  "relevant": 3017
  },
  "roles": [
   {
@@ -21488,18 +21488,6 @@
   {
    "tier": "B",
    "track": "swe",
-   "company": "Hewlett Packard (HP)",
-   "title": "Software Engineering Intern, Product & Developer Productivity - HP IQ",
-   "location": "San Francisco, California, United States of America",
-   "season": "Fall 2027",
-   "sponsorship": "unknown",
-   "source": "zshah101",
-   "url": "https://hp.wd5.myworkdayjobs.com/ExternalCareerSite/job/San-Francisco-California-United-States-of-America/Software-Quality-Assurance-Intern_UNI4803-1",
-   "first_seen": "2026-11-04T01:23:45Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
    "company": "Hewlett Packard Enterprise",
    "title": "Software Engineer Intern",
    "location": "Andover, MA / Bloomington, MN / San Jose, CA / Spring, TX / Durham, NC / Westford, MA / Chippewa Falls, WI / Fort Collins, CO / Sunnyvale, CA / Roseville, CA",
@@ -22179,18 +22167,6 @@
    "sponsorship": "Other",
    "source": "simplify",
    "url": "https://hp.wd5.myworkdayjobs.com/EXTEU-AC-CareerSite/job/San-Francisco-California-United-States-of-America/Software-Engineering-Intern--AIML-Platform---HP-IQ_UNI4800",
-   "first_seen": "2026-11-04T01:23:45Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
-   "company": "HP Inc.",
-   "title": "Software Engineer Intern - Product & Developer Productivity",
-   "location": "SF",
-   "season": "Summer 2027",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://hp.wd5.myworkdayjobs.com/EXTEU-AC-CareerSite/job/San-Francisco-California-United-States-of-America/Software-Quality-Assurance-Intern_UNI4803",
    "first_seen": "2026-11-04T01:23:45Z"
   },
   {
