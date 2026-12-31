@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-31T15:00:34Z",
+ "generated_at": "2026-12-31T15:15:21Z",
  "counts": {
   "target": 595,
-  "relevant": 3017
+  "relevant": 3015
  },
  "roles": [
   {
@@ -10012,18 +10012,6 @@
    "source": "simplify",
    "url": "https://amat.wd1.myworkdayjobs.com/External/job/Santa-ClaraCA/Summer-2027-Product-Line-Management-Intern--Bachelor-s--Santa-Clara--CA-_R2632872",
    "first_seen": "2026-12-05T02:45:18Z"
-  },
-  {
-   "tier": "B",
-   "track": "pm",
-   "company": "Applied Materials",
-   "title": "Data Intelligence/Technical Program Manager Intern",
-   "location": "Santa Clara, CA",
-   "season": "Summer 2027",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://amat.wd1.myworkdayjobs.com/External/job/Santa-ClaraCA/Summer-2027-Data-Intelligence-Technical-Program-Management-Intern--Master-s--Santa-Clara--CA-_R2627705",
-   "first_seen": "2026-11-03T01:14:25Z"
   },
   {
    "tier": "B",
@@ -22156,18 +22144,6 @@
    "source": "simplify",
    "url": "https://hp.wd5.myworkdayjobs.com/EXTEU-AC-CareerSite/job/Spring-Texas-United-States-of-America/Software-Internship-Roles---HP-Solutions--HPS-_3167906",
    "first_seen": "2026-08-21T19:34:55Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
-   "company": "HP Inc.",
-   "title": "Software Engineer Intern - AIML Platform - HP IQ",
-   "location": "SF",
-   "season": "Summer 2027",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://hp.wd5.myworkdayjobs.com/EXTEU-AC-CareerSite/job/San-Francisco-California-United-States-of-America/Software-Engineering-Intern--AIML-Platform---HP-IQ_UNI4800",
-   "first_seen": "2026-11-04T01:23:45Z"
   },
   {
    "tier": "B",
