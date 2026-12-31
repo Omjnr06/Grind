@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-31T00:45:21Z",
+ "generated_at": "2026-12-31T01:00:32Z",
  "counts": {
   "target": 595,
-  "relevant": 3031
+  "relevant": 3030
  },
  "roles": [
   {
@@ -37660,18 +37660,6 @@
    "source": "vanshb03",
    "url": "https://go.vansh.nyc/1s9",
    "first_seen": "2026-11-10T22:45:19Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
-   "company": "Skydio",
-   "title": "Embedded Software Engineer Intern",
-   "location": "San Mateo, CA",
-   "season": "Fall",
-   "sponsorship": "Other",
-   "source": "vanshb03",
-   "url": "https://go.vansh.nyc/2dd",
-   "first_seen": "2026-12-30T19:45:24Z"
   },
   {
    "tier": "B",
