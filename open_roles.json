@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-31T08:30:27Z",
+ "generated_at": "2026-12-31T08:45:21Z",
  "counts": {
   "target": 595,
-  "relevant": 3019
+  "relevant": 3018
  },
  "roles": [
   {
@@ -22804,18 +22804,6 @@
    "source": "vanshb03",
    "url": "https://go.vansh.nyc/Lt",
    "first_seen": "2026-10-26T18:56:03Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
-   "company": "IBM",
-   "title": "Data Engineer Intern - Data Services",
-   "location": "Baton Rouge, LA",
-   "season": "Summer 2027",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://careers.ibm.com/en_US/careers/JobDetail?jobId=128824",
-   "first_seen": "2026-12-25T16:15:23Z"
   },
   {
    "tier": "B",
