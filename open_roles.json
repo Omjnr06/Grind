@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-31T23:30:23Z",
+ "generated_at": "2026-12-31T23:45:18Z",
  "counts": {
   "target": 595,
-  "relevant": 3023
+  "relevant": 3021
  },
  "roles": [
   {
@@ -37245,36 +37245,12 @@
    "tier": "B",
    "track": "swe",
    "company": "Siemens",
-   "title": "Research Intern - Machine Learning for Power Systems",
-   "location": "Remote in USA",
-   "season": "Spring 2027",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://siemens.avature.net/en_US/externaljobs/JobDetail/530521",
-   "first_seen": "2026-12-25T17:15:23Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
-   "company": "Siemens",
    "title": "Research Intern - Scientific Machine Learning for Physics and Simulation",
    "location": "Remote in USA",
    "season": "Spring 2027",
    "sponsorship": "Other",
    "source": "simplify",
    "url": "https://siemens.avature.net/en_US/externaljobs/JobDetail/530519",
-   "first_seen": "2026-12-25T21:15:23Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
-   "company": "Siemens",
-   "title": "Research Intern - Machine Learning for Electronics Design Automation",
-   "location": "Remote in USA",
-   "season": "Spring 2027",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://siemens.avature.net/en_US/externaljobs/JobDetail/530520",
    "first_seen": "2026-12-25T21:15:23Z"
   },
   {
