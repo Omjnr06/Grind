@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-31T16:45:42Z",
+ "generated_at": "2026-12-31T17:00:38Z",
  "counts": {
   "target": 595,
   "relevant": 3015
@@ -13207,18 +13207,6 @@
   },
   {
    "tier": "B",
-   "track": "swe",
-   "company": "Brooks Running",
-   "title": "AI & Data Innovation Intern",
-   "location": "Seattle, WA",
-   "season": "Summer 2027",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://careers.brooksrunning.com/us/en/job/P-100099",
-   "first_seen": "2026-12-30T23:45:25Z"
-  },
-  {
-   "tier": "B",
    "track": "pm",
    "company": "Brooks Running",
    "title": "Footwear Product Line Management Intern",
@@ -13227,6 +13215,18 @@
    "sponsorship": "Other",
    "source": "simplify",
    "url": "https://careers.brooksrunning.com/us/en/job/P-100094",
+   "first_seen": "2026-12-30T23:45:25Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Brooks Running",
+   "title": "AI & Data Innovation Intern",
+   "location": "Seattle, WA",
+   "season": "Summer 2027",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://careers.brooksrunning.com/us/en/job/P-100099",
    "first_seen": "2026-12-30T23:45:25Z"
   },
   {
