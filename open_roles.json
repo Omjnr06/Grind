@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-31T00:15:25Z",
+ "generated_at": "2026-12-31T00:30:27Z",
  "counts": {
   "target": 595,
-  "relevant": 3027
+  "relevant": 3030
  },
  "roles": [
   {
@@ -7460,6 +7460,18 @@
   {
    "tier": "B",
    "track": "swe",
+   "company": "Activision Blizzard",
+   "title": "Data Analytics Co-op",
+   "location": "Vancouver, Canada",
+   "season": "Summer",
+   "sponsorship": "Other",
+   "source": "vanshb03",
+   "url": "https://go.vansh.nyc/2dz",
+   "first_seen": "2026-12-31T00:30:27Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
    "company": "Activision-Blizzard",
    "title": "Gameplay Programmer Intern",
    "location": "Montreal, QC, Canada",
@@ -9064,6 +9076,18 @@
    "source": "vanshb03",
    "url": "https://go.vansh.nyc/1dS",
    "first_seen": "2026-11-03T21:15:13Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "American Homes 4 Rent",
+   "title": "IT Security Intern",
+   "location": "Vancouver, Canada",
+   "season": "Summer",
+   "sponsorship": "Other",
+   "source": "vanshb03",
+   "url": "https://go.vansh.nyc/2da",
+   "first_seen": "2026-12-30T19:30:28Z"
   },
   {
    "tier": "B",
@@ -33844,6 +33868,18 @@
    "source": "vanshb03",
    "url": "https://go.vansh.nyc/11z",
    "first_seen": "2026-10-31T01:49:57Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Qualitest",
+   "title": "Software Development Intern",
+   "location": "Remote / United States",
+   "season": "Summer",
+   "sponsorship": "Other",
+   "source": "vanshb03",
+   "url": "https://go.vansh.nyc/2dy",
+   "first_seen": "2026-12-31T00:30:27Z"
   },
   {
    "tier": "B",
