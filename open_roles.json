@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-31T11:30:25Z",
+ "generated_at": "2026-12-31T11:33:46Z",
  "counts": {
   "target": 595,
-  "relevant": 3018
+  "relevant": 3019
  },
  "roles": [
   {
@@ -36220,6 +36220,18 @@
    "source": "speedyapply",
    "url": "https://sambanova.ai/sambanova-available-positions/?gh_jid=6271352004",
    "first_seen": "2026-11-25T03:15:25Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Samsara",
+   "title": "Software Engineering Intern",
+   "location": "London, UK",
+   "season": "Summer 2028",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://www.samsara.com/company/careers/roles/8082093?gh_jid=8082093",
+   "first_seen": "2026-10-28T23:30:45Z"
   },
   {
    "tier": "B",
