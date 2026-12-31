@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-31T07:30:29Z",
+ "generated_at": "2026-12-31T07:45:19Z",
  "counts": {
   "target": 596,
-  "relevant": 3022
+  "relevant": 3021
  },
  "roles": [
   {
@@ -24616,18 +24616,6 @@
    "source": "simplify",
    "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210806549",
    "first_seen": "2026-11-23T23:45:15Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
-   "company": "JP Morgan Chase",
-   "title": "Quant AI Associate Intern",
-   "location": "Palo Alto, CA",
-   "season": "Summer 2027",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210803936",
-   "first_seen": "2026-10-27T01:48:12Z"
   },
   {
    "tier": "B",
