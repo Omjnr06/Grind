@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-31T06:00:31Z",
+ "generated_at": "2026-12-31T06:15:20Z",
  "counts": {
   "target": 596,
-  "relevant": 3025
+  "relevant": 3024
  },
  "roles": [
   {
@@ -22935,18 +22935,6 @@
    "sponsorship": "Other",
    "source": "simplify",
    "url": "https://careers.ibm.com/en_US/careers/JobDetail?jobId=140065",
-   "first_seen": "2026-12-25T16:15:23Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
-   "company": "IBM",
-   "title": "Data Engineer Intern - AI & Analytics",
-   "location": "Monroe, LA",
-   "season": "Summer 2027",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://careers.ibm.com/en_US/careers/JobDetail?jobId=129628",
    "first_seen": "2026-12-25T16:15:23Z"
   },
   {
