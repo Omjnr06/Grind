@@ -1,8 +1,8 @@
 {
- "generated_at": "2027-01-01T19:15:32Z",
+ "generated_at": "2027-01-01T19:30:23Z",
  "counts": {
   "target": 587,
-  "relevant": 2957
+  "relevant": 2958
  },
  "roles": [
   {
@@ -32068,6 +32068,18 @@
    "source": "vanshb03",
    "url": "https://go.vansh.nyc/9l",
    "first_seen": "2026-10-25T11:51:52Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Pollen",
+   "title": "Software Engineering Intern",
+   "location": "New York, NY",
+   "season": "Winter",
+   "sponsorship": "Other",
+   "source": "vanshb03",
+   "url": "https://go.vansh.nyc/2e8",
+   "first_seen": "2027-01-01T19:30:23Z"
   },
   {
    "tier": "B",
