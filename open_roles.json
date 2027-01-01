@@ -1,8 +1,8 @@
 {
- "generated_at": "2027-01-01T11:00:26Z",
+ "generated_at": "2027-01-01T11:15:18Z",
  "counts": {
   "target": 587,
-  "relevant": 2951
+  "relevant": 2953
  },
  "roles": [
   {
@@ -10459,6 +10459,18 @@
   },
   {
    "tier": "B",
+   "track": "pm",
+   "company": "ASTM International",
+   "title": "Product Management Intern",
+   "location": "Remote in USA",
+   "season": "Summer 2027",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=cb316e90-dff0-482d-84cc-2f99849ec539&jobId=9202099531856_1&requisitionId=9202099531856_1",
+   "first_seen": "2027-01-01T11:15:18Z"
+  },
+  {
+   "tier": "B",
    "track": "swe",
    "company": "Astranis",
    "title": "Flight Software Intern",
@@ -14836,6 +14848,18 @@
    "source": "simplify",
    "url": "https://www.governmentjobs.com/careers/seattle/jobs/5589660-0",
    "first_seen": "2027-01-01T00:45:18Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "City of Woodstock",
+   "title": "GIS Co-op",
+   "location": "Woodstock, ON, Canada",
+   "season": "Summer 2027",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://cityofwoodstock.applytojob.com/apply/CXjqL8YrxD/GIS-Coop-Student-up-To-2-Vacancies",
+   "first_seen": "2026-12-14T16:15:29Z"
   },
   {
    "tier": "B",
