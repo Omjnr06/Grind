@@ -1,8 +1,8 @@
 {
- "generated_at": "2027-01-01T08:00:27Z",
+ "generated_at": "2027-01-01T08:15:17Z",
  "counts": {
   "target": 587,
-  "relevant": 2957
+  "relevant": 2954
  },
  "roles": [
   {
@@ -28847,10 +28847,10 @@
    "company": "New York Power Authority",
    "title": "Data Management Intern",
    "location": "White Plains, NY",
-   "season": "Summer 2027",
+   "season": "Summer",
    "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://careers.nypa.gov/job/White-Plains-Data-Management-Intern-NY-10601/1448789800/?ats=successfactors",
+   "source": "vanshb03",
+   "url": "https://go.vansh.nyc/2av",
    "first_seen": "2026-12-26T12:15:22Z"
   },
   {
@@ -40324,42 +40324,6 @@
    "source": "simplify",
    "url": "https://trellix.wd1.myworkdayjobs.com/en-US/EnterpriseCareers/job/England-Aylesbury/Undergraduate-Intern---Technical_JR0038190",
    "first_seen": "2026-12-28T10:45:22Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
-   "company": "Trench Group",
-   "title": "AI & ML Developer Intern",
-   "location": "Scarborough, ON, Canada",
-   "season": "",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://trench.csod.com/ux/ats/careersite/1/requisition/1720/application?c=trench",
-   "first_seen": "2026-12-26T16:15:24Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
-   "company": "Trench Group",
-   "title": "Artificial Intelligence & Machine Learning Intern - Applied Sciences",
-   "location": "Scarborough, ON, Canada",
-   "season": "",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://trench.csod.com/ux/ats/careersite/1/requisition/1723/application?c=trench",
-   "first_seen": "2026-12-26T16:15:24Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
-   "company": "Trench Group",
-   "title": "AI & Robotics Intern",
-   "location": "Scarborough, ON, Canada",
-   "season": "",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://trench.csod.com/ux/ats/careersite/1/requisition/1722/application?c=trench",
-   "first_seen": "2026-12-26T16:15:24Z"
   },
   {
    "tier": "B",
