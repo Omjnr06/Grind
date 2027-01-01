@@ -1,8 +1,8 @@
 {
- "generated_at": "2027-01-01T01:15:17Z",
+ "generated_at": "2027-01-01T01:30:27Z",
  "counts": {
   "target": 587,
-  "relevant": 2964
+  "relevant": 2963
  },
  "roles": [
   {
@@ -7360,18 +7360,6 @@
    "source": "simplify",
    "url": "https://accenture.pinpointhq.com/en/postings/97c7121d-21cf-4cfc-aed2-5f4b54e81368?ats=pinpointhq",
    "first_seen": "2026-11-14T08:15:17Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
-   "company": "Activision Blizzard",
-   "title": "Data Analytics Co-op",
-   "location": "Vancouver, Canada",
-   "season": "Summer",
-   "sponsorship": "Other",
-   "source": "vanshb03",
-   "url": "https://go.vansh.nyc/2dz",
-   "first_seen": "2026-12-31T00:30:27Z"
   },
   {
    "tier": "B",
