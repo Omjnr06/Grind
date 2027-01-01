@@ -1,8 +1,8 @@
 {
- "generated_at": "2027-01-01T00:00:29Z",
+ "generated_at": "2027-01-01T00:04:54Z",
  "counts": {
-  "target": 586,
-  "relevant": 2966
+  "target": 587,
+  "relevant": 2963
  },
  "roles": [
   {
@@ -2524,6 +2524,18 @@
    "source": "simplify",
    "url": "https://careers.ibm.com/en_US/careers/JobDetail?jobId=132725",
    "first_seen": "2026-12-25T16:15:23Z"
+  },
+  {
+   "tier": "A",
+   "track": "swe",
+   "company": "IBM",
+   "title": "AI Native Hardware & Software Codesign Intern",
+   "location": "San Jose, CA / Yorktown Heights, NY",
+   "season": "Summer 2027",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://careers.ibm.com/en_US/careers/JobDetail?jobId=149488",
+   "first_seen": "2027-01-01T00:04:54Z"
   },
   {
    "tier": "A",
@@ -17840,18 +17852,6 @@
   {
    "tier": "B",
    "track": "swe",
-   "company": "EP Wealth Advisors",
-   "title": "Data AI Engineer Intern",
-   "location": "Austin, TX / Torrance, CA",
-   "season": "Summer 2027",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://jobs.lever.co/epwealth/b9b8ce36-70e5-495e-8ec2-f06456b5851b/apply",
-   "first_seen": "2026-11-21T00:15:23Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
    "company": "Epic Games",
    "title": "Machine Learning Intern",
    "location": "Canada / United Kingdom / United States",
@@ -20139,18 +20139,6 @@
    "sponsorship": "Other",
    "source": "simplify",
    "url": "https://globalfoundries.wd1.myworkdayjobs.com/External/job/USA---Texas---Austin/Tapeout-Engineering-Business-Products---Engineering-Intern--Summer-2027-_JR-2604926",
-   "first_seen": "2026-11-28T02:15:16Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
-   "company": "GlobalFoundries",
-   "title": "AI-Enabled Device Modeling Intern",
-   "location": "Malta, NY",
-   "season": "Summer 2027",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://globalfoundries.wd1.myworkdayjobs.com/External/job/USA---New-York---Malta/AI-Enabled-Device-Modeling-Intern--Summer-2027-_JR-2604437",
    "first_seen": "2026-11-28T02:15:16Z"
   },
   {
@@ -36592,18 +36580,6 @@
    "source": "simplify",
    "url": "https://siemens.avature.net/en_US/externaljobs/JobDetail/531928",
    "first_seen": "2026-12-25T16:15:23Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
-   "company": "Siemens",
-   "title": "Research Intern - Scientific Machine Learning for Physics and Simulation",
-   "location": "Remote in USA",
-   "season": "Spring 2027",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://siemens.avature.net/en_US/externaljobs/JobDetail/530519",
-   "first_seen": "2026-12-25T21:15:23Z"
   },
   {
    "tier": "B",
