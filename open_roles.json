@@ -1,8 +1,8 @@
 {
- "generated_at": "2027-01-01T18:15:18Z",
+ "generated_at": "2027-01-01T18:30:23Z",
  "counts": {
   "target": 587,
-  "relevant": 2955
+  "relevant": 2957
  },
  "roles": [
   {
@@ -20313,6 +20313,18 @@
    "tier": "B",
    "track": "swe",
    "company": "GoFundMe",
+   "title": "Infrastructure Security Intern (2027)",
+   "location": "San Francisco, CA",
+   "season": "Summer 2027",
+   "sponsorship": "unknown",
+   "source": "zshah101",
+   "url": "https://job-boards.greenhouse.io/gofundme/jobs/8380612",
+   "first_seen": "2026-12-18T18:15:24Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "GoFundMe",
    "title": "Machine Learning Engineer Intern, Summer 2027",
    "location": "San Francisco, CA",
    "season": "Summer 2027",
@@ -23001,6 +23013,18 @@
    "tier": "B",
    "track": "swe",
    "company": "InfiniteQuant",
+   "title": "Quantitative Developer Internship - Summer 2027",
+   "location": "Dubai - United Arab Emirates / NYC",
+   "season": "Summer 2027",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://jobs.smartrecruiters.com/InfiniteQuant/744000145263134",
+   "first_seen": "2026-08-13T12:07:39Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "InfiniteQuant",
    "title": "Quantitative Developer - Internship - Summer 2027",
    "location": "New York City, NY",
    "season": "",
@@ -23018,7 +23042,7 @@
    "season": "Summer 2027",
    "sponsorship": "unknown",
    "source": "zshah101",
-   "url": "https://jobs.smartrecruiters.com/InfiniteQuant/744000145263134",
+   "url": "https://jobs.smartrecruiters.com/InfiniteQuant/744000147163879",
    "first_seen": "2026-08-13T12:07:39Z"
   },
   {
@@ -23030,7 +23054,7 @@
    "season": "Summer 2027",
    "sponsorship": "unknown",
    "source": "zshah101",
-   "url": "https://jobs.smartrecruiters.com/InfiniteQuant/744000145264634",
+   "url": "https://jobs.smartrecruiters.com/InfiniteQuant/744000147161390",
    "first_seen": "2026-08-07T03:37:21Z"
   },
   {
