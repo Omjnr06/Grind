@@ -1,8 +1,8 @@
 {
- "generated_at": "2027-01-01T00:30:38Z",
+ "generated_at": "2027-01-01T00:45:18Z",
  "counts": {
   "target": 587,
-  "relevant": 2963
+  "relevant": 2964
  },
  "roles": [
   {
@@ -14836,6 +14836,18 @@
    "source": "simplify",
    "url": "https://www.governmentjobs.com/careers/mountainview/jobs/5576983-0",
    "first_seen": "2026-12-26T20:45:20Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "City of Seattle",
+   "title": "Data Analyst Intern",
+   "location": "Seattle, WA",
+   "season": "",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://www.governmentjobs.com/careers/seattle/jobs/5589660-0",
+   "first_seen": "2027-01-01T00:45:18Z"
   },
   {
    "tier": "B",
