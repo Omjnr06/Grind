@@ -1,8 +1,8 @@
 {
- "generated_at": "2027-01-01T06:30:27Z",
+ "generated_at": "2027-01-01T06:41:57Z",
  "counts": {
   "target": 587,
-  "relevant": 2958
+  "relevant": 2957
  },
  "roles": [
   {
@@ -25588,18 +25588,6 @@
    "source": "simplify",
    "url": "https://lbg.wd3.myworkdayjobs.com/Undergraduate_careers/job/Manchester/Product---Partnerships-Industrial-Placement---Manchester-_163467-1",
    "first_seen": "2026-12-26T11:45:38Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
-   "company": "Loblaw Companies",
-   "title": "Master Data Analyst Co-op",
-   "location": "Toronto, ON, Canada",
-   "season": "",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://myview.wd3.myworkdayjobs.com/paradox_careers/job/2-Fraser-Ave-Toronto-ON/Master-Data-Analyst--Co-Op_R2000745437",
-   "first_seen": "2026-12-31T20:45:18Z"
   },
   {
    "tier": "B",
