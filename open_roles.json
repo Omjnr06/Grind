@@ -1,8 +1,8 @@
 {
- "generated_at": "2027-01-01T10:30:21Z",
+ "generated_at": "2027-01-01T10:45:18Z",
  "counts": {
   "target": 587,
-  "relevant": 2952
+  "relevant": 2951
  },
  "roles": [
   {
@@ -4185,6 +4185,18 @@
    "tier": "A",
    "track": "swe",
    "company": "Microsoft",
+   "title": "Software Engineer: Intern Opportunities for University Students - CoreAI - Redmond - WA",
+   "location": "Redmond, WA",
+   "season": "",
+   "sponsorship": "",
+   "source": "speedyapply",
+   "url": "https://apply.careers.microsoft.com/careers/job/1970393557114913",
+   "first_seen": "2026-12-07T10:45:18Z"
+  },
+  {
+   "tier": "A",
+   "track": "swe",
+   "company": "Microsoft",
    "title": "Research Intern - Research in Software Engineering - ML Systems - Agents",
    "location": "Redmond, WA",
    "season": "",
@@ -4276,18 +4288,6 @@
    "source": "vanshb03",
    "url": "https://go.vansh.nyc/1wj",
    "first_seen": "2026-11-12T10:45:17Z"
-  },
-  {
-   "tier": "A",
-   "track": "swe",
-   "company": "Microsoft",
-   "title": "Software Engineer Intern - CoreAI",
-   "location": "SF / Redmond, WA / NYC",
-   "season": "Summer 2027",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://apply.careers.microsoft.com/careers/job/1970393557114913",
-   "first_seen": "2026-12-07T10:45:18Z"
   },
   {
    "tier": "A",
@@ -32476,18 +32476,6 @@
    "source": "simplify",
    "url": "https://careers.publicisgroupe.com/jobs/182970?icims=1&lang=en-us",
    "first_seen": "2026-11-19T23:45:22Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
-   "company": "Publishers Circulation Fulfillment",
-   "title": "IT Intern - Software Development",
-   "location": "Remote in USA",
-   "season": "Summer 2027",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://www.paycomonline.net/v4/ats/web.php/portal/e8325f5d37d043c6762058039b63b706/jobs/196470",
-   "first_seen": "2026-12-26T19:45:22Z"
   },
   {
    "tier": "B",
