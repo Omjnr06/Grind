@@ -1,8 +1,8 @@
 {
- "generated_at": "2027-01-01T05:30:22Z",
+ "generated_at": "2027-01-01T05:45:37Z",
  "counts": {
   "target": 587,
-  "relevant": 2960
+  "relevant": 2959
  },
  "roles": [
   {
@@ -28863,18 +28863,6 @@
    "sponsorship": "Other",
    "source": "simplify",
    "url": "https://careers.nypa.gov/job/White-Plains-Data-Management-Intern-NY-10601/1448789800/?ats=successfactors",
-   "first_seen": "2026-12-26T12:15:22Z"
-  },
-  {
-   "tier": "B",
-   "track": "pm",
-   "company": "New York Power Authority",
-   "title": "Product Development Intern",
-   "location": "White Plains, NY",
-   "season": "Summer 2027",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://careers.nypa.gov/job/White-Plains-Product-Development-Intern-NY-10601/1448790900/?ats=successfactors",
    "first_seen": "2026-12-26T12:15:22Z"
   },
   {
