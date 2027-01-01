@@ -1,8 +1,8 @@
 {
- "generated_at": "2027-01-01T06:00:27Z",
+ "generated_at": "2027-01-01T06:15:18Z",
  "counts": {
   "target": 587,
-  "relevant": 2959
+  "relevant": 2958
  },
  "roles": [
   {
@@ -28863,18 +28863,6 @@
    "sponsorship": "Other",
    "source": "simplify",
    "url": "https://careers.nypa.gov/job/White-Plains-Data-Management-Intern-NY-10601/1448789800/?ats=successfactors",
-   "first_seen": "2026-12-26T12:15:22Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
-   "company": "New York Power Authority",
-   "title": "AI Engineer Intern",
-   "location": "White Plains, NY",
-   "season": "Summer 2027",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://careers.nypa.gov/job/White-Plains-AI-Engineer-Intern-NY-10601/1448789900/?ats=successfactors",
    "first_seen": "2026-12-26T12:15:22Z"
   },
   {
