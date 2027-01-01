@@ -1,8 +1,8 @@
 {
- "generated_at": "2027-01-01T05:00:25Z",
+ "generated_at": "2027-01-01T05:15:36Z",
  "counts": {
   "target": 587,
-  "relevant": 2961
+  "relevant": 2960
  },
  "roles": [
   {
@@ -34528,18 +34528,6 @@
    "source": "vanshb03",
    "url": "https://go.vansh.nyc/Xo",
    "first_seen": "2026-10-28T14:12:27Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
-   "company": "Royal Bank of Canada",
-   "title": "Developer Intern",
-   "location": "Montreal, Canada",
-   "season": "Summer",
-   "sponsorship": "Other",
-   "source": "vanshb03",
-   "url": "https://go.vansh.nyc/Qd",
-   "first_seen": "2026-10-26T18:56:03Z"
   },
   {
    "tier": "B",
