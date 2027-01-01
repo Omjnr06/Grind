@@ -1,8 +1,8 @@
 {
- "generated_at": "2027-01-01T03:30:24Z",
+ "generated_at": "2027-01-01T03:45:21Z",
  "counts": {
   "target": 587,
-  "relevant": 2963
+  "relevant": 2961
  },
  "roles": [
   {
@@ -14836,18 +14836,6 @@
    "source": "simplify",
    "url": "https://www.governmentjobs.com/careers/seattle/jobs/5589660-0",
    "first_seen": "2027-01-01T00:45:18Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
-   "company": "City of Woodstock",
-   "title": "GIS Co-op",
-   "location": "Woodstock, ON, Canada",
-   "season": "Summer 2027",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://cityofwoodstock.applytojob.com/apply/CXjqL8YrxD/GIS-Coop-Student-up-To-2-Vacancies",
-   "first_seen": "2026-12-14T16:15:29Z"
   },
   {
    "tier": "B",
@@ -31768,18 +31756,6 @@
    "source": "speedyapply_intl",
    "url": "https://www.pinterestcareers.com/jobs/?gh_jid=8138039",
    "first_seen": "2026-10-02T00:12:46Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
-   "company": "Pirelli",
-   "title": "Software Development Assistant Intern - Undergraduate Placement",
-   "location": "Carlisle, UK",
-   "season": "",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://jobs.pirelli.com/job/Carlisle-Software-Development-Assistant-(Undergraduate-Placement)-Carlisle,-UK/1458347933/?ats=successfactors",
-   "first_seen": "2026-12-23T16:45:24Z"
   },
   {
    "tier": "B",
