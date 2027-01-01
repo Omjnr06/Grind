@@ -1,8 +1,8 @@
 {
- "generated_at": "2027-01-01T11:30:21Z",
+ "generated_at": "2027-01-01T11:45:18Z",
  "counts": {
   "target": 587,
-  "relevant": 2953
+  "relevant": 2954
  },
  "roles": [
   {
@@ -10317,18 +10317,6 @@
    "tier": "B",
    "track": "swe",
    "company": "ASML",
-   "title": "Algorithm/Deep Learning Intern",
-   "location": "San Jose, CA",
-   "season": "",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://asml.wd3.myworkdayjobs.com/asmlext1/job/San-Jose-CA-USA/Internship-Algorithm-Deep-Learning_J-00359297",
-   "first_seen": "2026-12-10T00:45:19Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
-   "company": "ASML",
    "title": "E-Beam Inspection Algorithm Intern",
    "location": "San Jose, CA",
    "season": "",
@@ -18232,6 +18220,18 @@
    "source": "earlycareers_eu",
    "url": "https://www.linkedin.com/jobs/view/4475566165",
    "first_seen": "2026-10-19T13:03:50Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Eutelsat",
+   "title": "Technical Lead Intern",
+   "location": "London, UK / Issy-les-Moulineaux, France / Turin, Metropolitan City of Turin, Italy",
+   "season": "",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://careers.eutelsat.com/job/Issy-Les-Moulineaux-Technical-Lead-92130/1355513357/?ats=successfactors",
+   "first_seen": "2027-01-01T11:45:18Z"
   },
   {
    "tier": "B",
@@ -37108,6 +37108,18 @@
    "source": "simplify",
    "url": "https://job-boards.greenhouse.io/snorkelai/jobs/6277005004",
    "first_seen": "2026-12-02T02:45:15Z"
+  },
+  {
+   "tier": "B",
+   "track": "swe",
+   "company": "Snorkel AI",
+   "title": "Research Fellow",
+   "location": "SF / Remote in USA / NYC",
+   "season": "",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://job-boards.greenhouse.io/snorkelai/jobs/6175199004",
+   "first_seen": "2026-10-26T18:56:03Z"
   },
   {
    "tier": "B",
