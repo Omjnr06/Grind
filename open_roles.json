@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-31T23:45:18Z",
+ "generated_at": "2027-01-01T00:00:29Z",
  "counts": {
-  "target": 595,
-  "relevant": 3021
+  "target": 586,
+  "relevant": 2966
  },
  "roles": [
   {
@@ -1941,18 +1941,6 @@
    "tier": "A",
    "track": "swe",
    "company": "ByteDance",
-   "title": "Software Engineer Intern - CIS",
-   "location": "San Jose, CA",
-   "season": "Winter 2027",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://jobs.bytedance.com/en/position/7713877957139810613/detail",
-   "first_seen": "2026-12-01T07:45:23Z"
-  },
-  {
-   "tier": "A",
-   "track": "swe",
-   "company": "ByteDance",
    "title": "Software Engineer Graduate Intern",
    "location": "San Jose, CA",
    "season": "Fall 2027",
@@ -1983,18 +1971,6 @@
    "sponsorship": "Other",
    "source": "simplify",
    "url": "https://jobs.bytedance.com/en/position/7629488401364060469/detail",
-   "first_seen": "2026-10-26T18:56:03Z"
-  },
-  {
-   "tier": "A",
-   "track": "swe",
-   "company": "ByteDance",
-   "title": "Research Scientist Intern - LLM Training System as a Service",
-   "location": "San Jose, CA",
-   "season": "Winter 2027",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://jobs.bytedance.com/en/position/7629483617265289525/detail",
    "first_seen": "2026-10-26T18:56:03Z"
   },
   {
@@ -2667,18 +2643,6 @@
    "sponsorship": "Other",
    "source": "simplify",
    "url": "https://careers.ibm.com/en_US/careers/JobDetail?jobId=136426",
-   "first_seen": "2026-12-25T16:15:23Z"
-  },
-  {
-   "tier": "A",
-   "track": "swe",
-   "company": "IBM",
-   "title": "Research Intern - AI and Quantum Algorithms for Optimization",
-   "location": "Yorktown Heights, NY",
-   "season": "Winter 2027",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://careers.ibm.com/en_US/careers/JobDetail?jobId=132434",
    "first_seen": "2026-12-25T16:15:23Z"
   },
   {
@@ -4867,18 +4831,6 @@
   },
   {
    "tier": "A",
-   "track": "swe",
-   "company": "Tesla",
-   "title": "Automated Diagnostics Intern - Software Engineer",
-   "location": "Palo Alto, CA",
-   "season": "Winter 2027",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://www.tesla.com/careers/search/job/281623",
-   "first_seen": "2026-10-26T18:56:03Z"
-  },
-  {
-   "tier": "A",
    "track": "pm",
    "company": "Tesla",
    "title": "Commercial Charging Product Management Intern - Energy Engineering",
@@ -4887,18 +4839,6 @@
    "sponsorship": "Other",
    "source": "simplify",
    "url": "https://www.tesla.com/careers/search/job/283156",
-   "first_seen": "2026-10-26T18:56:03Z"
-  },
-  {
-   "tier": "A",
-   "track": "pm",
-   "company": "Tesla",
-   "title": "Product Manager Intern - Residential Energy Engineering",
-   "location": "Palo Alto, CA",
-   "season": "Winter 2027",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://www.tesla.com/careers/search/job/283841",
    "first_seen": "2026-10-26T18:56:03Z"
   },
   {
@@ -5164,18 +5104,6 @@
    "source": "simplify",
    "url": "https://lifeattiktok.com/search/7674944387893791029",
    "first_seen": "2026-10-26T18:56:03Z"
-  },
-  {
-   "tier": "A",
-   "track": "swe",
-   "company": "TikTok",
-   "title": "Data Analyst Intern",
-   "location": "London, UK",
-   "season": "Winter 2027",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://lifeattiktok.com/search/7714527106076543285",
-   "first_seen": "2026-12-10T00:15:17Z"
   },
   {
    "tier": "A",
@@ -6487,42 +6415,6 @@
   },
   {
    "tier": "A",
-   "track": "swe",
-   "company": "TikTok",
-   "title": "AI Agent Research Engineer Project Intern - TikTok Generalized Arch",
-   "location": "San Jose, CA",
-   "season": "Winter 2027",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://lifeattiktok.com/search/7712474541516687621",
-   "first_seen": "2026-12-01T12:15:16Z"
-  },
-  {
-   "tier": "A",
-   "track": "swe",
-   "company": "TikTok",
-   "title": "AI Agent Research Engineer Intern",
-   "location": "San Jose, CA",
-   "season": "Winter 2027",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://lifeattiktok.com/search/7712474642816764213",
-   "first_seen": "2026-12-01T12:15:16Z"
-  },
-  {
-   "tier": "A",
-   "track": "swe",
-   "company": "TikTok",
-   "title": "Eco & Social Creation Project Intern",
-   "location": "San Jose, CA",
-   "season": "Winter 2027",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://lifeattiktok.com/search/7715237361527572741",
-   "first_seen": "2026-12-04T03:45:17Z"
-  },
-  {
-   "tier": "A",
    "track": "pm",
    "company": "TikTok",
    "title": "Product Operations Project Intern - Search Model Data",
@@ -7172,18 +7064,6 @@
   {
    "tier": "B",
    "track": "swe",
-   "company": "4AG Robotics",
-   "title": "Robotics Software Co-op",
-   "location": "Salmon Arm, BC, Canada",
-   "season": "Winter 2027",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://ats.rippling.com/4ag/jobs/216e770d-264b-49bf-a67f-e87130de2077",
-   "first_seen": "2026-12-03T23:45:25Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
    "company": "a2 innovation lab",
    "title": "internship & training program 2026",
    "location": "on, walloon region, belgium",
@@ -7677,18 +7557,6 @@
    "tier": "B",
    "track": "swe",
    "company": "Adobe",
-   "title": "Research Scientist Intern",
-   "location": "London, UK",
-   "season": "Winter 2027",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://adobe.wd5.myworkdayjobs.com/external_experienced/job/London/XMLNAME-2027-Intern---Research-Scientist_R173345",
-   "first_seen": "2026-11-13T11:45:18Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
-   "company": "Adobe",
    "title": "AI & Architecture Intern",
    "location": "San Francisco, CA",
    "season": "Summer",
@@ -7816,18 +7684,6 @@
    "source": "vanshb03",
    "url": "https://go.vansh.nyc/1m3",
    "first_seen": "2026-11-07T14:43:47Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
-   "company": "AECOM",
-   "title": "Project Support Intern",
-   "location": "Austin, TX",
-   "season": "Winter 2027",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://jobs.smartrecruiters.com/AECOM2/744000167898229",
-   "first_seen": "2026-12-18T15:45:23Z"
   },
   {
    "tier": "B",
@@ -9476,18 +9332,6 @@
   {
    "tier": "B",
    "track": "swe",
-   "company": "Angi",
-   "title": "AI Data Engineering Intern",
-   "location": "Remote in USA",
-   "season": "Winter 2027",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://jobs.ashbyhq.com/angi/e8e186ed-5d32-4783-9c6a-7d5ad706a531/application?embed=true",
-   "first_seen": "2026-12-16T00:15:28Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
    "company": "Anglian Water",
    "title": "AI and Automation Apprentice",
    "location": "Huntingdon, UK",
@@ -10352,18 +10196,6 @@
   {
    "tier": "B",
    "track": "swe",
-   "company": "Ardian",
-   "title": "Secondaries & Primaries Data Scientist Intern",
-   "location": "London, UK",
-   "season": "Winter 2027",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://ardian.wd103.myworkdayjobs.com/ArdianCareers/job/London/Secondaries---Primaries-Data-Science-Intern---March-2027---London_JR1002355",
-   "first_seen": "2026-11-28T01:45:15Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
    "company": "Aries Global",
    "title": "Software Engineer Intern",
    "location": "London, UK",
@@ -10672,18 +10504,6 @@
    "source": "simplify",
    "url": "https://job-boards.greenhouse.io/astranis/jobs/4705617006",
    "first_seen": "2026-10-26T18:56:03Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
-   "company": "Astranis",
-   "title": "Software Developer \u2013 Network Software Intern",
-   "location": "SF",
-   "season": "Winter 2027",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://job-boards.greenhouse.io/astranis/jobs/4705599006",
-   "first_seen": "2026-09-25T19:01:43Z"
   },
   {
    "tier": "B",
@@ -11043,18 +10863,6 @@
    "sponsorship": "Other",
    "source": "simplify",
    "url": "https://autodesk.eightfold.ai/careers/job/1443153772173",
-   "first_seen": "2026-12-25T20:15:23Z"
-  },
-  {
-   "tier": "B",
-   "track": "pm",
-   "company": "Autodesk",
-   "title": "Product Management Intern - Manufacturing",
-   "location": "Toronto, ON, Canada",
-   "season": "Winter 2027",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://autodesk.eightfold.ai/careers/job/1443154162149",
    "first_seen": "2026-12-25T20:15:23Z"
   },
   {
@@ -12344,18 +12152,6 @@
   {
    "tier": "B",
    "track": "swe",
-   "company": "Block",
-   "title": "Applied Research Intern Co-op",
-   "location": "Toronto, ON, Canada",
-   "season": "Fall 2026, Winter 2027",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "http://block.xyz/careers/jobs/5108009008?gh_jid=5108009008",
-   "first_seen": "2026-10-26T18:56:03Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
    "company": "Bloom Energy",
    "title": "System Test Engineering Software Intern",
    "location": "Fremont, CA",
@@ -12412,18 +12208,6 @@
    "source": "vanshb03",
    "url": "https://go.vansh.nyc/29t",
    "first_seen": "2026-12-23T00:15:24Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
-   "company": "Bloom Nutrition",
-   "title": "Influencer Marketing Data Analyst Intern",
-   "location": "Austin, TX",
-   "season": "Winter 2027",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://nutrabolt.wd108.myworkdayjobs.com/BloomNu_Careers/job/Bloom-Austin-HQ/Influencer-Marketing-Data-Analyst-Intern_R-100429",
-   "first_seen": "2026-12-04T23:45:16Z"
   },
   {
    "tier": "B",
@@ -14240,18 +14024,6 @@
   {
    "tier": "B",
    "track": "swe",
-   "company": "Cboe",
-   "title": "Data Analyst Co-op Intern - Equities Execution Consulting",
-   "location": "Toronto, ON, Canada",
-   "season": "Winter 2027",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://cboe.wd1.myworkdayjobs.com/External_Career_CBOE/job/Toronto-Canada/Data-Analyst-Intern--Equities-Execution-Consulting---Winter-2027--Co-op-Internship---Toronto_R-4895",
-   "first_seen": "2026-12-08T00:15:17Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
    "company": "Cboe Global Markets",
    "title": "Software Engineer Intern",
    "location": "Chicago, IL +2",
@@ -14644,18 +14416,6 @@
    "source": "simplify",
    "url": "https://fa-ewgu-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/39746",
    "first_seen": "2026-12-23T00:45:20Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
-   "company": "ChukMedia",
-   "title": "Data Analytics Resident",
-   "location": "NYC",
-   "season": "Winter 2027",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://chukmedia.com/careers/?gh_jid=8191173",
-   "first_seen": "2026-11-11T15:45:17Z"
   },
   {
    "tier": "B",
@@ -15520,18 +15280,6 @@
    "source": "simplify",
    "url": "https://boards.greenhouse.io/embed/job_app?token=8175441",
    "first_seen": "2026-07-17T02:04:04Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
-   "company": "Colgate-Palmolive",
-   "title": "Data Analyst & Visualization Intern",
-   "location": "NYC",
-   "season": "Winter 2027",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://jobs.colgate.com/job/New-York-Data-Analyst-&-Visualization-Intern-NY-10001/1454046500/?ats=successfactors",
-   "first_seen": "2026-12-06T11:15:15Z"
   },
   {
    "tier": "B",
@@ -16545,18 +16293,6 @@
    "tier": "B",
    "track": "swe",
    "company": "DataVisor",
-   "title": "Software Engineer Intern",
-   "location": "Remote in Canada",
-   "season": "Winter 2027",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://apply.workable.com/datavisor-jobs/j/2FB6A93BF6/apply",
-   "first_seen": "2026-11-05T08:43:29Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
-   "company": "DataVisor",
    "title": "Software Engineer Internship - Winter 2027",
    "location": "Vancouver, Canada +2",
    "season": "",
@@ -16641,18 +16377,6 @@
    "tier": "B",
    "track": "swe",
    "company": "Deloitte",
-   "title": "Tech & Transformation Co-op/Intern - Engineering",
-   "location": "Montreal, QC, Canada / Toronto, ON, Canada",
-   "season": "Winter 2027",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://careers.deloitte.ca/job/Montreal,-QC-Tech-&-Transformation-Engineering-Co-opIntern-2027-Multiple-Locations-QC-H3B-4T9/1460588100/?ats=successfactors",
-   "first_seen": "2026-12-25T20:45:23Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
-   "company": "Deloitte",
    "title": "Analyst Intern, Financial Engineering & Modeling",
    "location": "Toronto, Canada",
    "season": "Summer",
@@ -16720,18 +16444,6 @@
    "source": "vanshb03",
    "url": "https://go.vansh.nyc/25u",
    "first_seen": "2026-12-19T00:30:47Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
-   "company": "DEPT",
-   "title": "AI Engineer Trainee - AI Engineer Traineeship",
-   "location": "Netherlands / United Kingdom",
-   "season": "Winter 2027",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://job-boards.greenhouse.io/dept/jobs/8414501",
-   "first_seen": "2026-11-26T15:45:23Z"
   },
   {
    "tier": "B",
@@ -17853,18 +17565,6 @@
    "tier": "B",
    "track": "swe",
    "company": "Encepta",
-   "title": "Software Developer Co-op",
-   "location": "Burnaby, BC, Canada",
-   "season": "Winter 2027",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://encepta.bamboohr.com/careers/189/",
-   "first_seen": "2026-12-22T23:45:25Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
-   "company": "Encepta",
    "title": "Data Architecture Co-op",
    "location": "Burnaby, BC, Canada",
    "season": "Winter 2027, Summer 2027",
@@ -18512,42 +18212,6 @@
   {
    "tier": "B",
    "track": "swe",
-   "company": "Eulerity",
-   "title": "Web Development Engineer Intern",
-   "location": "NYC",
-   "season": "Winter 2027",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://job-boards.greenhouse.io/eulerity/jobs/4735861006",
-   "first_seen": "2026-12-12T00:45:16Z"
-  },
-  {
-   "tier": "B",
-   "track": "pm",
-   "company": "Eulerity",
-   "title": "AI-First Product Manager Intern",
-   "location": "NYC",
-   "season": "Winter 2027",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://job-boards.greenhouse.io/eulerity/jobs/4737530006",
-   "first_seen": "2026-12-19T00:15:23Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
-   "company": "Eulerity",
-   "title": "Forward Deployed Engineer Intern",
-   "location": "NYC",
-   "season": "Winter 2027",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://job-boards.greenhouse.io/eulerity/jobs/4737533006",
-   "first_seen": "2026-12-19T00:15:23Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
    "company": "european tech recruit",
    "title": "open to graduates - software research engineer (paye) - retrieval and agent intelligence - software development / llm / ai agents / rag / python",
    "location": "edinburgh, scotland, united kingdom",
@@ -19012,18 +18676,6 @@
    "source": "zshah101",
    "url": "https://job-boards.greenhouse.io/figureai/jobs/4736969006",
    "first_seen": "2026-12-17T03:15:24Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
-   "company": "Figure",
-   "title": "Middleware Software Intern",
-   "location": "San Jose, CA",
-   "season": "Winter 2027",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://job-boards.greenhouse.io/figureai/jobs/4605724006",
-   "first_seen": "2026-10-26T18:56:03Z"
   },
   {
    "tier": "B",
@@ -20433,18 +20085,6 @@
    "tier": "B",
    "track": "swe",
    "company": "GIRO",
-   "title": "Software Developer Intern - Algorithms and Operations Research",
-   "location": "Montreal, QC, Canada",
-   "season": "Winter 2027",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://giro.wd10.myworkdayjobs.com/GIRO/job/Montreal-Rosemont/Hiver-2027---Stagiaire-en-dveloppement-logiciel--Algorithmes-et-recherche-oprationnelle-_R-100000314",
-   "first_seen": "2026-11-18T16:45:18Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
-   "company": "GIRO",
    "title": "Front-End Web Development Intern",
    "location": "St. Louis, MO / Austin, TX / Morris Plains, NJ / Bloomfield, CT",
    "season": "Winter",
@@ -21140,18 +20780,6 @@
   {
    "tier": "B",
    "track": "swe",
-   "company": "Hadean",
-   "title": "Software Engineer Intern",
-   "location": "London, UK",
-   "season": "Winter 2027",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://hadean.teamtailor.com/jobs/8660838-software-engineer-intern-2027-start-london?ats=teamtailor",
-   "first_seen": "2026-12-22T20:45:25Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
    "company": "Haleon",
    "title": "Supply Chain & Logistics Industrial Placement Intern",
    "location": "Weybridge, UK",
@@ -21184,18 +20812,6 @@
    "source": "simplify",
    "url": "https://jobs.halliburton.com/job/Abingdon-Geoscience-Internship-(AI,-Machine-Learning-)-OXF-OX14-4RW/1457910200/?ats=successfactors",
    "first_seen": "2026-12-11T15:45:18Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
-   "company": "Hammond Power Solutions",
-   "title": "Simulation Platform Developer Co-op",
-   "location": "Guelph, ON, Canada",
-   "season": "Winter 2027",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://recruiting.ultipro.ca/HAM5000HAMM/JobBoard/d886e470-2a21-498f-9532-54d7b09cb302/OpportunityDetail?opportunityId=9c46ab82-0c7f-409b-82df-c1360984d7d5",
-   "first_seen": "2026-12-04T16:10:11Z"
   },
   {
    "tier": "B",
@@ -21256,18 +20872,6 @@
    "source": "vanshb03",
    "url": "https://go.vansh.nyc/1tj",
    "first_seen": "2026-11-11T06:00:24Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
-   "company": "HCompany",
-   "title": "Research Intern",
-   "location": "London, UK",
-   "season": "Winter 2027",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://jobs.ashbyhq.com/hcompany/117be4d8-f8d9-4483-915d-55482f2280f1/application?embed=true",
-   "first_seen": "2026-12-23T15:45:22Z"
   },
   {
    "tier": "B",
@@ -21820,18 +21424,6 @@
    "source": "vanshb03",
    "url": "https://go.vansh.nyc/1kr",
    "first_seen": "2026-11-06T17:01:11Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
-   "company": "Hitachi Energy",
-   "title": "Research Intern, Knowledge Engineering & Generative AI",
-   "location": "Santa Clara, California, United States",
-   "season": "Winter 2027",
-   "sponsorship": "unknown",
-   "source": "zshah101",
-   "url": "https://hitachi.wd1.myworkdayjobs.com/hitachi/job/Santa-Clara-California-United-States/Research-Intern--Knowledge-Engineering---Generative-AI_R0148396",
-   "first_seen": "2026-10-14T21:40:34Z"
   },
   {
    "tier": "B",
@@ -22755,18 +22347,6 @@
    "sponsorship": "Other",
    "source": "simplify",
    "url": "https://careers.ibm.com/en_US/careers/JobDetail?jobId=128818",
-   "first_seen": "2026-12-25T16:15:23Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
-   "company": "IBM",
-   "title": "Applied AI Specialist Intern - Front-End Development",
-   "location": "Bedford, NS, Canada",
-   "season": "Winter 2027",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://careers.ibm.com/en_US/careers/JobDetail?jobId=148056",
    "first_seen": "2026-12-25T16:15:23Z"
   },
   {
@@ -24405,18 +23985,6 @@
    "tier": "B",
    "track": "swe",
    "company": "Jonas Software",
-   "title": "AI Software Engineer Intern",
-   "location": "Markham, ON, Canada",
-   "season": "Winter 2027",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://talentmanagementsolution.wd3.myworkdayjobs.com/JonasSoftwareCanada/job/Canada---Markham---Ontario/AI-Software-Engineering-Intern_R55999-1",
-   "first_seen": "2026-12-21T20:15:44Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
-   "company": "Jonas Software",
    "title": "DevOps Winter Intern",
    "location": "Toronto, Canada",
    "season": "",
@@ -24813,18 +24381,6 @@
    "tier": "B",
    "track": "swe",
    "company": "Keyrock",
-   "title": "Quantitative Analyst Intern - Digital Assets Market Making - High-Frequency Trading",
-   "location": "London, UK / Brussels, Belgium",
-   "season": "Winter 2027",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://jobs.ashbyhq.com/keyrock/2665c2ed-9131-46d9-9a05-564e7a719d33/application?embed=true",
-   "first_seen": "2026-10-28T23:30:45Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
-   "company": "Keyrock",
    "title": "DeFi Quant Research Intern - Digital Assets Market Making",
    "location": "London, UK / Brussels, Belgium",
    "season": "Spring 2027",
@@ -24832,18 +24388,6 @@
    "source": "simplify",
    "url": "https://jobs.ashbyhq.com/keyrock/4cae20e0-f315-4ccb-aa8e-df0e87969313/application?embed=true",
    "first_seen": "2026-10-28T23:30:45Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
-   "company": "Keyrock",
-   "title": "DeFi Quant Trader Intern - Credit",
-   "location": "London, UK / Brussels, Belgium",
-   "season": "Winter 2027",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://jobs.ashbyhq.com/keyrock/6b46ce15-7e6b-4213-9eb4-41cc64577e24/application?embed=true",
-   "first_seen": "2026-10-29T16:03:48Z"
   },
   {
    "tier": "B",
@@ -25012,18 +24556,6 @@
    "source": "vanshb03",
    "url": "https://go.vansh.nyc/256",
    "first_seen": "2026-12-18T20:53:35Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
-   "company": "Kira Learning",
-   "title": "Software Engineer Intern",
-   "location": "SF",
-   "season": "Winter 2027",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://jobs.ashbyhq.com/kira/9d275e39-e62b-4ee6-9625-97a3ca6b88fe/application?embed=true",
-   "first_seen": "2026-11-18T23:45:15Z"
   },
   {
    "tier": "B",
@@ -25516,18 +25048,6 @@
    "source": "simplify",
    "url": "https://intuitivemachines.wd115.myworkdayjobs.com/lanterisspace/job/San-Jose-CA/Intern--V-V-Infrastructure_R24639",
    "first_seen": "2026-12-26T11:45:38Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
-   "company": "Lawrence Berkeley National Laboratory",
-   "title": "Environmental Data Management Student Assistant Intern",
-   "location": "Berkeley, CA",
-   "season": "Winter 2027",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://lbl.taleo.net/careersection/5/jobdetail.ftl?job=107993",
-   "first_seen": "2026-12-11T23:45:18Z"
   },
   {
    "tier": "B",
@@ -26620,18 +26140,6 @@
    "source": "simplify",
    "url": "https://jobs.ashbyhq.com/makermaker.ai/735488d9-37de-4e54-bc13-a4705e200583/application?embed=true",
    "first_seen": "2026-11-19T08:15:24Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
-   "company": "Man Group",
-   "title": "Systematic Quant Researcher Intern",
-   "location": "London, UK",
-   "season": "Winter 2027",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://job-boards.eu.greenhouse.io/mangroup/jobs/5082551101",
-   "first_seen": "2026-12-17T20:15:24Z"
   },
   {
    "tier": "B",
@@ -28197,18 +27705,6 @@
    "tier": "B",
    "track": "swe",
    "company": "Mitsubishi Electric Research Laboratories",
-   "title": "Neural Spatial Audio Processing Intern",
-   "location": "Cambridge, MA",
-   "season": "Winter 2027",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://merl.clearcompany.com/careers/jobs/9923d124-595e-12fb-1beb-c553ed993857/apply",
-   "first_seen": "2026-12-26T15:45:22Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
-   "company": "Mitsubishi Electric Research Laboratories",
    "title": "Optical sensing for airflow reconstruction Intern",
    "location": "Cambridge, MA",
    "season": "",
@@ -28564,18 +28060,6 @@
    "source": "vanshb03",
    "url": "https://go.vansh.nyc/25h",
    "first_seen": "2026-12-18T23:00:31Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
-   "company": "Morph Labs",
-   "title": "Research Intern",
-   "location": "NYC",
-   "season": "Winter 2026, Winter 2027",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://job-boards.greenhouse.io/morph/jobs/4463089009",
-   "first_seen": "2026-10-31T07:44:18Z"
   },
   {
    "tier": "B",
@@ -29920,18 +29404,6 @@
    "source": "vanshb03",
    "url": "https://go.vansh.nyc/282",
    "first_seen": "2026-12-23T11:30:30Z"
-  },
-  {
-   "tier": "B",
-   "track": "pm",
-   "company": "Nowadays",
-   "title": "Product Engineer Intern",
-   "location": "SF",
-   "season": "Winter 2027",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://jobs.ashbyhq.com/nowadays/598950fa-5bda-404b-909e-6d00db383e6a/application?embed=true",
-   "first_seen": "2026-12-23T11:15:25Z"
   },
   {
    "tier": "B",
@@ -32108,18 +31580,6 @@
   {
    "tier": "B",
    "track": "swe",
-   "company": "Phoebe",
-   "title": "Software Engineer Intern",
-   "location": "NYC",
-   "season": "Fall 2026, Winter 2027",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://jobs.ashbyhq.com/phoebe-work/1ffe3e63-2163-447e-a8b0-1fff8b87e0ca/application?embed=true",
-   "first_seen": "2026-10-26T18:56:03Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
    "company": "PhysicsX",
    "title": "Data Science Intern",
    "location": "London, UK",
@@ -32935,18 +32395,6 @@
   },
   {
    "tier": "B",
-   "track": "pm",
-   "company": "ProCogia",
-   "title": "Product Management Intern",
-   "location": "Vancouver, BC, Canada",
-   "season": "Winter 2027",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://procogia.com/about-us/careers/?gh_jid=5510009008",
-   "first_seen": "2026-10-10T20:11:20Z"
-  },
-  {
-   "tier": "B",
    "track": "swe",
    "company": "ProCogia",
    "title": "LLM Research Intern",
@@ -33243,30 +32691,6 @@
    "sponsorship": "Other",
    "source": "simplify",
    "url": "https://careers.qinetiq.com/job/Farnborough-Data-Scientist-Apprentice-Level-6-UKI-2027-Engl/1464555433/?ats=successfactors",
-   "first_seen": "2026-12-26T12:15:22Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
-   "company": "QinetiQ",
-   "title": "Software Engineer Apprentice - Level 6",
-   "location": "Malvern, UK",
-   "season": "Winter 2027",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://careers.qinetiq.com/job/Malvern-Software-Engineering-Apprentice-(Level-6)-Malvern-UKI-2027-Engl/1466758433/?ats=successfactors",
-   "first_seen": "2026-12-26T12:15:22Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
-   "company": "QinetiQ",
-   "title": "Data Scientist Year in Industry Placement Intern",
-   "location": "Malvern, UK",
-   "season": "Winter 2027",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://careers.qinetiq.com/job/Malvern-Data-Scientist-Year-in-Industry-Placement-Malvern-UKI-2027-Engl/1466766633/?ats=successfactors",
    "first_seen": "2026-12-26T12:15:22Z"
   },
   {
@@ -33832,18 +33256,6 @@
    "source": "simplify",
    "url": "https://job-boards.greenhouse.io/quberesearchandtechnologies/jobs/8773084002",
    "first_seen": "2026-10-29T16:03:48Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
-   "company": "Qube Research & Technologies",
-   "title": "HR Technology Intern",
-   "location": "London, UK",
-   "season": "Winter 2027",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://job-boards.greenhouse.io/quberesearchandtechnologies/jobs/8926642002",
-   "first_seen": "2026-11-02T18:36:52Z"
   },
   {
    "tier": "B",
@@ -34592,42 +34004,6 @@
   {
    "tier": "B",
    "track": "swe",
-   "company": "Risepoint",
-   "title": "Marketing & Operations Analytics Co-op - Strategy & Analytics",
-   "location": "Remote in USA",
-   "season": "Winter 2027",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://risepoint.wd503.myworkdayjobs.com/Risepoint/job/US---Remote/Marketing---Ops-Analytics-Co-Op_JR101345",
-   "first_seen": "2026-10-26T18:56:03Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
-   "company": "Risepoint",
-   "title": "Analytics Engineering Co-op",
-   "location": "Remote in USA",
-   "season": "Winter 2027",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://risepoint.wd503.myworkdayjobs.com/Risepoint/job/US---Remote/Analytics-Engineering-Co-Op_JR101355",
-   "first_seen": "2026-10-26T18:56:03Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
-   "company": "Risepoint",
-   "title": "Analytics Solutions Co-op",
-   "location": "Remote in USA",
-   "season": "Winter 2027",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://risepoint.wd503.myworkdayjobs.com/Risepoint/job/US---Remote/Analytics-Solutions-Co-Op_JR101354",
-   "first_seen": "2026-10-26T18:56:03Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
    "company": "Rivet",
    "title": "Full-Stack Engineering Intern",
    "location": "Montreal, Canada",
@@ -34636,18 +34012,6 @@
    "source": "vanshb03",
    "url": "https://go.vansh.nyc/1ru",
    "first_seen": "2026-11-10T18:50:36Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
-   "company": "Rivian",
-   "title": "Software Engineer Intern Co-op - Product Lifecycle Management",
-   "location": "Palo Alto, CA",
-   "season": "Winter 2027",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://careers.rivian.com/jobs/33746?icims=1",
-   "first_seen": "2026-10-26T18:56:03Z"
   },
   {
    "tier": "B",
@@ -35116,18 +34480,6 @@
    "source": "vanshb03",
    "url": "https://go.vansh.nyc/1ib",
    "first_seen": "2026-11-05T16:51:11Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
-   "company": "Rokt",
-   "title": "Junior Software Engineer Resident",
-   "location": "NYC",
-   "season": "Winter 2027",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://apply.workable.com/rokt/j/616F2D0286/apply",
-   "first_seen": "2026-10-26T18:56:03Z"
   },
   {
    "tier": "B",
@@ -37460,18 +36812,6 @@
   {
    "tier": "B",
    "track": "swe",
-   "company": "SK hynix",
-   "title": "Software Engineer Intern",
-   "location": "San Jose, CA",
-   "season": "Winter 2027",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://job-boards.greenhouse.io/skhynixmemorysolutionsamericainc/jobs/4402959009",
-   "first_seen": "2026-11-05T08:43:29Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
    "company": "SK Hynix Memory Solution",
    "title": "Software Engineer Intern",
    "location": "San Jose, CA",
@@ -38385,18 +37725,6 @@
    "tier": "B",
    "track": "swe",
    "company": "Stripe",
-   "title": "Software Engineer, Intern (Summer or Winter)",
-   "location": "San Francisco, Seattle, New York City",
-   "season": "Not stated",
-   "sponsorship": "unknown",
-   "source": "zshah101",
-   "url": "https://stripe.com/jobs/search?gh_jid=8128745",
-   "first_seen": "2026-07-17T02:04:04Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
-   "company": "Stripe",
    "title": "Software Engineer Intern",
    "location": "Seattle, WA / SF",
    "season": "Summer 2027",
@@ -38428,18 +37756,6 @@
    "source": "vanshb03",
    "url": "https://go.vansh.nyc/1nJ",
    "first_seen": "2026-11-09T10:36:56Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
-   "company": "Stripe",
-   "title": "Software Engineer Intern - Summer or Winter",
-   "location": "Toronto, ON, Canada",
-   "season": "Summer 2026, Winter 2027",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://stripe.com/jobs/search?gh_jid=8130805",
-   "first_seen": "2026-07-17T02:04:04Z"
   },
   {
    "tier": "B",
@@ -39213,18 +38529,6 @@
    "tier": "B",
    "track": "swe",
    "company": "TechInsights",
-   "title": "Junior Data Analyst Co-op",
-   "location": "Ottawa, ON, Canada",
-   "season": "Winter 2027",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://techinsights.applytojob.com/apply/bhcd7JN3Lw/Junior-Data-Analyst-Coop-Winter-2027",
-   "first_seen": "2026-12-17T19:45:38Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
-   "company": "TechInsights",
    "title": "QA Test Automation Co-op",
    "location": "Rochester, NY / Chicago, IL",
    "season": "Winter",
@@ -39640,30 +38944,6 @@
    "source": "vanshb03",
    "url": "https://go.vansh.nyc/1an",
    "first_seen": "2026-10-26T18:56:03Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
-   "company": "Tesla",
-   "title": "Data Analyst Intern",
-   "location": "London, UK",
-   "season": "Winter 2027",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://www.tesla.com/careers/search/job/291817",
-   "first_seen": "2026-12-14T10:45:18Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
-   "company": "Tesla",
-   "title": "Software Engineer Intern",
-   "location": "London, UK",
-   "season": "Winter 2027",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://www.tesla.com/careers/search/job/291816",
-   "first_seen": "2026-12-14T10:45:18Z"
   },
   {
    "tier": "B",
@@ -40180,18 +39460,6 @@
    "source": "vanshb03",
    "url": "https://go.vansh.nyc/1lg",
    "first_seen": "2026-11-06T22:04:04Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
-   "company": "The Opportunity Network",
-   "title": "Graduate Intern - Partnerships Data and Evaluation",
-   "location": "Remote in USA",
-   "season": "Winter 2027",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=025dc5a3-14a8-4dfe-8735-f62ee396f689&jobId=9201943919422_3&requisitionId=9201943919422_3",
-   "first_seen": "2026-07-23T15:23:45Z"
   },
   {
    "tier": "B",
@@ -41175,18 +40443,6 @@
    "sponsorship": "Other",
    "source": "simplify",
    "url": "https://trench.csod.com/ux/ats/careersite/1/requisition/1722/application?c=trench",
-   "first_seen": "2026-12-26T16:15:24Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
-   "company": "Trench Group",
-   "title": "AI & ML Intern",
-   "location": "Scarborough, ON, Canada",
-   "season": "Winter 2027",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://trench.csod.com/ux/ats/careersite/1/requisition/1759/application?c=trench",
    "first_seen": "2026-12-26T16:15:24Z"
   },
   {
@@ -42320,18 +41576,6 @@
   {
    "tier": "B",
    "track": "swe",
-   "company": "Voith",
-   "title": "Software Development & Digital Transformation Intern",
-   "location": "Hawkesbury, ON, Canada",
-   "season": "Winter 2027",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://jobs.voith.com/job/Hawkesbury,-Ontario-(CA)-Software-Development-&-Digital-Transformation-InternStudent-ON/1468359133/?ats=successfactors",
-   "first_seen": "2026-12-26T12:15:22Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
    "company": "W.W. Grainger",
    "title": "Applied Machine Learning Intern - Applied Machine Learning",
    "location": "Chicago, IL",
@@ -42496,18 +41740,6 @@
    "source": "simplify",
    "url": "https://jobs.ashbyhq.com/wayve/4647155f-9251-4dd8-90e7-66acf43da25d/application?embed=true",
    "first_seen": "2026-12-01T15:45:17Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
-   "company": "WCIRB California",
-   "title": "Data Research Intern - Data Analytics",
-   "location": "SF",
-   "season": "Winter 2027",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=bb244608-e6f4-40bb-bc83-efdedb8af462&jobId=9201289431485_1&requisitionId=9201289431485_1",
-   "first_seen": "2026-12-31T00:45:21Z"
   },
   {
    "tier": "B",
@@ -42827,10 +42059,10 @@
    "company": "Winklevoss Capital",
    "title": "Software Engineer Intern",
    "location": "NYC",
-   "season": "Winter 2027",
+   "season": "Summer 2027",
    "sponsorship": "Other",
    "source": "simplify",
-   "url": "https://jobs.ashbyhq.com/winklevosscapital/7f79d424-610f-4948-8582-f4fc353a5b58/application?embed=true",
+   "url": "https://jobs.ashbyhq.com/winklevosscapital/993a02c3-0169-40e9-90d9-89ab73a4ec28/application?embed=true",
    "first_seen": "2026-12-11T00:15:17Z"
   },
   {
