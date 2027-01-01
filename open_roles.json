@@ -1,8 +1,8 @@
 {
- "generated_at": "2027-01-01T14:30:22Z",
+ "generated_at": "2027-01-01T14:45:18Z",
  "counts": {
   "target": 587,
-  "relevant": 2955
+  "relevant": 2954
  },
  "roles": [
   {
@@ -19456,18 +19456,6 @@
    "source": "zshah101",
    "url": "https://job-boards.greenhouse.io/gelbergroup/jobs/4734092006",
    "first_seen": "2026-12-04T22:45:14Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
-   "company": "Genentech",
-   "title": "Summer Intern: AI for Biology and Translation",
-   "location": "SF",
-   "season": "Summer 2027",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://roche.wd3.myworkdayjobs.com/ROG-A2O-GENE/job/South-San-Francisco/XMLNAME-2027-Summer-Intern---AI-for-Biology-and-Translation--AIBT-_202612-132770",
-   "first_seen": "2026-12-18T20:45:21Z"
   },
   {
    "tier": "B",
