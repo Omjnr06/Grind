@@ -1,8 +1,8 @@
 {
- "generated_at": "2027-01-02T09:09:22Z",
+ "generated_at": "2027-01-02T09:15:18Z",
  "counts": {
   "target": 587,
-  "relevant": 2955
+  "relevant": 2954
  },
  "roles": [
   {
@@ -35068,18 +35068,6 @@
    "source": "earlycareers_eu",
    "url": "https://www.linkedin.com/jobs/view/4473637511",
    "first_seen": "2026-10-19T13:03:50Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
-   "company": "RSM",
-   "title": "Business Intelligence Consulting Intern",
-   "location": "Toronto, Canada / Calgary, Canada / Edmonton, Canada",
-   "season": "Summer",
-   "sponsorship": "Other",
-   "source": "vanshb03",
-   "url": "https://go.vansh.nyc/hg",
-   "first_seen": "2026-10-25T11:51:52Z"
   },
   {
    "tier": "B",
