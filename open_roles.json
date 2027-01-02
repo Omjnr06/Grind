@@ -1,8 +1,8 @@
 {
- "generated_at": "2027-01-02T01:30:22Z",
+ "generated_at": "2027-01-02T01:45:18Z",
  "counts": {
   "target": 587,
-  "relevant": 2959
+  "relevant": 2958
  },
  "roles": [
   {
@@ -40864,18 +40864,6 @@
    "source": "vanshb03",
    "url": "https://go.vansh.nyc/23p",
    "first_seen": "2026-12-17T01:15:24Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
-   "company": "University of Phoenix",
-   "title": "Data Engineer Intern",
-   "location": "Remote in USA",
-   "season": "Summer 2027",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://uop.avature.net/careers/JobDetail/26122",
-   "first_seen": "2026-12-17T00:45:18Z"
   },
   {
    "tier": "B",
