@@ -1,7 +1,7 @@
 {
- "generated_at": "2027-01-02T12:00:44Z",
+ "generated_at": "2027-01-02T12:15:18Z",
  "counts": {
-  "target": 586,
+  "target": 587,
   "relevant": 2953
  },
  "roles": [
@@ -6531,6 +6531,18 @@
    "sponsorship": "Other",
    "source": "simplify",
    "url": "https://lifeattiktok.com/search/7668582146236631349",
+   "first_seen": "2026-08-04T15:42:58Z"
+  },
+  {
+   "tier": "A",
+   "track": "swe",
+   "company": "TikTok",
+   "title": "Software Engineer Intern",
+   "location": "Seattle, WA",
+   "season": "Summer 2027",
+   "sponsorship": "Other",
+   "source": "simplify",
+   "url": "https://lifeattiktok.com/search/7668582086899763461",
    "first_seen": "2026-08-04T15:42:58Z"
   },
   {
