@@ -1,8 +1,8 @@
 {
- "generated_at": "2027-01-02T11:30:21Z",
+ "generated_at": "2027-01-02T11:45:17Z",
  "counts": {
   "target": 586,
-  "relevant": 2954
+  "relevant": 2953
  },
  "roles": [
   {
@@ -18196,18 +18196,6 @@
    "source": "earlycareers_eu",
    "url": "https://www.linkedin.com/jobs/view/4475566165",
    "first_seen": "2026-10-19T13:03:50Z"
-  },
-  {
-   "tier": "B",
-   "track": "swe",
-   "company": "Eutelsat",
-   "title": "Technical Lead Intern",
-   "location": "London, UK / Issy-les-Moulineaux, France / Turin, Metropolitan City of Turin, Italy",
-   "season": "",
-   "sponsorship": "Other",
-   "source": "simplify",
-   "url": "https://careers.eutelsat.com/job/Issy-Les-Moulineaux-Technical-Lead-92130/1355513357/?ats=successfactors",
-   "first_seen": "2027-01-01T11:45:18Z"
   },
   {
    "tier": "B",
